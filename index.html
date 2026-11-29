@@ -132,9 +132,9 @@ const renderPro=only=>{
  const cles=[...groupes.keys()].sort((a,b)=>a==="plus-tard"?1:b==="plus-tard"?-1:a.localeCompare(b));
  if(!cles.length)return `<p class="note">Rien d'annoncé pour l'instant dans ce cinéma.</p>`;
  return cles.map(k=>{
-  const g=groupes.get(k),ok=g.filter(x=>x[8]!==2),non=g.filter(x=>x[8]===2);
+  const g=groupes.get(k);g.sort((a,b)=>(a[8]===2)-(b[8]===2));
   const titre=k==="plus-tard"?"Plus tard":`Semaine du ${fdate(k)}`;
-  return `<section><h2 class="week-h">${esc(titre)}</h2>${ok.length?`<div class="grid">${ok.map(x=>cardPro(x,only)).join("")}</div>`:""}${non.length?`<details class="non"><summary>Sûrement pas (${non.length}) : ${non.map(x=>esc(x[0])).join(" · ")}</summary><div class="grid nope">${non.map(x=>cardPro(x,only)).join("")}</div></details>`:""}</section>`;
+  return `<section><h2 class="week-h">${esc(titre)}</h2><div class="grid">${g.map(x=>cardPro(x,only)).join("")}</div></section>`;
  }).join("");
 };
 const $=id=>document.getElementById(id);
@@ -150,7 +150,7 @@ const render=()=>{
  const {pro,s}=etat();const only=SLUG[s]||"";
  for(const b of $("filters").children)b.setAttribute("aria-pressed",String(b.dataset.f===s));
  for(const b of $("tabs").children)b.setAttribute("aria-selected",String((b.dataset.v==="prochainement")===pro));
- $("nb").textContent=PRO.filter(x=>x[8]!==2&&(!only||x[5].includes(only))).length;
+ $("nb").textContent=PRO.filter(x=>!only||x[5].includes(only)).length;
  $("v-affiche").hidden=pro;$("v-prochainement").hidden=!pro;
  if(pro){$("v-prochainement").innerHTML=renderPro(only);return;}
  [["new",1],["old",0],["nope",2]].forEach(([id,c])=>{

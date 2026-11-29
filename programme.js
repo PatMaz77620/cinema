@@ -3,315 +3,9 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement]
 window.PROGRAMME = {
 "semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 16h33",
+"maj":"dimanche 29 novembre 2026 à 16h41",
 "note":"",
 "films":[
-[
-"Demain je tombe amoureux",
-"Comédie",
-"1h54",
-"https://fr.web.img6.acsta.net/c_160_213/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
-"1000004190",
-[
-[
-"erm",
-"VF",
-"dim → mar : 17h15, 19h45"
-],
-[
-"alt",
-"VF",
-"dim 11h, 16h, 18h10 · lun 16h20, 18h30, 20h40 · mar 14h10, 16h20, 18h40"
-]
-],
-1,
-"https://www.youtube.com/watch?v=1Si4fKiHbXU",
-"Bande-annonce"
-],
-[
-"Paper Tiger",
-"Drame, thriller",
-"1h55",
-"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-"1000014559",
-[
-[
-"erm",
-"VO",
-"dim → mar : 16h45, 19h30"
-],
-[
-"alt",
-"VF",
-"dim 14h10 · lun 18h30 · mar 14h, 20h50"
-],
-[
-"alt",
-"VO",
-"dim 18h10, 20h20 · lun 16h20, 20h50 · mar 16h10"
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
-"Bande-annonce VOSTFR"
-],
-[
-"Mon beau-père, ma belle-fille et moi",
-"Comédie",
-"1h45",
-"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-"1000016814",
-[
-[
-"par",
-"VF",
-"dim 16h15 · lun 13h30, 19h50 · mar 17h50, 19h50"
-],
-[
-"par",
-"VO",
-"dim 18h30 · lun 15h35 · mar 13h30"
-],
-[
-"alt",
-"VF",
-"dim 11h, 14h10, 16h20 · lun 16h10, 18h20, 20h40 · mar 14h, 16h, 18h30"
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
-"Bande-annonce VOSTFR"
-],
-[
-"Un bon petit soldat",
-"Drame",
-"1h42",
-"https://fr.web.img6.acsta.net/c_160_213/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
-"1000027620",
-[
-[
-"erm",
-"VF",
-"dim → mar : 16h30, 19h15"
-]
-],
-1,
-"https://www.youtube.com/watch?v=L0M9XFQZHs0",
-"Bande-annonce"
-],
-[
-"Congo Boy",
-"Drame",
-"1h30",
-"https://fr.web.img4.acsta.net/c_160_213/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg",
-"1000043822",
-[
-[
-"erm",
-"VF",
-"dim → mar : 20h"
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
-"Bande-annonce VOSTFR"
-],
-[
-"L'Affaire Marie-Claire",
-"Drame historique, judiciaire",
-"1h42",
-"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
-"323550",
-[
-[
-"par",
-"VF",
-"lun 13h40 · mar 16h40"
-],
-[
-"mel",
-"VF",
-"dim 19h · lun 16h30 · mar 14h"
-],
-[
-"alt",
-"VF",
-"dim 11h10 · lun 20h50 · mar 16h20"
-]
-],
-0,
-"https://www.youtube.com/watch?v=fR_SxspaIC8",
-"Bande-annonce"
-],
-[
-"Moulin",
-"Drame historique",
-"2h14",
-"https://fr.web.img6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
-"1000020311",
-[
-[
-"erm",
-"VF",
-"dim → mar : 16h30"
-],
-[
-"alt",
-"VF",
-"dim 10h50, 18h · lun 18h · mar 14h"
-]
-],
-0,
-"https://www.youtube.com/watch?v=3c2myYBkYzg",
-"Bande-annonce"
-],
-[
-"Wild Horse Nine",
-"Thriller",
-"1h58",
-"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-"298024",
-[
-[
-"erm",
-"VO",
-"dim 19h15 · lun 13h45, 19h15 · mar 13h45, 19h15"
-],
-[
-"alt",
-"VF",
-"dim 20h30 · lun 14h"
-],
-[
-"alt",
-"VO",
-"mar 20h50"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
-"Bande-annonce VOSTFR"
-],
-[
-"Karma",
-"Thriller (−12 ans)",
-"2h29",
-"https://fr.web.img3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
-"1000018384",
-[
-[
-"par",
-"VF",
-"lun 16h · mar 13h40"
-],
-[
-"mel",
-"VF",
-"dim 16h · lun 13h30 · mar 19h30"
-],
-[
-"alt",
-"VF",
-"dim 17h50 · mar 18h20"
-]
-],
-0,
-"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
-"Bande-annonce"
-],
-[
-"Jupiter",
-"Thriller",
-"1h27",
-"https://fr.web.img5.acsta.net/c_310_420/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
-"1000022995",
-[
-[
-"par",
-"VF",
-"dim 15h50, 19h · lun 13h25, 18h15, 20h20 · mar 13h25, 18h15, 20h20"
-],
-[
-"alt",
-"VF",
-"dim 16h10, 18h30, 20h30 · lun 16h40, 18h10, 20h40 · mar 14h20, 16h, 18h30"
-]
-],
-0,
-"https://www.youtube.com/watch?v=HGFGaIfIM0g",
-"Bande-annonce"
-],
-[
-"Camembert",
-"Comédie",
-"1h31",
-"https://fr.web.img5.acsta.net/c_310_420/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-"316136",
-[
-[
-"par",
-"VF",
-"dim 16h10, 18h40 · lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"
-],
-[
-"alt",
-"VF",
-"dim 11h10, 16h, 20h30 · lun 14h, 16h, 20h50 · mar 14h10, 16h20, 21h"
-]
-],
-0,
-"https://www.youtube.com/watch?v=DYZ2khfWJVI",
-"Bande-annonce"
-],
-[
-"Il faut brûler maman",
-"Comédie",
-"1h21",
-"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-"1000039483",
-[
-[
-"par",
-"VF",
-"dim 16h10 · lun 16h05, 20h35 · mar 13h30, 20h35"
-],
-[
-"alt",
-"VF",
-"dim 16h20, 20h20 · lun 16h20, 20h40 · mar 16h10, 18h40"
-]
-],
-0,
-"https://www.youtube.com/watch?v=9eGfc13W2TQ",
-"Bande-annonce"
-],
-[
-"Scrooge",
-"Conte fantastique",
-"1h45",
-"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-"1000034007",
-[
-[
-"par",
-"VF",
-"lun 13h30, 18h05 · mar 15h30, 18h05"
-],
-[
-"mel",
-"VF",
-"lun 16h25 · mar 13h50"
-],
-[
-"alt",
-"VF",
-"dim 14h, 16h · lun 14h, 20h50 · mar 16h20, 20h40"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
-"Bande-annonce VOSTFR"
-],
 [
 "Hunger Games : Lever de soleil sur la moisson",
 "Action, SF (−12 ans)",
@@ -350,20 +44,209 @@ window.PROGRAMME = {
 "Bande-annonce VOSTFR"
 ],
 [
-"15/18",
-"Drame",
+"Karma",
+"Thriller (−12 ans)",
+"2h29",
+"https://fr.web.img3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
+"1000018384",
+[
+[
+"par",
+"VF",
+"lun 16h · mar 13h40"
+],
+[
+"mel",
+"VF",
+"dim 16h · lun 13h30 · mar 19h30"
+],
+[
+"alt",
+"VF",
+"dim 17h50 · mar 18h20"
+]
+],
+0,
+"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
+"Bande-annonce"
+],
+[
+"L'Affaire Marie-Claire",
+"Drame historique, judiciaire",
+"1h42",
+"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
+"323550",
+[
+[
+"par",
+"VF",
+"lun 13h40 · mar 16h40"
+],
+[
+"mel",
+"VF",
+"dim 19h · lun 16h30 · mar 14h"
+],
+[
+"alt",
+"VF",
+"dim 11h10 · lun 20h50 · mar 16h20"
+]
+],
+0,
+"https://www.youtube.com/watch?v=fR_SxspaIC8",
+"Bande-annonce"
+],
+[
+"Mon beau-père, ma belle-fille et moi",
+"Comédie",
 "1h45",
-"https://fr.web.img6.acsta.net/c_160_213/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg",
-"1000040172",
+"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+"1000016814",
+[
+[
+"par",
+"VF",
+"dim 16h15 · lun 13h30, 19h50 · mar 17h50, 19h50"
+],
+[
+"par",
+"VO",
+"dim 18h30 · lun 15h35 · mar 13h30"
+],
+[
+"alt",
+"VF",
+"dim 11h, 14h10, 16h20 · lun 16h10, 18h20, 20h40 · mar 14h, 16h, 18h30"
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR"
+],
+[
+"Paper Tiger",
+"Drame, thriller",
+"1h55",
+"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+"1000014559",
+[
+[
+"erm",
+"VO",
+"dim → mar : 16h45, 19h30"
+],
+[
+"alt",
+"VF",
+"dim 14h10 · lun 18h30 · mar 14h, 20h50"
+],
+[
+"alt",
+"VO",
+"dim 18h10, 20h20 · lun 16h20, 20h50 · mar 16h10"
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
+"Bande-annonce VOSTFR"
+],
+[
+"Scrooge",
+"Conte fantastique",
+"1h45",
+"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
+"1000034007",
+[
+[
+"par",
+"VF",
+"lun 13h30, 18h05 · mar 15h30, 18h05"
+],
+[
+"mel",
+"VF",
+"lun 16h25 · mar 13h50"
+],
+[
+"alt",
+"VF",
+"dim 14h, 16h · lun 14h, 20h50 · mar 16h20, 20h40"
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
+"Bande-annonce VOSTFR"
+],
+[
+"Wild Horse Nine",
+"Thriller",
+"1h58",
+"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
+"298024",
+[
+[
+"erm",
+"VO",
+"dim 19h15 · lun 13h45, 19h15 · mar 13h45, 19h15"
+],
+[
+"alt",
+"VF",
+"dim 20h30 · lun 14h"
+],
+[
+"alt",
+"VO",
+"mar 20h50"
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
+"Bande-annonce VOSTFR"
+],
+[
+"Camembert",
+"Comédie",
+"1h31",
+"https://fr.web.img5.acsta.net/c_310_420/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
+"316136",
+[
+[
+"par",
+"VF",
+"dim 16h10, 18h40 · lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"
+],
+[
+"alt",
+"VF",
+"dim 11h10, 16h, 20h30 · lun 14h, 16h, 20h50 · mar 14h10, 16h20, 21h"
+]
+],
+0,
+"https://www.youtube.com/watch?v=DYZ2khfWJVI",
+"Bande-annonce"
+],
+[
+"Demain je tombe amoureux",
+"Comédie",
+"1h54",
+"https://fr.web.img6.acsta.net/c_160_213/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
+"1000004190",
 [
 [
 "erm",
 "VF",
-"dim 17h45 · lun 15h · mar 15h"
+"dim → mar : 17h15, 19h45"
+],
+[
+"alt",
+"VF",
+"dim 11h, 16h, 18h10 · lun 16h20, 18h30, 20h40 · mar 14h10, 16h20, 18h40"
 ]
 ],
-0,
-"https://www.youtube.com/watch?v=xfBIHypHwCI",
+1,
+"https://www.youtube.com/watch?v=1Si4fKiHbXU",
 "Bande-annonce"
 ],
 [
@@ -389,37 +272,47 @@ window.PROGRAMME = {
 "Bande-annonce"
 ],
 [
-"Malika",
-"Biopic",
-"1h26",
-"https://fr.web.img6.acsta.net/c_160_213/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg",
-"1000018671",
+"Il faut brûler maman",
+"Comédie",
+"1h21",
+"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
+"1000039483",
 [
 [
-"erm",
+"par",
 "VF",
-"lun → mar : 14h"
+"dim 16h10 · lun 16h05, 20h35 · mar 13h30, 20h35"
+],
+[
+"alt",
+"VF",
+"dim 16h20, 20h20 · lun 16h20, 20h40 · mar 16h10, 18h40"
 ]
 ],
 0,
-"https://www.youtube.com/watch?v=UBiV3hGJTuQ",
+"https://www.youtube.com/watch?v=9eGfc13W2TQ",
 "Bande-annonce"
 ],
 [
-"Les Braves (Coward)",
-"Drame",
-"2h08",
-"https://fr.web.img2.acsta.net/c_310_420/img/f9/87/f9878d8018f1c89eda8fd60351691840.jpg",
-"1000017168",
+"Jupiter",
+"Thriller",
+"1h27",
+"https://fr.web.img5.acsta.net/c_310_420/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
+"1000022995",
 [
 [
-"erm",
+"par",
 "VF",
-"lun → mar : 13h30"
+"dim 15h50, 19h · lun 13h25, 18h15, 20h20 · mar 13h25, 18h15, 20h20"
+],
+[
+"alt",
+"VF",
+"dim 16h10, 18h30, 20h30 · lun 16h40, 18h10, 20h40 · mar 14h20, 16h, 18h30"
 ]
 ],
 0,
-"https://www.youtube.com/watch?v=f8PDzB_Ssok",
+"https://www.youtube.com/watch?v=HGFGaIfIM0g",
 "Bande-annonce"
 ],
 [
@@ -445,89 +338,60 @@ window.PROGRAMME = {
 "Bande-annonce"
 ],
 [
-"L'Éclipse (Antonioni, 1962)",
-"Reprise patrimoine, ciné-débat",
-"1h58",
-"https://fr.web.img3.acsta.net/c_310_420/img/aa/7a/aa7abfcaa6aa903d82f5876cf37c12df.jpg",
-"33488",
-[
-[
-"alt",
-"VO",
-"dim 20h30 · lun 14h"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20643870&cfilm=33488.html",
-"Bande-annonce VOSTFR"
-],
-[
-"Les Nuits fauves (Collard, 1992)",
-"Reprise (−12 ans), rencontre et débat",
-"2h06",
-"https://fr.web.img4.acsta.net/c_310_420/img/6a/40/6a40e84e71856f21a70de6d97bb82da5.jpg",
-"7312",
-[
-[
-"alt",
-"VF",
-"mar 18h, 20h30"
-]
-],
-0,
-"https://www.youtube.com/results?search_query=Les+Nuits+fauves+(Collard,+1992)+bande+annonce",
-"Bande-annonce"
-],
-[
-"Les Misérables",
+"Moulin",
 "Drame historique",
-"2h58",
-"https://fr.web.img2.acsta.net/c_310_420/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg",
-"326160",
+"2h14",
+"https://fr.web.img6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
+"1000020311",
 [
+[
+"erm",
+"VF",
+"dim → mar : 16h30"
+],
 [
 "alt",
 "VF",
-"lun 17h30"
+"dim 10h50, 18h · lun 18h · mar 14h"
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Les+Misérables+bande+annonce",
+"https://www.youtube.com/watch?v=3c2myYBkYzg",
 "Bande-annonce"
 ],
 [
-"Un bon patron",
-"Comédie",
-"1h27",
-"https://fr.web.img3.acsta.net/c_310_420/img/e0/fa/e0fa1b691ed74bcdc54a9761aa33dbb4.jpg",
-"1000031925",
+"15/18",
+"Drame",
+"1h45",
+"https://fr.web.img6.acsta.net/c_160_213/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg",
+"1000040172",
 [
 [
-"alt",
+"erm",
 "VF",
-"dim 14h · lun 18h20 · mar 14h10"
+"dim 17h45 · lun 15h · mar 15h"
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Un+bon+patron+bande+annonce",
+"https://www.youtube.com/watch?v=xfBIHypHwCI",
 "Bande-annonce"
 ],
 [
-"La Maison de nos rêves",
-"Comédie",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg",
-"1000031247",
+"Carlo Acutis, un saint pour notre temps",
+"Documentaire",
+"1h26",
+"https://fr.web.img6.acsta.net/c_310_420/img/0f/6d/0f6d1761be76a87c75a11fc3248daf4a.jpg",
+"1000040300",
 [
 [
-"alt",
+"mel",
 "VF",
-"dim 14h · lun 14h10 · mar 18h10"
+"mar 16h20"
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=La+Maison+de+nos+rêves+bande+annonce",
-"Bande-annonce"
+"https://www.allocine.fr/video/player_gen_cmedia=20644855&cfilm=1000040300.html",
+"Bande-annonce VF"
 ],
 [
 "Comment braquer une banque",
@@ -545,6 +409,40 @@ window.PROGRAMME = {
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20638734&cfilm=1000020289.html",
 "Bande-annonce VOSTFR"
+],
+[
+"Congo Boy",
+"Drame",
+"1h30",
+"https://fr.web.img4.acsta.net/c_160_213/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg",
+"1000043822",
+[
+[
+"erm",
+"VF",
+"dim → mar : 20h"
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
+"Bande-annonce VOSTFR"
+],
+[
+"Femmes des Terres",
+"Documentaire",
+"0h54",
+"https://images.monnaie-services.com/movie_poster/120/FR7I0DZ/DVBD61QF.webp",
+"",
+[
+[
+"mel",
+"VF",
+"lun 20h"
+]
+],
+0,
+"https://www.youtube.com/watch?v=_M3yshRflIY",
+"Bande-annonce"
 ],
 [
 "Godzilla Minus Zero",
@@ -577,8 +475,110 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Heart+of+the+Beast+bande+annonce+VOSTFR",
+"https://www.youtube.com/results?search_query=Heart+of+the+Beast+bande+annonce+VF",
+"Bande-annonce VF"
+],
+[
+"L'Éclipse (Antonioni, 1962)",
+"Reprise patrimoine, ciné-débat",
+"1h58",
+"https://fr.web.img3.acsta.net/c_310_420/img/aa/7a/aa7abfcaa6aa903d82f5876cf37c12df.jpg",
+"33488",
+[
+[
+"alt",
+"VO",
+"dim 20h30 · lun 14h"
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20643870&cfilm=33488.html",
 "Bande-annonce VOSTFR"
+],
+[
+"La Maison de nos rêves",
+"Comédie",
+"1h30",
+"https://fr.web.img6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg",
+"1000031247",
+[
+[
+"alt",
+"VF",
+"dim 14h · lun 14h10 · mar 18h10"
+]
+],
+0,
+"https://www.youtube.com/results?search_query=La+Maison+de+nos+rêves+bande+annonce",
+"Bande-annonce"
+],
+[
+"Les Braves (Coward)",
+"Drame",
+"2h08",
+"https://fr.web.img2.acsta.net/c_310_420/img/f9/87/f9878d8018f1c89eda8fd60351691840.jpg",
+"1000017168",
+[
+[
+"erm",
+"VF",
+"lun → mar : 13h30"
+]
+],
+0,
+"https://www.youtube.com/watch?v=f8PDzB_Ssok",
+"Bande-annonce"
+],
+[
+"Les Misérables",
+"Drame historique",
+"2h58",
+"https://fr.web.img2.acsta.net/c_310_420/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg",
+"326160",
+[
+[
+"alt",
+"VF",
+"lun 17h30"
+]
+],
+0,
+"https://www.youtube.com/results?search_query=Les+Misérables+bande+annonce",
+"Bande-annonce"
+],
+[
+"Les Nuits fauves (Collard, 1992)",
+"Reprise (−12 ans), rencontre et débat",
+"2h06",
+"https://fr.web.img4.acsta.net/c_310_420/img/6a/40/6a40e84e71856f21a70de6d97bb82da5.jpg",
+"7312",
+[
+[
+"alt",
+"VF",
+"mar 18h, 20h30"
+]
+],
+0,
+"https://www.youtube.com/results?search_query=Les+Nuits+fauves+(Collard,+1992)+bande+annonce",
+"Bande-annonce"
+],
+[
+"Malika",
+"Biopic",
+"1h26",
+"https://fr.web.img6.acsta.net/c_160_213/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg",
+"1000018671",
+[
+[
+"erm",
+"VF",
+"lun → mar : 14h"
+]
+],
+0,
+"https://www.youtube.com/watch?v=UBiV3hGJTuQ",
+"Bande-annonce"
 ],
 [
 "Papa où t'es ?",
@@ -598,21 +598,38 @@ window.PROGRAMME = {
 "Bande-annonce"
 ],
 [
-"Carlo Acutis, un saint pour notre temps",
-"Documentaire",
-"1h26",
-"https://fr.web.img6.acsta.net/c_310_420/img/0f/6d/0f6d1761be76a87c75a11fc3248daf4a.jpg",
-"1000040300",
+"Un bon patron",
+"Comédie",
+"1h27",
+"https://fr.web.img3.acsta.net/c_310_420/img/e0/fa/e0fa1b691ed74bcdc54a9761aa33dbb4.jpg",
+"1000031925",
 [
 [
-"mel",
+"alt",
 "VF",
-"mar 16h20"
+"dim 14h · lun 18h20 · mar 14h10"
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Carlo+Acutis,+un+saint+pour+notre+temps+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR"
+"https://www.youtube.com/results?search_query=Un+bon+patron+bande+annonce",
+"Bande-annonce"
+],
+[
+"Un bon petit soldat",
+"Drame",
+"1h42",
+"https://fr.web.img6.acsta.net/c_160_213/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
+"1000027620",
+[
+[
+"erm",
+"VF",
+"dim → mar : 16h30, 19h15"
+]
+],
+1,
+"https://www.youtube.com/watch?v=L0M9XFQZHs0",
+"Bande-annonce"
 ],
 [
 "Billie, à la croisée des mondes",
@@ -638,25 +655,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/results?search_query=Billie,+à+la+croisée+des+mondes+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR"
-],
-[
-"Le Noël d'Ernest et Célestine",
-"Animation",
-"1h11",
-"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
-"1000041096",
-[
-[
-"erm",
-"VF",
-"dim 15h45"
-]
-],
-2,
-"https://www.youtube.com/watch?v=HuHGcT1eE_o",
-"Bande-annonce"
+"https://www.youtube.com/results?search_query=Billie,+à+la+croisée+des+mondes+bande+annonce+VF",
+"Bande-annonce VF"
 ],
 [
 "Le Corset",
@@ -681,23 +681,6 @@ window.PROGRAMME = {
 "Bande-annonce"
 ],
 [
-"Mochy",
-"Animation",
-"1h25",
-"https://fr.web.img2.acsta.net/c_310_420/img/2e/29/2e292d36aa0d7fc0efb2e1d08578357d.jpg",
-"1000013643",
-[
-[
-"alt",
-"VF",
-"dim 14h10"
-]
-],
-2,
-"https://www.youtube.com/results?search_query=Mochy+bande+annonce",
-"Bande-annonce"
-],
-[
 "Ducobu et le fantôme de Saint-Potache",
 "Comédie jeunesse",
 "1h29",
@@ -712,23 +695,6 @@ window.PROGRAMME = {
 ],
 2,
 "https://www.youtube.com/results?search_query=Ducobu+et+le+fantôme+de+Saint-Potache+bande+annonce",
-"Bande-annonce"
-],
-[
-"Tombé du ciel",
-"Comédie familiale",
-"1h32",
-"https://fr.web.img3.acsta.net/c_310_420/img/78/a7/78a70db88122966584f6dd674da06a6d.jpg",
-"1000032856",
-[
-[
-"alt",
-"VF",
-"dim 14h20 · mar 16h40"
-]
-],
-2,
-"https://www.youtube.com/results?search_query=Tombé+du+ciel+bande+annonce",
 "Bande-annonce"
 ],
 [
@@ -749,20 +715,54 @@ window.PROGRAMME = {
 "Bande-annonce"
 ],
 [
-"Femmes des Terres",
-"Documentaire",
-"0h54",
-"https://images.monnaie-services.com/movie_poster/120/FR7I0DZ/DVBD61QF.webp",
-"",
+"Le Noël d'Ernest et Célestine",
+"Animation",
+"1h11",
+"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+"1000041096",
 [
 [
-"mel",
+"erm",
 "VF",
-"lun 20h"
+"dim 15h45"
 ]
 ],
-0,
-"https://www.youtube.com/watch?v=_M3yshRflIY",
+2,
+"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"Bande-annonce"
+],
+[
+"Mochy",
+"Animation",
+"1h25",
+"https://fr.web.img2.acsta.net/c_310_420/img/2e/29/2e292d36aa0d7fc0efb2e1d08578357d.jpg",
+"1000013643",
+[
+[
+"alt",
+"VF",
+"dim 14h10"
+]
+],
+2,
+"https://www.youtube.com/results?search_query=Mochy+bande+annonce",
+"Bande-annonce"
+],
+[
+"Tombé du ciel",
+"Comédie familiale",
+"1h32",
+"https://fr.web.img3.acsta.net/c_310_420/img/78/a7/78a70db88122966584f6dd674da06a6d.jpg",
+"1000032856",
+[
+[
+"alt",
+"VF",
+"dim 14h20 · mar 16h40"
+]
+],
+2,
+"https://www.youtube.com/results?search_query=Tombé+du+ciel+bande+annonce",
 "Bande-annonce"
 ]
 ],
@@ -813,8 +813,8 @@ window.PROGRAMME = {
 "2026-12-02",
 "",
 0,
-"https://www.youtube.com/results?search_query=Behemoth!+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Behemoth!+bande+annonce+VF",
+"Bande-annonce VF",
 0
 ],
 [
@@ -846,8 +846,8 @@ window.PROGRAMME = {
 "2026-12-02",
 "",
 0,
-"https://www.youtube.com/results?search_query=Fatherland+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Fatherland+bande+annonce+VF",
+"Bande-annonce VF",
 0
 ],
 [
@@ -911,8 +911,8 @@ window.PROGRAMME = {
 "2026-12-02",
 "",
 0,
-"https://www.youtube.com/results?search_query=Violent+Night+2+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Violent+Night+2+bande+annonce+VF",
+"Bande-annonce VF",
 0
 ],
 [
@@ -943,8 +943,8 @@ window.PROGRAMME = {
 "2026-12-05",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Samson+et+Dalila+(Metropolitan+Opera)+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Samson+et+Dalila+(Metropolitan+Opera)+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -959,8 +959,8 @@ window.PROGRAMME = {
 "2026-12-06",
 "11h",
 2,
-"https://www.youtube.com/results?search_query=Gruffalo,+de+père+en+fils+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Gruffalo,+de+père+en+fils+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -975,8 +975,8 @@ window.PROGRAMME = {
 "2026-12-06",
 "16h30",
 0,
-"https://www.youtube.com/results?search_query=La+Bola+Negra+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=La+Bola+Negra+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -1057,8 +1057,8 @@ window.PROGRAMME = {
 "2026-12-15",
 "",
 0,
-"https://www.youtube.com/results?search_query=Dune+:+Troisième+partie+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Dune+:+Troisième+partie+bande+annonce+VF",
+"Bande-annonce VF",
 0
 ],
 [
@@ -1074,8 +1074,8 @@ window.PROGRAMME = {
 "2026-12-16",
 "",
 2,
-"https://www.youtube.com/results?search_query=Avengers+:+Doomsday+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Avengers+:+Doomsday+bande+annonce+VF",
+"Bande-annonce VF",
 0
 ],
 [
@@ -1218,8 +1218,8 @@ window.PROGRAMME = {
 "2027-01-23",
 "18h55",
 0,
-"https://www.youtube.com/results?search_query=La+fille+du+Far-West+(Metropolitan+Opera)+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=La+fille+du+Far-West+(Metropolitan+Opera)+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -1266,8 +1266,8 @@ window.PROGRAMME = {
 "2027-02-23",
 "19h50",
 0,
-"https://www.youtube.com/results?search_query=La+Ragazza+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=La+Ragazza+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -1298,8 +1298,8 @@ window.PROGRAMME = {
 "2027-03-20",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Silent+Night+(Metropolitan+Opera)+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Silent+Night+(Metropolitan+Opera)+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -1346,8 +1346,8 @@ window.PROGRAMME = {
 "2027-04-03",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Manon+(Metropolitan+Opera)+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Manon+(Metropolitan+Opera)+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -1362,8 +1362,8 @@ window.PROGRAMME = {
 "2027-04-20",
 "19h50",
 0,
-"https://www.youtube.com/results?search_query=Nous+nous+sommes+tant+aimés+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Nous+nous+sommes+tant+aimés+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -1378,8 +1378,8 @@ window.PROGRAMME = {
 "2027-04-24",
 "18h55",
 0,
-"https://www.youtube.com/results?search_query=Otello+(Metropolitan+Opera)+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Otello+(Metropolitan+Opera)+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [
@@ -1410,8 +1410,8 @@ window.PROGRAMME = {
 "2027-06-05",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Parsifal+(Metropolitan+Opera)+bande+annonce+VOSTFR",
-"Bande-annonce VOSTFR",
+"https://www.youtube.com/results?search_query=Parsifal+(Metropolitan+Opera)+bande+annonce+VF",
+"Bande-annonce VF",
 1
 ],
 [

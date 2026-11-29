@@ -1,12 +1,12 @@
-name: Grilles des cinémas
+name: Mise à jour du programme
 # Récupère automatiquement, chaque semaine, les programmes officiels des cinémas
 # et les range dans data/, pour que le programme puisse être construit jour par jour :
 #  - la grille horaire PDF de l'AlTiCiné (Montargis)
 #  - les pages Ermitage, CinéParadis, Méliès (cineparadis.fr) et AlTiCiné, une fois chargées par un navigateur
 on:
   schedule:
-    - cron: "17 16 * * 2"  # mardi ~17h (Paris) : la grille sort souvent la veille
-    - cron: "17 4 * * 3"   # mercredi ~5h (Paris)
+    - cron: "13 5 * * *"   # tous les jours ~6h (Paris, heure d'hiver ; 7h en été)
+    - cron: "13 12 * * *"  # tous les jours ~13h (Paris, heure d'hiver ; 14h en été)
   workflow_dispatch:
 permissions:
   contents: write
@@ -70,10 +70,14 @@ jobs:
           await b.close();
           JS
           cp /tmp/capture.mjs ./capture.mjs && node capture.mjs; rm -f capture.mjs
+      - name: Construire le programme
+        run: |
+          pip install -q pdfplumber
+          python3 scripts/construire.py
       - name: Enregistrer
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Programmes des cinémas du $(date +%F)"
+          git add data programme.js films.json
+          git diff --cached --quiet || git commit -m "Programme mis à jour le $(TZ=Europe/Paris date '+%F %Hh%M')"
           git push

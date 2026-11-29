@@ -98,7 +98,11 @@ def alticine_api(debut, fin):
     films, meta = {}, {}
     for mid, jours in sch.items():
         titre = fiches.get(mid, {}).get("title", mid)
-        meta[titre] = {"allocine": mid, "affiche": fiches.get(mid, {}).get("poster") or ""}
+        f = fiches.get(mid, {})
+        rt = round((f.get("runtime") or 0) / 60)
+        meta[titre] = {"allocine": mid, "affiche": f.get("poster") or "", "genre": f.get("genres") or "",
+                       "duree": rt or None, "sortie": (f.get("release") or "")[:10].replace("-", ""),
+                       "youtube": "", "pays": ""}
         for j, seances in jours.items():
             for x in seances:
                 if x.get("isExpired"):
@@ -124,9 +128,11 @@ def bande_annonce(titre, info, youtube, etranger):
     """-> (url, libellé). VOSTFR pour les films étrangers."""
     if info.get("ba"):
         return info["ba"], "Bande-annonce " + info.get("ba_label", "")
-    if etranger:
+    if etranger:  # pas de VOSTFR connue : la VF
+        if info.get("ba_vf"):
+            return info["ba_vf"], "Bande-annonce VF"
         return ("https://www.youtube.com/results?search_query=" +
-                re.sub(r"\s+", "+", f"{titre} bande annonce VOSTFR"), "Bande-annonce VOSTFR")
+                re.sub(r"\s+", "+", f"{titre} bande annonce VF"), "Bande-annonce VF")
     if youtube:
         return f"https://www.youtube.com/watch?v={youtube}", "Bande-annonce"
     return ("https://www.youtube.com/results?search_query=" + re.sub(r"\s+", "+", f"{titre} bande annonce"),
@@ -228,56 +234,84 @@ def prochainement(fin, catalogue, deja):
     return sortie_liste
 
 
+def duree_txt(d):
+    return f"{d // 60}h{d % 60:02d}" if isinstance(d, int) and d else ""
+
+
 def main(debut, fin, maj):
-    catalogue = json.loads((RACINE / "films.json").read_text())
+    fichier = RACINE / "films.json"
+    catalogue = json.loads(fichier.read_text())
     rangs = defaultdict(list)
-    youtube, pays, inconnus = {}, {}, []
-    sources = [("erm", "ermitage"), ("par", "cineparadis"), ("mel", "melies")]
-    for code, nom in sources:
+    youtube, pays, nouveaux = {}, {}, []
+
+    def rattacher(code, titre, m):
+        t = trouver(titre, catalogue, m.get("allocine", ""))
+        if not t:  # film inconnu : ajouté automatiquement, à vérifier par la revue du mercredi
+            t = titre if not titre.isupper() else titre.title()
+            catalogue[t] = {"genre": m.get("genre", ""), "duree": duree_txt(m.get("duree")),
+                            "affiche": m.get("affiche") or m.get("affiche_ms", ""), "allocine": m.get("allocine", ""),
+                            "cat": tri_auto(t, m.get("genre", "")), "sortie": m.get("sortie", ""), "auto": True}
+            nouveaux.append(t)
+        info = catalogue[t]
+        if m.get("sortie") and not info.get("sortie"):
+            info["sortie"] = m["sortie"]
+        if not info.get("affiche") and (m.get("affiche") or m.get("affiche_ms")):
+            info["affiche"] = m.get("affiche") or m.get("affiche_ms")
+        return t
+
+    for code, nom in [("erm", "ermitage"), ("par", "cineparadis"), ("mel", "melies")]:
         films, meta = cineparadis(nom, debut, fin)
         for titre, versions in films.items():
-            t = trouver(titre, catalogue)
-            if not t:
-                inconnus.append((code, titre, meta[titre]))
-                continue
+            m = dict(meta[titre]); m["affiche_ms"] = m.pop("affiche_ms", "")
+            t = rattacher(code, titre, m)
             youtube.setdefault(t, meta[titre]["youtube"])
             pays.setdefault(t, meta[titre]["pays"])
-            for v, s in versions.items():
-                rangs[t].append([code, v, resume(s)])
+            for v, se in versions.items():
+                rangs[t].append([code, v, resume(se)])
     films, meta_alt = alticine_api(debut, fin)
     if films is None:  # secours : grille PDF
-        films, _ = grille_alticine(debut, fin)
+        films, meta_alt = grille_alticine(debut, fin)[0], {}
     for titre, versions in films.items():
-        t = trouver(titre, catalogue, meta_alt.get(titre, {}).get("allocine", ""))
-        if not t:
-            inconnus.append(("alt", titre, meta_alt.get(titre, {})))
-            continue
-        for v, s in sorted(versions.items()):
-            rangs[t].append(["alt", v, resume(s)])
+        t = rattacher("alt", titre, meta_alt.get(titre, {}))
+        for v, se in sorted(versions.items()):
+            rangs[t].append(["alt", v, resume(se)])
+    # semaine de cinéma en cours : du mercredi au mardi
+    mercredi = debut - dt.timedelta(days=(debut.weekday() - 2) % 7)
     ordre = {"erm": 0, "par": 1, "mel": 2, "alt": 3}
     sortie = []
     for t, info in catalogue.items():
-        if t in rangs:
-            r = sorted(rangs[t], key=lambda x: (ordre[x[0]], x[1]))
-            etr = info.get("etranger", etranger_par_pays(pays.get(t)))
-            url, lib = bande_annonce(t, info, youtube.get(t, ""), etr)
-            sortie.append([t, info["genre"], info["duree"], info["affiche"], info["allocine"], r,
-                           info["cat"], url, lib])
+        if t not in rangs:
+            continue
+        r = sorted(rangs[t], key=lambda x: (ordre[x[0]], x[1]))
+        etr = info.get("etranger", etranger_par_pays(pays.get(t)))
+        url, lib = bande_annonce(t, info, youtube.get(t, ""), etr)
+        so = info.get("sortie", "")
+        nouveau = bool(so) and mercredi <= dt.datetime.strptime(so, "%Y%m%d").date() <= fin
+        cat = 2 if info.get("cat") == 2 else (1 if nouveau else 0)
+        sortie.append([t, info["genre"], info["duree"], info["affiche"], info["allocine"], r, cat, url, lib])
+    sortie.sort(key=lambda f: (f[6] == 2, -len(f[5]), f[0]))
     j = lambda d: f"{JOURS_LONGS[d.weekday()]} {d.day}{'er' if d.day == 1 else ''} {MOIS[d.month - 1]}"
-    prog = {"semaine": f"Du {j(debut)} au {j(fin)} {fin.year}".replace(f" {debut.year} au", " au"),
-            "maj": maj, "note": "", "films": sortie,
+    prog = {"semaine": f"Du {j(debut)} au {j(fin)} {fin.year}", "maj": maj, "note": "", "films": sortie,
             "prochainement": prochainement(fin, catalogue, set(rangs))}
     (RACINE / "programme.js").write_text(
         "// Programme généré par scripts/construire.py — ne pas modifier à la main.\n"
         "// films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé]\n"
         "// prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement]\n"
         "window.PROGRAMME = " + json.dumps(prog, ensure_ascii=False, indent=0, separators=(",", ":")) + ";\n", encoding="utf8")
-    print(f"{len(sortie)} films publiés")
-    for code, titre, meta in inconnus:
-        print("ABSENT DU CATALOGUE :", code, titre, json.dumps(meta, ensure_ascii=False)[:300])
+    fichier.write_text(json.dumps(catalogue, ensure_ascii=False, indent=1), encoding="utf8")
+    print(f"{len(sortie)} films publiés, {len(prog['prochainement'])} à venir")
+    for t in nouveaux:
+        print("NOUVEAU FILM AJOUTÉ AU CATALOGUE (à vérifier) :", t)
 
 
 if __name__ == "__main__":
-    d1, d2 = (dt.date.fromisoformat(x) for x in sys.argv[1:3])
-    maj = sys.argv[3] if len(sys.argv) > 3 else dt.datetime.now().strftime("%d/%m/%Y à %Hh%M")
+    import zoneinfo
+    maintenant = dt.datetime.now(zoneinfo.ZoneInfo("Europe/Paris"))
+    if len(sys.argv) >= 3:
+        d1, d2 = (dt.date.fromisoformat(x) for x in sys.argv[1:3])
+    else:  # d'aujourd'hui au mardi qui suit (fin de la semaine de cinéma)
+        d1 = maintenant.date(); d2 = d1 + dt.timedelta(days=(1 - d1.weekday()) % 7)
+    jl = JOURS_LONGS[maintenant.weekday()]
+    maj = sys.argv[3] if len(sys.argv) > 3 else \
+        f"{jl} {maintenant.day}{'er' if maintenant.day == 1 else ''} {MOIS[maintenant.month - 1]} {maintenant.year} à {maintenant:%Hh%M}"
     main(d1, d2, maj)
