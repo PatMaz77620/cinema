@@ -87,7 +87,34 @@ def grille_alticine(debut, fin):
     return films, f"{mercredi:%d/%m}"
 
 
-def trouver(nom, catalogue):
+def alticine_api(debut, fin):
+    """Séances officielles de l'AlTiCiné (API de alticine.com) -> {titre: {version: [...]}}, ou None."""
+    try:
+        sch = json.loads((DATA / "alticine-seances.json").read_text())["P0512"]["schedule"]
+        fiches = {m["id"]: m for m in json.loads((DATA / "alticine-films.json").read_text())}
+    except Exception:
+        return None, {}
+    films, meta = {}, {}
+    for mid, jours in sch.items():
+        titre = fiches.get(mid, {}).get("title", mid)
+        meta[titre] = {"allocine": mid, "affiche": fiches.get(mid, {}).get("poster") or ""}
+        for j, seances in jours.items():
+            for x in seances:
+                if x.get("isExpired"):
+                    continue
+                d = dt.datetime.fromisoformat(x["startsAt"])
+                if not debut <= d.date() <= fin:
+                    continue
+                v = "VO" if "Localization.Version.Original" in x["tags"] else "VF"
+                films.setdefault(titre, {}).setdefault(v, []).append((d.date(), heure(d.hour, f"{d.minute:02d}"), ""))
+    return films, meta
+
+
+def trouver(nom, catalogue, allocine=""):
+    if allocine:
+        for titre, info in catalogue.items():
+            if info.get("allocine") == allocine:
+                return titre
     k = cle(nom).replace(" ", "")
     for titre in catalogue:
         t = cle(titre).replace(" ", "")
@@ -112,11 +139,13 @@ def main(debut, fin, maj):
             youtube.setdefault(t, meta[titre]["youtube"])
             for v, s in versions.items():
                 rangs[t].append([code, v, resume(s)])
-    films, _ = grille_alticine(debut, fin)
+    films, meta_alt = alticine_api(debut, fin)
+    if films is None:  # secours : grille PDF
+        films, _ = grille_alticine(debut, fin)
     for titre, versions in films.items():
-        t = trouver(titre, catalogue)
+        t = trouver(titre, catalogue, meta_alt.get(titre, {}).get("allocine", ""))
         if not t:
-            inconnus.append(("alt", titre, {}))
+            inconnus.append(("alt", titre, meta_alt.get(titre, {})))
             continue
         for v, s in sorted(versions.items()):
             rangs[t].append(["alt", v, resume(s)])

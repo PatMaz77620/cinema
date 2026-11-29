@@ -2,7 +2,7 @@
 // Films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, id YouTube]
 window.PROGRAMME = {
 "semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 16h09",
+"maj":"dimanche 29 novembre 2026 à 16h27",
 "note":"",
 "films":[
 [
@@ -19,7 +19,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 11h, 16h, 18h10 · lun 16h20, 18h30, 20h40 · mar 14h10, 16h20, 18h40"
 ]
 ],
@@ -71,7 +71,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 11h, 14h10, 16h20 · lun 16h10, 18h20, 20h40 · mar 14h, 16h, 18h30"
 ]
 ],
@@ -129,7 +129,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 11h10 · lun 20h50 · mar 16h20"
 ]
 ],
@@ -150,7 +150,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 10h50, 18h · lun 18h · mar 14h"
 ]
 ],
@@ -202,7 +202,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 17h50 · mar 18h20"
 ]
 ],
@@ -223,7 +223,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 16h10, 18h30, 20h30 · lun 16h40, 18h10, 20h40 · mar 14h20, 16h, 18h30"
 ]
 ],
@@ -244,7 +244,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 11h10, 16h, 20h30 · lun 14h, 16h, 20h50 · mar 14h10, 16h20, 21h"
 ]
 ],
@@ -265,7 +265,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 16h20, 20h20 · lun 16h20, 20h40 · mar 16h10, 18h40"
 ]
 ],
@@ -291,7 +291,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 14h, 16h · lun 14h, 20h50 · mar 16h20, 20h40"
 ]
 ],
@@ -327,7 +327,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 10h45, 16h30, 19h30 · lun 13h45, 17h50, 20h · mar 18h, 20h20"
 ]
 ],
@@ -364,7 +364,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 20h20 · lun 14h10"
 ]
 ],
@@ -417,8 +417,8 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
-"dim 17h50 · lun 14h10 · mar 20h (débat)"
+"VF",
+"dim 17h50 · lun 14h10 · mar 20h"
 ]
 ],
 0,
@@ -434,7 +434,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"dim 20h30 (débat) · lun 14h"
+"dim 20h30 · lun 14h"
 ]
 ],
 0,
@@ -449,8 +449,8 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
-"mar 18h (rencontre), 20h30 (débat)"
+"VF",
+"mar 18h, 20h30"
 ]
 ],
 0,
@@ -465,7 +465,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "lun 17h30"
 ]
 ],
@@ -481,7 +481,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 14h · lun 18h20 · mar 14h10"
 ]
 ],
@@ -497,7 +497,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 14h · lun 14h10 · mar 18h10"
 ]
 ],
@@ -513,7 +513,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 20h30 · mar 14h"
 ]
 ],
@@ -529,7 +529,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 10h50"
 ]
 ],
@@ -545,7 +545,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 18h30 · mar 21h"
 ]
 ],
@@ -561,7 +561,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 18h10"
 ]
 ],
@@ -603,7 +603,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 11h, 14h20, 16h30 · lun 14h, 16h, 18h30 · mar 14h, 18h30, 21h"
 ]
 ],
@@ -640,7 +640,7 @@ window.PROGRAMME = {
 ],
 [
 "alt",
-"",
+"VF",
 "dim 14h10 · lun 16h30"
 ]
 ],
@@ -656,7 +656,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 14h10"
 ]
 ],
@@ -672,7 +672,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 11h10"
 ]
 ],
@@ -688,7 +688,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 14h20 · mar 16h40"
 ]
 ],
@@ -704,7 +704,7 @@ window.PROGRAMME = {
 [
 [
 "alt",
-"",
+"VF",
 "dim 16h"
 ]
 ],
