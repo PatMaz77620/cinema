@@ -2,7 +2,7 @@ name: Grilles des cinémas
 # Récupère automatiquement, chaque semaine, les programmes officiels des cinémas
 # et les range dans data/, pour que le programme puisse être construit jour par jour :
 #  - la grille horaire PDF de l'AlTiCiné (Montargis)
-#  - les pages Ermitage, CinéParadis et Méliès (cineparadis.fr), une fois chargées par un navigateur
+#  - les pages Ermitage, CinéParadis, Méliès (cineparadis.fr) et AlTiCiné, une fois chargées par un navigateur
 on:
   schedule:
     - cron: "17 16 * * 2"  # mardi ~17h (Paris) : la grille sort souvent la veille
@@ -35,6 +35,7 @@ jobs:
             ermitage: 'https://ermitage.cineparadis.fr/',
             cineparadis: 'https://fontainebleau.cineparadis.fr/',
             melies: 'https://nemours.cineparadis.fr/',
+            alticine: 'https://www.alticine.com/horaires/',
           };
           const b = await chromium.launch();
           for (const [nom, url] of Object.entries(salles)) {
