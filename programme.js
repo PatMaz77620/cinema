@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes]
 window.PROGRAMME = {
 "semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 19h48",
+"maj":"dimanche 29 novembre 2026 à 19h52",
 "note":"",
 "films":[
 [
@@ -42,8 +42,8 @@ window.PROGRAMME = {
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
 "Bande-annonce VOSTFR",
-null,
-null
+3.8,
+2014
 ],
 [
 "Karma",
@@ -71,8 +71,8 @@ null
 0,
 "https://www.youtube.com/watch?v=Zd6ylgh9qk4",
 "Bande-annonce",
-null,
-null
+4.1,
+3638
 ],
 [
 "L'Affaire Marie-Claire",
@@ -100,8 +100,8 @@ null
 0,
 "https://www.youtube.com/watch?v=fR_SxspaIC8",
 "Bande-annonce",
-null,
-null
+4.1,
+1828
 ],
 [
 "Mon beau-père, ma belle-fille et moi",
@@ -129,8 +129,8 @@ null
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
 "Bande-annonce VOSTFR",
-null,
-null
+3.1,
+232
 ],
 [
 "Paper Tiger",
@@ -158,8 +158,8 @@ null
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
 "Bande-annonce VOSTFR",
-null,
-null
+3.9,
+656
 ],
 [
 "Scrooge",
@@ -187,8 +187,8 @@ null
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
 "Bande-annonce VOSTFR",
-null,
-null
+3.8,
+1131
 ],
 [
 "Wild Horse Nine",
@@ -216,8 +216,8 @@ null
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
 "Bande-annonce VOSTFR",
-null,
-null
+4.1,
+2341
 ],
 [
 "Camembert",
@@ -240,8 +240,8 @@ null
 0,
 "https://www.youtube.com/watch?v=DYZ2khfWJVI",
 "Bande-annonce",
-null,
-null
+3.8,
+1220
 ],
 [
 "Demain je tombe amoureux",
@@ -264,8 +264,8 @@ null
 1,
 "https://www.youtube.com/watch?v=1Si4fKiHbXU",
 "Bande-annonce",
-null,
-null
+3.2,
+152
 ],
 [
 "Gabin",
@@ -288,8 +288,8 @@ null
 0,
 "https://www.youtube.com/watch?v=IqYpg686N68",
 "Bande-annonce",
-null,
-null
+3.9,
+278
 ],
 [
 "Il faut brûler maman",
@@ -312,8 +312,8 @@ null
 0,
 "https://www.youtube.com/watch?v=9eGfc13W2TQ",
 "Bande-annonce",
-null,
-null
+2.9,
+1972
 ],
 [
 "Jupiter",
@@ -336,8 +336,8 @@ null
 0,
 "https://www.youtube.com/watch?v=HGFGaIfIM0g",
 "Bande-annonce",
-null,
-null
+3.6,
+1796
 ],
 [
 "La Gradiva",
@@ -360,8 +360,8 @@ null
 0,
 "https://www.youtube.com/watch?v=qC9Keq5biXw",
 "Bande-annonce",
-null,
-null
+4.0,
+2288
 ],
 [
 "Moulin",
@@ -384,8 +384,8 @@ null
 0,
 "https://www.youtube.com/watch?v=3c2myYBkYzg",
 "Bande-annonce",
-null,
-null
+3.6,
+2742
 ],
 [
 "15/18",
@@ -403,8 +403,8 @@ null
 0,
 "https://www.youtube.com/watch?v=xfBIHypHwCI",
 "Bande-annonce",
-null,
-null
+3.7,
+544
 ],
 [
 "Carlo Acutis, un saint pour notre temps",
@@ -422,8 +422,8 @@ null
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20644855&cfilm=1000040300.html",
 "Bande-annonce VF",
-null,
-null
+4.0,
+96
 ],
 [
 "Comment braquer une banque",
@@ -441,8 +441,8 @@ null
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20638734&cfilm=1000020289.html",
 "Bande-annonce VOSTFR",
-null,
-null
+3.3,
+331
 ],
 [
 "Congo Boy",
@@ -460,8 +460,8 @@ null
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
 "Bande-annonce VOSTFR",
-null,
-null
+4.1,
+163
 ],
 [
 "Femmes des Terres",
@@ -498,8 +498,8 @@ null
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20647300&cfilm=1000014492.html",
 "Bande-annonce VOSTFR",
-null,
-null
+3.8,
+1130
 ],
 [
 "Heart of the Beast",
@@ -517,8 +517,8 @@ null
 0,
 "https://www.allocine.fr/videos/fichefilm-1000000085/toutes/",
 "Bandes-annonces (Allociné)",
-null,
-null
+3.7,
+4017
 ],
 [
 "L'Éclipse (Antonioni, 1962)",
@@ -536,8 +536,8 @@ null
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20643870&cfilm=33488.html",
 "Bande-annonce VOSTFR",
-null,
-null
+3.7,
+731
 ],
 [
 "La Maison de nos rêves",
@@ -555,8 +555,8 @@ null
 0,
 "https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+2.6,
+676
 ],
 [
 "Les Braves (Coward)",
@@ -574,8 +574,8 @@ null
 0,
 "https://www.youtube.com/watch?v=f8PDzB_Ssok",
 "Bande-annonce",
-null,
-null
+4.0,
+771
 ],
 [
 "Les Misérables",
@@ -593,8 +593,8 @@ null
 0,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/01/10/45/20643059_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+4.1,
+4116
 ],
 [
 "Les Nuits fauves (Collard, 1992)",
@@ -612,8 +612,8 @@ null
 0,
 "https://fr.vid.web.acsta.net/nmedia/33/26/10/22/17/28/20645834_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+3.0,
+804
 ],
 [
 "Malika",
@@ -631,8 +631,8 @@ null
 0,
 "https://www.youtube.com/watch?v=UBiV3hGJTuQ",
 "Bande-annonce",
-null,
-null
+3.8,
+242
 ],
 [
 "Papa où t'es ?",
@@ -650,8 +650,8 @@ null
 0,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/16/12/50/20643876_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+4.3,
+682
 ],
 [
 "Un bon patron",
@@ -669,8 +669,8 @@ null
 0,
 "https://fr.vid.web.acsta.net/nmedia/33/26/10/13/11/02/20645224_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+2.5,
+379
 ],
 [
 "Un bon petit soldat",
@@ -688,8 +688,8 @@ null
 1,
 "https://www.youtube.com/watch?v=L0M9XFQZHs0",
 "Bande-annonce",
-null,
-null
+4.0,
+433
 ],
 [
 "Billie, à la croisée des mondes",
@@ -717,8 +717,8 @@ null
 2,
 "https://www.allocine.fr/videos/fichefilm-312529/toutes/",
 "Bandes-annonces (Allociné)",
-null,
-null
+3.6,
+211
 ],
 [
 "Le Corset",
@@ -741,8 +741,8 @@ null
 2,
 "https://www.youtube.com/watch?v=hBG2AybVRXg",
 "Bande-annonce",
-null,
-null
+4.4,
+2088
 ],
 [
 "Ducobu et le fantôme de Saint-Potache",
@@ -760,8 +760,8 @@ null
 2,
 "https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/53/20642797_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+2.3,
+322
 ],
 [
 "Le Mystère Lucy Lost",
@@ -779,8 +779,8 @@ null
 2,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/03/16/01/20643249_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+4.5,
+396
 ],
 [
 "Mochy",
@@ -798,8 +798,8 @@ null
 2,
 "https://fr.vid.web.acsta.net/nmedia/33/26/07/29/15/06/20641525_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+3.3,
+175
 ],
 [
 "Tombé du ciel",
@@ -817,8 +817,8 @@ null
 2,
 "https://fr.vid.web.acsta.net/nmedia/33/26/06/02/18/03/20638756_hd_013.mp4",
 "Bande-annonce",
-null,
-null
+3.2,
+3314
 ]
 ],
 "prochainement":[
@@ -948,8 +948,8 @@ null
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/23/10/44/20643573_hd_013.mp4",
 "Bande-annonce",
 0,
-null,
-null
+4.0,
+1217
 ],
 [
 "Un peu avant minuit",
@@ -1039,8 +1039,8 @@ null
 "https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
 "Bandes-annonces (Allociné)",
 1,
-null,
-null
+3.2,
+2
 ],
 [
 "La Bola Negra",
@@ -1129,8 +1129,8 @@ null
 "https://www.youtube.com/watch?v=eSpSurB_V_w",
 "Bande-annonce",
 1,
-null,
-null
+3.9,
+38
 ],
 [
 "Dune : Troisième partie",
@@ -1384,8 +1384,8 @@ null
 "https://www.allocine.fr/videos/fichefilm-61684/toutes/",
 "Bandes-annonces (Allociné)",
 1,
-null,
-null
+3.7,
+71
 ],
 [
 "Nero, chat noir",
@@ -1492,8 +1492,8 @@ null
 "https://www.allocine.fr/videos/fichefilm-27995/toutes/",
 "Bandes-annonces (Allociné)",
 1,
-null,
-null
+4.1,
+947
 ],
 [
 "Otello (Metropolitan Opera)",
