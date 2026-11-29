@@ -70,6 +70,18 @@ details.non .grid{margin-top:8px}
 .stars{position:relative;display:inline-block;flex:none;font-size:15px;line-height:1;letter-spacing:1px;color:#d8cbb8}
 .stars i{position:absolute;inset:0 auto 0 0;overflow:hidden;white-space:nowrap;color:#e0a100;font-style:normal}
 .note-sp b{color:var(--ink)}
+.credits{display:none;font-size:13px;color:var(--muted);margin:-4px 0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.credits b{font-weight:600;color:var(--ink)}
+.infos-btn{background:none;border:0;padding:8px 0;color:#8a2433;font:600 14px Inter,sans-serif;cursor:pointer}
+.infos-btn:hover{text-decoration:underline}
+.infos-btn:focus-visible{outline:2px solid #8a2433;outline-offset:2px}
+.film .infos{display:none;grid-column:1/-1;border-top:1px solid #eadfcd;padding-top:10px;font-size:14px;line-height:1.5}
+.film.open .infos{display:block}
+.infos p{margin:0 0 6px}
+.infos .lab{color:var(--muted)}
+.poster-btn{all:unset;cursor:pointer;display:block;border-radius:6px}
+.poster-btn:focus-visible{outline:2px solid #8a2433;outline-offset:2px}
+@media(min-width:768px){.credits{display:block}.infos .cr{display:none}}
 </style>
 </head>
 <body>
@@ -110,23 +122,28 @@ const col=k=>`var(--${S[k][2]})`;
 const day=iso=>{const d=new Date(iso+"T12:00:00");return d};
 const fdate=iso=>{const d=day(iso);return `${JOURS[d.getDay()]} ${d.getDate()}${d.getDate()===1?"er":""} ${MOIS[d.getMonth()]}${d.getFullYear()!==new Date().getFullYear()?" "+d.getFullYear():""}`};
 const pic=(t,img)=>img?`<img class="poster" src="${esc(img.startsWith("http")?img:IMG+img)}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
-const links=(t,id,ba,lib)=>{
+const links=(t,id,ba,lib,has)=>{
  const fiche=id?`${AC+esc(id)}.html`:`https://www.allocine.fr/rechercher/?q=${encodeURIComponent(t)}`;
  const url=ba||`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
- return `<div class="links"><a href="${esc(url)}" target="_blank" rel="noopener">▶ ${esc(lib||"Bande-annonce")}</a><a href="${fiche}" target="_blank" rel="noopener">Fiche Allociné</a></div>`;
+ return `<div class="links">${has?`<button type="button" class="infos-btn" data-infos aria-expanded="false">ⓘ Infos</button>`:""}<a href="${esc(url)}" target="_blank" rel="noopener">▶ ${esc(lib||"Bande-annonce")}</a><a href="${fiche}" target="_blank" rel="noopener">Fiche Allociné</a></div>`;
 };
 const nf=new Intl.NumberFormat("fr-FR");
-const etoiles=(n,nb)=>n?`<p class="note-sp" title="Note des spectateurs Allociné"><span class="stars" aria-hidden="true">★★★★★<i style="width:${(n/5*100).toFixed(0)}%">★★★★★</i></span><span><b>${String(n).replace(".",",")}</b>/5</span><span>spectateurs Allociné${nb?` (${nf.format(nb)} notes)`:""}</span></p>`:"";
+const etoiles=(n,nb)=>n?`<p class="note-sp" title="Note des spectateurs Allociné"><span class="stars" aria-hidden="true">★★★★★<i style="width:${(n/5*100).toFixed(0)}%">★★★★★</i></span><span><b>${n.toFixed(1).replace(".",",")}</b>/5</span><span>spectateurs Allociné${nb?` (${nf.format(nb)} notes)`:""}</span></p>`:"";
+const credits=(de,av)=>(de||av)?`<p class="credits">${de?`De <b>${esc(de)}</b>`:""}${de&&av?" · ":""}${av?`Avec ${esc(av)}`:""}</p>`:"";
+const infos=(de,av,syn)=>(de||av||syn)?`<div class="infos">${de?`<p class="cr"><span class="lab">De</span> <b>${esc(de)}</b></p>`:""}${av?`<p class="cr"><span class="lab">Avec</span> ${esc(av)}</p>`:""}${syn?`<p><span class="lab">Synopsis :</span> ${esc(syn)}</p>`:""}</div>`:"";
+const affiche=(t,img,has)=>has?`<button type="button" class="poster-btn" data-infos aria-label="Infos sur ${esc(t)}">${pic(t,img)}</button>`:pic(t,img);
 const tag=(k,u)=>`<a class="tag" href="${u}" target="_blank" rel="noopener" title="Site du ${S[k][0]}" style="background:${col(k)}">${S[k][0]} ↗</a>`;
-const card=([t,g,d,img,id,ss,cat,ba,lib,n,nb],only)=>{
+const card=([t,g,d,img,id,ss,cat,ba,lib,n,nb,de,av,syn],only)=>{
+ const has=!!(de||av||syn);
  const rows=ss.filter(r=>!only||r[0]===only);
  const li=rows.map(([k,v,h])=>`<li>${tag(k,S[k][3])}<span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
- return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p>${etoiles(n,nb)}<ul class="sess">${li}</ul>${links(t,id,ba,lib)}</div></article>`;
+ return `<article class="film">${affiche(t,img,has)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p>${etoiles(n,nb)}${credits(de,av)}<ul class="sess">${li}</ul>${links(t,id,ba,lib,has)}</div>${infos(de,av,syn)}</article>`;
 };
-const cardPro=([t,g,d,img,id,salles,date,hh,cat,ba,lib,evt,n,nb],only)=>{
+const cardPro=([t,g,d,img,id,salles,date,hh,cat,ba,lib,evt,n,nb,de,av,syn],only)=>{
+ const has=!!(de||av||syn);
  const quand=evt?`<span class="evt">Séance unique</span>${esc(fdate(date))}${hh?" à "+esc(hh):""}`:`Sortie le ${esc(fdate(date))}`;
  const sl=salles.filter(k=>!only||k===only).map(k=>tag(k,S[k][4])).join("");
- return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p>${etoiles(n,nb)}<p class="quand">${quand}</p><div class="salles">${sl}</div>${links(t,id,ba,lib)}</div></article>`;
+ return `<article class="film">${affiche(t,img,has)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p>${etoiles(n,nb)}${credits(de,av)}<p class="quand">${quand}</p><div class="salles">${sl}</div>${links(t,id,ba,lib,has)}</div>${infos(de,av,syn)}</article>`;
 };
 // semaine de cinéma : du mercredi au mardi
 const mercredi=iso=>{const d=day(iso);d.setDate(d.getDate()-((d.getDay()+4)%7));return d.toISOString().slice(0,10)};
@@ -169,6 +186,8 @@ const render=()=>{
 };
 $("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(b)aller(etat().pro,b.dataset.f);});
 $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)aller(b.dataset.v==="prochainement",etat().s);});
+document.querySelector("main").addEventListener("click",e=>{const b=e.target.closest("[data-infos]");if(!b)return;
+ const a=b.closest("article");const o=a.classList.toggle("open");const btn=a.querySelector(".infos-btn");if(btn){btn.setAttribute("aria-expanded",String(o));btn.textContent=o?"ⓘ Masquer":"ⓘ Infos";}});
 window.addEventListener("hashchange",render);
 render();
 }
