@@ -81,11 +81,11 @@ const SLUG={tous:"",ermitage:"erm",cineparadis:"par",melies:"mel",alticine:"alt"
 const IMG="https://fr.web.img",AC="https://www.allocine.fr/film/fichefilm_gen_cfilm=";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const col=k=>`var(--${S[k][2]})`;
-const card=([t,g,d,img,id,ss],only)=>{
+const card=([t,g,d,img,id,ss,cat,yid],only)=>{
  const rows=ss.filter(r=>!only||r[0]===only);
- const pic=img?`<img class="poster" src="${IMG+esc(img)}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
+ const pic=img?`<img class="poster" src="${esc(img.startsWith("http")?img:IMG+img)}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
  const fiche=id?`${AC+esc(id)}.html`:`https://www.allocine.fr/rechercher/?q=${encodeURIComponent(t)}`;
- const yt=`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
+ const yt=yid?`https://www.youtube.com/watch?v=${encodeURIComponent(yid)}`:`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
  const li=rows.map(([k,v,h])=>`<li><a class="tag" href="${S[k][3]}" target="_blank" rel="noopener" title="Horaires sur le site du ${S[k][0]}" style="background:${col(k)}">${S[k][0]} ↗</a><span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
  return `<article class="film">${pic}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)} · ${esc(d)}</p><ul class="sess">${li}</ul><div class="links"><a href="${yt}" target="_blank" rel="noopener">▶ Bande-annonce</a><a href="${fiche}" target="_blank" rel="noopener">Fiche Allociné</a></div></div></article>`;
 };
