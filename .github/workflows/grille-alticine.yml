@@ -1,0 +1,30 @@
+name: Grille AlTiCiné
+# Télécharge automatiquement la grille horaire PDF de l'AlTiCiné (Montargis)
+# et la range dans data/, pour que le programme puisse être construit jour par jour.
+on:
+  schedule:
+    - cron: "17 16 * * 2"  # mardi ~17h (Paris) : la grille sort souvent la veille
+    - cron: "17 4 * * 3"   # mercredi ~5h (Paris)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  grille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger la grille
+        run: |
+          mkdir -p data
+          url=$(curl -sL -A "Mozilla/5.0" https://www.alticine.com/ | grep -oE 'https://cms-assets\.webediamovies\.pro/[^"'"'"' ]+\.pdf' | head -1)
+          echo "Grille : $url"
+          test -n "$url"
+          curl -sL -A "Mozilla/5.0" -o data/alticine-grille.pdf "$url"
+          echo "$url" > data/alticine-grille.url
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Grille AlTiCiné du $(date +%F)"
+          git push
