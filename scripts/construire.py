@@ -233,16 +233,33 @@ def prochainement(fin, catalogue, deja):
             hh += " (+ 1 autre séance)"
         sortie_liste.append([info and t_cat or it["titre"], it["genre"], duree, affiche, it.get("allocine", ""),
                              sorted(it["salles"], key=lambda c: ["erm", "par", "mel", "alt"].index(c)),
-                             quand.isoformat(), hh, cat, url, lib, 1 if evenement else 0])
+                             quand.isoformat(), hh, cat, url, lib, 1 if evenement else 0]
+                            + note_de(it.get("allocine", "")))
     sortie_liste.sort(key=lambda x: (x[6], x[7] == "", x[0]))
     return sortie_liste
+
+
+NOTES = {}
+
+
+def note_de(allocine):
+    n = NOTES.get(str(allocine or ""), {})
+    return [n.get("note"), n.get("nb")] if n.get("note") else [None, None]
 
 
 def duree_txt(d):
     return f"{d // 60}h{d % 60:02d}" if isinstance(d, int) and d else ""
 
 
+def notes_allocine():
+    try:
+        return json.loads((DATA / "notes-allocine.json").read_text())
+    except Exception:
+        return {}
+
+
 def main(debut, fin, maj):
+    NOTES.update(notes_allocine())
     fichier = RACINE / "films.json"
     catalogue = json.loads(fichier.read_text())
     rangs = defaultdict(list)
@@ -294,15 +311,16 @@ def main(debut, fin, maj):
         so = info.get("sortie", "")
         nouveau = bool(so) and mercredi <= dt.datetime.strptime(so, "%Y%m%d").date() <= fin
         cat = 2 if info.get("cat") == 2 else (1 if nouveau else 0)
-        sortie.append([t, info["genre"], info["duree"], info["affiche"], info["allocine"], r, cat, url, lib])
+        sortie.append([t, info["genre"], info["duree"], info["affiche"], info["allocine"], r, cat, url, lib]
+                      + note_de(info["allocine"]))
     sortie.sort(key=lambda f: (f[6] == 2, -len(f[5]), f[0]))
     j = lambda d: f"{JOURS_LONGS[d.weekday()]} {d.day}{'er' if d.day == 1 else ''} {MOIS[d.month - 1]}"
     prog = {"semaine": f"Du {j(debut)} au {j(fin)} {fin.year}", "maj": maj, "note": "", "films": sortie,
             "prochainement": prochainement(fin, catalogue, set(rangs))}
     (RACINE / "programme.js").write_text(
         "// Programme généré par scripts/construire.py — ne pas modifier à la main.\n"
-        "// films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé]\n"
-        "// prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement]\n"
+        "// films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé, note spectateurs, nb notes]\n"
+        "// prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes]\n"
         "window.PROGRAMME = " + json.dumps(prog, ensure_ascii=False, indent=0, separators=(",", ":")) + ";\n", encoding="utf8")
     fichier.write_text(json.dumps(catalogue, ensure_ascii=False, indent=1), encoding="utf8")
     print(f"{len(sortie)} films publiés, {len(prog['prochainement'])} à venir")

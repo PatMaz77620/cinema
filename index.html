@@ -66,6 +66,10 @@ details.non{margin-top:12px;color:#f3d9b5;font-size:14px}
 details.non summary{cursor:pointer;padding:8px 0;min-height:44px}
 details.non .grid{margin-top:8px}
 .week-h{scroll-margin-top:200px}
+.note-sp{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin:-4px 0 8px}
+.stars{position:relative;display:inline-block;font-size:15px;line-height:1;letter-spacing:1px;color:#d8cbb8}
+.stars i{position:absolute;inset:0 auto 0 0;overflow:hidden;white-space:nowrap;color:#e0a100;font-style:normal}
+.note-sp b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -111,16 +115,18 @@ const links=(t,id,ba,lib)=>{
  const url=ba||`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
  return `<div class="links"><a href="${esc(url)}" target="_blank" rel="noopener">▶ ${esc(lib||"Bande-annonce")}</a><a href="${fiche}" target="_blank" rel="noopener">Fiche Allociné</a></div>`;
 };
+const nf=new Intl.NumberFormat("fr-FR");
+const etoiles=(n,nb)=>n?`<p class="note-sp" title="Note des spectateurs Allociné"><span class="stars" aria-hidden="true">★★★★★<i style="width:${(n/5*100).toFixed(0)}%">★★★★★</i></span><b>${String(n).replace(".",",")}</b>/5 · spectateurs Allociné${nb?` (${nf.format(nb)} notes)`:""}</p>`:"";
 const tag=(k,u)=>`<a class="tag" href="${u}" target="_blank" rel="noopener" title="Site du ${S[k][0]}" style="background:${col(k)}">${S[k][0]} ↗</a>`;
-const card=([t,g,d,img,id,ss,cat,ba,lib],only)=>{
+const card=([t,g,d,img,id,ss,cat,ba,lib,n,nb],only)=>{
  const rows=ss.filter(r=>!only||r[0]===only);
  const li=rows.map(([k,v,h])=>`<li>${tag(k,S[k][3])}<span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
- return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p><ul class="sess">${li}</ul>${links(t,id,ba,lib)}</div></article>`;
+ return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p>${etoiles(n,nb)}<ul class="sess">${li}</ul>${links(t,id,ba,lib)}</div></article>`;
 };
-const cardPro=([t,g,d,img,id,salles,date,hh,cat,ba,lib,evt],only)=>{
+const cardPro=([t,g,d,img,id,salles,date,hh,cat,ba,lib,evt,n,nb],only)=>{
  const quand=evt?`<span class="evt">Séance unique</span>${esc(fdate(date))}${hh?" à "+esc(hh):""}`:`Sortie le ${esc(fdate(date))}`;
  const sl=salles.filter(k=>!only||k===only).map(k=>tag(k,S[k][4])).join("");
- return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p><p class="quand">${quand}</p><div class="salles">${sl}</div>${links(t,id,ba,lib)}</div></article>`;
+ return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p>${etoiles(n,nb)}<p class="quand">${quand}</p><div class="salles">${sl}</div>${links(t,id,ba,lib)}</div></article>`;
 };
 // semaine de cinéma : du mercredi au mardi
 const mercredi=iso=>{const d=day(iso);d.setDate(d.getDate()-((d.getDay()+4)%7));return d.toISOString().slice(0,10)};

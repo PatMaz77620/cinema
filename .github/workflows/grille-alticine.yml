@@ -70,6 +70,9 @@ jobs:
           await b.close();
           JS
           cp /tmp/capture.mjs ./capture.mjs && node capture.mjs; rm -f capture.mjs
+      - name: Notes des spectateurs Allociné
+        continue-on-error: true
+        run: python3 scripts/notes.py
       - name: Construire le programme
         run: |
           pip install -q pdfplumber
