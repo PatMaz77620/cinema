@@ -104,7 +104,8 @@ details.non .grid{margin-top:8px}
 <div id="v-prochainement" hidden></div>
 </main>
 <footer>Sources : sites officiels des cinémas — <a href="https://ermitage.cineparadis.fr/#4GMZXUG6">Ermitage</a>, <a href="https://fontainebleau.cineparadis.fr/#Y2SSEECQ">CinéParadis</a>, <a href="https://nemours.cineparadis.fr/#V6KTPO3Y">Méliès</a>, <a href="https://www.alticine.com/horaires/">AlTiCiné</a>. Affiches, fiches et bandes-annonces VOSTFR : Allociné. Horaires indicatifs, à confirmer auprès des salles.</footer>
-<script src="programme.js"></script>
+<script>/* toujours la dernière version du programme, jamais une copie gardée en cache par le navigateur */
+document.write('<script src="programme.js?v='+Date.now()+'"><\/script>');</script>
 <script>
 {
 const P=window.PROGRAMME||{films:[],prochainement:[]};
