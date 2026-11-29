@@ -11,6 +11,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
 SORTIE = DATA / "notes-allocine.json"
+DEBUG = "1000014559"  # Paper Tiger : page brute gardée pour contrôle
 
 
 def ids():
@@ -36,17 +37,20 @@ def note(id_):
     req = urllib.request.Request(f"https://www.allocine.fr/film/fichefilm_gen_cfilm={id_}.html",
                                  headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "fr-FR"})
     html = urllib.request.urlopen(req, timeout=30).read().decode("utf8", "replace")
-    i = html.find(">Spectateurs<")
-    if i < 0:
-        return None
-    bloc = html[i:i + 2500]
-    m = re.search(r'stareval-note[^>]*>\s*([0-9],[0-9])\s*<', bloc)
-    if not m:
-        return None
-    n = re.search(r'stareval-review[^>]*>\s*([0-9][0-9\s  ]*)\s*note', bloc)
-    nb = int(re.sub(r"\D", "", n[1])) if n else None
-    return {"note": float(m[1].replace(",", ".")), "nb": nb}
-
+    if id_ == DEBUG:
+        (DATA / "debug-allocine.html").write_text(html)
+    for m in re.finditer(r">\s*Spectateurs\s*<", html):
+        bloc = html[m.end():m.end() + 12000]
+        n = re.search(r'stareval-note[^>]*>\s*([0-9],[0-9])\s*<', bloc)
+        if n:
+            r = re.search(r'stareval-review[^>]*>\s*([0-9][0-9\s\u202f\u00a0.]*)\s*note', bloc)
+            nb = int(re.sub(r"\D", "", r[1])) if r else None
+            return {"note": float(n[1].replace(",", ".")), "nb": nb}
+    # secours : données structurées (JSON-LD) de la fiche
+    m = re.search(r'"aggregateRating"\s*:\s*\{[^}]*"ratingValue"\s*:\s*"?([0-9][.,][0-9]+)"?[^}]*?"ratingCount"\s*:\s*"?(\d+)', html)
+    if m:
+        return {"note": round(float(m[1].replace(",", ".")), 1), "nb": int(m[2])}
+    return None
 
 def main():
     try:
@@ -56,7 +60,7 @@ def main():
     auj = dt.date.today()
     for id_ in ids():
         deja = notes.get(id_)
-        if deja and (auj - dt.date.fromisoformat(deja["date"])).days < 3:
+        if deja and deja.get("note") and (auj - dt.date.fromisoformat(deja["date"])).days < 3:
             continue
         try:
             r = note(id_)
