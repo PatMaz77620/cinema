@@ -1,6 +1,8 @@
-name: Grille AlTiCiné
-# Télécharge automatiquement la grille horaire PDF de l'AlTiCiné (Montargis)
-# et la range dans data/, pour que le programme puisse être construit jour par jour.
+name: Grilles des cinémas
+# Récupère automatiquement, chaque semaine, les programmes officiels des cinémas
+# et les range dans data/, pour que le programme puisse être construit jour par jour :
+#  - la grille horaire PDF de l'AlTiCiné (Montargis)
+#  - les pages Ermitage, CinéParadis et Méliès (cineparadis.fr), une fois chargées par un navigateur
 on:
   schedule:
     - cron: "17 16 * * 2"  # mardi ~17h (Paris) : la grille sort souvent la veille
@@ -9,11 +11,11 @@ on:
 permissions:
   contents: write
 jobs:
-  grille:
+  grilles:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Télécharger la grille
+      - name: Grille AlTiCiné
         run: |
           mkdir -p data
           url=$(curl -sL -A "Mozilla/5.0" https://www.alticine.com/ | grep -oE 'https://cms-assets\.webediamovies\.pro/[^"'"'"' ]+\.pdf' | head -1)
@@ -21,10 +23,44 @@ jobs:
           test -n "$url"
           curl -sL -A "Mozilla/5.0" -o data/alticine-grille.pdf "$url"
           echo "$url" > data/alticine-grille.url
+      - name: Pages cineparadis.fr (Ermitage, CinéParadis, Méliès)
+        continue-on-error: true
+        run: |
+          npm i --no-save playwright@1.49.1 >/dev/null 2>&1
+          npx playwright install --with-deps chromium >/dev/null 2>&1
+          cat > /tmp/capture.mjs <<'JS'
+          import { chromium } from 'playwright';
+          import fs from 'fs';
+          const salles = {
+            ermitage: 'https://ermitage.cineparadis.fr/',
+            cineparadis: 'https://fontainebleau.cineparadis.fr/',
+            melies: 'https://nemours.cineparadis.fr/',
+          };
+          const b = await chromium.launch();
+          for (const [nom, url] of Object.entries(salles)) {
+            const p = await b.newPage({ locale: 'fr-FR' });
+            const json = [];
+            p.on('response', async r => {
+              const t = r.headers()['content-type'] || '';
+              if (t.includes('json')) { try { json.push({ url: r.url(), body: await r.json() }); } catch {} }
+            });
+            try {
+              await p.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
+              await p.waitForTimeout(4000);
+              fs.writeFileSync(`data/${nom}.html`, await p.content());
+              fs.writeFileSync(`data/${nom}.txt`, await p.innerText('body'));
+              fs.writeFileSync(`data/${nom}.json`, JSON.stringify(json));
+              console.log(nom, 'ok', json.length, 'réponses JSON');
+            } catch (e) { console.log(nom, 'échec', e.message); }
+            await p.close();
+          }
+          await b.close();
+          JS
+          cp /tmp/capture.mjs ./capture.mjs && node capture.mjs; rm -f capture.mjs
       - name: Enregistrer
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || git commit -m "Grille AlTiCiné du $(date +%F)"
+          git diff --cached --quiet || git commit -m "Programmes des cinémas du $(date +%F)"
           git push

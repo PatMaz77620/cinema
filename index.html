@@ -43,7 +43,8 @@ h3{font:800 19px/1.15 Fraunces,Georgia,serif;margin:0 0 2px}
 .sess{list-style:none;margin:0 0 8px;padding:0;font-size:14px}
 .sess li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:baseline;padding:3px 0;border-top:1px solid #eadfcd}
 .sess li:first-child{border-top:0}
-.tag{font-size:12px;font-weight:600;color:#fff;border-radius:4px;padding:1px 6px;white-space:nowrap}
+.tag{font-size:12px;font-weight:600;color:#fff;border-radius:4px;padding:2px 7px;white-space:nowrap;text-decoration:none}
+.tag:hover{filter:brightness(1.15);text-decoration:underline}
 .v{font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:0 16px;font-size:14px}
 .links a{color:#8a2433;font-weight:600;text-decoration:none;padding:8px 0}
@@ -67,14 +68,14 @@ footer{font-size:13px;color:#d8b8b0;padding:0 max(5vw,16px) 40px;max-width:1240p
 <section id="s-old"><h2>Toujours à l'affiche</h2><div class="grid" id="old"></div></section>
 <section id="s-nope"><h2>Sûrement pas <small>pour mémoire</small></h2><div class="grid nope" id="nope"></div></section>
 </main>
-<footer>Sources : Allociné, Offi, grille horaire de l’AlTiCiné. Horaires indicatifs, à confirmer auprès des salles.</footer>
+<footer>Sources : sites officiels des cinémas — <a href="https://ermitage.cineparadis.fr/#4GMZXUG6">Ermitage</a>, <a href="https://fontainebleau.cineparadis.fr/#Y2SSEECQ">CinéParadis</a>, <a href="https://nemours.cineparadis.fr/#V6KTPO3Y">Méliès</a>, <a href="https://www.alticine.com/horaires/">AlTiCiné</a> (et sa grille horaire de la semaine). Affiches et fiches : Allociné. Horaires indicatifs, à confirmer auprès des salles.</footer>
 <script src="programme.js"></script>
 <script>
 {
 const P=window.PROGRAMME||{films:[]};
-const S={erm:["Ermitage","Fontainebleau","fon","https://www.allocine.fr/seance/salle_gen_csalle=B0187.html"],
-par:["CinéParadis","Fontainebleau","fon","https://www.offi.fr/cinema/cineparadis-6294.html"],
-mel:["Méliès","Nemours","nem","https://www.allocine.fr/seance/salle_gen_csalle=B0190.html"],
+const S={erm:["Ermitage","Fontainebleau","fon","https://ermitage.cineparadis.fr/#4GMZXUG6"],
+par:["CinéParadis","Fontainebleau","fon","https://fontainebleau.cineparadis.fr/#Y2SSEECQ"],
+mel:["Méliès","Nemours","nem","https://nemours.cineparadis.fr/#V6KTPO3Y"],
 alt:["AlTiCiné","Montargis","mon","https://www.alticine.com/horaires/"]};
 const SLUG={tous:"",ermitage:"erm",cineparadis:"par",melies:"mel",alticine:"alt"};
 const IMG="https://fr.web.img",AC="https://www.allocine.fr/film/fichefilm_gen_cfilm=";
@@ -85,7 +86,7 @@ const card=([t,g,d,img,id,ss],only)=>{
  const pic=img?`<img class="poster" src="${IMG+esc(img)}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
  const fiche=id?`${AC+esc(id)}.html`:`https://www.allocine.fr/rechercher/?q=${encodeURIComponent(t)}`;
  const yt=`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
- const li=rows.map(([k,v,h])=>`<li><span class="tag" style="background:${col(k)}">${S[k][0]}</span><span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
+ const li=rows.map(([k,v,h])=>`<li><a class="tag" href="${S[k][3]}" target="_blank" rel="noopener" title="Horaires sur le site du ${S[k][0]}" style="background:${col(k)}">${S[k][0]} ↗</a><span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
  return `<article class="film">${pic}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)} · ${esc(d)}</p><ul class="sess">${li}</ul><div class="links"><a href="${yt}" target="_blank" rel="noopener">▶ Bande-annonce</a><a href="${fiche}" target="_blank" rel="noopener">Fiche Allociné</a></div></div></article>`;
 };
 const $=id=>document.getElementById(id);
