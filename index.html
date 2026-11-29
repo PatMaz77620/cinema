@@ -42,9 +42,12 @@ h3{font:800 19px/1.15 Fraunces,Georgia,serif;margin:0 0 2px}
 .v{font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .links a{color:#8a2433;font-weight:600;text-decoration:none;border-bottom:1px solid #e0b9bf;padding:6px 0}
+.nope .film{opacity:.85}
+.nope .poster{filter:grayscale(.5)}
 .no{background:rgba(255,255,255,.06);border-radius:10px;padding:14px 16px;color:#f3d9b5;font-size:15px}
 .no span{white-space:nowrap}
 footer{font-size:13px;color:#d8b8b0;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.film{break-inside:avoid}h2{break-after:avoid}}
 @media(max-width:600px){.film{grid-template-columns:84px minmax(0,1fr)}.poster,.ph{width:84px}}
 </style>
 </head>
@@ -53,7 +56,7 @@ footer{font-size:13px;color:#d8b8b0;padding:0 max(5vw,16px) 40px;max-width:1240p
 <h1>Le programme ciné de la semaine</h1>
 <p class="week" id="week"></p>
 <ul class="salles" id="salles"></ul>
-<p class="note">Maquette : horaires des séances restantes de la semaine en cours (dimanche → mardi). L'AlTiCiné ne publie pas ses horaires sur les sites consultés : vérifiez-les sur sa page.</p>
+<p class="note">Maquette : horaires des séances restantes de la semaine (dimanche → mardi). Pour l'AlTiCiné, les horaires viennent de sa grille de la semaine, sans le détail des jours : vérifiez le jour sur son site.</p>
 </header>
 <main>
 <h2>Nouveautés <small>sorties du 25 novembre</small></h2>
@@ -61,66 +64,75 @@ footer{font-size:13px;color:#d8b8b0;padding:0 max(5vw,16px) 40px;max-width:1240p
 <h2>Toujours à l'affiche</h2>
 <div class="grid" id="old"></div>
 <h2>Sûrement pas <small>pour mémoire</small></h2>
-<p class="no" id="nope"></p>
+<div class="grid nope" id="nope"></div>
 </main>
-<footer>Sources : Allociné, Offi, Orange Divertissements. Horaires indicatifs, à confirmer auprès des salles. Mis à jour le dimanche 29 novembre 2026.</footer>
+<footer>Sources : Allociné, Offi, grille horaire de l’AlTiCiné. Horaires indicatifs, à confirmer auprès des salles. Mis à jour le dimanche 29 novembre 2026.</footer>
 <script>
 {
 const WEEK="Semaine du mercredi 25 novembre au mardi 1er décembre 2026";
 const S={erm:["Ermitage","Fontainebleau","https://www.allocine.fr/seance/salle_gen_csalle=B0187.html"],
 par:["CinéParadis","Fontainebleau","https://www.offi.fr/cinema/cineparadis-6294.html"],
 mel:["Méliès","Nemours","https://www.allocine.fr/seance/salle_gen_csalle=B0190.html"],
-alt:["AlTiCiné","Montargis","https://www.allocine.fr/seance/salle_gen_csalle=P0512.html"]};
+alt:["AlTiCiné","Montargis","https://www.alticine.com/horaires/"]};
 const IMG="https://fr.web.img",AC="https://www.allocine.fr/film/fichefilm_gen_cfilm=";
-const ALT=["alt","","horaires sur la page de la salle"];
-// [titre, genre, durée, affiche, idAllocine, séances[[salle,version,horaires]], nouveauté]
+// [titre, genre, durée, affiche, idAllocine, séances[[salle,version,horaires]], catégorie 1=nouveauté 0=à l'affiche 2=sûrement pas]
 const F=[
-["Demain je tombe amoureux","Comédie","1h54","6.acsta.net/c_160_213/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg","1000004190",[["erm","VF","dim → mar : 17h15, 19h45"],ALT],1],
-["Paper Tiger","Drame, thriller","1h55","6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg","1000014559",[["erm","VO","dim → mar : 16h45, 19h30"],ALT],1],
+["Demain je tombe amoureux","Comédie","1h54","6.acsta.net/c_160_213/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg","1000004190",[["erm","VF","dim → mar : 17h15, 19h45"],["alt","VF","tous les jours, 3 séances (11h → 21h)"]],1],
+["Paper Tiger","Drame, thriller","1h55","6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg","1000014559",[["erm","VO","dim → mar : 16h45, 19h30"],["alt","VF + VO","tous les jours, VF et VO en alternance"]],1],
+["Mon beau-père, ma belle-fille et moi","Comédie","1h45","6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg","1000016814",[["par","VF","dim 13h45, 16h15 · lun 13h30, 19h50 · mar 17h50, 19h50"],["par","VO","dim 18h30 · lun 15h35 · mar 13h30"],["alt","VF","tous les jours, 3 séances (11h → 21h)"]],1],
 ["Un bon petit soldat","Drame","1h42","6.acsta.net/c_160_213/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg","1000027620",[["erm","VF","dim → mar : 16h30, 19h15"]],1],
 ["Congo Boy","Drame","1h30","4.acsta.net/c_160_213/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg","1000043822",[["erm","VF","dim 14h, 20h · lun, mar 20h"]],1],
-["Mon beau-père, ma belle-fille et moi","Comédie","1h45","","",[["par","VF","dim 13h45, 16h15 · lun 13h30, 19h50 · mar 17h50, 19h50"],["par","VO","dim 18h30 · lun 15h35 · mar 13h30"],ALT],1],
-["L'Affaire Marie-Claire","Drame historique, judiciaire","1h42","3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg","323550",[["par","VF","dim 13h40 · lun 16h40"],["mel","VF","dim 19h · lun 16h30 · mar 14h"],ALT]],
-["Moulin","Drame historique","2h14","6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg","1000020311",[["erm","VF","dim → mar : 16h30"],ALT]],
-["Wild Horse Nine","Thriller","1h58","6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg","298024",[["erm","VO","dim → mar : 13h45, 19h15"],ALT]],
-["Karma","Thriller (−12 ans)","2h29","3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg","1000018384",[["par","VF","dim 10h40 · lun 16h · mar 13h40"],["mel","VF","dim 16h · lun 13h30 · mar 19h40"],ALT]],
-["Jupiter","Thriller","1h27","","",[["par","VF","dim 13h40, 15h50, 19h · lun, mar 13h25, 18h15, 20h20"],ALT]],
-["Camembert","Comédie","1h31","","",[["par","VF","dim 14h, 16h10, 18h40 · lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"],ALT]],
-["Il faut brûler maman","Comédie","1h21","","",[["par","VF","dim 11h, 16h10 · lun 16h05, 20h35 · mar 13h30, 20h35"],ALT]],
-["Scrooge","Conte fantastique","1h45","5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg","1000034007",[["par","VF","dim 10h45, 13h30 · lun 13h30, 18h05 · mar 15h30, 18h05"],["mel","VF","dim 11h · lun 16h25 · mar 13h50"],ALT]],
-["Hunger Games : Lever de soleil sur la moisson","Action, SF (−12 ans)","2h38","6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg","1000004528",[["par","VF","dim 13h20, 16h45 · lun 13h20, 19h20 · mar 16h45, 19h20"],["par","VO","dim 18h · lun 16h45 · mar 13h20"],["mel","VF","tous les jours, plusieurs séances"],ALT]],
-["15/18","Drame","1h45","6.acsta.net/c_160_213/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg","1000040172",[["erm","VF","dim 17h45 · lun, mar 15h"]]],
-["Gabin","Documentaire","1h45","4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg","298873",[["erm","VF","dim 13h30 · lun, mar 14h"],ALT]],
-["Malika","Biopic","1h26","6.acsta.net/c_160_213/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg","1000018671",[["erm","VF","dim 14h30 · lun, mar 14h"]]],
-["Les Braves (Coward)","Drame","2h08","","",[["erm","","lun, mar 13h30"]]],
-["La Gradiva","Drame","2h25","","",[["erm","","lun 16h30"],ALT]],
-["Carlo Acutis, un saint pour notre temps","Documentaire","1h26","","",[["mel","VF","une séance à 16h20"]]],
-["Les Misérables","Drame historique","2h58","","326160",[ALT]],
-["Un bon patron","Comédie","2h00","","1000031925",[ALT]],
-["La Maison de nos rêves","Comédie","1h30","","1000031247",[ALT]],
-["Comment braquer une banque","Thriller","2h02","","",[ALT]],
-["Godzilla Minus Zero","Science-fiction (−12 ans)","2h15","","1000014492",[ALT]],
-["Heart of the Beast","Action","1h41","","1000000085",[ALT]],
-["Le Mystère Lucy Lost","Aventure","1h29","","",[ALT]],
-["Papa où t'es ?","Documentaire","1h41","","1000051934",[ALT]],
-["L'Éclipse (Antonioni, 1962)","Reprise, VO probable","2h06","","",[ALT]],
-["Les Nuits fauves (Collard, 1992)","Reprise (−12 ans)","2h06","","",[ALT]]
+["George Michael : The Faith Tour","Concert filmé, séance spéciale","1h54","","",[["alt","","une séance spéciale à 20h30"]],1],
+["Le Monde à l'envers","Séance-débat","1h29","","",[["alt","","une séance à 20h30, suivie d'un débat"]],1],
+["L'Affaire Marie-Claire","Drame historique, judiciaire","1h42","3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg","323550",[["par","VF","dim 13h40 · lun 16h40"],["mel","VF","dim 19h · lun 16h30 · mar 14h"],["alt","VF","6 séances : 11h10, 14h, 16h20, 18h10, 20h50"]],0],
+["Moulin","Drame historique","2h14","6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg","1000020311",[["erm","VF","dim → mar : 16h30"],["alt","VF","8 séances : 10h50, 14h, 16h, 18h, 18h30, 20h30"]],0],
+["Wild Horse Nine","Thriller","1h58","6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg","298024",[["erm","VO","dim → mar : 13h45, 19h15"],["alt","VF","4 séances : 14h, 18h30, 20h30, 20h40"],["alt","VO","3 séances : 14h, 18h30, 20h50"]],0],
+["Karma","Thriller (−12 ans)","2h29","3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg","1000018384",[["par","VF","dim 10h40 · lun 16h · mar 13h40"],["mel","VF","dim 16h · lun 13h30 · mar 19h40"],["alt","VF","5 séances : 17h50, 18h20, 18h30, 20h30"]],0],
+["Jupiter","Thriller","1h27","5.acsta.net/c_310_420/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg","1000022995",[["par","VF","dim 13h40, 15h50, 19h · lun, mar 13h25, 18h15, 20h20"],["alt","VF","tous les jours, 3 séances (14h → 21h)"]],0],
+["Camembert","Comédie","1h31","5.acsta.net/c_310_420/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg","316136",[["par","VF","dim 14h, 16h10, 18h40 · lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"],["alt","VF","tous les jours, 3 séances (11h → 21h)"]],0],
+["Il faut brûler maman","Comédie","1h21","5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg","1000039483",[["par","VF","dim 11h, 16h10 · lun 16h05, 20h35 · mar 13h30, 20h35"],["alt","VF","tous les jours, 2 séances (14h → 21h)"]],0],
+["Scrooge","Conte fantastique","1h45","5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg","1000034007",[["par","VF","dim 10h45, 13h30 · lun 13h30, 18h05 · mar 15h30, 18h05"],["mel","VF","dim 11h · lun 16h25 · mar 13h50"],["alt","VF","tous les jours, 2 séances (14h → 21h)"]],0],
+["Hunger Games : Lever de soleil sur la moisson","Action, SF (−12 ans)","2h38","6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg","1000004528",[["par","VF","dim 13h20, 16h45 · lun 13h20, 19h20 · mar 16h45, 19h20"],["par","VO","dim 18h · lun 16h45 · mar 13h20"],["mel","VF","tous les jours, plusieurs séances"],["alt","VF","tous les jours, 3 séances (10h45 → 21h)"]],0],
+["15/18","Drame","1h45","6.acsta.net/c_160_213/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg","1000040172",[["erm","VF","dim 17h45 · lun, mar 15h"]],0],
+["Gabin","Documentaire","1h45","4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg","298873",[["erm","VF","dim 13h30 · lun, mar 14h"],["alt","","3 séances : 14h10, 18h30, 20h20"]],0],
+["Malika","Biopic","1h26","6.acsta.net/c_160_213/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg","1000018671",[["erm","VF","dim 14h30 · lun, mar 14h"]],0],
+["Les Braves (Coward)","Drame","2h08","2.acsta.net/c_310_420/img/f9/87/f9878d8018f1c89eda8fd60351691840.jpg","1000017168",[["erm","","lun, mar 13h30"]],0],
+["La Gradiva","Drame","2h25","2.acsta.net/c_310_420/img/23/a7/23a7c2106f6141b87e1381da3beaf635.jpg","318225",[["erm","","lun 16h30"],["alt","","4 séances : 14h10, 17h50, 18h, 20h (dont un ciné-débat)"]],0],
+["L'Éclipse (Antonioni, 1962)","Reprise patrimoine, ciné-débat","1h58","","",[["alt","VO","2 séances : 14h, 20h30"]],0],
+["Les Nuits fauves (Collard, 1992)","Reprise (−12 ans), rencontre et débat","2h06","4.acsta.net/c_310_420/img/6a/40/6a40e84e71856f21a70de6d97bb82da5.jpg","7312",[["alt","","18h (rencontre) · 20h30 (débat)"]],0],
+["Les Misérables","Drame historique","2h58","2.acsta.net/c_310_420/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg","326160",[["alt","VF","3 séances : 14h20, 17h30, 18h"]],0],
+["Un bon patron","Comédie","1h27","3.acsta.net/c_310_420/img/e0/fa/e0fa1b691ed74bcdc54a9761aa33dbb4.jpg","1000031925",[["alt","VF","5 séances : 14h, 14h10, 14h20, 16h30, 18h20"]],0],
+["La Maison de nos rêves","Comédie","1h30","6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg","1000031247",[["alt","VF","7 séances, surtout vers 14h (et 16h40, 18h10)"]],0],
+["Comment braquer une banque","Thriller","2h02","2.acsta.net/c_310_420/img/12/bb/12bb4f199e78e6b5d5d1bcbcbe702acb.jpg","1000020289",[["alt","VF","4 séances : 14h, 16h, 20h30, 21h20"]],0],
+["Godzilla Minus Zero","Science-fiction (−12 ans)","2h15","4.acsta.net/c_310_420/img/62/57/625799426a89e53445b5fb0b842cd241.jpg","1000014492",[["alt","VF","2 séances : 10h50, 14h"]],0],
+["Heart of the Beast","Action","1h41","6.acsta.net/c_310_420/img/6f/af/6faf7d9aa879bd9374e773f31db44956.jpg","1000000085",[["alt","VF","4 séances : 14h, 18h30, 20h50, 21h"]],0],
+["Papa où t'es ?","Documentaire","1h41","6.acsta.net/c_310_420/img/2d/5b/2d5be7939e2b342391de951db5694ca7.jpg","1000051934",[["alt","","3 séances : 18h10, 18h30, 19h10"]],0],
+["Carlo Acutis, un saint pour notre temps","Documentaire","1h26","6.acsta.net/c_310_420/img/0f/6d/0f6d1761be76a87c75a11fc3248daf4a.jpg","1000040300",[["mel","VF","une séance à 16h20"]],0],
+["Billie, à la croisée des mondes","Animation","1h43","6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg","312529",[["par","VF","dim 11h, 13h45, 16h20, 18h50 · lun, mar 13h45, 16h20, 20h10"],["mel","VF","dim 11h, 13h30, 16h30, 19h10 · lun 13h50, 16h10, 20h · mar 13h30, 16h30, 20h"],["alt","VF","tous les jours, 3 séances"]],2],
+["Le Noël d'Ernest et Célestine","Animation","1h11","6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg","1000041096",[["erm","VF","dim 13h30, 15h45"]],2],
+["Gruffalo, de père en fils","Animation","0h53","2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg","1000052290",[["par","VF","dim 11h"],["mel","VF","une séance à 14h"]],2],
+["À la poursuite de l'Affreunard","Animation","0h44","4.acsta.net/c_160_213/img/35/4b/354bc7d7ff4fe73b99cf45ba32ac48a7.jpg","1000046705",[["mel","VF","une séance à 11h"]],2],
+["Le Corset","Animation","1h30","6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg","321790",[["erm","VF","mar 16h30"],["alt","VF","3 séances : 14h10, 16h30, 18h40"]],2],
+["Mochy","Animation","1h25","2.acsta.net/c_310_420/img/2e/29/2e292d36aa0d7fc0efb2e1d08578357d.jpg","1000013643",[["alt","VF","3 séances : 14h10, 16h10, 16h20"]],2],
+["Ducobu et le fantôme de Saint-Potache","Comédie jeunesse","1h29","4.acsta.net/c_310_420/img/54/16/54167f9b523fff67b07b2e80f5f9dd71.jpg","1000019249",[["alt","VF","3 séances : 11h10, 14h, 16h20"]],2],
+["Tombé du ciel","Comédie familiale","1h32","3.acsta.net/c_310_420/img/78/a7/78a70db88122966584f6dd674da06a6d.jpg","1000032856",[["alt","VF","2 séances : 14h20, 16h40"]],2],
+["Le Mystère Lucy Lost","Aventure, jeune public","1h29","","",[["alt","VF","3 séances : 14h20, 15h45, 16h"]],2],
+["Malfaisante","Épouvante-horreur (−12 ans)","1h34","","1000023068",[["alt","VF","2 séances : 14h10, 21h20"]],2]
 ];
-const NOPE=["Billie, à la croisée des mondes","Gruffalo, de père en fils","Le Noël d'Ernest et Célestine","À la poursuite de l'Affreunard","Le Corset","Mochy","Ducobu et le fantôme de Saint-Potache","Tombé du ciel"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const col=k=>`var(--${k})`;
 const card=([t,g,d,img,id,ss])=>{
  const pic=img?`<img class="poster" src="${IMG+img}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
  const fiche=id?`${AC+id}.html`:`https://www.allocine.fr/rechercher/?q=${encodeURIComponent(t)}`;
  const yt=`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
- const rows=ss.map(([k,v,h])=>`<li><span class="tag" style="background:${col(k)}">${S[k][0]}</span><span>${v?`<span class="v">${v}</span> · `:""}${k==="alt"&&!v?`<a href="${S.alt[2]}">${esc(h)}</a>`:esc(h)}</span></li>`).join("");
+ const rows=ss.map(([k,v,h])=>`<li><span class="tag" style="background:${col(k)}">${S[k][0]}</span><span>${v?`<span class="v">${v}</span> · `:""}${esc(h)}</span></li>`).join("");
  return `<article class="film">${pic}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)} · ${d}</p><ul class="sess">${rows}</ul><div class="links"><a href="${yt}">▶ Bande-annonce</a><a href="${fiche}">Fiche Allociné</a></div></div></article>`;
 };
 document.getElementById("week").textContent=WEEK;
 document.getElementById("salles").innerHTML=Object.entries(S).map(([k,[n,v,u]])=>`<li><span class="dot" style="background:${col(k)}"></span><a href="${u}">${n}</a>&nbsp;· ${v}</li>`).join("");
-document.getElementById("new").innerHTML=F.filter(f=>f[6]).map(card).join("");
-document.getElementById("old").innerHTML=F.filter(f=>!f[6]).map(card).join("");
-document.getElementById("nope").innerHTML=NOPE.map(n=>`<span>${esc(n)}</span>`).join(" · ");
+document.getElementById("new").innerHTML=F.filter(f=>f[6]===1).map(card).join("");
+document.getElementById("old").innerHTML=F.filter(f=>f[6]===0).map(card).join("");
+document.getElementById("nope").innerHTML=F.filter(f=>f[6]===2).map(card).join("");
 }
 </script>
 </body>
