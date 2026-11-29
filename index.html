@@ -4,17 +4,124 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Programme cinéma</title>
+<meta property="og:title" content="Programme cinéma — Fontainebleau, Nemours, Montargis">
+<meta property="og:description" content="Les films de la semaine à l'Ermitage, au CinéParadis, au Méliès et à l'AlTiCiné">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#14110f;color:#f3ece2;font:18px/1.5 Georgia,serif;text-align:center;padding:24px}
-h1{font-size:34px;margin:0 0 8px}
-p{opacity:.8;margin:0}
+/* VOICE: un programme de ciné-club, chaleureux et lisible au téléphone
+   IDEA: la feuille de salle imprimée qu'on prend à la caisse
+   PICTURE: les affiches, en colonne, avec les horaires en face
+   COLOUR: velours bordeaux, papier crème pour les cartes, une pastille par salle
+   LAYOUT: une colonne sur mobile, deux sur grand écran */
+:root{--bg:#3a0d16;--bg2:#2a0910;--paper:#fbf5ea;--ink:#1d1412;--muted:#6f625c;--gold:#e9b949;
+--erm:#2f6f8f;--par:#b0412e;--mel:#5b7a2e;--alt:#7a4f9a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{padding:32px max(5vw,16px) 24px;background:linear-gradient(180deg,var(--bg2),var(--bg))}
+h1{font:800 clamp(32px,7vw,52px)/1.05 Fraunces,Georgia,serif;margin:0 0 8px;text-wrap:balance}
+.week{font-size:17px;color:#f3d9b5;margin:0 0 18px}
+.salles{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;padding:0;margin:0;list-style:none}
+.salles li{display:flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
+.note{font-size:13px;color:#e8c9c0;margin:16px 0 0;max-width:62ch}
+main{padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
+h2{font:800 26px/1.1 Fraunces,Georgia,serif;margin:32px 0 14px;color:var(--gold)}
+h2 small{font:400 15px Inter,sans-serif;color:#f3d9b5;margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:14px}
+.film{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;background:var(--paper);color:var(--ink);border-radius:10px;padding:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.poster{width:104px;aspect-ratio:3/4;border-radius:6px;object-fit:cover;background:#d9cbb6;display:block}
+.ph{width:104px;aspect-ratio:3/4;border-radius:6px;background:linear-gradient(160deg,#5a1a24,#2a0910);color:var(--paper);display:flex;align-items:flex-end;padding:8px;font:600 13px/1.2 Fraunces,Georgia,serif}
+h3{font:800 19px/1.15 Fraunces,Georgia,serif;margin:0 0 2px}
+.meta{font-size:13px;color:var(--muted);margin:0 0 8px}
+.sess{list-style:none;margin:0 0 8px;padding:0;font-size:14px}
+.sess li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:baseline;padding:3px 0;border-top:1px solid #eadfcd}
+.sess li:first-child{border-top:0}
+.tag{font-size:12px;font-weight:600;color:#fff;border-radius:4px;padding:1px 6px;white-space:nowrap}
+.v{font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.links a{color:#8a2433;font-weight:600;text-decoration:none;border-bottom:1px solid #e0b9bf;padding:6px 0}
+.no{background:rgba(255,255,255,.06);border-radius:10px;padding:14px 16px;color:#f3d9b5;font-size:15px}
+.no span{white-space:nowrap}
+footer{font-size:13px;color:#d8b8b0;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
+@media(max-width:600px){.film{grid-template-columns:84px minmax(0,1fr)}.poster,.ph{width:84px}}
 </style>
 </head>
 <body>
+<header>
+<h1>Le programme ciné de la semaine</h1>
+<p class="week" id="week"></p>
+<ul class="salles" id="salles"></ul>
+<p class="note">Maquette : horaires des séances restantes de la semaine en cours (dimanche → mardi). L'AlTiCiné ne publie pas ses horaires sur les sites consultés : vérifiez-les sur sa page.</p>
+</header>
 <main>
-<h1>Programme cinéma</h1>
-<p>Ermitage · CinéParadis · AlTiCiné · Méliès</p>
-<p>Premier programme en préparation, pour le mercredi 2 décembre.</p>
+<h2>Nouveautés <small>sorties du 25 novembre</small></h2>
+<div class="grid" id="new"></div>
+<h2>Toujours à l'affiche</h2>
+<div class="grid" id="old"></div>
+<h2>Sûrement pas <small>pour mémoire</small></h2>
+<p class="no" id="nope"></p>
 </main>
+<footer>Sources : Allociné, Offi, Orange Divertissements. Horaires indicatifs, à confirmer auprès des salles. Mis à jour le dimanche 29 novembre 2026.</footer>
+<script>
+{
+const WEEK="Semaine du mercredi 25 novembre au mardi 1er décembre 2026";
+const S={erm:["Ermitage","Fontainebleau","https://www.allocine.fr/seance/salle_gen_csalle=B0187.html"],
+par:["CinéParadis","Fontainebleau","https://www.offi.fr/cinema/cineparadis-6294.html"],
+mel:["Méliès","Nemours","https://www.allocine.fr/seance/salle_gen_csalle=B0190.html"],
+alt:["AlTiCiné","Montargis","https://www.allocine.fr/seance/salle_gen_csalle=P0512.html"]};
+const IMG="https://fr.web.img",AC="https://www.allocine.fr/film/fichefilm_gen_cfilm=";
+const ALT=["alt","","horaires sur la page de la salle"];
+// [titre, genre, durée, affiche, idAllocine, séances[[salle,version,horaires]], nouveauté]
+const F=[
+["Demain je tombe amoureux","Comédie","1h54","6.acsta.net/c_160_213/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg","1000004190",[["erm","VF","dim → mar : 17h15, 19h45"],ALT],1],
+["Paper Tiger","Drame, thriller","1h55","6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg","1000014559",[["erm","VO","dim → mar : 16h45, 19h30"],ALT],1],
+["Un bon petit soldat","Drame","1h42","6.acsta.net/c_160_213/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg","1000027620",[["erm","VF","dim → mar : 16h30, 19h15"]],1],
+["Congo Boy","Drame","1h30","4.acsta.net/c_160_213/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg","1000043822",[["erm","VF","dim 14h, 20h · lun, mar 20h"]],1],
+["Mon beau-père, ma belle-fille et moi","Comédie","1h45","","",[["par","VF","dim 13h45, 16h15 · lun 13h30, 19h50 · mar 17h50, 19h50"],["par","VO","dim 18h30 · lun 15h35 · mar 13h30"],ALT],1],
+["L'Affaire Marie-Claire","Drame historique, judiciaire","1h42","3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg","323550",[["par","VF","dim 13h40 · lun 16h40"],["mel","VF","dim 19h · lun 16h30 · mar 14h"],ALT]],
+["Moulin","Drame historique","2h14","6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg","1000020311",[["erm","VF","dim → mar : 16h30"],ALT]],
+["Wild Horse Nine","Thriller","1h58","6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg","298024",[["erm","VO","dim → mar : 13h45, 19h15"],ALT]],
+["Karma","Thriller (−12 ans)","2h29","3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg","1000018384",[["par","VF","dim 10h40 · lun 16h · mar 13h40"],["mel","VF","dim 16h · lun 13h30 · mar 19h40"],ALT]],
+["Jupiter","Thriller","1h27","","",[["par","VF","dim 13h40, 15h50, 19h · lun, mar 13h25, 18h15, 20h20"],ALT]],
+["Camembert","Comédie","1h31","","",[["par","VF","dim 14h, 16h10, 18h40 · lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"],ALT]],
+["Il faut brûler maman","Comédie","1h21","","",[["par","VF","dim 11h, 16h10 · lun 16h05, 20h35 · mar 13h30, 20h35"],ALT]],
+["Scrooge","Conte fantastique","1h45","5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg","1000034007",[["par","VF","dim 10h45, 13h30 · lun 13h30, 18h05 · mar 15h30, 18h05"],["mel","VF","dim 11h · lun 16h25 · mar 13h50"],ALT]],
+["Hunger Games : Lever de soleil sur la moisson","Action, SF (−12 ans)","2h38","6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg","1000004528",[["par","VF","dim 13h20, 16h45 · lun 13h20, 19h20 · mar 16h45, 19h20"],["par","VO","dim 18h · lun 16h45 · mar 13h20"],["mel","VF","tous les jours, plusieurs séances"],ALT]],
+["15/18","Drame","1h45","6.acsta.net/c_160_213/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg","1000040172",[["erm","VF","dim 17h45 · lun, mar 15h"]]],
+["Gabin","Documentaire","1h45","4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg","298873",[["erm","VF","dim 13h30 · lun, mar 14h"],ALT]],
+["Malika","Biopic","1h26","6.acsta.net/c_160_213/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg","1000018671",[["erm","VF","dim 14h30 · lun, mar 14h"]]],
+["Les Braves (Coward)","Drame","2h08","","",[["erm","","lun, mar 13h30"]]],
+["La Gradiva","Drame","2h25","","",[["erm","","lun 16h30"],ALT]],
+["Carlo Acutis, un saint pour notre temps","Documentaire","1h26","","",[["mel","VF","une séance à 16h20"]]],
+["Les Misérables","Drame historique","2h58","","326160",[ALT]],
+["Un bon patron","Comédie","2h00","","1000031925",[ALT]],
+["La Maison de nos rêves","Comédie","1h30","","1000031247",[ALT]],
+["Comment braquer une banque","Thriller","2h02","","",[ALT]],
+["Godzilla Minus Zero","Science-fiction (−12 ans)","2h15","","1000014492",[ALT]],
+["Heart of the Beast","Action","1h41","","1000000085",[ALT]],
+["Le Mystère Lucy Lost","Aventure","1h29","","",[ALT]],
+["Papa où t'es ?","Documentaire","1h41","","1000051934",[ALT]],
+["L'Éclipse (Antonioni, 1962)","Reprise, VO probable","2h06","","",[ALT]],
+["Les Nuits fauves (Collard, 1992)","Reprise (−12 ans)","2h06","","",[ALT]]
+];
+const NOPE=["Billie, à la croisée des mondes","Gruffalo, de père en fils","Le Noël d'Ernest et Célestine","À la poursuite de l'Affreunard","Le Corset","Mochy","Ducobu et le fantôme de Saint-Potache","Tombé du ciel"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const col=k=>`var(--${k})`;
+const card=([t,g,d,img,id,ss])=>{
+ const pic=img?`<img class="poster" src="${IMG+img}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
+ const fiche=id?`${AC+id}.html`:`https://www.allocine.fr/rechercher/?q=${encodeURIComponent(t)}`;
+ const yt=`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
+ const rows=ss.map(([k,v,h])=>`<li><span class="tag" style="background:${col(k)}">${S[k][0]}</span><span>${v?`<span class="v">${v}</span> · `:""}${k==="alt"&&!v?`<a href="${S.alt[2]}">${esc(h)}</a>`:esc(h)}</span></li>`).join("");
+ return `<article class="film">${pic}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)} · ${d}</p><ul class="sess">${rows}</ul><div class="links"><a href="${yt}">▶ Bande-annonce</a><a href="${fiche}">Fiche Allociné</a></div></div></article>`;
+};
+document.getElementById("week").textContent=WEEK;
+document.getElementById("salles").innerHTML=Object.entries(S).map(([k,[n,v,u]])=>`<li><span class="dot" style="background:${col(k)}"></span><a href="${u}">${n}</a>&nbsp;· ${v}</li>`).join("");
+document.getElementById("new").innerHTML=F.filter(f=>f[6]).map(card).join("");
+document.getElementById("old").innerHTML=F.filter(f=>!f[6]).map(card).join("");
+document.getElementById("nope").innerHTML=NOPE.map(n=>`<span>${esc(n)}</span>`).join(" · ");
+}
+</script>
 </body>
 </html>
