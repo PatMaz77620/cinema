@@ -77,7 +77,7 @@ details.non .grid{margin-top:8px}
 <div class="top"><h1>Le programme ciné</h1><p class="week" id="week"></p></div>
 <p class="maj" id="maj"></p>
 <div class="tabs" role="tablist" id="tabs">
-<button type="button" role="tab" data-v="affiche" aria-selected="true">À l'affiche</button>
+<button type="button" role="tab" data-v="affiche" aria-selected="true">À l'affiche<span class="n" id="nb-aff"></span></button>
 <button type="button" role="tab" data-v="prochainement" aria-selected="false">Prochainement<span class="n" id="nb"></span></button>
 </div>
 <nav class="filters" id="filters" aria-label="Filtrer par cinéma"></nav>
@@ -157,6 +157,7 @@ const render=()=>{
  for(const b of $("filters").children)b.setAttribute("aria-pressed",String(b.dataset.f===s));
  for(const b of $("tabs").children)b.setAttribute("aria-selected",String((b.dataset.v==="prochainement")===pro));
  $("nb").textContent=PRO.filter(x=>!only||x[5].includes(only)).length;
+ $("nb-aff").textContent=P.films.filter(f=>!only||f[5].some(r=>r[0]===only)).length;
  $("v-affiche").hidden=pro;$("v-prochainement").hidden=!pro;
  if(pro){$("v-prochainement").innerHTML=renderPro(only);return;}
  [["new",1],["old",0],["nope",2]].forEach(([id,c])=>{
