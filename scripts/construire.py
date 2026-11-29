@@ -62,7 +62,8 @@ def cineparadis(nom, debut, fin):
             films.setdefault(e["title"], {}).setdefault(v, []).append((d.date(), heure(d.hour, f"{d.minute:02d}"), ""))
         meta[e["title"]] = {"allocine": str(e.get("allocine_id") or ""), "youtube": e.get("youtube_id") or "",
                             "duree": e.get("duration"), "genre": e.get("localized_genres") or "",
-                            "affiche_ms": e.get("bill_url") or "", "sortie": e.get("release_date") or ""}
+                            "affiche_ms": e.get("bill_url") or "", "sortie": e.get("release_date") or "",
+                            "pays": e.get("prod_countries") or ""}
     return films, meta
 
 
@@ -110,6 +111,33 @@ def alticine_api(debut, fin):
     return films, meta
 
 
+HORS_GOUTS = re.compile(r"animation|famil|enfant|jeunesse|jeune public|horreur|épouvante|epouvante")
+SUPER_HEROS = re.compile(r"avengers|spider|batman|superman|marvel|x-men|deadpool|\bthor\b|captain|justice league|venom", re.I)
+
+
+def tri_auto(titre, genres):
+    """2 = sûrement pas (animation, jeune public, horreur, super-héros), 0 = possible."""
+    return 2 if HORS_GOUTS.search((genres or "").lower()) or SUPER_HEROS.search(titre) else 0
+
+
+def bande_annonce(titre, info, youtube, etranger):
+    """-> (url, libellé). VOSTFR pour les films étrangers."""
+    if info.get("ba"):
+        return info["ba"], "Bande-annonce " + info.get("ba_label", "")
+    if etranger:
+        return ("https://www.youtube.com/results?search_query=" +
+                re.sub(r"\s+", "+", f"{titre} bande annonce VOSTFR"), "Bande-annonce VOSTFR")
+    if youtube:
+        return f"https://www.youtube.com/watch?v={youtube}", "Bande-annonce"
+    return ("https://www.youtube.com/results?search_query=" + re.sub(r"\s+", "+", f"{titre} bande annonce"),
+            "Bande-annonce")
+
+
+def etranger_par_pays(pays):
+    p = [x for x in (pays or "").split(",") if x]
+    return bool(p) and p[0] not in ("FR",)
+
+
 def trouver(nom, catalogue, allocine=""):
     if allocine:
         for titre, info in catalogue.items():
@@ -124,10 +152,86 @@ def trouver(nom, catalogue, allocine=""):
     return None
 
 
+def prochainement(fin, catalogue, deja):
+    """Films et séances uniques annoncés après la semaine affichée, toutes salles confondues."""
+    items = {}
+
+    def ajouter(cle_f, **kw):
+        it = items.setdefault(cle_f, {"salles": set(), "dates": [], **kw})
+        it["salles"].add(kw["salle"])
+        for k, v in kw.items():
+            if v and not it.get(k):
+                it[k] = v
+
+    lendemain = fin + dt.timedelta(days=1)
+    for code, nom in [("erm", "ermitage"), ("par", "cineparadis"), ("mel", "melies")]:
+        brut = json.loads((DATA / f"{nom}.json").read_text())
+        sch = next(x["body"]["result"]["schedule"] for x in brut
+                   if isinstance(x["body"], dict) and isinstance(x["body"].get("result"), dict)
+                   and "schedule" in x["body"]["result"])
+        for e in sch["planned_events"] + sch["events"]:
+            seances = sorted(dt.datetime.strptime(x["date"], "%Y%m%d%H%M") for x in e.get("sessions", []))
+            futures = [d for d in seances if d.date() >= lendemain]
+            dans_semaine = [d for d in seances if d.date() < lendemain]
+            if e.get("sessions") and (dans_semaine or not futures):
+                continue
+            sortie = dt.datetime.strptime(e["release_date"], "%Y%m%d").date() if e.get("release_date") else None
+            k = str(e.get("allocine_id") or cle(e["title"]))
+            ajouter(k, titre=e["title"], genre=e.get("localized_genres") or "", duree=e.get("duration"),
+                    affiche=e.get("bill_url") or "", allocine=str(e.get("allocine_id") or ""),
+                    youtube=e.get("youtube_id") or "", pays=e.get("prod_countries") or "", salle=code)
+            items[k]["dates"] += futures
+            if sortie:
+                items[k].setdefault("sortie", sortie)
+    try:
+        fiches = {m["id"]: m for m in json.loads((DATA / "alticine-films.json").read_text())}
+        avenir = json.loads((DATA / "alticine-prochainement.json").read_text())
+    except Exception:
+        fiches, avenir = {}, []
+    for a in avenir:
+        mid = a["movie"]["id"]; m = fiches.get(mid, {})
+        sortie = dt.date.fromisoformat(a["movie"]["releaseDate"][:10]) if a["movie"].get("releaseDate") else None
+        tr = (m.get("trailer") or {}).get("HD") or ""
+        ajouter(mid, titre=m.get("title", mid), genre=m.get("genres") or "",
+                duree=round((m.get("runtime") or 0) / 60) or None, affiche=m.get("poster") or "",
+                allocine=mid, youtube="", trailer_mp4=tr, pays="", salle="alt")
+        if sortie:
+            items[mid].setdefault("sortie", sortie)
+    sortie_liste = []
+    for k, it in items.items():
+        t_cat = trouver(it["titre"], catalogue, it.get("allocine", ""))
+        if t_cat in deja:
+            continue
+        info = catalogue.get(t_cat, {}) if t_cat else {}
+        dates = sorted(set(it["dates"]))
+        evenement = 0 < len(dates) <= 2 and len(it["salles"]) == 1
+        if re.search(r"opera|opéra|ballet|concert|débat|rencontre", (it["titre"] + " " + it["genre"]).lower()):
+            evenement = bool(dates)
+        quand = dates[0].date() if dates else it.get("sortie")
+        if not quand or quand < lendemain:
+            quand = lendemain + dt.timedelta(days=(2 - lendemain.weekday()) % 7)  # prochain mercredi
+        hh = heure(dates[0].hour, f"{dates[0].minute:02d}") if evenement and dates else ""
+        cat = info.get("cat", tri_auto(it["titre"], it["genre"]))
+        etr = info.get("etranger", etranger_par_pays(it.get("pays")))
+        url, lib = bande_annonce(it["titre"], info, it.get("youtube", ""), etr)
+        if not info.get("ba") and not etr and not it.get("youtube") and it.get("trailer_mp4"):
+            url, lib = it["trailer_mp4"], "Bande-annonce"
+        d = it.get("duree")
+        duree = info.get("duree") or (f"{d // 60}h{d % 60:02d}" if isinstance(d, int) and d else "")
+        affiche = info.get("affiche") or it.get("affiche") or ""
+        if evenement and len(dates) == 2:
+            hh += " (+ 1 autre séance)"
+        sortie_liste.append([info and t_cat or it["titre"], it["genre"], duree, affiche, it.get("allocine", ""),
+                             sorted(it["salles"], key=lambda c: ["erm", "par", "mel", "alt"].index(c)),
+                             quand.isoformat(), hh, cat, url, lib, 1 if evenement else 0])
+    sortie_liste.sort(key=lambda x: (x[6], x[7] == "", x[0]))
+    return sortie_liste
+
+
 def main(debut, fin, maj):
     catalogue = json.loads((RACINE / "films.json").read_text())
     rangs = defaultdict(list)
-    youtube, inconnus = {}, []
+    youtube, pays, inconnus = {}, {}, []
     sources = [("erm", "ermitage"), ("par", "cineparadis"), ("mel", "melies")]
     for code, nom in sources:
         films, meta = cineparadis(nom, debut, fin)
@@ -137,6 +241,7 @@ def main(debut, fin, maj):
                 inconnus.append((code, titre, meta[titre]))
                 continue
             youtube.setdefault(t, meta[titre]["youtube"])
+            pays.setdefault(t, meta[titre]["pays"])
             for v, s in versions.items():
                 rangs[t].append([code, v, resume(s)])
     films, meta_alt = alticine_api(debut, fin)
@@ -154,14 +259,18 @@ def main(debut, fin, maj):
     for t, info in catalogue.items():
         if t in rangs:
             r = sorted(rangs[t], key=lambda x: (ordre[x[0]], x[1]))
+            etr = info.get("etranger", etranger_par_pays(pays.get(t)))
+            url, lib = bande_annonce(t, info, youtube.get(t, ""), etr)
             sortie.append([t, info["genre"], info["duree"], info["affiche"], info["allocine"], r,
-                           info["cat"], youtube.get(t, "")])
+                           info["cat"], url, lib])
     j = lambda d: f"{JOURS_LONGS[d.weekday()]} {d.day}{'er' if d.day == 1 else ''} {MOIS[d.month - 1]}"
     prog = {"semaine": f"Du {j(debut)} au {j(fin)} {fin.year}".replace(f" {debut.year} au", " au"),
-            "maj": maj, "note": "", "films": sortie}
+            "maj": maj, "note": "", "films": sortie,
+            "prochainement": prochainement(fin, catalogue, set(rangs))}
     (RACINE / "programme.js").write_text(
         "// Programme généré par scripts/construire.py — ne pas modifier à la main.\n"
-        "// Films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, id YouTube]\n"
+        "// films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé]\n"
+        "// prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement]\n"
         "window.PROGRAMME = " + json.dumps(prog, ensure_ascii=False, indent=0, separators=(",", ":")) + ";\n", encoding="utf8")
     print(f"{len(sortie)} films publiés")
     for code, titre, meta in inconnus:

@@ -1,8 +1,9 @@
 // Programme généré par scripts/construire.py — ne pas modifier à la main.
-// Films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, id YouTube]
+// films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé]
+// prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement]
 window.PROGRAMME = {
 "semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 16h27",
+"maj":"dimanche 29 novembre 2026 à 16h33",
 "note":"",
 "films":[
 [
@@ -24,7 +25,8 @@ window.PROGRAMME = {
 ]
 ],
 1,
-"1Si4fKiHbXU"
+"https://www.youtube.com/watch?v=1Si4fKiHbXU",
+"Bande-annonce"
 ],
 [
 "Paper Tiger",
@@ -50,7 +52,8 @@ window.PROGRAMME = {
 ]
 ],
 1,
-"x1_R2uE5gzk"
+"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "Mon beau-père, ma belle-fille et moi",
@@ -76,7 +79,8 @@ window.PROGRAMME = {
 ]
 ],
 1,
-"aVRwOtD6Jh0"
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "Un bon petit soldat",
@@ -92,7 +96,8 @@ window.PROGRAMME = {
 ]
 ],
 1,
-"L0M9XFQZHs0"
+"https://www.youtube.com/watch?v=L0M9XFQZHs0",
+"Bande-annonce"
 ],
 [
 "Congo Boy",
@@ -108,7 +113,8 @@ window.PROGRAMME = {
 ]
 ],
 1,
-"flc_PpfpMB8"
+"https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "L'Affaire Marie-Claire",
@@ -134,7 +140,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"fR_SxspaIC8"
+"https://www.youtube.com/watch?v=fR_SxspaIC8",
+"Bande-annonce"
 ],
 [
 "Moulin",
@@ -155,7 +162,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"3c2myYBkYzg"
+"https://www.youtube.com/watch?v=3c2myYBkYzg",
+"Bande-annonce"
 ],
 [
 "Wild Horse Nine",
@@ -181,7 +189,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"AvaWeWEyh6I"
+"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "Karma",
@@ -207,7 +216,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"Zd6ylgh9qk4"
+"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
+"Bande-annonce"
 ],
 [
 "Jupiter",
@@ -228,7 +238,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"HGFGaIfIM0g"
+"https://www.youtube.com/watch?v=HGFGaIfIM0g",
+"Bande-annonce"
 ],
 [
 "Camembert",
@@ -249,7 +260,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"DYZ2khfWJVI"
+"https://www.youtube.com/watch?v=DYZ2khfWJVI",
+"Bande-annonce"
 ],
 [
 "Il faut brûler maman",
@@ -270,7 +282,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"9eGfc13W2TQ"
+"https://www.youtube.com/watch?v=9eGfc13W2TQ",
+"Bande-annonce"
 ],
 [
 "Scrooge",
@@ -296,7 +309,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"9I1Y5tpr00U"
+"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "Hunger Games : Lever de soleil sur la moisson",
@@ -332,7 +346,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"KKbJlnixYxY"
+"https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "15/18",
@@ -348,7 +363,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"xfBIHypHwCI"
+"https://www.youtube.com/watch?v=xfBIHypHwCI",
+"Bande-annonce"
 ],
 [
 "Gabin",
@@ -369,7 +385,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"IqYpg686N68"
+"https://www.youtube.com/watch?v=IqYpg686N68",
+"Bande-annonce"
 ],
 [
 "Malika",
@@ -385,7 +402,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"UBiV3hGJTuQ"
+"https://www.youtube.com/watch?v=UBiV3hGJTuQ",
+"Bande-annonce"
 ],
 [
 "Les Braves (Coward)",
@@ -401,7 +419,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"f8PDzB_Ssok"
+"https://www.youtube.com/watch?v=f8PDzB_Ssok",
+"Bande-annonce"
 ],
 [
 "La Gradiva",
@@ -422,7 +441,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"qC9Keq5biXw"
+"https://www.youtube.com/watch?v=qC9Keq5biXw",
+"Bande-annonce"
 ],
 [
 "L'Éclipse (Antonioni, 1962)",
@@ -438,7 +458,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.allocine.fr/video/player_gen_cmedia=20643870&cfilm=33488.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "Les Nuits fauves (Collard, 1992)",
@@ -454,7 +475,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.youtube.com/results?search_query=Les+Nuits+fauves+(Collard,+1992)+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Les Misérables",
@@ -470,7 +492,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.youtube.com/results?search_query=Les+Misérables+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Un bon patron",
@@ -486,7 +509,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.youtube.com/results?search_query=Un+bon+patron+bande+annonce",
+"Bande-annonce"
 ],
 [
 "La Maison de nos rêves",
@@ -502,7 +526,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.youtube.com/results?search_query=La+Maison+de+nos+rêves+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Comment braquer une banque",
@@ -518,7 +543,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.allocine.fr/video/player_gen_cmedia=20638734&cfilm=1000020289.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "Godzilla Minus Zero",
@@ -534,7 +560,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.allocine.fr/video/player_gen_cmedia=20647300&cfilm=1000014492.html",
+"Bande-annonce VOSTFR"
 ],
 [
 "Heart of the Beast",
@@ -550,7 +577,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.youtube.com/results?search_query=Heart+of+the+Beast+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR"
 ],
 [
 "Papa où t'es ?",
@@ -566,7 +594,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-""
+"https://www.youtube.com/results?search_query=Papa+où+t'es+?+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Carlo Acutis, un saint pour notre temps",
@@ -582,7 +611,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"P9KP_yUfKYU"
+"https://www.youtube.com/results?search_query=Carlo+Acutis,+un+saint+pour+notre+temps+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR"
 ],
 [
 "Billie, à la croisée des mondes",
@@ -608,7 +638,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"xR2vXoy5Lu0"
+"https://www.youtube.com/results?search_query=Billie,+à+la+croisée+des+mondes+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR"
 ],
 [
 "Le Noël d'Ernest et Célestine",
@@ -624,7 +655,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"HuHGcT1eE_o"
+"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"Bande-annonce"
 ],
 [
 "Le Corset",
@@ -645,7 +677,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"hBG2AybVRXg"
+"https://www.youtube.com/watch?v=hBG2AybVRXg",
+"Bande-annonce"
 ],
 [
 "Mochy",
@@ -661,7 +694,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-""
+"https://www.youtube.com/results?search_query=Mochy+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Ducobu et le fantôme de Saint-Potache",
@@ -677,7 +711,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-""
+"https://www.youtube.com/results?search_query=Ducobu+et+le+fantôme+de+Saint-Potache+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Tombé du ciel",
@@ -693,7 +728,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-""
+"https://www.youtube.com/results?search_query=Tombé+du+ciel+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Le Mystère Lucy Lost",
@@ -709,7 +745,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-""
+"https://www.youtube.com/results?search_query=Le+Mystère+Lucy+Lost+bande+annonce",
+"Bande-annonce"
 ],
 [
 "Femmes des Terres",
@@ -725,7 +762,737 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"_M3yshRflIY"
+"https://www.youtube.com/watch?v=_M3yshRflIY",
+"Bande-annonce"
+]
+],
+"prochainement":[
+[
+"27 ans et demi",
+"Drame, Téléfilm",
+"1h25",
+"https://images.monnaie-services.com/movie_poster/120/FR6PHUO/Q7F1C4DV.webp",
+"327394",
+[
+"erm"
+],
+"2026-12-02",
+"",
+0,
+"https://www.youtube.com/watch?v=H0WykKT2YSM",
+"Bande-annonce",
+0
+],
+[
+"Astérix : Le Royaume de Nubie",
+"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
+"1h26",
+"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
+"313265",
+[
+"par",
+"mel",
+"alt"
+],
+"2026-12-02",
+"",
+2,
+"https://www.youtube.com/watch?v=OoObyOm2rfI",
+"Bande-annonce",
+0
+],
+[
+"Behemoth!",
+"Drame, Musique, Concert",
+"2h07",
+"https://images.monnaie-services.com/movie_poster/120/FRKPUTE/WP3V413Y.webp",
+"1000021740",
+[
+"par"
+],
+"2026-12-02",
+"",
+0,
+"https://www.youtube.com/results?search_query=Behemoth!+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+0
+],
+[
+"Claude",
+"Comédie, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
+"1000038378",
+[
+"par",
+"alt"
+],
+"2026-12-02",
+"",
+2,
+"https://www.youtube.com/watch?v=aZPlw_ywJec",
+"Bande-annonce",
+0
+],
+[
+"Fatherland",
+"Drame, Histoire",
+"1h22",
+"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
+"1000031164",
+[
+"erm"
+],
+"2026-12-02",
+"",
+0,
+"https://www.youtube.com/results?search_query=Fatherland+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+0
+],
+[
+"Mon fils président",
+"Comédie, Documentaire",
+"1h19",
+"https://images.monnaie-services.com/movie_poster/120/FRE7S67/ZBLKCEBN.webp",
+"1000044336",
+[
+"erm"
+],
+"2026-12-02",
+"",
+0,
+"https://www.youtube.com/watch?v=PJ6wDr3XMLc",
+"Bande-annonce",
+0
+],
+[
+"Quelques mots d'amour",
+"Comédie dramatique",
+"1h37",
+"https://all.web.img.acsta.net/img/d2/e4/d2e423fe953024eca9f0ebb7b2552db2.jpg",
+"1000036515",
+[
+"alt"
+],
+"2026-12-02",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/23/10/44/20643573_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Un peu avant minuit",
+"Drame",
+"1h47",
+"https://images.monnaie-services.com/movie_poster/120/FRHVBEV/KOSUET99.webp",
+"1000031015",
+[
+"erm"
+],
+"2026-12-02",
+"",
+0,
+"https://www.youtube.com/watch?v=SmTFQexauwI",
+"Bande-annonce",
+0
+],
+[
+"Violent Night 2",
+"Action, Comédie, Thriller",
+"1h50",
+"https://images.monnaie-services.com/movie_poster/120/FRHMHWK/SBV8Y5EB.webp",
+"312651",
+[
+"par",
+"alt"
+],
+"2026-12-02",
+"",
+0,
+"https://www.youtube.com/results?search_query=Violent+Night+2+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+0
+],
+[
+"VOYAGE DANS LE GRAND OUEST AMÉRICAIN",
+"",
+"2h00",
+"",
+"",
+[
+"erm"
+],
+"2026-12-04",
+"20h20",
+0,
+"https://www.youtube.com/results?search_query=VOYAGE+DANS+LE+GRAND+OUEST+AMÉRICAIN+bande+annonce",
+"Bande-annonce",
+1
+],
+[
+"Samson et Dalila (Metropolitan Opera)",
+"Opera",
+"3h35",
+"https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
+"1000043021",
+[
+"par"
+],
+"2026-12-05",
+"17h55",
+0,
+"https://www.youtube.com/results?search_query=Samson+et+Dalila+(Metropolitan+Opera)+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"Gruffalo, de père en fils",
+"Animation",
+"0h53",
+"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+"1000052290",
+[
+"par"
+],
+"2026-12-06",
+"11h",
+2,
+"https://www.youtube.com/results?search_query=Gruffalo,+de+père+en+fils+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"La Bola Negra",
+"Drame, Guerre",
+"2h35",
+"https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
+"1000024810",
+[
+"erm"
+],
+"2026-12-06",
+"16h30",
+0,
+"https://www.youtube.com/results?search_query=La+Bola+Negra+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"Changer l'eau des fleurs",
+"Drame",
+"2h12",
+"https://all.web.img.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
+"1000018371",
+[
+"alt"
+],
+"2026-12-09",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/23/15/36/20647424_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Le Chat chapeauté",
+"Animation, Aventure, Comédie",
+"1h54",
+"https://all.web.img.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
+"204864",
+[
+"alt"
+],
+"2026-12-09",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/25/07/10/18/04/20623334_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Wildwood la prophétie de la forêt",
+"Animation, Aventure, Fantastique, Famille",
+"2h11",
+"https://all.web.img.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
+"296439",
+[
+"alt"
+],
+"2026-12-09",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/07/30/12/05/20641582_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Retour au collège",
+"Documentaire",
+"1h25",
+"https://images.monnaie-services.com/movie_poster/120/FRMR3YP/0C7N7FW0.webp",
+"1000039641",
+[
+"erm"
+],
+"2026-12-10",
+"20h",
+0,
+"https://www.youtube.com/watch?v=eSpSurB_V_w",
+"Bande-annonce",
+1
+],
+[
+"Dune : Troisième partie",
+"Science-Fiction, Aventure, Action",
+"2h30",
+"https://images.monnaie-services.com/movie_poster/120/FRI7FBI/RCY3ZFW0.webp",
+"324508",
+[
+"par",
+"mel",
+"alt"
+],
+"2026-12-15",
+"",
+0,
+"https://www.youtube.com/results?search_query=Dune+:+Troisième+partie+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+0
+],
+[
+"Avengers : Doomsday",
+"Action, Aventure, Science-Fiction",
+"2h30",
+"https://images.monnaie-services.com/movie_poster/120/FRLJKKR/1WQ5MN5C.webp",
+"269068",
+[
+"par",
+"alt"
+],
+"2026-12-16",
+"",
+2,
+"https://www.youtube.com/results?search_query=Avengers+:+Doomsday+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+0
+],
+[
+"Angry Birds - La grande envolée",
+"Animation, Famille, Comédie, Aventure",
+"1h38",
+"https://all.web.img.acsta.net/img/a9/97/a997c76544a3d83bfdb4a59cdd4db7d9.jpg",
+"1000004507",
+[
+"alt"
+],
+"2026-12-23",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/06/29/15/05/20640010_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"I Play Rocky",
+"Biopic",
+"2h08",
+"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+"1000002678",
+[
+"alt"
+],
+"2026-12-23",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/06/12/08/20640776_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Jumanji : Bienvenue dans notre monde",
+"Aventure, Comédie, Action",
+"",
+"https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
+"274111",
+[
+"alt"
+],
+"2026-12-23",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/07/29/09/36/20641503_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Avis de tempête",
+"Comédie",
+"",
+"https://all.web.img.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
+"1000031926",
+[
+"alt"
+],
+"2026-12-30",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/13/16/42/20646920_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"L’Homme qui s’envola",
+"Thriller",
+"1h37",
+"https://all.web.img.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
+"1000036227",
+[
+"alt"
+],
+"2026-12-30",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/05/14/26/20646591_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"En haut de la pile",
+"Comédie dramatique",
+"",
+"https://all.web.img.acsta.net/img/2f/b3/2fb330ab0e5d0db7c34337ff630b42a4.jpg",
+"1000028341",
+[
+"alt"
+],
+"2027-01-06",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/03/15/26/20646422_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Werwulf : La Bête Maudite",
+"Épouvante-horreur, Historique",
+"2h00",
+"https://all.web.img.acsta.net/img/ce/26/ce26d4103b6ce3af22abfca7d36bb8f5.jpg",
+"1000018715",
+[
+"alt"
+],
+"2027-01-06",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/20/12/42/20647363_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Le Faux Soir",
+"Comédie, Historique",
+"2h12",
+"https://all.web.img.acsta.net/img/a5/a4/a5a4d6dc634565dcbd1bebcd51108405.jpg",
+"1000024109",
+[
+"alt"
+],
+"2027-01-13",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/07/11/57/20643695_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"La fille du Far-West (Metropolitan Opera)",
+"Opera, Musique",
+"3h15",
+"https://images.monnaie-services.com/movie_poster/120/FRLW8KR/D3NV6CQF.webp",
+"1000043023",
+[
+"par"
+],
+"2027-01-23",
+"18h55",
+0,
+"https://www.youtube.com/results?search_query=La+fille+du+Far-West+(Metropolitan+Opera)+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"L'Âge de glace : le réveil du volcan",
+"Animation, Comédie, Aventure, Famille",
+"",
+"https://all.web.img.acsta.net/img/35/ea/35ea0337c935dfba458bdd6635eda6f9.jpg",
+"1000014959",
+[
+"alt"
+],
+"2027-02-03",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/20/09/53/20647351_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Fantômas – Le nouveau monde",
+"Action, Policier, Thriller",
+"",
+"https://all.web.img.acsta.net/img/de/4a/de4af132278795dd4d5f6f3dac106812.jpg",
+"146592",
+[
+"alt"
+],
+"2027-02-10",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/07/22/11/03/20641086_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"La Ragazza",
+"Drame, Comédie, Policier",
+"1h46",
+"https://images.monnaie-services.com/movie_poster/120/FRC1YB4/169H0FW0.webp",
+"61684",
+[
+"erm"
+],
+"2027-02-23",
+"19h50",
+0,
+"https://www.youtube.com/results?search_query=La+Ragazza+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"Nero, chat noir",
+"Animation, Aventure, Comédie, Famille",
+"",
+"https://all.web.img.acsta.net/img/bc/27/bc27cac3987a93dc6e5aae50aa412aba.jpg",
+"1000026045",
+[
+"alt"
+],
+"2027-03-03",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/13/09/48/20646951_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"Silent Night (Metropolitan Opera)",
+"Opera",
+"3h00",
+"https://images.monnaie-services.com/movie_poster/120/FRF6IJ8/2NF1AJTK.webp",
+"1000043024",
+[
+"par"
+],
+"2027-03-20",
+"17h55",
+0,
+"https://www.youtube.com/results?search_query=Silent+Night+(Metropolitan+Opera)+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"Godzilla x Kong: Supernova",
+"Fantastique, Action",
+"",
+"https://all.web.img.acsta.net/img/a6/47/a647bf57e26f56f0b8a46d9079278045.jpg",
+"1000002997",
+[
+"alt"
+],
+"2027-03-24",
+"",
+0,
+"https://www.youtube.com/results?search_query=Godzilla+x+Kong:+Supernova+bande+annonce",
+"Bande-annonce",
+0
+],
+[
+"Sonic 4 le film",
+"Action, Aventure, Animation",
+"",
+"",
+"1000017329",
+[
+"alt"
+],
+"2027-03-31",
+"",
+2,
+"https://www.youtube.com/results?search_query=Sonic+4+le+film+bande+annonce",
+"Bande-annonce",
+0
+],
+[
+"Manon (Metropolitan Opera)",
+"Opera",
+"4h24",
+"https://images.monnaie-services.com/movie_poster/120/FRD60SZ/HL5BNW0D.webp",
+"1000043025",
+[
+"par"
+],
+"2027-04-03",
+"17h55",
+0,
+"https://www.youtube.com/results?search_query=Manon+(Metropolitan+Opera)+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"Nous nous sommes tant aimés",
+"Comédie, Drame, Social",
+"2h04",
+"https://images.monnaie-services.com/movie_poster/120/FRB1KTP/DICIXAG6.webp",
+"27995",
+[
+"erm"
+],
+"2027-04-20",
+"19h50",
+0,
+"https://www.youtube.com/results?search_query=Nous+nous+sommes+tant+aimés+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"Otello (Metropolitan Opera)",
+"Opera",
+"3h21",
+"https://images.monnaie-services.com/movie_poster/120/FRJC5OK/XKYUZ3YJ.webp",
+"1000043026",
+[
+"par"
+],
+"2027-04-24",
+"18h55",
+0,
+"https://www.youtube.com/results?search_query=Otello+(Metropolitan+Opera)+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"The Legend Of Zelda",
+"Aventure, Action, Fantastique, Comédie",
+"",
+"https://all.web.img.acsta.net/img/1f/fd/1ffd8f994bc8057a07d0f9516d38c2fb.jpg",
+"223110",
+[
+"alt"
+],
+"2027-04-28",
+"",
+0,
+"https://www.youtube.com/results?search_query=The+Legend+Of+Zelda+bande+annonce",
+"Bande-annonce",
+0
+],
+[
+"Parsifal (Metropolitan Opera)",
+"Opera",
+"6h05",
+"https://images.monnaie-services.com/movie_poster/120/FRJQKW2/B0M7BAMM.webp",
+"1000043027",
+[
+"par"
+],
+"2027-06-05",
+"17h55",
+0,
+"https://www.youtube.com/results?search_query=Parsifal+(Metropolitan+Opera)+bande+annonce+VOSTFR",
+"Bande-annonce VOSTFR",
+1
+],
+[
+"Dragons 2",
+"Aventure, Fantastique",
+"",
+"",
+"1000022350",
+[
+"alt"
+],
+"2027-06-09",
+"",
+0,
+"https://www.youtube.com/results?search_query=Dragons+2+bande+annonce",
+"Bande-annonce",
+0
+],
+[
+"Spider-Man: Beyond The Spider-Verse",
+"Animation, Fantastique, Action",
+"",
+"https://all.web.img.acsta.net/img/a4/f0/a4f00961c038fe4d88d489f47936e0f4.jpg",
+"299163",
+[
+"alt"
+],
+"2027-06-23",
+"",
+2,
+"https://www.youtube.com/results?search_query=Spider-Man:+Beyond+The+Spider-Verse+bande+annonce",
+"Bande-annonce",
+0
+],
+[
+"Shrek 5",
+"Animation, Comédie, Famille, Aventure, Fantastique",
+"",
+"https://all.web.img.acsta.net/img/e3/a7/e3a7301541b6f49755a031d8c0d4a99d.jpg",
+"227363",
+[
+"alt"
+],
+"2027-06-30",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/06/17/09/39/20639490_hd_013.mp4",
+"Bande-annonce",
+0
+],
+[
+"La Reine des Neiges 3",
+"Animation, Famille, Concert, Aventure",
+"",
+"",
+"279451",
+[
+"alt"
+],
+"2027-11-24",
+"",
+2,
+"https://www.youtube.com/results?search_query=La+Reine+des+Neiges+3+bande+annonce",
+"Bande-annonce",
+0
+],
+[
+"Avengers: Secret Wars",
+"Action, Fantastique",
+"",
+"https://all.web.img.acsta.net/pictures/22/08/04/16/52/2212567.jpg",
+"295478",
+[
+"alt"
+],
+"2027-12-15",
+"",
+2,
+"https://www.youtube.com/results?search_query=Avengers:+Secret+Wars+bande+annonce",
+"Bande-annonce",
+0
 ]
 ]
 };

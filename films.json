@@ -11,14 +11,20 @@
   "duree": "1h55",
   "affiche": "https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
   "allocine": "1000014559",
-  "cat": 1
+  "cat": 1,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "Mon beau-père, ma belle-fille et moi": {
   "genre": "Comédie",
   "duree": "1h45",
   "affiche": "https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
   "allocine": "1000016814",
-  "cat": 1
+  "cat": 1,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "Un bon petit soldat": {
   "genre": "Drame",
@@ -32,7 +38,10 @@
   "duree": "1h30",
   "affiche": "https://fr.web.img4.acsta.net/c_160_213/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg",
   "allocine": "1000043822",
-  "cat": 1
+  "cat": 1,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "George Michael : The Faith Tour": {
   "genre": "Concert filmé (Bercy, 1988)",
@@ -67,7 +76,10 @@
   "duree": "1h58",
   "affiche": "https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
   "allocine": "298024",
-  "cat": 0
+  "cat": 0,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "Karma": {
   "genre": "Thriller (−12 ans)",
@@ -102,14 +114,20 @@
   "duree": "1h45",
   "affiche": "https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
   "allocine": "1000034007",
-  "cat": 0
+  "cat": 0,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "Hunger Games : Lever de soleil sur la moisson": {
   "genre": "Action, SF (−12 ans)",
   "duree": "2h38",
   "affiche": "https://fr.web.img6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
   "allocine": "1000004528",
-  "cat": 0
+  "cat": 0,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "15/18": {
   "genre": "Drame",
@@ -137,7 +155,8 @@
   "duree": "2h08",
   "affiche": "https://fr.web.img2.acsta.net/c_310_420/img/f9/87/f9878d8018f1c89eda8fd60351691840.jpg",
   "allocine": "1000017168",
-  "cat": 0
+  "cat": 0,
+  "etranger": false
  },
  "La Gradiva": {
   "genre": "Drame",
@@ -151,14 +170,18 @@
   "duree": "1h58",
   "affiche": "https://fr.web.img3.acsta.net/c_310_420/img/aa/7a/aa7abfcaa6aa903d82f5876cf37c12df.jpg",
   "allocine": "33488",
-  "cat": 0
+  "cat": 0,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20643870&cfilm=33488.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "Les Nuits fauves (Collard, 1992)": {
   "genre": "Reprise (−12 ans), rencontre et débat",
   "duree": "2h06",
   "affiche": "https://fr.web.img4.acsta.net/c_310_420/img/6a/40/6a40e84e71856f21a70de6d97bb82da5.jpg",
   "allocine": "7312",
-  "cat": 0
+  "cat": 0,
+  "etranger": false
  },
  "Les Misérables": {
   "genre": "Drame historique",
@@ -186,21 +209,28 @@
   "duree": "2h02",
   "affiche": "https://fr.web.img2.acsta.net/c_310_420/img/12/bb/12bb4f199e78e6b5d5d1bcbcbe702acb.jpg",
   "allocine": "1000020289",
-  "cat": 0
+  "cat": 0,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20638734&cfilm=1000020289.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "Godzilla Minus Zero": {
   "genre": "Science-fiction (−12 ans)",
   "duree": "2h15",
   "affiche": "https://fr.web.img4.acsta.net/c_310_420/img/62/57/625799426a89e53445b5fb0b842cd241.jpg",
   "allocine": "1000014492",
-  "cat": 0
+  "cat": 0,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20647300&cfilm=1000014492.html",
+  "ba_label": "VOSTFR",
+  "etranger": true
  },
  "Heart of the Beast": {
   "genre": "Action",
   "duree": "1h41",
   "affiche": "https://fr.web.img6.acsta.net/c_310_420/img/6f/af/6faf7d9aa879bd9374e773f31db44956.jpg",
   "allocine": "1000000085",
-  "cat": 0
+  "cat": 0,
+  "etranger": true
  },
  "Papa où t'es ?": {
   "genre": "Documentaire",
@@ -221,7 +251,8 @@
   "duree": "1h43",
   "affiche": "https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
   "allocine": "312529",
-  "cat": 2
+  "cat": 2,
+  "etranger": true
  },
  "Le Noël d'Ernest et Célestine": {
   "genre": "Animation",
@@ -235,7 +266,8 @@
   "duree": "0h53",
   "affiche": "https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
   "allocine": "1000052290",
-  "cat": 2
+  "cat": 2,
+  "etranger": true
  },
  "À la poursuite de l'Affreunard": {
   "genre": "Animation",
@@ -284,7 +316,8 @@
   "duree": "1h34",
   "affiche": "https://fr.web.img3.acsta.net/c_310_420/img/9e/c5/9ec5c971224bc443153c1a8da6c73e07.jpg",
   "allocine": "1000023068",
-  "cat": 2
+  "cat": 2,
+  "etranger": true
  },
  "Femmes des Terres": {
   "genre": "Documentaire",

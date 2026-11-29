@@ -54,40 +54,88 @@ h3{font:800 19px/1.15 Fraunces,Georgia,serif;margin:0 0 2px}
 footer{font-size:13px;color:#d8b8b0;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
 @media print{header{position:static}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.film{break-inside:avoid}h2{break-after:avoid}}
 @media(max-width:600px){.film{grid-template-columns:84px minmax(0,1fr)}.poster,.ph{width:84px}.week{font-size:14px}}
+.tabs{display:flex;gap:4px;margin:2px 0 10px;border-bottom:1px solid rgba(255,255,255,.18)}
+.tabs button{min-height:44px;padding:8px 14px;background:none;border:0;border-bottom:3px solid transparent;color:#e8c9c0;font:600 16px Inter,sans-serif;cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--paper);border-bottom-color:var(--gold)}
+.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tabs .n{display:inline-block;min-width:22px;margin-left:6px;padding:0 6px;border-radius:999px;background:rgba(255,255,255,.14);font-size:12px;line-height:20px;text-align:center}
+.quand{font-size:14px;font-weight:600;color:#8a2433;margin:0 0 8px}
+.evt{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.02em;color:var(--ink);background:var(--gold);border-radius:4px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+.salles{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+details.non{margin-top:12px;color:#f3d9b5;font-size:14px}
+details.non summary{cursor:pointer;padding:8px 0;min-height:44px}
+details.non .grid{margin-top:8px}
+.week-h{scroll-margin-top:200px}
 </style>
 </head>
 <body>
 <header>
 <div class="top"><h1>Le programme ciné</h1><p class="week" id="week"></p></div>
 <p class="maj" id="maj"></p>
+<div class="tabs" role="tablist" id="tabs">
+<button type="button" role="tab" data-v="affiche" aria-selected="true">À l'affiche</button>
+<button type="button" role="tab" data-v="prochainement" aria-selected="false">Prochainement<span class="n" id="nb"></span></button>
+</div>
 <nav class="filters" id="filters" aria-label="Filtrer par cinéma"></nav>
 </header>
 <main>
+<div id="v-affiche">
 <p class="note" id="note"></p>
 <section id="s-new"><h2>Nouveautés <small>sorties de la semaine</small></h2><div class="grid" id="new"></div></section>
 <section id="s-old"><h2>Toujours à l'affiche</h2><div class="grid" id="old"></div></section>
 <section id="s-nope"><h2>Sûrement pas <small>pour mémoire</small></h2><div class="grid nope" id="nope"></div></section>
+</div>
+<div id="v-prochainement" hidden></div>
 </main>
-<footer>Sources : sites officiels des cinémas — <a href="https://ermitage.cineparadis.fr/#4GMZXUG6">Ermitage</a>, <a href="https://fontainebleau.cineparadis.fr/#Y2SSEECQ">CinéParadis</a>, <a href="https://nemours.cineparadis.fr/#V6KTPO3Y">Méliès</a>, <a href="https://www.alticine.com/horaires/">AlTiCiné</a> (et sa grille horaire de la semaine). Affiches et fiches : Allociné. Horaires indicatifs, à confirmer auprès des salles.</footer>
+<footer>Sources : sites officiels des cinémas — <a href="https://ermitage.cineparadis.fr/#4GMZXUG6">Ermitage</a>, <a href="https://fontainebleau.cineparadis.fr/#Y2SSEECQ">CinéParadis</a>, <a href="https://nemours.cineparadis.fr/#V6KTPO3Y">Méliès</a>, <a href="https://www.alticine.com/horaires/">AlTiCiné</a>. Affiches, fiches et bandes-annonces VOSTFR : Allociné. Horaires indicatifs, à confirmer auprès des salles.</footer>
 <script src="programme.js"></script>
 <script>
 {
-const P=window.PROGRAMME||{films:[]};
-const S={erm:["Ermitage","Fontainebleau","fon","https://ermitage.cineparadis.fr/#4GMZXUG6"],
-par:["CinéParadis","Fontainebleau","fon","https://fontainebleau.cineparadis.fr/#Y2SSEECQ"],
-mel:["Méliès","Nemours","nem","https://nemours.cineparadis.fr/#V6KTPO3Y"],
-alt:["AlTiCiné","Montargis","mon","https://www.alticine.com/horaires/"]};
+const P=window.PROGRAMME||{films:[],prochainement:[]};
+const PRO=P.prochainement||[];
+// salle : [nom, ville, couleur, page horaires, page prochainement]
+const S={erm:["Ermitage","Fontainebleau","fon","https://ermitage.cineparadis.fr/#4GMZXUG6","https://ermitage.cineparadis.fr/#R359HVPI"],
+par:["CinéParadis","Fontainebleau","fon","https://fontainebleau.cineparadis.fr/#Y2SSEECQ","https://fontainebleau.cineparadis.fr/#4CUF1J48"],
+mel:["Méliès","Nemours","nem","https://nemours.cineparadis.fr/#V6KTPO3Y","https://nemours.cineparadis.fr/#I1OAFXO4"],
+alt:["AlTiCiné","Montargis","mon","https://www.alticine.com/horaires/","https://www.alticine.com/#prochainement"]};
 const SLUG={tous:"",ermitage:"erm",cineparadis:"par",melies:"mel",alticine:"alt"};
 const IMG="https://fr.web.img",AC="https://www.allocine.fr/film/fichefilm_gen_cfilm=";
+const JOURS=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"],MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const col=k=>`var(--${S[k][2]})`;
-const card=([t,g,d,img,id,ss,cat,yid],only)=>{
- const rows=ss.filter(r=>!only||r[0]===only);
- const pic=img?`<img class="poster" src="${esc(img.startsWith("http")?img:IMG+img)}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
+const day=iso=>{const d=new Date(iso+"T12:00:00");return d};
+const fdate=iso=>{const d=day(iso);return `${JOURS[d.getDay()]} ${d.getDate()}${d.getDate()===1?"er":""} ${MOIS[d.getMonth()]}${d.getFullYear()!==new Date().getFullYear()?" "+d.getFullYear():""}`};
+const pic=(t,img)=>img?`<img class="poster" src="${esc(img.startsWith("http")?img:IMG+img)}" alt="Affiche : ${esc(t)}" loading="lazy">`:`<div class="ph">${esc(t)}</div>`;
+const links=(t,id,ba,lib)=>{
  const fiche=id?`${AC+esc(id)}.html`:`https://www.allocine.fr/rechercher/?q=${encodeURIComponent(t)}`;
- const yt=yid?`https://www.youtube.com/watch?v=${encodeURIComponent(yid)}`:`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
- const li=rows.map(([k,v,h])=>`<li><a class="tag" href="${S[k][3]}" target="_blank" rel="noopener" title="Horaires sur le site du ${S[k][0]}" style="background:${col(k)}">${S[k][0]} ↗</a><span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
- return `<article class="film">${pic}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)} · ${esc(d)}</p><ul class="sess">${li}</ul><div class="links"><a href="${yt}" target="_blank" rel="noopener">▶ Bande-annonce</a><a href="${fiche}" target="_blank" rel="noopener">Fiche Allociné</a></div></div></article>`;
+ const url=ba||`https://www.youtube.com/results?search_query=${encodeURIComponent(t+" bande annonce")}`;
+ return `<div class="links"><a href="${esc(url)}" target="_blank" rel="noopener">▶ ${esc(lib||"Bande-annonce")}</a><a href="${fiche}" target="_blank" rel="noopener">Fiche Allociné</a></div>`;
+};
+const tag=(k,u)=>`<a class="tag" href="${u}" target="_blank" rel="noopener" title="Site du ${S[k][0]}" style="background:${col(k)}">${S[k][0]} ↗</a>`;
+const card=([t,g,d,img,id,ss,cat,ba,lib],only)=>{
+ const rows=ss.filter(r=>!only||r[0]===only);
+ const li=rows.map(([k,v,h])=>`<li>${tag(k,S[k][3])}<span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
+ return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p><ul class="sess">${li}</ul>${links(t,id,ba,lib)}</div></article>`;
+};
+const cardPro=([t,g,d,img,id,salles,date,hh,cat,ba,lib,evt],only)=>{
+ const quand=evt?`<span class="evt">Séance unique</span>${esc(fdate(date))}${hh?" à "+esc(hh):""}`:`Sortie le ${esc(fdate(date))}`;
+ const sl=salles.filter(k=>!only||k===only).map(k=>tag(k,S[k][4])).join("");
+ return `<article class="film">${pic(t,img)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p><p class="quand">${quand}</p><div class="salles">${sl}</div>${links(t,id,ba,lib)}</div></article>`;
+};
+// semaine de cinéma : du mercredi au mardi
+const mercredi=iso=>{const d=day(iso);d.setDate(d.getDate()-((d.getDay()+4)%7));return d.toISOString().slice(0,10)};
+const renderPro=only=>{
+ const list=PRO.filter(x=>!only||x[5].includes(only));
+ const horizon=new Date();horizon.setDate(horizon.getDate()+56);
+ const groupes=new Map();
+ for(const x of list){const k=day(x[6])>horizon&&!x[11]?"plus-tard":mercredi(x[6]);if(!groupes.has(k))groupes.set(k,[]);groupes.get(k).push(x);}
+ const cles=[...groupes.keys()].sort((a,b)=>a==="plus-tard"?1:b==="plus-tard"?-1:a.localeCompare(b));
+ if(!cles.length)return `<p class="note">Rien d'annoncé pour l'instant dans ce cinéma.</p>`;
+ return cles.map(k=>{
+  const g=groupes.get(k),ok=g.filter(x=>x[8]!==2),non=g.filter(x=>x[8]===2);
+  const titre=k==="plus-tard"?"Plus tard":`Semaine du ${fdate(k)}`;
+  return `<section><h2 class="week-h">${esc(titre)}</h2>${ok.length?`<div class="grid">${ok.map(x=>cardPro(x,only)).join("")}</div>`:""}${non.length?`<details class="non"><summary>Sûrement pas (${non.length}) : ${non.map(x=>esc(x[0])).join(" · ")}</summary><div class="grid nope">${non.map(x=>cardPro(x,only)).join("")}</div></details>`:""}</section>`;
+ }).join("");
 };
 const $=id=>document.getElementById(id);
 $("week").textContent=P.semaine||"";
@@ -95,17 +143,24 @@ $("maj").textContent=P.maj?`Page mise à jour le ${P.maj}`:"";
 $("note").textContent=P.note||"";
 const btns=[["tous","Tous les cinémas","",""]].concat(Object.entries(SLUG).slice(1).map(([s,k])=>[s,S[k][0],S[k][1],k]));
 $("filters").innerHTML=btns.map(([s,n,v,k])=>`<button type="button" data-f="${s}" aria-pressed="false">${k?`<span class="dot" style="background:${col(k)}"></span>`:""}${n}${v?` <small>${v}</small>`:""}</button>`).join("");
+// adresse : #ermitage, #prochainement, #prochainement-ermitage…
+const etat=()=>{const h=(location.hash||"").slice(1);const pro=h.startsWith("prochainement");const s=pro?h.slice(14):h;return{pro,s:SLUG[s]!==undefined?s:"tous"}};
+const aller=(pro,s)=>{const h=[pro?"prochainement":"",s!=="tous"?s:""].filter(Boolean).join("-");history.replaceState(null,"",h?"#"+h:location.pathname+location.search);render();window.scrollTo({top:0});};
 const render=()=>{
- const s=(location.hash||"").slice(1);const only=SLUG[s]||"";
- for(const b of $("filters").children)b.setAttribute("aria-pressed",String(b.dataset.f===(only?s:"tous")));
+ const {pro,s}=etat();const only=SLUG[s]||"";
+ for(const b of $("filters").children)b.setAttribute("aria-pressed",String(b.dataset.f===s));
+ for(const b of $("tabs").children)b.setAttribute("aria-selected",String((b.dataset.v==="prochainement")===pro));
+ $("nb").textContent=PRO.filter(x=>x[8]!==2&&(!only||x[5].includes(only))).length;
+ $("v-affiche").hidden=pro;$("v-prochainement").hidden=!pro;
+ if(pro){$("v-prochainement").innerHTML=renderPro(only);return;}
  [["new",1],["old",0],["nope",2]].forEach(([id,c])=>{
   const list=P.films.filter(f=>f[6]===c&&(!only||f[5].some(r=>r[0]===only)));
   $(id).innerHTML=list.map(f=>card(f,only)).join("");
   $("s-"+id).hidden=!list.length;
  });
 };
-$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
- const s=b.dataset.f;if(s==="tous")history.replaceState(null,"",location.pathname+location.search);else history.replaceState(null,"","#"+s);render();window.scrollTo({top:0});});
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(b)aller(etat().pro,b.dataset.f);});
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)aller(b.dataset.v==="prochainement",etat().s);});
 window.addEventListener("hashchange",render);
 render();
 }
