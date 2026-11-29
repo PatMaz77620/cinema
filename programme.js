@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 23h44",
+"maj":"dimanche 29 novembre 2026 à 23h49",
 "note":"",
 "films":[
 [
@@ -26,7 +26,7 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 18h50 · lun 13h20 · mar 16h15, 19h"
+"lun 13h20 · mar 16h15, 19h"
 ],
 [
 "mel",
@@ -43,10 +43,10 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
 "Bande-annonce VOSTFR",
 3.8,
-2014,
+2095,
 "Francis Lawrence",
-"Joseph Zada, Ralph Fiennes, Jesse Plemons",
-"Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène."
+"Joseph Zada, Whitney Peak, Mckenna Grace",
+"Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
 ],
 [
 "Karma",
@@ -75,10 +75,10 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=Zd6ylgh9qk4",
 "Bande-annonce",
 4.1,
-3638,
+3642,
 "Guillaume Canet",
 "Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
-"Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans une communauté religieuse dans laquelle elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
+"Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
 ],
 [
 "L'Affaire Marie-Claire",
@@ -95,7 +95,7 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 19h · lun 16h30 · mar 14h"
+"lun 16h30 · mar 14h"
 ],
 [
 "alt",
@@ -107,10 +107,10 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=fR_SxspaIC8",
 "Bande-annonce",
 4.1,
-1828,
+1835,
 "Lauriane Escaffre, Yvo Muller",
 "Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
-"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre. Au nom de toutes."
+"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
 ],
 [
 "Mon beau-père, ma belle-fille et moi",
@@ -139,10 +139,10 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
 "Bande-annonce VOSTFR",
 3.1,
-232,
+268,
 "John Hamburg",
-"Ben Stiller, Robert De Niro, Ariana Grande",
-"Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui."
+"Robert De Niro, Ben Stiller, Ariana Grande",
+"Un nouveau film de la franchise Mon beau-père et moi."
 ],
 [
 "Paper Tiger",
@@ -154,7 +154,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 19h30 · lun 16h45, 19h30 · mar 16h45, 19h30"
+"lun → mar : 16h45, 19h30"
 ],
 [
 "alt",
@@ -171,10 +171,10 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
 "Bande-annonce VOSTFR",
 3.9,
-656,
+785,
 "James Gray",
-"Adam Driver, Miles Teller, Scarlett Johansson",
-"New York, Queens, 1986. Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+"Adam Driver, Scarlett Johansson, Miles Teller",
+"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
 ],
 [
 "Scrooge",
@@ -203,10 +203,10 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
 "Bande-annonce VOSTFR",
 3.8,
-1131,
+1138,
 "Ti West",
 "Johnny Depp, Rupert Grint, Daisy Ridley",
-"Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur."
+"Pour changer son futur, Scrooge va revivre son passé."
 ],
 [
 "Wild Horse Nine",
@@ -218,7 +218,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 19h15 · lun 13h45, 19h15 · mar 13h45, 19h15"
+"lun → mar : 13h45, 19h15"
 ],
 [
 "alt",
@@ -235,9 +235,9 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
 "Bande-annonce VOSTFR",
 4.1,
-2341,
+2361,
 "Martin McDonagh",
-"John Malkovich, Sam Rockwell, Steve Buscemi",
+"Sam Rockwell, John Malkovich, Steve Buscemi",
 "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
 ],
 [
@@ -262,10 +262,10 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=DYZ2khfWJVI",
 "Bande-annonce",
 3.8,
-1220,
+1263,
 "Matthieu Rumani, Nicolas Slomka",
 "Kristin Scott Thomas, Alex Lutz, Pascale Arbillot",
-"Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres : France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale : à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
+"Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
 ],
 [
 "Demain je tombe amoureux",
@@ -277,7 +277,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 19h45 · lun 17h15, 19h45 · mar 17h15, 19h45"
+"lun → mar : 17h15, 19h45"
 ],
 [
 "alt",
@@ -288,11 +288,11 @@ window.PROGRAMME = {
 1,
 "https://www.youtube.com/watch?v=1Si4fKiHbXU",
 "Bande-annonce",
-3.2,
-152,
+3.1,
+161,
 "Martin Provost",
 "Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni",
-"Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une élève l'interroge sur ses propres sentiments. Émile est-il toujours amoureux de sa femme ? Incapable de répondre, il découvre, une fois rentré chez lui, que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Deux rencontres et une retrouvaille vont alors l'aider à se réinventer."
+"Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
 ],
 [
 "Gabin",
@@ -316,7 +316,7 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=IqYpg686N68",
 "Bande-annonce",
 3.9,
-278,
+282,
 "Maxence Voiseux",
 "Gabin Jourdel, Patricia Jourdel, Dominique Jourdel",
 "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
@@ -343,10 +343,10 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=9eGfc13W2TQ",
 "Bande-annonce",
 2.9,
-1972,
+2014,
 "Albert Dupontel",
 "Louise Coldefy, Julia Piaton, Artus",
-"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes.  Comment s’accorder pour brûler maman ?"
+"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
 ],
 [
 "Jupiter",
@@ -358,7 +358,7 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 19h · lun 13h25, 18h15, 20h20 · mar 13h25, 18h15, 20h20"
+"lun → mar : 13h25, 18h15, 20h20"
 ],
 [
 "alt",
@@ -370,9 +370,9 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=HGFGaIfIM0g",
 "Bande-annonce",
 3.6,
-1796,
+1833,
 "Alexandre Smia",
-"Denis Ménochet, Ella Rumpf, Céline Sallette",
+"Denis Ménochet, André Dussollier, Reda Kateb",
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
@@ -397,9 +397,9 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=qC9Keq5biXw",
 "Bande-annonce",
 4.0,
-2288,
+2298,
 "Marine Atlan",
-"Colas Quignard, Antonia Buresi, Mitia Capellier-Audat",
+"Antonia Buresi, Colas Quignard, Suzanne Gerin",
 "Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
 ],
 [
@@ -424,10 +424,10 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=3c2myYBkYzg",
 "Bande-annonce",
 3.6,
-2742,
-"Lászlo Nemes",
+2764,
+"László Nemes",
 "Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
-"Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu’il tente de réunifier les forces de l’Armée Secrète Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence. Le destin de la France libre en dépend."
+"Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
 ],
 [
 "15/18",
@@ -446,9 +446,9 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=xfBIHypHwCI",
 "Bande-annonce",
 3.7,
-544,
+548,
 "Cédric Kahn",
-"Malou Khebizi, Zoé monpart, Kenji Peyran",
+"Zoé Monpart, Malou Khebizi, Kenji Peyran",
 "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André… tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser."
 ],
 [
@@ -471,7 +471,7 @@ window.PROGRAMME = {
 96,
 "Luca Salmaso",
 "Carlo Acutis, Antonia Salzano Acutis, Andrea Acutis",
-"La vie de saint Carlo Acutis, avec les témoignages inédits de ses proches."
+"Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde."
 ],
 [
 "Comment braquer une banque",
@@ -491,9 +491,9 @@ window.PROGRAMME = {
 "Bande-annonce VOSTFR",
 3.3,
 331,
-"",
-"",
-""
+"David Leitch",
+"Nicholas Hoult, Pete Davidson, Zoë Kravitz",
+"Une équipe de braqueurs filme ses hold-up en direct et devient viral. Mais leur célébrité grandissante attire l'attention d'un agent du FBI et d'une ingénieure informatique déterminés à les arrêter. Alors que cet improbable duo se rapproche dangereusement d’eux, le gang décide de tout miser sur le braquage le plus ambitieux de leur carrière."
 ],
 [
 "Congo Boy",
@@ -505,16 +505,16 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim → mar : 20h"
+"lun → mar : 20h"
 ]
 ],
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
 "Bande-annonce VOSTFR",
-4.1,
-163,
+4.2,
+173,
 "Rafiki Fariala",
-"Bradley Fiomona Dembeasset, Christy Djomanda Louba, Pétruche Mbomba",
+"Bradley Fiomona, Dieufera Sana, Hubert Ngbolo",
 "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
 ],
 [
@@ -556,10 +556,10 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20647300&cfilm=1000014492.html",
 "Bande-annonce VOSTFR",
 3.8,
-1130,
-"",
-"",
-""
+1136,
+"Takashi Yamazaki",
+"Ryûnosuke Kamiki, Minami Hamabe, Yamada Yuki",
+"La guerre a détruit le Japon. Godzilla a réduit ses ultimes espoirs à zéro. Deux ans ont passé. Depuis, le pays se bat sans relâche pour se relever et retrouver peu à peu une vie quotidienne.Alors que l’humanité commence enfin à renouer avec une paix difficilement acquise, une nouvelle menace surgit et anéantit tout espoir en un instant.Il n’y aura pas de troisième fois. Tout s’achève ici."
 ],
 [
 "Heart of the Beast",
@@ -578,10 +578,10 @@ null,
 "https://www.allocine.fr/videos/fichefilm-1000000085/toutes/",
 "Bandes-annonces (Allociné)",
 3.7,
-4017,
-"",
-"",
-""
+4023,
+"David Ayer",
+"Brad Pitt, Uber, J.K. Simmons",
+"Après un terrible crash d’avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l’Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu’impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble."
 ],
 [
 "L'Éclipse (Antonioni, 1962)",
@@ -601,9 +601,9 @@ null,
 "Bande-annonce VOSTFR",
 3.7,
 731,
-"",
-"",
-""
+"Michelangelo Antonioni",
+"Alain Delon, Monica Vitti, Francisco Rabal",
+"À Rome, Vittoria quitte un compagnon avec lequel elle ne partage plus rien. Lorsqu'elle rencontre Piero, un jeune agent de change ambitieux, une nouvelle relation semble possible. Mais dans un monde dominé par la vitesse, l'argent et les apparences, les sentiments peinent à trouver leur place."
 ],
 [
 "La Maison de nos rêves",
@@ -622,10 +622,10 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
 "Bande-annonce",
 2.6,
-676,
-"",
-"",
-""
+677,
+"Claude Zidi Jr.",
+"Kev Adams, Chantal Ladesou, Camille Aguilar",
+"Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
 ],
 [
 "Les Braves (Coward)",
@@ -644,9 +644,9 @@ null,
 "https://www.youtube.com/watch?v=f8PDzB_Ssok",
 "Bande-annonce",
 4.0,
-771,
+778,
 "Lukas Dhont",
-"Emmanuel Macchia, Valentin Campagne, Jef Jacobs",
+"Emmanuel Macchia, Valentin Campagne, Jonas Wertz",
 "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes."
 ],
 [
@@ -666,10 +666,10 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/01/10/45/20643059_hd_013.mp4",
 "Bande-annonce",
 4.1,
-4116,
-"",
-"",
-""
+4123,
+"Fred Cavayé",
+"Vincent Lindon, Tahar Rahim, Camille Cottin",
+"Libéré après 19 ans de bagne pour le vol d’un pain, Jean Valjean décide de changer de vie et de faire le bien autour de lui. Sous une fausse identité, il devient avec le temps un notable respecté de tous. Venant en aide à Fantine, une ouvrière mourante, il promet de sauver sa fille, Cosette, des griffes des cruels Thénardier. Mais son passé le rattrape : l’inspecteur Javert, un policier implacable au passé lui aussi tourmenté, le traque sans relâche afin de le renvoyer au bagne. Dans un Paris en pleine révolution, Valjean doit lutter pour protéger Cosette et achever sa rédemption, entre sacrifices et quête de justice."
 ],
 [
 "Les Nuits fauves (Collard, 1992)",
@@ -689,9 +689,9 @@ null,
 "Bande-annonce",
 3.0,
 804,
-"",
-"",
-""
+"Cyril Collard",
+"Cyril Collard, Romane Bohringer, Carlos Lopez (II)",
+"En 1986, Jean a 30 ans. Il vit avec Laura, 17 ans, une histoire d'amour mouvementée et chaotique. Il se jette dans la vie sans parvenir à faire des choix. Jean est séropositif. La passion que lui porte Laura et la menace qui pèse sur lui, l’amènent peu à peu à s’ouvrir aux autres et au monde. Il apprend à aimer, tout en continuant à dévorer la vie."
 ],
 [
 "Malika",
@@ -710,10 +710,10 @@ null,
 "https://www.youtube.com/watch?v=UBiV3hGJTuQ",
 "Bande-annonce",
 3.8,
-242,
+246,
 "Mounia Meddour",
-"Lilya Adad, Elsa Zylberstein, Lubna Azabal",
-"L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : d’un bidonville de Nanterre jusqu’au Théâtre du Châtelet. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano."
+"Lilya Adad, Camille Razat, Elsa Zylberstein",
+"L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano."
 ],
 [
 "Papa où t'es ?",
@@ -733,9 +733,9 @@ null,
 "Bande-annonce",
 4.3,
 682,
-"",
-"",
-""
+"Basile Monnot, Samy Bouyssié",
+"Nicolas Trouvé",
+"À 27 ans, Nicolas n’a presque aucun souvenir de son enfance et n’a jamais connu son père. Séparé de sa mère à l’âge de trois ans, il a grandi placé entre familles d’accueil et foyers. Décidé à retrouver ce père qui l’a abandonné à la naissance, Nicolas récupère son dossier de l’Aide sociale à l’enfance et se lance sur sa trace. Une enquête qui va le mener jusqu’au Sénégal, à la rencontre de sa famille et d’une histoire qu’il connaît à peine."
 ],
 [
 "Un bon patron",
@@ -755,9 +755,9 @@ null,
 "Bande-annonce",
 2.5,
 379,
-"",
-"",
-""
+"Philippe de Chauveron",
+"Didier Bourdon, Catherine Frot, Jean-François Cayrey",
+"En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?"
 ],
 [
 "Un bon petit soldat",
@@ -769,14 +769,14 @@ null,
 [
 "erm",
 "VF",
-"dim 19h15 · lun 16h30, 19h15 · mar 16h30, 19h15"
+"lun → mar : 16h30, 19h15"
 ]
 ],
 1,
 "https://www.youtube.com/watch?v=L0M9XFQZHs0",
 "Bande-annonce",
 4.0,
-433,
+500,
 "Stéphane Brizé",
 "Alba Rohrwacher, Vincent Lindon, Sharif Andoura",
 "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
@@ -791,12 +791,12 @@ null,
 [
 "par",
 "VF",
-"dim 18h50 · lun 13h45, 16h20, 20h10 · mar 13h45, 16h20, 20h10"
+"lun → mar : 13h45, 16h20, 20h10"
 ],
 [
 "mel",
 "VF",
-"dim 19h10 · lun 13h50, 16h10, 19h15 · mar 14h, 16h30, 20h"
+"lun 13h50, 16h10, 19h15 · mar 14h, 16h30, 20h"
 ],
 [
 "alt",
@@ -807,11 +807,11 @@ null,
 2,
 "https://www.allocine.fr/videos/fichefilm-312529/toutes/",
 "Bandes-annonces (Allociné)",
-3.6,
-211,
-"Jason Hand, Josie Trinidad",
-"Hailee Steinfeld, Rashida Jones, Jodie Foster",
-"Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…"
+3.7,
+225,
+"Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+"Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
+"Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
 ],
 [
 "Le Corset",
@@ -835,10 +835,10 @@ null,
 "https://www.youtube.com/watch?v=hBG2AybVRXg",
 "Bande-annonce",
 4.4,
-2088,
+2102,
 "Louis Clichy",
-"Gary Clichy, Rod Paradot, Dimitri Colas",
-"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche… et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
+"Gary Clichy, Rod Paradot, Brune Moulin",
+"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
 ],
 [
 "Ducobu et le fantôme de Saint-Potache",
@@ -858,9 +858,9 @@ null,
 "Bande-annonce",
 2.3,
 322,
-"",
-"",
-""
+"Elie Semoun",
+"Charlie Garnier Naslin, Elie Semoun, Émilie Caen",
+"C’est Halloween, et Ducobu revient pour une aventure pleine de rires et de mystères ! Le professeur Latouche et Mademoiselle Rateau emménagent dans une maison… hantée par le ​ fantôme d'Anatole, le plus grand cancre de l’histoire de l’école Saint-Potache. Ce fantôme farceur va entraîner Ducobu, Léonie, leurs parents et Kitrish dans une série de péripéties ​ aussi drôles qu’inattendues. Mais attention : à Halloween, tout peut arriver…"
 ],
 [
 "Le Mystère Lucy Lost",
@@ -879,10 +879,10 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/03/16/01/20643249_hd_013.mp4",
 "Bande-annonce",
 4.5,
-396,
-"",
-"",
-""
+399,
+"Olivier Clert",
+"Charlie Rosenzweig, Zach Valentin-Dattas, Jessica Monceau",
+"Lucy vit avec sa famille dans un village sur une petite île isolée. Ses dons extraordinaires suscitent le rejet des habitants. Lorsqu'elle rencontre Milly - une petite fille qu'elle seule peut voir - Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs."
 ],
 [
 "Mochy",
@@ -901,10 +901,10 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/07/29/15/06/20641525_hd_013.mp4",
 "Bande-annonce",
 3.3,
-175,
-"",
-"",
-""
+176,
+"Jérémie Degruson, Yanis Belaid",
+"Axel Auriant, Olivier Chauvel, Fanny Chelim",
+"Mochy est un jeune chien au grand cœur… mais il n’a pas un physique facile… Ça ne l’empêche pas d’avoir un rêve : participer au concours du plus beau chien. Défiant tous les obstacles, il va tout faire pour réaliser ce projet fou avec le secret espoir d’y trouver l’humain qui l’aimera pour la vie."
 ],
 [
 "Tombé du ciel",
@@ -923,10 +923,10 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/06/02/18/03/20638756_hd_013.mp4",
 "Bande-annonce",
 3.2,
-3314,
-"",
-"",
-""
+3316,
+"Mohamed Hamidi",
+"Ilyes Djadel, Josiane Balasko, Fred Testot",
+"Ilyes mène une vie joyeuse dans la banlieue de Roubaix. Seul problème : le bac. Après avoir échoué deux fois, c’est sa dernière chance de l’avoir et de rendre enfin fier ses parents. Mais un incendie survient pendant le bac blanc, et on l’accuse d’en être à l’origine… Exclu de son lycée, il doit quitter son quartier et aller dans le seul établissement qui l’accepte : le pensionnat catholique de Saint-Albert-le-Grand, en Bourgogne. Entre choc des cultures et quête de rédemption, Ilyes va devoir surmonter ses préjugés… Et ceux des autres."
 ]
 ],
 "prochainement":[
@@ -948,8 +948,8 @@ null,
 null,
 null,
 "Léonor Serraille",
-"Andranic Manet, Pascal Rénéric, Théo Delezenne",
-"Ari, 27 ans, professeur-stagiaire, s’effondre lors de la visite d’une inspectrice. Son père, très remonté de le voir défaillir, lui impulse de prendre le large. À fleur de peau, seul dans la ville, il se lance malgré lui dans une ronde de retrouvailles avec ses ancien.ne.s ami.e.s. Alors que les souvenirs des derniers mois reviennent par vagues successives, il découvre que les autres ne vont pas si bien qu’il l’aurait imaginé, et que quelque chose dort en lui."
+"Andranic Manet, Pascal Rénéric, Ryad Ferrad",
+"Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue… et au passage, un peu du sel de la vie. À 27 ans, Ari commence à douter : et si ce n’était pas lui, mais plutôt le monde qui ne tournait pas rond ?"
 ],
 [
 "Astérix : Le Royaume de Nubie",
@@ -971,8 +971,8 @@ null,
 null,
 null,
 "Alexandre Heboyan",
-"Christian Clavier, François-Xavier Demaison, Bernard Alane",
-"Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village."
+"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
+"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
 ],
 [
 "Behemoth!",
@@ -992,8 +992,8 @@ null,
 null,
 null,
 "Tony Gilroy",
-"Pedro Pascal, Olivia Wilde, Eva Victor",
-"Violoncelliste de talent, Alex Serian (Pedro Pascal) rentre chez lui à Los Angeles après vingt ans de tournée. La musique, fil conducteur et passion dévorante de son existence, entraîne alors Alex dans une aventure qui le transformera à jamais."
+"Pedro Pascal, Will Arnett, Eva Victor",
+"Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
 ],
 [
 "Claude",
@@ -1015,7 +1015,7 @@ null,
 null,
 "Clément Michel",
 "André Dussollier, Valérie Donzelli, Kyan Khojandi",
-"Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
+"Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
 ],
 [
 "Fatherland",
@@ -1034,9 +1034,9 @@ null,
 0,
 null,
 null,
-"Paweł Pawlikowski",
+"Pawel Pawlikowski",
 "Sandra Hüller, Hanns Zischler, August Diehl",
-"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide."
+"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
 ],
 [
 "Mon fils président",
@@ -1056,8 +1056,8 @@ null,
 null,
 null,
 "Mathias Mlekuz",
-"Mathias Mlekuz, Philippe Rebbot, Josef Mlekuz",
-"Après avoir traversé l’Europe avec « À BICYCLETTE ! », Mathias embarque à nouveau son ami Philippe pour une aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
+"Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
+"Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
 ],
 [
 "Quelques mots d'amour",
@@ -1075,10 +1075,10 @@ null,
 "Bande-annonce",
 0,
 4.0,
-1217,
-"",
-"",
-""
+1220,
+"Rudi Rosenberg",
+"Hafsia Herzi, Nour Salam, Ella Bedoucha",
+"Sarcelles, 1995. Erika élève seule ses deux enfants. Sa fille Abigaëlle se persuade que son père, qu’elle n’a jamais connu, l’aime en silence quelque part. Lorsqu’elle se met en tête de le retrouver, Erika se sent obligée de l’aider, tout en cherchant à la protéger. En grandissant, la quête d’Abigaëlle se transforme en obsession, entraînant avec elle sa mère, sa meilleure amie, et tous ceux qui comptent."
 ],
 [
 "Un peu avant minuit",
@@ -1120,8 +1120,8 @@ null,
 null,
 null,
 "Tommy Wirkola",
-"David Harbour, Kristen Bell, Daniela Melchior",
-"Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un Père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell)."
+"David Harbour, Kristen Bell, Jared Harris",
+"Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
 "VOYAGE DANS LE GRAND OUEST AMÉRICAIN",
@@ -1161,8 +1161,8 @@ null,
 1,
 null,
 null,
-"The Metropolitan Opera",
-"Quinn Kelsey, Aigul Akhmetshina, Clay Hilley",
+"Darko Tresnjak",
+"Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
 "Dans la Palestine antique, Samson, héros hébreu d'une force légendaire, mène la révolte de son peuple contre les Philistins. La séduisante Dalila, envoyée par le Grand-Prêtre de Dagon, use de tous ses charmes pour découvrir la source de sa puissance. Samson, aveuglé par l'amour, finit par lui révéler son secret.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Un spectacle grandiose pour les yeux et les oreilles : Samson et Dalila déploie un orchestre et des chœurs imposants au service d'une musique envoûtante, dont le célèbre air « Mon cœur s'ouvre à ta voix ». La mise en scène de Darko Tresnjak, sous la direction musicale de Giacomo Sagripanti, met en lumière un duo de choc : la mezzo-soprano Aigul Akhmetshina face au ténor Clay Hilley, dans sa prise de rôle au Met.<br/>Opéra en trois actes, présenté en français sous-titré en français (2 entractes).<br/>Musique Camille Saint-Saëns<br/>Mise en scène Darko Tresnjak<br/>Direction musicale Giacomo Sagripanti Ce programme est un contenu Pathé Live."
 ],
 [
@@ -1182,9 +1182,9 @@ null,
 1,
 3.2,
 2,
-"Max Lang, Jakob Schuh, Johannes Weiland",
-"",
-"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran.<br/><br/>D’après les albums illustrés de Julia Donaldson et Axel Scheffler.<br/>Avec la voix de Zabou Breitman.<br/><br/>Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?"
+"Jakob Schuh, Max Lang, Johannes Weiland",
+"Zabou Breitman",
+"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
 ],
 [
 "La Bola Negra",
@@ -1203,7 +1203,7 @@ null,
 1,
 null,
 null,
-"Javier Ambrossi, Javier Calvo",
+"Javier Calvo, Javier Ambrossi",
 "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
 ],
@@ -1224,9 +1224,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Jean-Pierre Jeunet",
+"Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
+"Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
 ],
 [
 "Le Chat chapeauté",
@@ -1245,9 +1245,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Alessandro Carloni, Erica Rivinoja",
+"Bill Hader, Xochitl Gomez, Matt Berry",
+"Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville."
 ],
 [
 "Wildwood la prophétie de la forêt",
@@ -1266,9 +1266,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Travis Knight",
+"Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali",
+"Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix."
 ],
 [
 "Retour au collège",
@@ -1289,7 +1289,7 @@ null,
 38,
 "Antoine Fromental",
 "",
-"Sarah et Yasmine, élèves de 3ème dans un collège de banlieue, risquent de passer devant le conseil de discipline. À quelques semaines de son départ en retraite, Christian Comès, un principal pas comme les autres, a une décision difficile à prendre : va-t-il devoir risquer une exclusion qui ne serait pas sans conséquence pour leur avenir ? Retour au collège nous invite à rencontrer toute une galerie de personnages qui gravitent au quotidien autour de l'étonnant principal du collège Auguste Renoir, en banlieue parisienne, et donne la parole au personnel de l'établissement, du principal au responsable du CDI, en passant par la CPE ou le personnel chargé de l'entretien."
+"Au collège Auguste Renoir, deux élèves de 3ème risquent de passer devant le conseil de discipline. Sarah, c’est pour une histoire de tipex qui s’est terminée en bagarre dans la salle de classe. Quant à Yasmine, sa prof d’arts plastiques est à bout après que la jeune fille l’a traitée de « bipolaire ». Autour de monsieur Comès, le principal haut en couleur qui s’apprête à prendre sa retraite, l’équipe pédagogique se démène pour trouver une solution."
 ],
 [
 "Dune : Troisième partie",
@@ -1312,7 +1312,7 @@ null,
 null,
 "Denis Villeneuve",
 "Timothée Chalamet, Zendaya, Jason Momoa",
-"L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir."
+"Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
 ],
 [
 "Avengers : Doomsday",
@@ -1334,7 +1334,7 @@ null,
 null,
 "Joe Russo, Anthony Russo",
 "Robert Downey Jr., Chris Evans, Chris Hemsworth",
-"Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom."
+"Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent."
 ],
 [
 "Angry Birds - La grande envolée",
@@ -1353,9 +1353,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"John Rice",
+"Jason Sudeikis, Josh Gad, Rachel Bloom",
+"En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
 ],
 [
 "I Play Rocky",
@@ -1374,9 +1374,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Peter Farrelly",
+"Anthony Ippolito, Matt Dillon, AnnaSophia Robb",
+"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
 ],
 [
 "Jumanji : Bienvenue dans notre monde",
@@ -1395,9 +1395,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Jake Kasdan",
+"Dwayne Johnson, Jack Black, Karen Gillan",
+"Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
 ],
 [
 "Avis de tempête",
@@ -1416,9 +1416,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Ludovic Bernard",
+"Christian Clavier, Elsa Zylberstein, Maxime Gasteuil",
+"Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée."
 ],
 [
 "L’Homme qui s’envola",
@@ -1437,9 +1437,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Olivier Ducray",
+"Yvan Attal, Charlotte Gainsbourg, Pierre Deladonchamps",
+"Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise.  À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…"
 ],
 [
 "En haut de la pile",
@@ -1458,9 +1458,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Louis-Julien Petit",
+"Anthony Bajon, Aliocha Schneider, Alexandra Lamy",
+"Arthur et Maxime rêvent d’être parents, quitte à devenir hors la loi. Leurs proches décident de s’en mêler, chacun avec ses convictions et ses idées.... Le problème, c'est qu'elles ne sont pas toutes bonnes !"
 ],
 [
 "Werwulf : La Bête Maudite",
@@ -1479,9 +1479,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Robert Eggers",
+"Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
+"Une plongée sombre et envoûtante dans un univers où la dévotion se heurte à la damnation, et où les ténèbres qui habitent les hommes finissent par se révéler."
 ],
 [
 "Le Faux Soir",
@@ -1500,9 +1500,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Michaël R. Roskam",
+"François Damiens, Mélanie Thierry, Karim Leklou",
+"1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d’articles ridiculisant l’occupant. Ceci est la folle aventure et l’histoire vraie du faux numéro d’un vrai journal…"
 ],
 [
 "La fille du Far-West (Metropolitan Opera)",
@@ -1521,8 +1521,8 @@ null,
 1,
 null,
 null,
-"The Metropolitan Opera",
-"Christopher Maltman, SeokJong Baek, Vida Miknevičiūtė",
+"Richard Jones",
+"Vida Miknevičiūtė, SeokJong Baek, Christopher Maltman",
 "Dans les montagnes de Californie pendant la ruée vers l'or, Minnie tient d'une main de fer la taverne du camp de mineurs. Sa vie bascule le jour où elle tombe amoureuse de Dick Johnson, un séduisant inconnu qui se révèle être un bandit recherché. Le shérif Jack Rance, lui aussi épris de Minnie, est bien décidé à le capturer. Entre amour, trahison et rédemption, le destin de tous trois se jouera dans un final haletant.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Puccini au Far West, c'est une aventure lyrique épique et spectaculaire comme aucune autre. Cette nouvelle production de Richard Jones — la première au Met depuis plus de 30 ans — marque la prise de rôle très attendue de la soprano Sondra Radvanovsky en Minnie, sous la direction musicale de Keri-Lynn Wilson. Un opéra d'une richesse musicale extraordinaire, haletant de bout en bout.<br/>Opéra en 2 actes, présenté en italien sous-titré en français (1 entracte).<br/>Musique Giacomo Puccini<br/>Mise en scène Richard Jones<br/>Direction musicale Keri-Lynn Wilson"
 ],
 [
@@ -1542,9 +1542,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Carlos Saldanha",
+"Gérard Lanvin, Ray Romano, Elie Semoun",
+"Le mammouth Manny, le tigre à dents de sabre Diego, le paresseux Sid, la belette borgne Buck et la mammouth femelle Ellie, sans oublier les chasseurs de noisettes invétérés que sont Scrat et Baby Scrat, ou bien encore les turbulents opossums Crash et Eddie. Jaillissant d’un volcan en pleine éruption, tous se lancent bientôt tête baissée dans une nouvelle aventure déjantée au cours de laquelle, entre dinosaures et coulées de lave, ils vont être amenés à arpenter des recoins encore inexplorés du Monde perdu…"
 ],
 [
 "Fantômas – Le nouveau monde",
@@ -1563,9 +1563,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Frédéric Tellier",
+"Guillaume Canet, Romain Duris, Ana Girardot",
+"Paris, 1914. Une série de meurtres spectaculaires secoue la ville. Sur chaque scène de crime, une signature tracée à la craie comme une déclaration de guerre : la lettre « F »… La presse s’emballe, l’opinion publique vacille. L’inspecteur Juve se lance à la poursuite d’un ennemi sans visage, insaisissable, dont les méthodes défient toute logique, toute morale… Fantômas. Le combat s’engage entre les deux hommes avant que le monde ne bascule dans le chaos…"
 ],
 [
 "La Ragazza",
@@ -1586,7 +1586,7 @@ null,
 71,
 "Luigi Comencini",
 "Claudia Cardinale, George Chakiris, Marc Michel",
-"En 1945 en Toscane, Mara fait la connaissance de Bube, un partisan qui vient rendre visite à son père. Ils tombent amoureux et se fiancent mais ne peuvent se voir qu'épisodiquement. Bube qui a tué un brigadier et son fils est contraint de s'enfuir à l'étranger. Le temps passe et Mara rencontre Stefano qui un jour lui demande de l'épouser. Elle hésite puis apprend que Bube vient d'être expulsé de son pays d'accueil et arrêté à la frontière..."
+"En Toscane, à la fin de la Deuxième Guerre mondiale, Mara rencontre Bube, un ancien résistant. Ils tombent amoureux mais Bube est obligé de fuir le pays car il est accusé d’un assassinat politique. Mara reste en Italie à l’attendre, mais elle rencontre Stefano qui lui demande de l’épouser. Elle est sur le point d’accepter, résignée de revoir un jour Bube, quand elle reçoit subitement de ses nouvelles."
 ],
 [
 "Nero, chat noir",
@@ -1605,9 +1605,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Enrico Casarosa",
+"Mark Ruffalo, Laurence Fishburne, Ismail Elsene",
+"Venise, ses canaux, ses superstitions. Après avoir arpenté pendant des années les rues de la Cité des Doges, Nero, un chat noir au passé bien rempli, commence à se demander s’il a vraiment mené les bonnes vies. Endetté comme jamais auprès de Rocco - le parrain de la pègre locale - il se retrouve dans une situation tellement délicate qu’il n’a plus d’autre choix que de nouer une amitié aussi improbable qu’essentielle qui pourrait enfin lui révéler sa véritable raison d’être… A moins que Venise n’ait le dernier mot !"
 ],
 [
 "Silent Night (Metropolitan Opera)",
@@ -1626,8 +1626,8 @@ null,
 1,
 null,
 null,
-"The Metropolitan Opera",
-"Ben Bliss, Elza van den Heever, Rolando Villazón",
+"James Robinson (III)",
+"Elza van den Heever, Ben Bliss, Rolando Villazón",
 "Noël 1914, sur le front de la Première Guerre mondiale. Des soldats ennemis s’affrontent dans les tranchées, mais le soir du 24 décembre, quelque chose d'inattendu se produit… les armes se taisent et les ennemis fraternisent le temps d'une trêve miraculeuse. <br/><br/>Pourquoi aller voir cet opéra ?<br/>Inspiré de faits réels, Silent Night raconte comment l'humanité peut surgir au cœur même de la barbarie. Lauréat du Prix Pulitzer, Silent Night est l'un des opéras contemporains les plus acclamés de ces dernières décennies. Présenté pour la première fois au Met, cet opéra cinématographique et poignant est chanté en trois langues (anglais, français et allemand) et réunit une distribution d'exception avec la soprano Elza van den Heever et les ténors Ben Bliss et Rolando Villazón, sous la direction de Dalia Stasevska.<br/>Opéra en deux actes, présenté en anglais, français et allemand sous-titré en français (1 entracte). <br/>Musique Kevin Puts<br/>Mise en scène James Robinson<br/>Direction musicale Dalia Stasevska<br/>. Ce programme est un contenu Pathé Live."
 ],
 [
@@ -1647,9 +1647,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Grant Sputore",
+"Kaitlyn Dever, Dan Stevens, Jack O'Connell",
+"Un nouveau film du MonsterVerse."
 ],
 [
 "Sonic 4 le film",
@@ -1668,9 +1668,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Jeff Fowler",
+"Ben Schwartz, Jim Carrey, Kristen Bell",
+"Quatrième volet des aventures de Sonic."
 ],
 [
 "Manon (Metropolitan Opera)",
@@ -1712,7 +1712,7 @@ null,
 947,
 "Ettore Scola",
 "Nino Manfredi, Vittorio Gassman, Stefania Sandrelli",
-"En 1945, trois amis qui ont pris part à la Résistance italienne célèbrent la chute du fascisme et la fin de la guerre. La République remplace la monarchie et tous trois poursuivent leur chemin séparément. Antonio reprend sa place de brancardier dans un hôpital romain, tandis que Nicola s'en va enseigner en province et que Gianni entre comme stagiaire chez un illustre avocat. Antonio s'éprend de la belle Luciana, qui partage un temps sa vie, avant de lui préférer l'ambitieux Gianni. Sur un coup de tête, Nicola quitte tout, travail et famille, pour se consacrer entièrement à sa passion, le cinéma, désormais libre de toute propagande fascisante…"
+"En 1945, trois amis qui ont pris part à la Résistance italienne célèbrent la chute du fascisme et la fin de la guerre. La République remplace la monarchie et tous trois poursuivent leur chemin séparément, libre de toute propagande fascisante..."
 ],
 [
 "Otello (Metropolitan Opera)",
@@ -1752,9 +1752,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Wes Ball",
+"Bo Bragason, Benjamin Evan Ainsworth, Dichen Lachman",
+"Adaptation du jeu vidéo La Légende de Zelda."
 ],
 [
 "Parsifal (Metropolitan Opera)",
@@ -1773,7 +1773,7 @@ null,
 1,
 null,
 null,
-"NEZET SEGUIN Yannick",
+"François Girard",
 "Elīna Garanča, Piotr Beczala, Peter Mattei",
 "Au royaume du Graal, le roi Amfortas est affaibli par une blessure mystérieuse infligée par le sorcier Klingsor plongeant toute la communauté des chevaliers dans un profond déclin spirituel. Parsifal, jeune chevalier innocent et pur, se lance dans une quête pour retrouver la lance sacrée, guérir Amfortas et restaurer l'ordre sacré du Graal."
 ],
@@ -1794,9 +1794,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Dean DeBlois",
+"Gerard Butler, Mason Thames, Nico Parker",
+"Le deuxième volet de Dragons en live-action."
 ],
 [
 "Spider-Man: Beyond The Spider-Verse",
@@ -1815,9 +1815,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Justin Thompson, Bob Persichetti",
+"Shameik Moore, Hailee Steinfeld, Brian Tyree Henry",
+"Troisième volet des aventures de l'homme-araignée dans le multivers."
 ],
 [
 "Shrek 5",
@@ -1836,9 +1836,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Walt Dohrn, Brad Ableson",
+"Mike Myers, Cameron Diaz, Eddie Murphy",
+"Le retour du célèbre ogre vert."
 ],
 [
 "La Reine des Neiges 3",
@@ -1857,9 +1857,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Jennifer Lee, Marc Smith",
+"Kristen Bell, Jonathan Groff, Josh Gad",
+"Troisième volet des aventures de La Reine des Neiges."
 ],
 [
 "Avengers: Secret Wars",
@@ -1878,9 +1878,9 @@ null,
 0,
 null,
 null,
-"",
-"",
-""
+"Joe Russo, Anthony Russo",
+"Robert Downey Jr., Pedro Pascal, Vanessa Kirby",
+"Adaptation de Secret Wars de Jim Shooter."
 ]
 ]
 };

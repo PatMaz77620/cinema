@@ -8,7 +8,7 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-Wild Horse Nine
+Un bon petit soldat
 Réserver ma place
 A L'AFFICHE CETTE SEMAINE
 Gabin
@@ -47,17 +47,43 @@ Congo Boy
 20h00
 Salle 5
 Un bon petit soldat
+16h30
+Salle 1
 19h15
 Salle 1
 Paper Tiger
+16h45
+Salle 2
 19h30
 Salle 2
 Demain je tombe amoureux
+17h15
+Salle 3
 19h45
 Salle 3
+Gabin
+14h00
+Salle 5
+Malika
+14h00
+Salle 1
+Les Braves (Coward)
+13h30
+Salle 2
+15/18
+15h00
+Salle 3
 Wild Horse Nine
+13h45
+Salle 4
 19h15
 Salle 4
+Moulin
+16h30
+Salle 4
+La Gradiva
+16h30
+Salle 5
 LA SEMAINE PROCHAINE
 VOYAGE DANS LE GRAND OUEST AMÉRICAIN
 La Bola Negra
