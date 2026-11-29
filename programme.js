@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes]
 window.PROGRAMME = {
 "semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 19h43",
+"maj":"dimanche 29 novembre 2026 à 19h48",
 "note":"",
 "films":[
 [
@@ -16,17 +16,17 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 16h45 · lun 13h20, 19h20 · mar 16h45, 19h20"
+"lun 13h20, 19h20 · mar 16h45, 19h20"
 ],
 [
 "par",
 "VO",
-"dim 18h · lun 16h45"
+"lun 16h45"
 ],
 [
 "mel",
 "VF",
-"dim 15h50, 18h50 · lun 13h20 · mar 15h45, 19h15"
+"dim 18h50 · lun 13h20 · mar 16h15, 19h"
 ],
 [
 "mel",
@@ -60,7 +60,7 @@ null
 [
 "mel",
 "VF",
-"dim 16h · lun 13h30 · mar 19h30"
+"lun 13h30 · mar 19h15"
 ],
 [
 "alt",
@@ -113,12 +113,12 @@ null
 [
 "par",
 "VF",
-"dim 16h15 · lun 13h30, 19h50 · mar 17h50, 19h50"
+"lun 13h30, 19h50 · mar 17h50, 19h50"
 ],
 [
 "par",
 "VO",
-"dim 18h30 · lun 15h35 · mar 13h30"
+"lun 15h35 · mar 13h30"
 ],
 [
 "alt",
@@ -142,7 +142,7 @@ null
 [
 "erm",
 "VO",
-"dim → mar : 16h45, 19h30"
+"dim 19h30 · lun 16h45, 19h30 · mar 16h45, 19h30"
 ],
 [
 "alt",
@@ -176,7 +176,7 @@ null
 [
 "mel",
 "VF",
-"lun 16h25 · mar 13h50"
+"lun 16h25 · mar 14h"
 ],
 [
 "alt",
@@ -229,7 +229,7 @@ null
 [
 "par",
 "VF",
-"dim 16h10, 18h40 · lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"
+"lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"
 ],
 [
 "alt",
@@ -253,7 +253,7 @@ null
 [
 "erm",
 "VF",
-"dim → mar : 17h15, 19h45"
+"dim 19h45 · lun 17h15, 19h45 · mar 17h15, 19h45"
 ],
 [
 "alt",
@@ -301,7 +301,7 @@ null
 [
 "par",
 "VF",
-"dim 16h10 · lun 16h05, 20h35 · mar 13h30, 20h35"
+"lun 16h05, 20h35 · mar 13h30, 20h35"
 ],
 [
 "alt",
@@ -325,7 +325,7 @@ null
 [
 "par",
 "VF",
-"dim 15h50, 19h · lun 13h25, 18h15, 20h20 · mar 13h25, 18h15, 20h20"
+"dim 19h · lun 13h25, 18h15, 20h20 · mar 13h25, 18h15, 20h20"
 ],
 [
 "alt",
@@ -373,7 +373,7 @@ null
 [
 "erm",
 "VF",
-"dim → mar : 16h30"
+"lun → mar : 16h30"
 ],
 [
 "alt",
@@ -397,7 +397,7 @@ null
 [
 "erm",
 "VF",
-"dim 17h45 · lun 15h · mar 15h"
+"lun → mar : 15h"
 ]
 ],
 0,
@@ -416,7 +416,7 @@ null
 [
 "mel",
 "VF",
-"mar 16h20"
+"mar 16h30"
 ]
 ],
 0,
@@ -682,7 +682,7 @@ null
 [
 "erm",
 "VF",
-"dim → mar : 16h30, 19h15"
+"dim 19h15 · lun 16h30, 19h15 · mar 16h30, 19h15"
 ]
 ],
 1,
@@ -701,12 +701,12 @@ null
 [
 "par",
 "VF",
-"dim 16h20, 18h50 · lun 13h45, 16h20, 20h10 · mar 13h45, 16h20, 20h10"
+"dim 18h50 · lun 13h45, 16h20, 20h10 · mar 13h45, 16h20, 20h10"
 ],
 [
 "mel",
 "VF",
-"dim 16h30, 19h10 · lun 13h50, 16h10, 19h15 · mar 13h30, 16h30, 20h"
+"dim 19h10 · lun 13h50, 16h10, 19h15 · mar 14h, 16h30, 20h"
 ],
 [
 "alt",
@@ -778,25 +778,6 @@ null
 ],
 2,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/03/16/01/20643249_hd_013.mp4",
-"Bande-annonce",
-null,
-null
-],
-[
-"Le Noël d'Ernest et Célestine",
-"Animation",
-"1h11",
-"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
-"1000041096",
-[
-[
-"erm",
-"VF",
-"dim 15h45"
-]
-],
-2,
-"https://www.youtube.com/watch?v=HuHGcT1eE_o",
 "Bande-annonce",
 null,
 null
