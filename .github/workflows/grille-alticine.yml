@@ -23,6 +23,17 @@ jobs:
           test -n "$url"
           curl -sL -A "Mozilla/5.0" -o data/alticine-grille.pdf "$url"
           echo "$url" > data/alticine-grille.url
+      - name: Séances AlTiCiné (API du site, 9 jours)
+        continue-on-error: true
+        run: |
+          API=https://www.alticine.com/api/gatsby-source-boxofficeapi
+          TH='%7B%22id%22%3A%22P0512%22%2C%22timeZone%22%3A%22Europe%2FParis%22%7D'
+          debut=$(TZ=Europe/Paris date +%F); fin=$(TZ=Europe/Paris date -d '+9 days' +%F)
+          curl -sfL -A "Mozilla/5.0" "$API/schedule?from=${debut}T03%3A00%3A00&theaters=$TH&to=${fin}T03%3A00%3A00" -o data/alticine-seances.json
+          curl -sfL -A "Mozilla/5.0" "$API/moviesComingSoon" -o data/alticine-prochainement.json
+          ids=$( (jq -r '.P0512.schedule|keys[]' data/alticine-seances.json; jq -r '.[].movie.id' data/alticine-prochainement.json) | sort -u | sed 's/^/ids=/' | paste -sd'&')
+          curl -sfL -A "Mozilla/5.0" "$API/movies?basic=false&castingLimit=3&$ids" -o data/alticine-films.json
+          ls -la data/alticine-*.json
       - name: Pages cineparadis.fr (Ermitage, CinéParadis, Méliès)
         continue-on-error: true
         run: |
