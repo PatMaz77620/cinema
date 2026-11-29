@@ -11,7 +11,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
 SORTIE = DATA / "notes-allocine.json"
-DEBUG = "1000014559"  # Paper Tiger : page brute gardée pour contrôle
+DEBUG = ""  # id Allociné dont on garde la page brute, pour contrôle
 
 
 def ids():
