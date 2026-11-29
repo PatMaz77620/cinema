@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement]
 window.PROGRAMME = {
 "semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 16h43",
+"maj":"dimanche 29 novembre 2026 à 16h55",
 "note":"",
 "films":[
 [
@@ -475,8 +475,8 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Heart+of+the+Beast+bande+annonce+VF",
-"Bande-annonce VF"
+"https://www.allocine.fr/videos/fichefilm-1000000085/toutes/",
+"Bandes-annonces (Allociné)"
 ],
 [
 "L'Éclipse (Antonioni, 1962)",
@@ -509,7 +509,7 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=La+Maison+de+nos+rêves+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -543,7 +543,7 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Les+Misérables+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/01/10/45/20643059_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -560,7 +560,7 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Les+Nuits+fauves+(Collard,+1992)+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/22/17/28/20645834_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -594,7 +594,7 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Papa+où+t'es+?+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/16/12/50/20643876_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -611,7 +611,7 @@ window.PROGRAMME = {
 ]
 ],
 0,
-"https://www.youtube.com/results?search_query=Un+bon+patron+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/13/11/02/20645224_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -655,8 +655,8 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/results?search_query=Billie,+à+la+croisée+des+mondes+bande+annonce+VF",
-"Bande-annonce VF"
+"https://www.allocine.fr/videos/fichefilm-312529/toutes/",
+"Bandes-annonces (Allociné)"
 ],
 [
 "Le Corset",
@@ -694,7 +694,7 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/results?search_query=Ducobu+et+le+fantôme+de+Saint-Potache+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/53/20642797_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -711,7 +711,7 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/results?search_query=Le+Mystère+Lucy+Lost+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/03/16/01/20643249_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -745,7 +745,7 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/results?search_query=Mochy+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/07/29/15/06/20641525_hd_013.mp4",
 "Bande-annonce"
 ],
 [
@@ -762,7 +762,7 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/results?search_query=Tombé+du+ciel+bande+annonce",
+"https://fr.vid.web.acsta.net/nmedia/33/26/06/02/18/03/20638756_hd_013.mp4",
 "Bande-annonce"
 ]
 ],
@@ -813,8 +813,8 @@ window.PROGRAMME = {
 "2026-12-02",
 "",
 0,
-"https://www.youtube.com/results?search_query=Behemoth!+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000021740/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -846,8 +846,8 @@ window.PROGRAMME = {
 "2026-12-02",
 "",
 0,
-"https://www.youtube.com/results?search_query=Fatherland+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000031164/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -911,8 +911,8 @@ window.PROGRAMME = {
 "2026-12-02",
 "",
 0,
-"https://www.youtube.com/results?search_query=Violent+Night+2+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-312651/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -943,8 +943,8 @@ window.PROGRAMME = {
 "2026-12-05",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Samson+et+Dalila+(Metropolitan+Opera)+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000043021/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -959,8 +959,8 @@ window.PROGRAMME = {
 "2026-12-06",
 "11h",
 2,
-"https://www.youtube.com/results?search_query=Gruffalo,+de+père+en+fils+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -975,8 +975,8 @@ window.PROGRAMME = {
 "2026-12-06",
 "16h30",
 0,
-"https://www.youtube.com/results?search_query=La+Bola+Negra+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000024810/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1057,8 +1057,8 @@ window.PROGRAMME = {
 "2026-12-15",
 "",
 0,
-"https://www.youtube.com/results?search_query=Dune+:+Troisième+partie+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-324508/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1074,8 +1074,8 @@ window.PROGRAMME = {
 "2026-12-16",
 "",
 2,
-"https://www.youtube.com/results?search_query=Avengers+:+Doomsday+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-269068/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1218,8 +1218,8 @@ window.PROGRAMME = {
 "2027-01-23",
 "18h55",
 0,
-"https://www.youtube.com/results?search_query=La+fille+du+Far-West+(Metropolitan+Opera)+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000043023/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1266,8 +1266,8 @@ window.PROGRAMME = {
 "2027-02-23",
 "19h50",
 0,
-"https://www.youtube.com/results?search_query=La+Ragazza+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-61684/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1298,8 +1298,8 @@ window.PROGRAMME = {
 "2027-03-20",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Silent+Night+(Metropolitan+Opera)+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000043024/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1314,8 +1314,8 @@ window.PROGRAMME = {
 "2027-03-24",
 "",
 0,
-"https://www.youtube.com/results?search_query=Godzilla+x+Kong:+Supernova+bande+annonce",
-"Bande-annonce",
+"https://www.allocine.fr/videos/fichefilm-1000002997/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1330,8 +1330,8 @@ window.PROGRAMME = {
 "2027-03-31",
 "",
 2,
-"https://www.youtube.com/results?search_query=Sonic+4+le+film+bande+annonce",
-"Bande-annonce",
+"https://www.allocine.fr/videos/fichefilm-1000017329/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1346,8 +1346,8 @@ window.PROGRAMME = {
 "2027-04-03",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Manon+(Metropolitan+Opera)+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000043025/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1362,8 +1362,8 @@ window.PROGRAMME = {
 "2027-04-20",
 "19h50",
 0,
-"https://www.youtube.com/results?search_query=Nous+nous+sommes+tant+aimés+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-27995/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1378,8 +1378,8 @@ window.PROGRAMME = {
 "2027-04-24",
 "18h55",
 0,
-"https://www.youtube.com/results?search_query=Otello+(Metropolitan+Opera)+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000043026/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1394,8 +1394,8 @@ window.PROGRAMME = {
 "2027-04-28",
 "",
 0,
-"https://www.youtube.com/results?search_query=The+Legend+Of+Zelda+bande+annonce",
-"Bande-annonce",
+"https://www.allocine.fr/videos/fichefilm-223110/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1410,8 +1410,8 @@ window.PROGRAMME = {
 "2027-06-05",
 "17h55",
 0,
-"https://www.youtube.com/results?search_query=Parsifal+(Metropolitan+Opera)+bande+annonce+VF",
-"Bande-annonce VF",
+"https://www.allocine.fr/videos/fichefilm-1000043027/toutes/",
+"Bandes-annonces (Allociné)",
 1
 ],
 [
@@ -1426,8 +1426,8 @@ window.PROGRAMME = {
 "2027-06-09",
 "",
 0,
-"https://www.youtube.com/results?search_query=Dragons+2+bande+annonce",
-"Bande-annonce",
+"https://www.allocine.fr/videos/fichefilm-1000022350/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1442,8 +1442,8 @@ window.PROGRAMME = {
 "2027-06-23",
 "",
 2,
-"https://www.youtube.com/results?search_query=Spider-Man:+Beyond+The+Spider-Verse+bande+annonce",
-"Bande-annonce",
+"https://www.allocine.fr/videos/fichefilm-299163/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1474,8 +1474,8 @@ window.PROGRAMME = {
 "2027-11-24",
 "",
 2,
-"https://www.youtube.com/results?search_query=La+Reine+des+Neiges+3+bande+annonce",
-"Bande-annonce",
+"https://www.allocine.fr/videos/fichefilm-279451/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ],
 [
@@ -1490,8 +1490,8 @@ window.PROGRAMME = {
 "2027-12-15",
 "",
 2,
-"https://www.youtube.com/results?search_query=Avengers:+Secret+Wars+bande+annonce",
-"Bande-annonce",
+"https://www.allocine.fr/videos/fichefilm-295478/toutes/",
+"Bandes-annonces (Allociné)",
 0
 ]
 ]

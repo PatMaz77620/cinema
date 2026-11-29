@@ -102,7 +102,7 @@ def alticine_api(debut, fin):
         rt = round((f.get("runtime") or 0) / 60)
         meta[titre] = {"allocine": mid, "affiche": f.get("poster") or "", "genre": f.get("genres") or "",
                        "duree": rt or None, "sortie": (f.get("release") or "")[:10].replace("-", ""),
-                       "youtube": "", "pays": ""}
+                       "youtube": "", "pays": "", "mp4": (f.get("trailer") or {}).get("HD") or ""}
         for j, seances in jours.items():
             for x in seances:
                 if x.get("isExpired"):
@@ -124,17 +124,22 @@ def tri_auto(titre, genres):
     return 2 if HORS_GOUTS.search((genres or "").lower()) or SUPER_HEROS.search(titre) else 0
 
 
-def bande_annonce(titre, info, youtube, etranger):
-    """-> (url, libellé). VOSTFR pour les films étrangers."""
+def bande_annonce(titre, info, youtube, etranger, mp4=""):
+    """-> (url, libellé). VOSTFR pour les films étrangers, sinon VF ; jamais de simple recherche si on peut l'éviter."""
     if info.get("ba"):
         return info["ba"], "Bande-annonce " + info.get("ba_label", "")
+    allo = info.get("allocine", "")
     if etranger:  # pas de VOSTFR connue : la VF
         if info.get("ba_vf"):
             return info["ba_vf"], "Bande-annonce VF"
-        return ("https://www.youtube.com/results?search_query=" +
-                re.sub(r"\s+", "+", f"{titre} bande annonce VF"), "Bande-annonce VF")
-    if youtube:
+        if allo:
+            return f"https://www.allocine.fr/videos/fichefilm-{allo}/toutes/", "Bandes-annonces (Allociné)"
+    if youtube and not etranger:
         return f"https://www.youtube.com/watch?v={youtube}", "Bande-annonce"
+    if mp4:
+        return mp4, "Bande-annonce"
+    if allo:
+        return f"https://www.allocine.fr/videos/fichefilm-{allo}/toutes/", "Bandes-annonces (Allociné)"
     return ("https://www.youtube.com/results?search_query=" + re.sub(r"\s+", "+", f"{titre} bande annonce"),
             "Bande-annonce")
 
@@ -219,9 +224,8 @@ def prochainement(fin, catalogue, deja):
         hh = heure(dates[0].hour, f"{dates[0].minute:02d}") if evenement and dates else ""
         cat = info.get("cat", tri_auto(it["titre"], it["genre"]))
         etr = info.get("etranger", etranger_par_pays(it.get("pays")))
-        url, lib = bande_annonce(it["titre"], info, it.get("youtube", ""), etr)
-        if not info.get("ba") and not etr and not it.get("youtube") and it.get("trailer_mp4"):
-            url, lib = it["trailer_mp4"], "Bande-annonce"
+        info2 = dict(info); info2.setdefault("allocine", it.get("allocine", ""))
+        url, lib = bande_annonce(it["titre"], info2, it.get("youtube", ""), etr, it.get("trailer_mp4", ""))
         d = it.get("duree")
         duree = info.get("duree") or (f"{d // 60}h{d % 60:02d}" if isinstance(d, int) and d else "")
         affiche = info.get("affiche") or it.get("affiche") or ""
@@ -242,7 +246,7 @@ def main(debut, fin, maj):
     fichier = RACINE / "films.json"
     catalogue = json.loads(fichier.read_text())
     rangs = defaultdict(list)
-    youtube, pays, nouveaux = {}, {}, []
+    youtube, pays, nouveaux, mp4s = {}, {}, [], {}
 
     def rattacher(code, titre, m):
         t = trouver(titre, catalogue, m.get("allocine", ""))
@@ -273,6 +277,8 @@ def main(debut, fin, maj):
         films, meta_alt = grille_alticine(debut, fin)[0], {}
     for titre, versions in films.items():
         t = rattacher("alt", titre, meta_alt.get(titre, {}))
+        if meta_alt.get(titre, {}).get("mp4"):
+            mp4s.setdefault(t, meta_alt[titre]["mp4"])
         for v, se in sorted(versions.items()):
             rangs[t].append(["alt", v, resume(se)])
     # semaine de cinéma en cours : du mercredi au mardi
@@ -284,7 +290,7 @@ def main(debut, fin, maj):
             continue
         r = sorted(rangs[t], key=lambda x: (ordre[x[0]], x[1]))
         etr = info.get("etranger", etranger_par_pays(pays.get(t)))
-        url, lib = bande_annonce(t, info, youtube.get(t, ""), etr)
+        url, lib = bande_annonce(t, info, youtube.get(t, ""), etr, mp4s.get(t, ""))
         so = info.get("sortie", "")
         nouveau = bool(so) and mercredi <= dt.datetime.strptime(so, "%Y%m%d").date() <= fin
         cat = 2 if info.get("cat") == 2 else (1 if nouveau else 0)
