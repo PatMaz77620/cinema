@@ -8,20 +8,20 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-Paper Tiger
+Un bon petit soldat
 Réserver ma place
 A L'AFFICHE CETTE SEMAINE
-Gabin
+Les Braves (Coward)
 Wild Horse Nine
-Congo Boy
+Gabin
 Malika
+15/18
 Moulin
+La Gradiva
 Un bon petit soldat
 Paper Tiger
 Demain je tombe amoureux
-15/18
-Les Braves (Coward)
-La Gradiva
+Congo Boy
 Le Corset
 PROGRAMMATION
 Auj.
@@ -43,9 +43,6 @@ Déc.
 Dim.
 06
 Déc.
-Congo Boy
-20h00
-Salle 5
 Un bon petit soldat
 16h30
 Salle 1
@@ -61,15 +58,18 @@ Demain je tombe amoureux
 Salle 3
 19h45
 Salle 3
+Congo Boy
+20h00
+Salle 5
+Les Braves (Coward)
+13h30
+Salle 2
 Gabin
 14h00
 Salle 5
 Malika
 14h00
 Salle 1
-Les Braves (Coward)
-13h30
-Salle 2
 15/18
 15h00
 Salle 3
@@ -85,9 +85,33 @@ La Gradiva
 16h30
 Salle 5
 LA SEMAINE PROCHAINE
+Wild Horse Nine
+Gabin
+Un bon petit soldat
+Paper Tiger
+Demain je tombe amoureux
+Congo Boy
+Fatherland
+Un peu avant minuit
+Du fioul dans les artères
+Mon fils président
+27 ans et demi
+Le Noël d'Ernest et Célestine
 VOYAGE DANS LE GRAND OUEST AMÉRICAIN
 La Bola Negra
 PROCHAINES SORTIES AU CINÉMA
+Wild Horse Nine
+Gabin
+Un bon petit soldat
+Paper Tiger
+Demain je tombe amoureux
+Congo Boy
+Fatherland
+Un peu avant minuit
+Du fioul dans les artères
+Mon fils président
+27 ans et demi
+Le Noël d'Ernest et Célestine
 VOYAGE DANS LE GRAND OUEST AMÉRICAIN
 La Bola Negra
 Retour au collège

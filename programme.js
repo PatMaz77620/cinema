@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 30 novembre au mardi 1er décembre 2026",
-"maj":"lundi 30 novembre 2026 à 07h32",
+"maj":"lundi 30 novembre 2026 à 13h48",
 "note":"",
 "films":[
 [
@@ -908,6 +908,27 @@ null,
 "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
 ],
 [
+"Du fioul dans les artères",
+"Drame, Romance",
+"1h31",
+"https://images.monnaie-services.com/movie_poster/120/FR5SE5O/AC40CBN5.webp",
+"302095",
+[
+"erm"
+],
+"2026-12-02",
+"",
+0,
+"https://www.youtube.com/watch?v=hpV8k89BZNk",
+"Bande-annonce",
+0,
+null,
+null,
+"Pierre Le Gall",
+"Alexis Manenti, Julian Swiezewski, Armindo Alves",
+"Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
+],
+[
 "Fatherland",
 "Drame, Histoire",
 "1h22",
@@ -927,6 +948,48 @@ null,
 "Pawel Pawlikowski",
 "Sandra Hüller, Hanns Zischler, August Diehl",
 "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
+],
+[
+"Le Noël d'Ernest et Célestine",
+"Animation, Familial, Aventure, Comédie",
+"1h11",
+"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+"1000041096",
+[
+"erm"
+],
+"2026-12-02",
+"",
+2,
+"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"Bande-annonce",
+0,
+3.0,
+5,
+"Aurélie Raphaël",
+"",
+"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
+],
+[
+"Little Miss Sunshine",
+"Comédie, Drame, Chronique, Social, satirique",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
+"109815",
+[
+"erm"
+],
+"2026-12-02",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-109815/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+4.1,
+54349,
+"Jonathan Dayton, Valerie Faris",
+"Abigail Breslin, Greg Kinnear, Paul Dano",
+"L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
 ],
 [
 "Mon fils président",
@@ -1014,6 +1077,27 @@ null,
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
+"Ruy Blas (Comédie-Française)",
+"Theatre",
+"3h05",
+"https://images.monnaie-services.com/movie_poster/120/FRA3IE8/KK8X5H2W.webp",
+"1000047295",
+[
+"par"
+],
+"2026-12-03",
+"20h10",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000047295/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Dominique Thiel, Julie Duclos",
+"La troupe de la Comédie-Française",
+"Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… <br/><br/>— Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu.  <br/><br/>Durée 3h05 avec 1 entracte"
+],
+[
 "VOYAGE DANS LE GRAND OUEST AMÉRICAIN",
 "",
 "2h00",
@@ -1056,27 +1140,6 @@ null,
 "Dans la Palestine antique, Samson, héros hébreu d'une force légendaire, mène la révolte de son peuple contre les Philistins. La séduisante Dalila, envoyée par le Grand-Prêtre de Dagon, use de tous ses charmes pour découvrir la source de sa puissance. Samson, aveuglé par l'amour, finit par lui révéler son secret.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Un spectacle grandiose pour les yeux et les oreilles : Samson et Dalila déploie un orchestre et des chœurs imposants au service d'une musique envoûtante, dont le célèbre air « Mon cœur s'ouvre à ta voix ». La mise en scène de Darko Tresnjak, sous la direction musicale de Giacomo Sagripanti, met en lumière un duo de choc : la mezzo-soprano Aigul Akhmetshina face au ténor Clay Hilley, dans sa prise de rôle au Met.<br/>Opéra en trois actes, présenté en français sous-titré en français (2 entractes).<br/>Musique Camille Saint-Saëns<br/>Mise en scène Darko Tresnjak<br/>Direction musicale Giacomo Sagripanti Ce programme est un contenu Pathé Live."
 ],
 [
-"Gruffalo, de père en fils",
-"Animation",
-"0h53",
-"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
-"1000052290",
-[
-"par"
-],
-"2026-12-06",
-"11h",
-2,
-"https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
-"Bandes-annonces (Allociné)",
-1,
-3.2,
-2,
-"Jakob Schuh, Max Lang, Johannes Weiland",
-"Zabou Breitman",
-"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
-],
-[
 "La Bola Negra",
 "Drame, Guerre",
 "2h35",
@@ -1096,6 +1159,28 @@ null,
 "Javier Calvo, Javier Ambrossi",
 "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
+],
+[
+"Gruffalo, de père en fils",
+"Animation",
+"0h53",
+"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+"1000052290",
+[
+"par",
+"mel"
+],
+"2026-12-06",
+"",
+2,
+"https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+3.2,
+2,
+"Jakob Schuh, Max Lang, Johannes Weiland",
+"Zabou Breitman",
+"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
 ],
 [
 "Changer l'eau des fleurs",
