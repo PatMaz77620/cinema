@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du dimanche 29 novembre au mardi 1er décembre 2026",
-"maj":"dimanche 29 novembre 2026 à 23h49",
+"semaine":"Du lundi 30 novembre au mardi 1er décembre 2026",
+"maj":"lundi 30 novembre 2026 à 07h32",
 "note":"",
 "films":[
 [
@@ -36,7 +36,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h45, 16h30, 19h30 · lun 13h45, 17h50, 20h · mar 18h, 20h20"
+"lun 13h45, 17h50, 20h · mar 18h, 20h20"
 ]
 ],
 0,
@@ -68,7 +68,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 17h50 · mar 18h20"
+"mar 18h20"
 ]
 ],
 0,
@@ -100,7 +100,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h10 · lun 20h50 · mar 16h20"
+"lun 20h50 · mar 16h20"
 ]
 ],
 0,
@@ -132,7 +132,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h, 14h10, 16h20 · lun 16h10, 18h20, 20h40 · mar 14h, 16h, 18h30"
+"lun 16h10, 18h20, 20h40 · mar 14h, 16h, 18h30"
 ]
 ],
 1,
@@ -159,12 +159,12 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h10 · lun 18h30 · mar 14h, 20h50"
+"lun 18h30 · mar 14h, 20h50"
 ],
 [
 "alt",
 "VO",
-"dim 18h10, 20h20 · lun 16h20, 20h50 · mar 16h10"
+"lun 16h20, 20h50 · mar 16h10"
 ]
 ],
 1,
@@ -196,7 +196,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h, 16h · lun 14h, 20h50 · mar 16h20, 20h40"
+"lun 14h, 20h50 · mar 16h20, 20h40"
 ]
 ],
 0,
@@ -223,7 +223,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h30 · lun 14h"
+"lun 14h"
 ],
 [
 "alt",
@@ -255,7 +255,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h10, 16h, 20h30 · lun 14h, 16h, 20h50 · mar 14h10, 16h20, 21h"
+"lun 14h, 16h, 20h50 · mar 14h10, 16h20, 21h"
 ]
 ],
 0,
@@ -282,7 +282,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h, 16h, 18h10 · lun 16h20, 18h30, 20h40 · mar 14h10, 16h20, 18h40"
+"lun 16h20, 18h30, 20h40 · mar 14h10, 16h20, 18h40"
 ]
 ],
 1,
@@ -309,7 +309,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h20 · lun 14h10"
+"lun 14h10"
 ]
 ],
 0,
@@ -336,7 +336,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h20, 20h20 · lun 16h20, 20h40 · mar 16h10, 18h40"
+"lun 16h20, 20h40 · mar 16h10, 18h40"
 ]
 ],
 0,
@@ -363,7 +363,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h10, 18h30, 20h30 · lun 16h40, 18h10, 20h40 · mar 14h20, 16h, 18h30"
+"lun 16h40, 18h10, 20h40 · mar 14h20, 16h, 18h30"
 ]
 ],
 0,
@@ -390,7 +390,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 17h50 · lun 14h10 · mar 20h"
+"lun 14h10 · mar 20h"
 ]
 ],
 0,
@@ -417,7 +417,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h50, 18h · lun 18h · mar 14h"
+"lun 18h · mar 14h"
 ]
 ],
 0,
@@ -483,7 +483,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h30 · mar 14h"
+"mar 14h"
 ]
 ],
 0,
@@ -540,28 +540,6 @@ null,
 "Femmes des terres est un documentaire réalisé par six étudiantes et étudiants en agronomie, qui, pendant leur année de césure, partagent les récits de vie de paysannes, agricultrices et leurs traditions ancestrales, entre la France, le Togo et la Bolivie.   À travers le monde, Femmes des Terres recueille les expériences de femmes vivant dans des contextes culturels et sociaux très différents, qui partagent pour autant des engagements communs : ainsi, ce documentaire s’intéresse à la manière dont l’organisation collective entre femmes amplifie la portée de leurs luttes, favorise leur autonomie et assure un espace de soutien. "
 ],
 [
-"Godzilla Minus Zero",
-"Science-fiction (−12 ans)",
-"2h15",
-"https://fr.web.img4.acsta.net/c_310_420/img/62/57/625799426a89e53445b5fb0b842cd241.jpg",
-"1000014492",
-[
-[
-"alt",
-"VF",
-"dim 10h50"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20647300&cfilm=1000014492.html",
-"Bande-annonce VOSTFR",
-3.8,
-1136,
-"Takashi Yamazaki",
-"Ryûnosuke Kamiki, Minami Hamabe, Yamada Yuki",
-"La guerre a détruit le Japon. Godzilla a réduit ses ultimes espoirs à zéro. Deux ans ont passé. Depuis, le pays se bat sans relâche pour se relever et retrouver peu à peu une vie quotidienne.Alors que l’humanité commence enfin à renouer avec une paix difficilement acquise, une nouvelle menace surgit et anéantit tout espoir en un instant.Il n’y aura pas de troisième fois. Tout s’achève ici."
-],
-[
 "Heart of the Beast",
 "Action",
 "1h41",
@@ -571,7 +549,7 @@ null,
 [
 "alt",
 "VF",
-"dim 18h30 · mar 21h"
+"mar 21h"
 ]
 ],
 0,
@@ -593,7 +571,7 @@ null,
 [
 "alt",
 "VO",
-"dim 20h30 · lun 14h"
+"lun 14h"
 ]
 ],
 0,
@@ -615,7 +593,7 @@ null,
 [
 "alt",
 "VF",
-"dim 14h · lun 14h10 · mar 18h10"
+"lun 14h10 · mar 18h10"
 ]
 ],
 0,
@@ -716,28 +694,6 @@ null,
 "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano."
 ],
 [
-"Papa où t'es ?",
-"Documentaire",
-"1h41",
-"https://fr.web.img6.acsta.net/c_310_420/img/2d/5b/2d5be7939e2b342391de951db5694ca7.jpg",
-"1000051934",
-[
-[
-"alt",
-"VF",
-"dim 18h10"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/16/12/50/20643876_hd_013.mp4",
-"Bande-annonce",
-4.3,
-682,
-"Basile Monnot, Samy Bouyssié",
-"Nicolas Trouvé",
-"À 27 ans, Nicolas n’a presque aucun souvenir de son enfance et n’a jamais connu son père. Séparé de sa mère à l’âge de trois ans, il a grandi placé entre familles d’accueil et foyers. Décidé à retrouver ce père qui l’a abandonné à la naissance, Nicolas récupère son dossier de l’Aide sociale à l’enfance et se lance sur sa trace. Une enquête qui va le mener jusqu’au Sénégal, à la rencontre de sa famille et d’une histoire qu’il connaît à peine."
-],
-[
 "Un bon patron",
 "Comédie",
 "1h27",
@@ -747,7 +703,7 @@ null,
 [
 "alt",
 "VF",
-"dim 14h · lun 18h20 · mar 14h10"
+"lun 18h20 · mar 14h10"
 ]
 ],
 0,
@@ -801,7 +757,7 @@ null,
 [
 "alt",
 "VF",
-"dim 11h, 14h20, 16h30 · lun 14h, 16h, 18h30 · mar 14h, 18h30, 21h"
+"lun 14h, 16h, 18h30 · mar 14h, 18h30, 21h"
 ]
 ],
 2,
@@ -828,7 +784,7 @@ null,
 [
 "alt",
 "VF",
-"dim 14h10 · lun 16h30"
+"lun 16h30"
 ]
 ],
 2,
@@ -841,72 +797,6 @@ null,
 "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
 ],
 [
-"Ducobu et le fantôme de Saint-Potache",
-"Comédie jeunesse",
-"1h29",
-"https://fr.web.img4.acsta.net/c_310_420/img/54/16/54167f9b523fff67b07b2e80f5f9dd71.jpg",
-"1000019249",
-[
-[
-"alt",
-"VF",
-"dim 11h10"
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/53/20642797_hd_013.mp4",
-"Bande-annonce",
-2.3,
-322,
-"Elie Semoun",
-"Charlie Garnier Naslin, Elie Semoun, Émilie Caen",
-"C’est Halloween, et Ducobu revient pour une aventure pleine de rires et de mystères ! Le professeur Latouche et Mademoiselle Rateau emménagent dans une maison… hantée par le ​ fantôme d'Anatole, le plus grand cancre de l’histoire de l’école Saint-Potache. Ce fantôme farceur va entraîner Ducobu, Léonie, leurs parents et Kitrish dans une série de péripéties ​ aussi drôles qu’inattendues. Mais attention : à Halloween, tout peut arriver…"
-],
-[
-"Le Mystère Lucy Lost",
-"Animation, jeune public",
-"1h29",
-"https://fr.web.img4.acsta.net/c_310_420/img/37/8b/378b27edb6f6e4af9118a32aa23bce23.jpg",
-"1000012316",
-[
-[
-"alt",
-"VF",
-"dim 16h"
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/03/16/01/20643249_hd_013.mp4",
-"Bande-annonce",
-4.5,
-399,
-"Olivier Clert",
-"Charlie Rosenzweig, Zach Valentin-Dattas, Jessica Monceau",
-"Lucy vit avec sa famille dans un village sur une petite île isolée. Ses dons extraordinaires suscitent le rejet des habitants. Lorsqu'elle rencontre Milly - une petite fille qu'elle seule peut voir - Lucy embarque dans une grande aventure pour percer le secret de ses mystérieux pouvoirs."
-],
-[
-"Mochy",
-"Animation",
-"1h25",
-"https://fr.web.img2.acsta.net/c_310_420/img/2e/29/2e292d36aa0d7fc0efb2e1d08578357d.jpg",
-"1000013643",
-[
-[
-"alt",
-"VF",
-"dim 14h10"
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/07/29/15/06/20641525_hd_013.mp4",
-"Bande-annonce",
-3.3,
-176,
-"Jérémie Degruson, Yanis Belaid",
-"Axel Auriant, Olivier Chauvel, Fanny Chelim",
-"Mochy est un jeune chien au grand cœur… mais il n’a pas un physique facile… Ça ne l’empêche pas d’avoir un rêve : participer au concours du plus beau chien. Défiant tous les obstacles, il va tout faire pour réaliser ce projet fou avec le secret espoir d’y trouver l’humain qui l’aimera pour la vie."
-],
-[
 "Tombé du ciel",
 "Comédie familiale",
 "1h32",
@@ -916,7 +806,7 @@ null,
 [
 "alt",
 "VF",
-"dim 14h20 · mar 16h40"
+"mar 16h40"
 ]
 ],
 2,

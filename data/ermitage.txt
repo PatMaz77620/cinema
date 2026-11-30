@@ -8,7 +8,7 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-Un bon petit soldat
+Paper Tiger
 Réserver ma place
 A L'AFFICHE CETTE SEMAINE
 Gabin
@@ -25,9 +25,6 @@ La Gradiva
 Le Corset
 PROGRAMMATION
 Auj.
-Lun.
-30
-Nov.
 Mar.
 01
 Déc.
@@ -42,6 +39,9 @@ Ven.
 Déc.
 Sam.
 05
+Déc.
+Dim.
+06
 Déc.
 Congo Boy
 20h00
