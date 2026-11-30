@@ -76,7 +76,9 @@ jobs:
       - name: Construire le programme
         run: |
           pip install -q pdfplumber
+          cp data/etat.json /tmp/etat-ancien.json 2>/dev/null || true
           python3 scripts/construire.py
+          python3 scripts/changements.py /tmp/etat-ancien.json data/etat.json
       - name: Enregistrer
         run: |
           git config user.name "github-actions"

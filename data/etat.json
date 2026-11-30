@@ -1,0 +1,876 @@
+{
+"debut": "2026-11-30",
+"fin": "2026-12-01",
+"films": {
+"Hunger Games : Lever de soleil sur la moisson": {
+"cat": 0,
+"seances": {
+"par": [
+"2026-11-30 13h20",
+"2026-11-30 16h45 VO",
+"2026-11-30 19h20",
+"2026-12-01 16h45",
+"2026-12-01 19h20"
+],
+"mel": [
+"2026-11-30 13h20",
+"2026-11-30 19h15 VO",
+"2026-12-01 16h15",
+"2026-12-01 19h"
+],
+"alt": [
+"2026-11-30 13h45",
+"2026-11-30 17h50",
+"2026-11-30 20h",
+"2026-12-01 18h",
+"2026-12-01 20h20"
+]
+}
+},
+"Karma": {
+"cat": 0,
+"seances": {
+"par": [
+"2026-11-30 16h",
+"2026-12-01 13h40"
+],
+"mel": [
+"2026-11-30 13h30",
+"2026-12-01 19h15"
+],
+"alt": [
+"2026-12-01 18h20"
+]
+}
+},
+"L'Affaire Marie-Claire": {
+"cat": 0,
+"seances": {
+"par": [
+"2026-11-30 13h40",
+"2026-12-01 16h40"
+],
+"mel": [
+"2026-11-30 16h30",
+"2026-12-01 14h"
+],
+"alt": [
+"2026-11-30 20h50",
+"2026-12-01 16h20"
+]
+}
+},
+"Mon beau-père, ma belle-fille et moi": {
+"cat": 1,
+"seances": {
+"par": [
+"2026-11-30 13h30",
+"2026-11-30 15h35 VO",
+"2026-11-30 19h50",
+"2026-12-01 13h30 VO",
+"2026-12-01 17h50",
+"2026-12-01 19h50"
+],
+"alt": [
+"2026-11-30 16h10",
+"2026-11-30 18h20",
+"2026-11-30 20h40",
+"2026-12-01 14h",
+"2026-12-01 16h",
+"2026-12-01 18h30"
+]
+}
+},
+"Paper Tiger": {
+"cat": 1,
+"seances": {
+"erm": [
+"2026-11-30 16h45 VO",
+"2026-11-30 19h30 VO",
+"2026-12-01 16h45 VO",
+"2026-12-01 19h30 VO"
+],
+"alt": [
+"2026-11-30 16h20 VO",
+"2026-11-30 18h30",
+"2026-11-30 20h50 VO",
+"2026-12-01 14h",
+"2026-12-01 16h10 VO",
+"2026-12-01 20h50"
+]
+}
+},
+"Scrooge": {
+"cat": 0,
+"seances": {
+"par": [
+"2026-11-30 13h30",
+"2026-11-30 18h05",
+"2026-12-01 15h30",
+"2026-12-01 18h05"
+],
+"mel": [
+"2026-11-30 16h25",
+"2026-12-01 14h"
+],
+"alt": [
+"2026-11-30 14h",
+"2026-11-30 20h50",
+"2026-12-01 16h20",
+"2026-12-01 20h40"
+]
+}
+},
+"Wild Horse Nine": {
+"cat": 0,
+"seances": {
+"erm": [
+"2026-11-30 13h45 VO",
+"2026-11-30 19h15 VO",
+"2026-12-01 13h45 VO",
+"2026-12-01 19h15 VO"
+],
+"alt": [
+"2026-11-30 14h",
+"2026-12-01 20h50 VO"
+]
+}
+},
+"Camembert": {
+"cat": 0,
+"seances": {
+"par": [
+"2026-11-30 16h",
+"2026-11-30 18h05",
+"2026-11-30 20h20",
+"2026-12-01 15h35",
+"2026-12-01 16h",
+"2026-12-01 20h20"
+],
+"alt": [
+"2026-11-30 14h",
+"2026-11-30 16h",
+"2026-11-30 20h50",
+"2026-12-01 14h10",
+"2026-12-01 16h20",
+"2026-12-01 21h"
+]
+}
+},
+"Demain je tombe amoureux": {
+"cat": 1,
+"seances": {
+"erm": [
+"2026-11-30 17h15",
+"2026-11-30 19h45",
+"2026-12-01 17h15",
+"2026-12-01 19h45"
+],
+"alt": [
+"2026-11-30 16h20",
+"2026-11-30 18h30",
+"2026-11-30 20h40",
+"2026-12-01 14h10",
+"2026-12-01 16h20",
+"2026-12-01 18h40"
+]
+}
+},
+"Gabin": {
+"cat": 0,
+"seances": {
+"erm": [
+"2026-11-30 14h",
+"2026-12-01 14h"
+],
+"alt": [
+"2026-11-30 14h10"
+]
+}
+},
+"Il faut brûler maman": {
+"cat": 0,
+"seances": {
+"par": [
+"2026-11-30 16h05",
+"2026-11-30 20h35",
+"2026-12-01 13h30",
+"2026-12-01 20h35"
+],
+"alt": [
+"2026-11-30 16h20",
+"2026-11-30 20h40",
+"2026-12-01 16h10",
+"2026-12-01 18h40"
+]
+}
+},
+"Jupiter": {
+"cat": 0,
+"seances": {
+"par": [
+"2026-11-30 13h25",
+"2026-11-30 18h15",
+"2026-11-30 20h20",
+"2026-12-01 13h25",
+"2026-12-01 18h15",
+"2026-12-01 20h20"
+],
+"alt": [
+"2026-11-30 16h40",
+"2026-11-30 18h10",
+"2026-11-30 20h40",
+"2026-12-01 14h20",
+"2026-12-01 16h",
+"2026-12-01 18h30"
+]
+}
+},
+"La Gradiva": {
+"cat": 0,
+"seances": {
+"erm": [
+"2026-11-30 16h30"
+],
+"alt": [
+"2026-11-30 14h10",
+"2026-12-01 20h"
+]
+}
+},
+"Moulin": {
+"cat": 0,
+"seances": {
+"erm": [
+"2026-11-30 16h30",
+"2026-12-01 16h30"
+],
+"alt": [
+"2026-11-30 18h",
+"2026-12-01 14h"
+]
+}
+},
+"15/18": {
+"cat": 0,
+"seances": {
+"erm": [
+"2026-11-30 15h",
+"2026-12-01 15h"
+]
+}
+},
+"Carlo Acutis, un saint pour notre temps": {
+"cat": 0,
+"seances": {
+"mel": [
+"2026-12-01 16h30"
+]
+}
+},
+"Comment braquer une banque": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-12-01 14h"
+]
+}
+},
+"Congo Boy": {
+"cat": 1,
+"seances": {
+"erm": [
+"2026-11-30 20h",
+"2026-12-01 20h"
+]
+}
+},
+"Femmes des Terres": {
+"cat": 0,
+"seances": {
+"mel": [
+"2026-11-30 20h"
+]
+}
+},
+"Heart of the Beast": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-12-01 21h"
+]
+}
+},
+"L'Éclipse (Antonioni, 1962)": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-11-30 14h VO"
+]
+}
+},
+"La Maison de nos rêves": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-11-30 14h10",
+"2026-12-01 18h10"
+]
+}
+},
+"Les Braves (Coward)": {
+"cat": 0,
+"seances": {
+"erm": [
+"2026-11-30 13h30",
+"2026-12-01 13h30"
+]
+}
+},
+"Les Misérables": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-11-30 17h30"
+]
+}
+},
+"Les Nuits fauves (Collard, 1992)": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-12-01 18h",
+"2026-12-01 20h30"
+]
+}
+},
+"Malika": {
+"cat": 0,
+"seances": {
+"erm": [
+"2026-11-30 14h",
+"2026-12-01 14h"
+]
+}
+},
+"Un bon patron": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-11-30 18h20",
+"2026-12-01 14h10"
+]
+}
+},
+"Un bon petit soldat": {
+"cat": 1,
+"seances": {
+"erm": [
+"2026-11-30 16h30",
+"2026-11-30 19h15",
+"2026-12-01 16h30",
+"2026-12-01 19h15"
+]
+}
+},
+"Billie, à la croisée des mondes": {
+"cat": 2,
+"seances": {
+"par": [
+"2026-11-30 13h45",
+"2026-11-30 16h20",
+"2026-11-30 20h10",
+"2026-12-01 13h45",
+"2026-12-01 16h20",
+"2026-12-01 20h10"
+],
+"mel": [
+"2026-11-30 13h50",
+"2026-11-30 16h10",
+"2026-11-30 19h15",
+"2026-12-01 14h",
+"2026-12-01 16h30",
+"2026-12-01 20h"
+],
+"alt": [
+"2026-11-30 14h",
+"2026-11-30 16h",
+"2026-11-30 18h30",
+"2026-12-01 14h",
+"2026-12-01 18h30",
+"2026-12-01 21h"
+]
+}
+},
+"Le Corset": {
+"cat": 2,
+"seances": {
+"erm": [
+"2026-12-01 16h30"
+],
+"alt": [
+"2026-11-30 16h30"
+]
+}
+},
+"Tombé du ciel": {
+"cat": 2,
+"seances": {
+"alt": [
+"2026-12-01 16h40"
+]
+}
+}
+},
+"prochainement": {
+"27 ans et demi": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Astérix : Le Royaume de Nubie": {
+"cat": 2,
+"salles": [
+"par",
+"mel",
+"alt"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Behemoth!": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Claude": {
+"cat": 2,
+"salles": [
+"par",
+"alt"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Du fioul dans les artères": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Fatherland": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Le Noël d'Ernest et Célestine": {
+"cat": 2,
+"salles": [
+"erm"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Little Miss Sunshine": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Mon fils président": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Quelques mots d'amour": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Un peu avant minuit": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Violent Night 2": {
+"cat": 0,
+"salles": [
+"par",
+"alt"
+],
+"date": "2026-12-02",
+"heure": "",
+"evt": 0
+},
+"Ruy Blas (Comédie-Française)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2026-12-03",
+"heure": "20h10",
+"evt": 1
+},
+"VOYAGE DANS LE GRAND OUEST AMÉRICAIN": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-04",
+"heure": "20h20",
+"evt": 1
+},
+"Samson et Dalila (Metropolitan Opera)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2026-12-05",
+"heure": "17h55",
+"evt": 1
+},
+"La Bola Negra": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-06",
+"heure": "16h30",
+"evt": 1
+},
+"Gruffalo, de père en fils": {
+"cat": 2,
+"salles": [
+"par",
+"mel"
+],
+"date": "2026-12-06",
+"heure": "",
+"evt": 0
+},
+"Changer l'eau des fleurs": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
+"Le Chat chapeauté": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
+"Wildwood la prophétie de la forêt": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
+"Retour au collège": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-10",
+"heure": "20h",
+"evt": 1
+},
+"Dune : Troisième partie": {
+"cat": 0,
+"salles": [
+"par",
+"mel",
+"alt"
+],
+"date": "2026-12-15",
+"heure": "",
+"evt": 0
+},
+"Avengers : Doomsday": {
+"cat": 2,
+"salles": [
+"par",
+"alt"
+],
+"date": "2026-12-16",
+"heure": "",
+"evt": 0
+},
+"Angry Birds - La grande envolée": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2026-12-23",
+"heure": "",
+"evt": 0
+},
+"I Play Rocky": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2026-12-23",
+"heure": "",
+"evt": 0
+},
+"Jumanji : Bienvenue dans notre monde": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2026-12-23",
+"heure": "",
+"evt": 0
+},
+"Avis de tempête": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
+"L’Homme qui s’envola": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
+"En haut de la pile": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-01-06",
+"heure": "",
+"evt": 0
+},
+"Werwulf : La Bête Maudite": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-01-06",
+"heure": "",
+"evt": 0
+},
+"Le Faux Soir": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-01-13",
+"heure": "",
+"evt": 0
+},
+"La fille du Far-West (Metropolitan Opera)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2027-01-23",
+"heure": "18h55",
+"evt": 1
+},
+"L'Âge de glace : le réveil du volcan": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-02-03",
+"heure": "",
+"evt": 0
+},
+"Fantômas – Le nouveau monde": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-02-10",
+"heure": "",
+"evt": 0
+},
+"La Ragazza": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-02-23",
+"heure": "19h50",
+"evt": 1
+},
+"Nero, chat noir": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-03-03",
+"heure": "",
+"evt": 0
+},
+"Silent Night (Metropolitan Opera)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2027-03-20",
+"heure": "17h55",
+"evt": 1
+},
+"Godzilla x Kong: Supernova": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-03-24",
+"heure": "",
+"evt": 0
+},
+"Sonic 4 le film": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-03-31",
+"heure": "",
+"evt": 0
+},
+"Manon (Metropolitan Opera)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2027-04-03",
+"heure": "17h55",
+"evt": 1
+},
+"Nous nous sommes tant aimés": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-04-20",
+"heure": "19h50",
+"evt": 1
+},
+"Otello (Metropolitan Opera)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2027-04-24",
+"heure": "18h55",
+"evt": 1
+},
+"The Legend Of Zelda": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-04-28",
+"heure": "",
+"evt": 0
+},
+"Parsifal (Metropolitan Opera)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2027-06-05",
+"heure": "17h55",
+"evt": 1
+},
+"Dragons 2": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-06-09",
+"heure": "",
+"evt": 0
+},
+"Spider-Man: Beyond The Spider-Verse": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-06-23",
+"heure": "",
+"evt": 0
+},
+"Shrek 5": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-06-30",
+"heure": "",
+"evt": 0
+},
+"La Reine des Neiges 3": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-11-24",
+"heure": "",
+"evt": 0
+},
+"Avengers: Secret Wars": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-12-15",
+"heure": "",
+"evt": 0
+}
+}
+}

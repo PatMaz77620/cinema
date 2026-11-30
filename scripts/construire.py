@@ -271,6 +271,7 @@ def main(debut, fin, maj):
     fichier = RACINE / "films.json"
     catalogue = json.loads(fichier.read_text())
     rangs = defaultdict(list)
+    brut = defaultdict(dict)  # séances détaillées, pour repérer les changements
     youtube, pays, nouveaux, mp4s, credits = {}, {}, [], {}, {}
 
     def rattacher(code, titre, m):
@@ -298,6 +299,7 @@ def main(debut, fin, maj):
             credits.setdefault(t, meta[titre])
             for v, se in versions.items():
                 rangs[t].append([code, v, resume(se)])
+                brut[t].setdefault(code, []).extend(f"{d.isoformat()} {h}" + (" VO" if v == "VO" else "") for d, h, _ in se)
     films, meta_alt = alticine_api(debut, fin)
     if films is None:  # secours : grille PDF
         films, meta_alt = grille_alticine(debut, fin)[0], {}
@@ -307,6 +309,7 @@ def main(debut, fin, maj):
             mp4s.setdefault(t, meta_alt[titre]["mp4"])
         for v, se in sorted(versions.items()):
             rangs[t].append(["alt", v, resume(se)])
+            brut[t].setdefault("alt", []).extend(f"{d.isoformat()} {h}" + (" VO" if v == "VO" else "") for d, h, _ in se)
     # semaine de cinéma en cours : du mercredi au mardi
     mercredi = debut - dt.timedelta(days=(debut.weekday() - 2) % 7)
     ordre = {"erm": 0, "par": 1, "mel": 2, "alt": 3}
@@ -332,6 +335,12 @@ def main(debut, fin, maj):
         "// prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]\n"
         "window.PROGRAMME = " + json.dumps(prog, ensure_ascii=False, indent=0, separators=(",", ":")) + ";\n", encoding="utf8")
     fichier.write_text(json.dumps(catalogue, ensure_ascii=False, indent=1), encoding="utf8")
+    # état détaillé, comparé d'un passage à l'autre par scripts/changements.py
+    etat = {"debut": debut.isoformat(), "fin": fin.isoformat(),
+            "films": {f[0]: {"cat": f[6], "seances": {k: sorted(set(v)) for k, v in brut[f[0]].items()}} for f in sortie},
+            "prochainement": {x[0]: {"cat": x[8], "salles": x[5], "date": x[6], "heure": x[7], "evt": x[11]}
+                              for x in prog["prochainement"]}}
+    (DATA / "etat.json").write_text(json.dumps(etat, ensure_ascii=False, indent=0), encoding="utf8")
     print(f"{len(sortie)} films publiés, {len(prog['prochainement'])} à venir")
     for t in nouveaux:
         print("NOUVEAU FILM AJOUTÉ AU CATALOGUE (à vérifier) :", t)
