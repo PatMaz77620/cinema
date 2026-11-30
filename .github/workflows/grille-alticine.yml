@@ -5,7 +5,7 @@ name: Mise à jour du programme
 #  - les pages Ermitage, CinéParadis, Méliès (cineparadis.fr) et AlTiCiné, une fois chargées par un navigateur
 on:
   schedule:
-    - cron: "13 5 * * *"   # tous les jours ~6h (Paris, heure d'hiver ; 7h en été)
+    - cron: "14 5 * * *"   # tous les jours ~6h (Paris, heure d'hiver ; 7h en été)
     - cron: "13 12 * * *"  # tous les jours ~13h (Paris, heure d'hiver ; 14h en été)
   workflow_dispatch:
 permissions:
