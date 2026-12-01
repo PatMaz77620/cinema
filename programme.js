@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du mardi 1er décembre au mardi 1er décembre 2026",
-"maj":"mardi 1er décembre 2026 à 19h38",
+"semaine":"Du mercredi 2 décembre au mardi 8 décembre 2026",
+"maj":"mardi 1er décembre 2026 à 19h43",
 "note":"",
 "films":[
 [
@@ -16,17 +16,22 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 19h20"
+"mer 13h15, 16h · jeu 13h30, 19h40 · ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30"
+],
+[
+"par",
+"VO",
+"mer 19h40 · jeu 16h · ven 13h20 · sam 20h · dim 13h10 · lun 19h30 · mar 13h15"
 ],
 [
 "mel",
 "VF",
-"mar 19h"
+"mer 16h, 19h15 · jeu 14h, 19h15 · ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15"
 ],
 [
 "alt",
 "VF",
-"mar 18h, 20h20"
+"mer 14h, 17h, 20h10 · jeu 15h45, 17h50, 20h10 · ven 14h, 18h10, 20h50 · sam 14h, 18h, 20h50 · dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20"
 ]
 ],
 0,
@@ -39,6 +44,70 @@ window.PROGRAMME = {
 "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
 ],
 [
+"Il faut brûler maman",
+"Comédie",
+"1h21",
+"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
+"1000039483",
+[
+[
+"par",
+"VF",
+"mer 18h50 · ven 18h30 · dim 11h · lun 13h30, 18h45 · mar 13h30, 16h30"
+],
+[
+"mel",
+"VF",
+"mer 17h50 · jeu 16h15 · ven 14h · sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30"
+],
+[
+"alt",
+"VF",
+"mer 20h50 · jeu 14h, 18h30 · ven 16h40, 21h · sam 19h30 · dim 16h20 · lun 18h30, 20h40 · mar 16h50"
+]
+],
+0,
+"https://www.youtube.com/watch?v=9eGfc13W2TQ",
+"Bande-annonce",
+2.9,
+2014,
+"Albert Dupontel",
+"Louise Coldefy, Julia Piaton, Artus",
+"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
+],
+[
+"Mon beau-père, ma belle-fille et moi",
+"Comédie",
+"1h45",
+"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+"1000016814",
+[
+[
+"par",
+"VF",
+"mer 15h45, 20h20 · jeu 13h30, 15h50 · ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40"
+],
+[
+"par",
+"VO",
+"mer 18h · jeu 18h · ven 16h · sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05"
+],
+[
+"alt",
+"VF",
+"mer 14h, 20h40 · jeu 14h10, 16h20, 20h50 · ven 16h20, 21h · sam 18h30, 21h10 · dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h"
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR",
+3.1,
+268,
+"John Hamburg",
+"Robert De Niro, Ben Stiller, Ariana Grande",
+"Un nouveau film de la franchise Mon beau-père et moi."
+],
+[
 "Paper Tiger",
 "Drame, thriller",
 "1h55",
@@ -48,20 +117,20 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 19h30"
+"mer 15h30, 18h · jeu 13h40, 19h40 · ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55"
 ],
 [
 "alt",
 "VF",
-"mar 14h, 20h50"
+"mer 20h40 · jeu 18h20 · ven 16h10 · dim 20h20 · lun 18h30 · mar 20h50"
 ],
 [
 "alt",
 "VO",
-"mar 16h10"
+"mer 18h30 · jeu 20h40 · ven 14h, 18h30 · sam 18h30 · dim 18h10 · lun 20h40 · mar 18h30"
 ]
 ],
-1,
+0,
 "https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
 "Bande-annonce VOSTFR",
 3.9,
@@ -69,6 +138,38 @@ window.PROGRAMME = {
 "James Gray",
 "Adam Driver, Scarlett Johansson, Miles Teller",
 "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+],
+[
+"Scrooge",
+"Conte fantastique",
+"1h45",
+"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
+"1000034007",
+[
+[
+"par",
+"VF",
+"ven 18h20 · dim 10h45 · lun 18h · mar 18h"
+],
+[
+"mel",
+"VF",
+"sam 13h30"
+],
+[
+"alt",
+"VF",
+"mer 14h, 16h10 · jeu 14h10 · ven 18h30 · sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20"
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
+"Bande-annonce VOSTFR",
+3.8,
+1138,
+"Ti West",
+"Johnny Depp, Rupert Grint, Daisy Ridley",
+"Pour changer son futur, Scrooge va revivre son passé."
 ],
 [
 "Camembert",
@@ -80,12 +181,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 20h20"
+"mer 15h50, 20h45 · jeu 13h30, 20h40 · ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30"
 ],
 [
 "alt",
 "VF",
-"mar 14h10, 16h20, 21h"
+"mer 14h10, 16h30 · jeu 14h20, 16h20 · ven 14h10, 18h40 · sam 16h30, 21h · dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30"
 ]
 ],
 0,
@@ -107,15 +208,15 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 19h45"
+"mer 15h40, 18h10 · jeu 13h50, 18h10 · ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h"
 ],
 [
 "alt",
 "VF",
-"mar 14h10, 16h20, 18h40"
+"mer 14h10, 18h30 · jeu 14h10, 18h20 · ven 16h20, 18h40 · sam 18h20 · dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20"
 ]
 ],
-1,
+0,
 "https://www.youtube.com/watch?v=1Si4fKiHbXU",
 "Bande-annonce",
 3.1,
@@ -123,33 +224,6 @@ window.PROGRAMME = {
 "Martin Provost",
 "Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni",
 "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
-],
-[
-"Il faut brûler maman",
-"Comédie",
-"1h21",
-"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-"1000039483",
-[
-[
-"par",
-"VF",
-"mar 20h35"
-],
-[
-"alt",
-"VF",
-"mar 16h10, 18h40"
-]
-],
-0,
-"https://www.youtube.com/watch?v=9eGfc13W2TQ",
-"Bande-annonce",
-2.9,
-2014,
-"Albert Dupontel",
-"Louise Coldefy, Julia Piaton, Artus",
-"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
 ],
 [
 "Jupiter",
@@ -161,12 +235,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 20h20"
+"mer 13h40, 18h10 · jeu 15h50, 18h10 · ven 13h45, 18h30 · sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40"
 ],
 [
 "alt",
 "VF",
-"mar 14h20, 16h, 18h30"
+"mer 16h30, 20h50 · jeu 16h30, 20h40 · ven 14h10, 20h50 · sam 14h10, 17h45 · dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50"
 ]
 ],
 0,
@@ -188,12 +262,12 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 19h15"
+"mer 13h30 · ven 13h40 · sam 20h · mar 16h"
 ],
 [
 "alt",
 "VF",
-"mar 18h20"
+"mer 18h10 · ven 15h45"
 ]
 ],
 0,
@@ -206,31 +280,112 @@ window.PROGRAMME = {
 "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
 ],
 [
-"Mon beau-père, ma belle-fille et moi",
-"Comédie",
-"1h45",
-"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-"1000016814",
+"L'Affaire Marie-Claire",
+"Drame historique, judiciaire",
+"1h42",
+"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
+"323550",
 [
 [
-"par",
+"mel",
 "VF",
-"mar 19h50"
+"jeu 13h40 · lun 14h"
 ],
 [
 "alt",
 "VF",
-"mar 14h, 16h, 18h30"
+"mer 18h30 · lun 14h"
+]
+],
+0,
+"https://www.youtube.com/watch?v=fR_SxspaIC8",
+"Bande-annonce",
+4.1,
+1835,
+"Lauriane Escaffre, Yvo Muller",
+"Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
+"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
+],
+[
+"Le Pape en France, au cœur d'un voyage historique",
+"Documentaire",
+"1h15",
+"https://images.monnaie-services.com/movie_poster/120/FREMGJY/MU4G7DV7.webp",
+"1000054484",
+[
+[
+"erm",
+"VF",
+"dim 19h45"
+],
+[
+"alt",
+"VF",
+"dim 18h"
 ]
 ],
 1,
-"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
-"Bande-annonce VOSTFR",
-3.1,
-268,
-"John Hamburg",
-"Robert De Niro, Ben Stiller, Ariana Grande",
-"Un nouveau film de la franchise Mon beau-père et moi."
+"https://www.youtube.com/watch?v=eMSClvTCOqg",
+"Bande-annonce",
+null,
+null,
+"Xavier de Lauzanne",
+"",
+"Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance."
+],
+[
+"Mon fils président",
+"Comédie, Documentaire",
+"1h19",
+"https://images.monnaie-services.com/movie_poster/120/FRE7S67/ZBLKCEBN.webp",
+"1000044336",
+[
+[
+"erm",
+"VF",
+"mer 13h45, 20h20 · jeu 16h15, 20h20 · ven 13h45, 18h15 · sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15"
+],
+[
+"alt",
+"VF",
+"mer 14h, 18h30 · jeu 16h20, 20h40 · ven 14h, 16h30 · sam 15h50, 19h20 · dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50"
+]
+],
+1,
+"https://www.youtube.com/watch?v=PJ6wDr3XMLc",
+"Bande-annonce",
+null,
+null,
+"Mathias Mlekuz",
+"Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
+"Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
+],
+[
+"Samson et Dalila (Metropolitan Opera)",
+"Opera",
+"3h35",
+"https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
+"1000043021",
+[
+[
+"par",
+"VF",
+"sam 17h55"
+],
+[
+"alt",
+"VO",
+"sam 17h55"
+]
+],
+1,
+"https://www.allocine.fr/videos/fichefilm-1000043021/toutes/",
+"Bandes-annonces (Allociné)",
+null,
+null,
+"Darko Tresnjak",
+"Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
+"Dans la Palestine antique, Samson, héros hébreu d'une force légendaire, mène la révolte de son peuple contre les Philistins. La séduisante Dalila, envoyée par le Grand-Prêtre de Dagon, use de tous ses charmes pour découvrir la source de sa puissance. Samson, aveuglé par l'amour, finit par lui révéler son secret.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Un spectacle grandiose pour les yeux et les oreilles : Samson et Dalila déploie un orchestre et des chœurs imposants au service d'une musique envoûtante, dont le célèbre air « Mon cœur s'ouvre à ta voix ». La mise en scène de Darko Tresnjak, sous la direction musicale de Giacomo Sagripanti, met en lumière un duo de choc : la mezzo-soprano Aigul Akhmetshina face au ténor Clay Hilley, dans sa prise de rôle au Met.<br/>Opéra en trois actes, présenté en français sous-titré en français (2 entractes).<br/>Musique Camille Saint-Saëns<br/>Mise en scène Darko Tresnjak<br/>Direction musicale Giacomo Sagripanti Ce programme est un contenu Pathé Live."
 ],
 [
 "Wild Horse Nine",
@@ -242,12 +397,12 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 19h15"
+"mer 16h10, 17h40 · jeu 13h50, 16h20 · ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50"
 ],
 [
 "alt",
 "VO",
-"mar 20h50"
+"mer 20h40 · ven 14h10 · mar 18h30"
 ]
 ],
 0,
@@ -260,6 +415,50 @@ window.PROGRAMME = {
 "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
 ],
 [
+"15/18",
+"Drame",
+"1h45",
+"https://fr.web.img6.acsta.net/c_160_213/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg",
+"1000040172",
+[
+[
+"alt",
+"VF",
+"jeu 20h40 · ven 16h10 · dim 18h10 · lun 16h · mar 14h20"
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/01/17/13/20643296_hd_013.mp4",
+"Bande-annonce",
+3.7,
+548,
+"Cédric Kahn",
+"Zoé Monpart, Malou Khebizi, Kenji Peyran",
+"Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André… tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser."
+],
+[
+"27 ans et demi",
+"Drame, Téléfilm",
+"1h25",
+"https://images.monnaie-services.com/movie_poster/120/FR6PHUO/Q7F1C4DV.webp",
+"327394",
+[
+[
+"erm",
+"VF",
+"mer 13h45 · jeu 20h10 · ven 20h10 · sam 18h · dim 18h · lun 16h10 · mar 20h10"
+]
+],
+1,
+"https://www.youtube.com/watch?v=H0WykKT2YSM",
+"Bande-annonce",
+null,
+null,
+"Léonor Serraille",
+"Andranic Manet, Pascal Rénéric, Ryad Ferrad",
+"Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue… et au passage, un peu du sel de la vie. À 27 ans, Ari commence à douter : et si ce n’était pas lui, mais plutôt le monde qui ne tournait pas rond ?"
+],
+[
 "Comment braquer une banque",
 "Thriller",
 "2h02",
@@ -269,7 +468,7 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 14h"
+"ven 21h10 · dim 20h20"
 ]
 ],
 0,
@@ -291,10 +490,10 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 20h"
+"mer 20h · ven 13h30 · lun 13h50"
 ]
 ],
-1,
+0,
 "https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
 "Bande-annonce VOSTFR",
 4.2,
@@ -304,345 +503,26 @@ window.PROGRAMME = {
 "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
 ],
 [
-"Heart of the Beast",
-"Action",
-"1h41",
-"https://fr.web.img6.acsta.net/c_310_420/img/6f/af/6faf7d9aa879bd9374e773f31db44956.jpg",
-"1000000085",
+"Coup de coeur surprise 1 AFCAE Décembre 2026",
+"Divers",
+"1h49",
+"https://all.web.img.acsta.net/pictures/23/09/15/11/38/1205557.jpg",
+"296674",
 [
 [
 "alt",
-"VF",
-"mar 21h"
+"VO",
+"lun 20h15"
 ]
 ],
 0,
-"https://www.allocine.fr/videos/fichefilm-1000000085/toutes/",
-"Bandes-annonces (Allociné)",
-3.7,
-4023,
-"David Ayer",
-"Brad Pitt, Uber, J.K. Simmons",
-"Après un terrible crash d’avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l’Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu’impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble."
-],
-[
-"L'Affaire Marie-Claire",
-"Drame historique, judiciaire",
-"1h42",
-"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
-"323550",
-[
-[
-"alt",
-"VF",
-"mar 16h20"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/25/15/00/20642715_hd_013.mp4",
+"https://fr.vid.web.acsta.net/nmedia/33/23/08/01/16/19601996_hd_013.mp4",
 "Bande-annonce",
-4.1,
-1835,
-"Lauriane Escaffre, Yvo Muller",
-"Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
-"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
-],
-[
-"La Gradiva",
-"Drame",
-"2h25",
-"https://fr.web.img2.acsta.net/c_310_420/img/23/a7/23a7c2106f6141b87e1381da3beaf635.jpg",
-"318225",
-[
-[
-"alt",
-"VF",
-"mar 20h"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/17/09/26/20643928_hd_013.mp4",
-"Bande-annonce",
-4.0,
-2298,
-"Marine Atlan",
-"Antonia Buresi, Colas Quignard, Suzanne Gerin",
-"Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
-],
-[
-"La Maison de nos rêves",
-"Comédie",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg",
-"1000031247",
-[
-[
-"alt",
-"VF",
-"mar 18h10"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
-"Bande-annonce",
-2.6,
-677,
-"Claude Zidi Jr.",
-"Kev Adams, Chantal Ladesou, Camille Aguilar",
-"Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
-],
-[
-"Les Nuits fauves (Collard, 1992)",
-"Reprise (−12 ans), rencontre et débat",
-"2h06",
-"https://fr.web.img4.acsta.net/c_310_420/img/6a/40/6a40e84e71856f21a70de6d97bb82da5.jpg",
-"7312",
-[
-[
-"alt",
-"VF",
-"mar 18h, 20h30"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/10/22/17/28/20645834_hd_013.mp4",
-"Bande-annonce",
-3.0,
-804,
-"Cyril Collard",
-"Cyril Collard, Romane Bohringer, Carlos Lopez (II)",
-"En 1986, Jean a 30 ans. Il vit avec Laura, 17 ans, une histoire d'amour mouvementée et chaotique. Il se jette dans la vie sans parvenir à faire des choix. Jean est séropositif. La passion que lui porte Laura et la menace qui pèse sur lui, l’amènent peu à peu à s’ouvrir aux autres et au monde. Il apprend à aimer, tout en continuant à dévorer la vie."
-],
-[
-"Moulin",
-"Drame historique",
-"2h14",
-"https://fr.web.img6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
-"1000020311",
-[
-[
-"alt",
-"VF",
-"mar 14h"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/30/10/05/20644676_hd_013.mp4",
-"Bande-annonce",
-3.6,
-2764,
-"László Nemes",
-"Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
-"Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
-],
-[
-"Scrooge",
-"Conte fantastique",
-"1h45",
-"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-"1000034007",
-[
-[
-"alt",
-"VF",
-"mar 16h20, 20h40"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
-"Bande-annonce VOSTFR",
-3.8,
-1138,
-"Ti West",
-"Johnny Depp, Rupert Grint, Daisy Ridley",
-"Pour changer son futur, Scrooge va revivre son passé."
-],
-[
-"Un bon patron",
-"Comédie",
-"1h27",
-"https://fr.web.img3.acsta.net/c_310_420/img/e0/fa/e0fa1b691ed74bcdc54a9761aa33dbb4.jpg",
-"1000031925",
-[
-[
-"alt",
-"VF",
-"mar 14h10"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/10/13/11/02/20645224_hd_013.mp4",
-"Bande-annonce",
-2.5,
-379,
-"Philippe de Chauveron",
-"Didier Bourdon, Catherine Frot, Jean-François Cayrey",
-"En quelques jours seulement, tout semble virer à la catastrophe pour Antoine Blanchet, héritier de l’ancestrale fabrique familiale de balances. Un ex-employé viré qui proteste bruyamment et campe devant l’usine ; Un contremaître qui met en péril la production, parce que sa femme le trompe ; Une stagiaire irrésistible qui fait tourner les têtes… À la veille de recevoir un prix d’excellence censé honorer son usine, il doit, en urgence, sauver l’entreprise et maintenir le calme dans son petit univers bien organisé. Il s’y attelle, à sa manière, paternaliste et autoritaire : en bon patron ?"
-],
-[
-"Un bon petit soldat",
-"Drame",
-"1h42",
-"https://fr.web.img6.acsta.net/c_160_213/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
-"1000027620",
-[
-[
-"erm",
-"VF",
-"mar 19h15"
-]
-],
-1,
-"https://www.youtube.com/watch?v=L0M9XFQZHs0",
-"Bande-annonce",
-4.0,
-500,
-"Stéphane Brizé",
-"Alba Rohrwacher, Vincent Lindon, Sharif Andoura",
-"Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
-],
-[
-"Billie, à la croisée des mondes",
-"Animation",
-"1h43",
-"https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
-"312529",
-[
-[
-"par",
-"VF",
-"mar 20h10"
-],
-[
-"mel",
-"VF",
-"mar 20h"
-],
-[
-"alt",
-"VF",
-"mar 14h, 18h30, 21h"
-]
-],
-2,
-"https://www.allocine.fr/videos/fichefilm-312529/toutes/",
-"Bandes-annonces (Allociné)",
-3.7,
-225,
-"Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
-"Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
-"Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Tombé du ciel",
-"Comédie familiale",
-"1h32",
-"https://fr.web.img3.acsta.net/c_310_420/img/78/a7/78a70db88122966584f6dd674da06a6d.jpg",
-"1000032856",
-[
-[
-"alt",
-"VF",
-"mar 16h40"
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/06/02/18/03/20638756_hd_013.mp4",
-"Bande-annonce",
-3.2,
-3316,
-"Mohamed Hamidi",
-"Ilyes Djadel, Josiane Balasko, Fred Testot",
-"Ilyes mène une vie joyeuse dans la banlieue de Roubaix. Seul problème : le bac. Après avoir échoué deux fois, c’est sa dernière chance de l’avoir et de rendre enfin fier ses parents. Mais un incendie survient pendant le bac blanc, et on l’accuse d’en être à l’origine… Exclu de son lycée, il doit quitter son quartier et aller dans le seul établissement qui l’accepte : le pensionnat catholique de Saint-Albert-le-Grand, en Bourgogne. Entre choc des cultures et quête de rédemption, Ilyes va devoir surmonter ses préjugés… Et ceux des autres."
-]
-],
-"prochainement":[
-[
-"27 ans et demi",
-"Drame, Téléfilm",
-"1h25",
-"https://images.monnaie-services.com/movie_poster/120/FR6PHUO/Q7F1C4DV.webp",
-"327394",
-[
-"erm"
-],
-"2026-12-02",
+null,
+null,
 "",
-0,
-"https://www.youtube.com/watch?v=H0WykKT2YSM",
-"Bande-annonce",
-0,
-null,
-null,
-"Léonor Serraille",
-"Andranic Manet, Pascal Rénéric, Ryad Ferrad",
-"Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue… et au passage, un peu du sel de la vie. À 27 ans, Ari commence à douter : et si ce n’était pas lui, mais plutôt le monde qui ne tournait pas rond ?"
-],
-[
-"Astérix : Le Royaume de Nubie",
-"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
-"1h26",
-"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
-"313265",
-[
-"par",
-"mel",
-"alt"
-],
-"2026-12-02",
 "",
-2,
-"https://www.youtube.com/watch?v=OoObyOm2rfI",
-"Bande-annonce",
-0,
-null,
-null,
-"Alexandre Heboyan",
-"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
-"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
-],
-[
-"Behemoth!",
-"Drame, Musique, Concert",
-"2h07",
-"https://images.monnaie-services.com/movie_poster/120/FRKPUTE/WP3V413Y.webp",
-"1000021740",
-[
-"par"
-],
-"2026-12-02",
-"",
-0,
-"https://www.allocine.fr/videos/fichefilm-1000021740/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-null,
-null,
-"Tony Gilroy",
-"Pedro Pascal, Will Arnett, Eva Victor",
-"Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
-],
-[
-"Claude",
-"Comédie, Familial",
-"1h30",
-"https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
-"1000038378",
-[
-"par",
-"alt"
-],
-"2026-12-02",
-"",
-2,
-"https://www.youtube.com/watch?v=aZPlw_ywJec",
-"Bande-annonce",
-0,
-null,
-null,
-"Clément Michel",
-"André Dussollier, Valérie Donzelli, Kyan Khojandi",
-"Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
+""
 ],
 [
 "Du fioul dans les artères",
@@ -651,14 +531,15 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR5SE5O/AC40CBN5.webp",
 "302095",
 [
-"erm"
+[
+"erm",
+"VF",
+"mer 13h40, 20h15 · jeu 16h, 20h15 · ven 13h40, 15h45 · sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10"
+]
 ],
-"2026-12-02",
-"",
-0,
+1,
 "https://www.youtube.com/watch?v=hpV8k89BZNk",
 "Bande-annonce",
-0,
 null,
 null,
 "Pierre Le Gall",
@@ -672,189 +553,20 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
 "1000031164",
 [
-"erm"
+[
+"erm",
+"VO",
+"mer 13h30, 20h20 · jeu 16h10, 20h20 · ven 13h30, 18h10 · sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10"
+]
 ],
-"2026-12-02",
-"",
-0,
+1,
 "https://www.allocine.fr/videos/fichefilm-1000031164/toutes/",
 "Bandes-annonces (Allociné)",
-0,
 null,
 null,
 "Pawel Pawlikowski",
 "Sandra Hüller, Hanns Zischler, August Diehl",
 "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
-],
-[
-"Gruffalo, de père en fils",
-"Animation",
-"0h53",
-"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
-"1000052290",
-[
-"par",
-"mel"
-],
-"2026-12-02",
-"",
-2,
-"https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-3.2,
-2,
-"Jakob Schuh, Max Lang, Johannes Weiland",
-"Zabou Breitman",
-"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
-],
-[
-"Le Noël d'Ernest et Célestine",
-"Animation, Familial, Aventure, Comédie",
-"1h11",
-"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
-"1000041096",
-[
-"erm"
-],
-"2026-12-02",
-"",
-2,
-"https://www.youtube.com/watch?v=HuHGcT1eE_o",
-"Bande-annonce",
-0,
-3.0,
-5,
-"Aurélie Raphaël",
-"",
-"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
-],
-[
-"Little Miss Sunshine",
-"Comédie, Drame, Chronique, Social, satirique",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
-"109815",
-[
-"erm"
-],
-"2026-12-02",
-"",
-0,
-"https://www.allocine.fr/videos/fichefilm-109815/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-4.1,
-54349,
-"Jonathan Dayton, Valerie Faris",
-"Abigail Breslin, Greg Kinnear, Paul Dano",
-"L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
-],
-[
-"Mon fils président",
-"Comédie, Documentaire",
-"1h19",
-"https://images.monnaie-services.com/movie_poster/120/FRE7S67/ZBLKCEBN.webp",
-"1000044336",
-[
-"erm"
-],
-"2026-12-02",
-"",
-0,
-"https://www.youtube.com/watch?v=PJ6wDr3XMLc",
-"Bande-annonce",
-0,
-null,
-null,
-"Mathias Mlekuz",
-"Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
-"Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
-],
-[
-"Quelques mots d'amour",
-"Comédie dramatique",
-"1h37",
-"https://all.web.img.acsta.net/img/d2/e4/d2e423fe953024eca9f0ebb7b2552db2.jpg",
-"1000036515",
-[
-"alt"
-],
-"2026-12-02",
-"",
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/23/10/44/20643573_hd_013.mp4",
-"Bande-annonce",
-0,
-4.0,
-1220,
-"Rudi Rosenberg",
-"Hafsia Herzi, Nour Salam, Ella Bedoucha",
-"Sarcelles, 1995. Erika élève seule ses deux enfants. Sa fille Abigaëlle se persuade que son père, qu’elle n’a jamais connu, l’aime en silence quelque part. Lorsqu’elle se met en tête de le retrouver, Erika se sent obligée de l’aider, tout en cherchant à la protéger. En grandissant, la quête d’Abigaëlle se transforme en obsession, entraînant avec elle sa mère, sa meilleure amie, et tous ceux qui comptent."
-],
-[
-"Un peu avant minuit",
-"Drame",
-"1h47",
-"https://images.monnaie-services.com/movie_poster/120/FRHVBEV/KOSUET99.webp",
-"1000031015",
-[
-"erm"
-],
-"2026-12-02",
-"",
-0,
-"https://www.youtube.com/watch?v=SmTFQexauwI",
-"Bande-annonce",
-0,
-null,
-null,
-"Nicolas Pariser",
-"Melvil Poupaud, Chiara Mastroianni, Golshifteh Farahani",
-"Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
-],
-[
-"Violent Night 2",
-"Action, Comédie, Thriller",
-"1h50",
-"https://images.monnaie-services.com/movie_poster/120/FRHMHWK/SBV8Y5EB.webp",
-"312651",
-[
-"par",
-"alt"
-],
-"2026-12-02",
-"",
-0,
-"https://www.allocine.fr/videos/fichefilm-312651/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-null,
-null,
-"Tommy Wirkola",
-"David Harbour, Kristen Bell, Jared Harris",
-"Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
-],
-[
-"Ruy Blas (Comédie-Française)",
-"Theatre",
-"3h05",
-"https://images.monnaie-services.com/movie_poster/120/FRA3IE8/KK8X5H2W.webp",
-"1000047295",
-[
-"par"
-],
-"2026-12-03",
-"20h10",
-0,
-"https://www.allocine.fr/videos/fichefilm-1000047295/toutes/",
-"Bandes-annonces (Allociné)",
-1,
-null,
-null,
-"Dominique Thiel, Julie Duclos",
-"La troupe de la Comédie-Française",
-"Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… <br/><br/>— Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu.  <br/><br/>Durée 3h05 avec 1 entracte"
 ],
 [
 "Gabin",
@@ -863,14 +575,15 @@ null,
 "https://fr.web.img4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
 "298873",
 [
-"erm"
+[
+"erm",
+"VF",
+"jeu 13h50 · sam 13h50 · lun 16h25 · mar 16h25"
+]
 ],
-"2026-12-03",
-"",
 0,
 "https://www.youtube.com/watch?v=IqYpg686N68",
 "Bande-annonce",
-0,
 3.9,
 282,
 "Maxence Voiseux",
@@ -878,46 +591,26 @@ null,
 "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
 ],
 [
-"VOYAGE DANS LE GRAND OUEST AMÉRICAIN",
-"",
-"2h00",
-"",
-"",
+"Heart of the Beast",
+"Action",
+"1h41",
+"https://fr.web.img6.acsta.net/c_310_420/img/6f/af/6faf7d9aa879bd9374e773f31db44956.jpg",
+"1000000085",
 [
-"erm"
+[
+"alt",
+"VF",
+"jeu 20h50 · dim 20h10"
+]
 ],
-"2026-12-04",
-"20h20",
 0,
-"https://www.youtube.com/results?search_query=VOYAGE+DANS+LE+GRAND+OUEST+AMÉRICAIN+bande+annonce",
-"Bande-annonce",
-1,
-null,
-null,
-"Voyage dans le grand ouest américain",
-"",
-"A l'occasion du salon du livre NATURE ET AVENTURE de Barbizon, Cinéparadis s'associe à l'événement et vous propose une soirée spéciale autour du film VOYAGE DANS LE GRAND OUEST AMERICAIN de Christophe RAYLAT \r\n \r\nNous accompagnons Louis-Marie Blanchard sur le chemin de John Muir (1838–1914), naturaliste pionnier et l'un des pères fondateurs des parcs nationaux américains et de l'écologie.\r\nDes grands parcs de la Sierra Nevada, en passant par les anciens villages fantômes de la ruée vers l'or, jusqu'aux forêts sauvages et brumeuses d'Alaska, voici une réflexion poétique et engagée sur la wilderness (la nature sauvage absolue) et la façon dont ces espaces protégés résistent face à la fréquentation humaine et au changement climatique. \r\n \r\nNous aurons la chance d'accueillir Louis-Marie Blanchard auteur, conférencier, aventurier, photographe et réalisateur \r\nSoirée proposée par Rémy Marion, Fondateur du Salon du livre NATURE ET AVENTURE de Barbizon les 5 et 6 décembre 2026. \r\n"
-],
-[
-"Samson et Dalila (Metropolitan Opera)",
-"Opera",
-"3h35",
-"https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
-"1000043021",
-[
-"par"
-],
-"2026-12-05",
-"17h55",
-0,
-"https://www.allocine.fr/videos/fichefilm-1000043021/toutes/",
+"https://www.allocine.fr/videos/fichefilm-1000000085/toutes/",
 "Bandes-annonces (Allociné)",
-1,
-null,
-null,
-"Darko Tresnjak",
-"Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
-"Dans la Palestine antique, Samson, héros hébreu d'une force légendaire, mène la révolte de son peuple contre les Philistins. La séduisante Dalila, envoyée par le Grand-Prêtre de Dagon, use de tous ses charmes pour découvrir la source de sa puissance. Samson, aveuglé par l'amour, finit par lui révéler son secret.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Un spectacle grandiose pour les yeux et les oreilles : Samson et Dalila déploie un orchestre et des chœurs imposants au service d'une musique envoûtante, dont le célèbre air « Mon cœur s'ouvre à ta voix ». La mise en scène de Darko Tresnjak, sous la direction musicale de Giacomo Sagripanti, met en lumière un duo de choc : la mezzo-soprano Aigul Akhmetshina face au ténor Clay Hilley, dans sa prise de rôle au Met.<br/>Opéra en trois actes, présenté en français sous-titré en français (2 entractes).<br/>Musique Camille Saint-Saëns<br/>Mise en scène Darko Tresnjak<br/>Direction musicale Giacomo Sagripanti Ce programme est un contenu Pathé Live."
+3.7,
+4023,
+"David Ayer",
+"Brad Pitt, Uber, J.K. Simmons",
+"Après un terrible crash d’avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l’Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu’impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble."
 ],
 [
 "La Bola Negra",
@@ -926,14 +619,15 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
 "1000024810",
 [
-"erm"
+[
+"erm",
+"VO",
+"dim 16h30"
+]
 ],
-"2026-12-06",
-"16h30",
 0,
 "https://www.allocine.fr/videos/fichefilm-1000024810/toutes/",
 "Bandes-annonces (Allociné)",
-1,
 null,
 null,
 "Javier Calvo, Javier Ambrossi",
@@ -941,25 +635,541 @@ null,
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
 ],
 [
-"Le Pape en France, au cœur d'un voyage historique",
-"Documentaire",
-"1h15",
-"https://images.monnaie-services.com/movie_poster/120/FREMGJY/MU4G7DV7.webp",
-"1000054484",
+"La Maison de nos rêves",
+"Comédie",
+"1h30",
+"https://fr.web.img6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg",
+"1000031247",
 [
-"erm"
+[
+"alt",
+"VF",
+"jeu 16h30 · sam 14h · dim 14h20 · lun 14h10"
+]
 ],
-"2026-12-06",
-"19h45",
 0,
-"https://www.youtube.com/watch?v=eMSClvTCOqg",
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
 "Bande-annonce",
-1,
-null,
-null,
-"Xavier de Lauzanne",
+2.6,
+677,
+"Claude Zidi Jr.",
+"Kev Adams, Chantal Ladesou, Camille Aguilar",
+"Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
+],
+[
+"Les Misérables",
+"Drame historique",
+"2h58",
+"https://fr.web.img2.acsta.net/c_310_420/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg",
+"326160",
+[
+[
+"alt",
+"VF",
+"jeu 14h20 · lun 20h"
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/01/10/45/20643059_hd_013.mp4",
+"Bande-annonce",
+4.1,
+4123,
+"Fred Cavayé",
+"Vincent Lindon, Tahar Rahim, Camille Cottin",
+"Libéré après 19 ans de bagne pour le vol d’un pain, Jean Valjean décide de changer de vie et de faire le bien autour de lui. Sous une fausse identité, il devient avec le temps un notable respecté de tous. Venant en aide à Fantine, une ouvrière mourante, il promet de sauver sa fille, Cosette, des griffes des cruels Thénardier. Mais son passé le rattrape : l’inspecteur Javert, un policier implacable au passé lui aussi tourmenté, le traque sans relâche afin de le renvoyer au bagne. Dans un Paris en pleine révolution, Valjean doit lutter pour protéger Cosette et achever sa rédemption, entre sacrifices et quête de justice."
+],
+[
+"Ma toute petite école",
+"Documentaire",
+"1h28",
+"https://all.web.img.acsta.net/img/54/a7/54a7b09464573f6df8a94e9ca2cd629e.jpg",
+"1000005161",
+[
+[
+"alt",
+"VF",
+"mer 16h30 · ven 14h20 · dim 11h10 · mar 16h"
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/08/10/50/20640477_hd_013.mp4",
+"Bande-annonce",
+3.9,
+85,
+"Pascal Plisson",
 "",
-"Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance."
+"Nichée à 1 600 mètres d’altitude dans le minuscule hameau de La Gurraz (35 habitants), en Haute Tarentaise, se trouve la plus petite école de France : huit élèves, de la maternelle au CM2, un seul lieu de savoir et de vie. Le film s’invite dans la vie de ces enfants, de leur unique enseignante et de leurs familles qui, chaque année, font face à la même question : faute d’un nombre suffisant d’élèves, l’école fermera-t-elle ?"
+],
+[
+"Moulin",
+"Drame historique",
+"2h14",
+"https://fr.web.img6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
+"1000020311",
+[
+[
+"alt",
+"VF",
+"mer 20h30 · ven 14h · dim 20h · mar 14h10"
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/30/10/05/20644676_hd_013.mp4",
+"Bande-annonce",
+3.6,
+2764,
+"László Nemes",
+"Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
+"Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
+],
+[
+"Papa où t'es ?",
+"Documentaire",
+"1h41",
+"https://fr.web.img6.acsta.net/c_310_420/img/2d/5b/2d5be7939e2b342391de951db5694ca7.jpg",
+"1000051934",
+[
+[
+"alt",
+"VF",
+"mer 18h30 · dim 20h20"
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/16/12/50/20643876_hd_013.mp4",
+"Bande-annonce",
+4.3,
+682,
+"Basile Monnot, Samy Bouyssié",
+"Nicolas Trouvé",
+"À 27 ans, Nicolas n’a presque aucun souvenir de son enfance et n’a jamais connu son père. Séparé de sa mère à l’âge de trois ans, il a grandi placé entre familles d’accueil et foyers. Décidé à retrouver ce père qui l’a abandonné à la naissance, Nicolas récupère son dossier de l’Aide sociale à l’enfance et se lance sur sa trace. Une enquête qui va le mener jusqu’au Sénégal, à la rencontre de sa famille et d’une histoire qu’il connaît à peine."
+],
+[
+"Quelques mots d'amour",
+"Comédie dramatique",
+"1h37",
+"https://all.web.img.acsta.net/img/d2/e4/d2e423fe953024eca9f0ebb7b2552db2.jpg",
+"1000036515",
+[
+[
+"alt",
+"VF",
+"jeu 18h · dim 18h10 · lun 14h · mar 20h30"
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/23/10/44/20643573_hd_013.mp4",
+"Bande-annonce",
+4.0,
+1220,
+"Rudi Rosenberg",
+"Hafsia Herzi, Nour Salam, Ella Bedoucha",
+"Sarcelles, 1995. Erika élève seule ses deux enfants. Sa fille Abigaëlle se persuade que son père, qu’elle n’a jamais connu, l’aime en silence quelque part. Lorsqu’elle se met en tête de le retrouver, Erika se sent obligée de l’aider, tout en cherchant à la protéger. En grandissant, la quête d’Abigaëlle se transforme en obsession, entraînant avec elle sa mère, sa meilleure amie, et tous ceux qui comptent."
+],
+[
+"Ruy Blas (Comédie-Française)",
+"Theatre",
+"3h05",
+"https://images.monnaie-services.com/movie_poster/120/FRA3IE8/KK8X5H2W.webp",
+"1000047295",
+[
+[
+"par",
+"VF",
+"jeu 20h10"
+]
+],
+1,
+"https://www.allocine.fr/videos/fichefilm-1000047295/toutes/",
+"Bandes-annonces (Allociné)",
+null,
+null,
+"Dominique Thiel, Julie Duclos",
+"La troupe de la Comédie-Française",
+"Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… <br/><br/>— Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu.  <br/><br/>Durée 3h05 avec 1 entracte"
+],
+[
+"Un bon petit soldat",
+"Drame",
+"1h42",
+"https://fr.web.img6.acsta.net/c_160_213/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
+"1000027620",
+[
+[
+"erm",
+"VF",
+"mer 15h50, 18h10 · jeu 13h45, 18h10 · ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h"
+]
+],
+0,
+"https://www.youtube.com/watch?v=L0M9XFQZHs0",
+"Bande-annonce",
+4.0,
+500,
+"Stéphane Brizé",
+"Alba Rohrwacher, Vincent Lindon, Sharif Andoura",
+"Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
+],
+[
+"Un peu avant minuit",
+"Drame",
+"1h47",
+"https://images.monnaie-services.com/movie_poster/120/FRHVBEV/KOSUET99.webp",
+"1000031015",
+[
+[
+"erm",
+"VF",
+"mer 13h40, 20h · jeu 16h30, 18h10 · ven 13h40, 20h · sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h"
+]
+],
+1,
+"https://www.youtube.com/watch?v=SmTFQexauwI",
+"Bande-annonce",
+null,
+null,
+"Nicolas Pariser",
+"Melvil Poupaud, Chiara Mastroianni, Golshifteh Farahani",
+"Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
+],
+[
+"Violent Night 2",
+"Action, Comédie",
+"1h50",
+"https://all.web.img.acsta.net/img/5c/71/5c713bfabf643dd093071a507cb30c5a.jpg",
+"312651",
+[
+[
+"alt",
+"VF",
+"mer 16h, 20h50 · jeu 18h30, 20h50 · ven 18h50, 21h10 · sam 16h10, 21h10 · dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50"
+]
+],
+1,
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/07/17/11/20641795_hd_013.mp4",
+"Bande-annonce",
+null,
+null,
+"Tommy Wirkola",
+"David Harbour, Kristen Bell, Jared Harris",
+"Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
+],
+[
+"Voyage Dans Le Grand Ouest Américain",
+"",
+"2h00",
+"",
+"",
+[
+[
+"erm",
+"VF",
+"ven 20h20"
+]
+],
+1,
+"https://www.youtube.com/results?search_query=Voyage+Dans+Le+Grand+Ouest+Américain+bande+annonce",
+"Bande-annonce",
+null,
+null,
+"Voyage dans le grand ouest américain",
+"",
+"A l'occasion du salon du livre NATURE ET AVENTURE de Barbizon, Cinéparadis s'associe à l'événement et vous propose une soirée spéciale autour du film VOYAGE DANS LE GRAND OUEST AMERICAIN de Christophe RAYLAT \r\n \r\nNous accompagnons Louis-Marie Blanchard sur le chemin de John Muir (1838–1914), naturaliste pionnier et l'un des pères fondateurs des parcs nationaux américains et de l'écologie.\r\nDes grands parcs de la Sierra Nevada, en passant par les anciens villages fantômes de la ruée vers l'or, jusqu'aux forêts sauvages et brumeuses d'Alaska, voici une réflexion poétique et engagée sur la wilderness (la nature sauvage absolue) et la façon dont ces espaces protégés résistent face à la fréquentation humaine et au changement climatique. \r\n \r\nNous aurons la chance d'accueillir Louis-Marie Blanchard auteur, conférencier, aventurier, photographe et réalisateur \r\nSoirée proposée par Rémy Marion, Fondateur du Salon du livre NATURE ET AVENTURE de Barbizon les 5 et 6 décembre 2026. \r\n"
+],
+[
+"Astérix : Le Royaume de Nubie",
+"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
+"1h26",
+"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
+"313265",
+[
+[
+"par",
+"VF",
+"mer 13h40, 15h50, 18h, 20h15 · jeu 13h40, 16h, 20h30 · ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15"
+],
+[
+"mel",
+"VF",
+"mer 13h40, 15h45, 19h30 · jeu 13h40, 18h, 19h50 · ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10"
+],
+[
+"alt",
+"VF",
+"mer 14h20, 16h20, 18h20 · jeu 16h, 18h20 · ven 17h, 19h, 21h · sam 14h20, 16h20, 18h20, 21h · dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50"
+]
+],
+2,
+"https://www.youtube.com/watch?v=OoObyOm2rfI",
+"Bande-annonce",
+null,
+null,
+"Alexandre Heboyan",
+"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
+"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
+],
+[
+"Billie, à la croisée des mondes",
+"Animation",
+"1h43",
+"https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
+"312529",
+[
+[
+"par",
+"VF",
+"mer 13h30, 16h30, 18h10, 20h30 · jeu 13h30, 16h40, 18h15 · ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20"
+],
+[
+"mel",
+"VF",
+"mer 13h30, 16h30, 20h · jeu 15h40, 17h30, 20h · ven 16h30, 18h, 20h50 · sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h"
+],
+[
+"alt",
+"VF",
+"mer 14h10, 16h20, 18h30 · jeu 14h, 16h10, 18h10 · ven 18h30, 21h10 · sam 14h10, 16h20, 18h30, 21h10 · dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30"
+]
+],
+2,
+"https://www.allocine.fr/videos/fichefilm-312529/toutes/",
+"Bandes-annonces (Allociné)",
+3.7,
+225,
+"Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+"Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
+"Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
+],
+[
+"Claude",
+"Comédie, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
+"1000038378",
+[
+[
+"par",
+"VF",
+"mer 13h40, 15h50, 20h30 · jeu 13h40, 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40"
+],
+[
+"alt",
+"VF",
+"mer 14h10, 16h10, 20h50 · jeu 14h, 18h40, 20h40 · ven 14h20, 16h20, 18h20 · sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h"
+]
+],
+2,
+"https://www.youtube.com/watch?v=aZPlw_ywJec",
+"Bande-annonce",
+null,
+null,
+"Clément Michel",
+"André Dussollier, Valérie Donzelli, Kyan Khojandi",
+"Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
+],
+[
+"Gruffalo, de père en fils",
+"Animation",
+"0h53",
+"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+"1000052290",
+[
+[
+"par",
+"VF",
+"mer 14h · dim 11h"
+],
+[
+"mel",
+"VF",
+"dim 14h"
+]
+],
+2,
+"https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
+"Bandes-annonces (Allociné)",
+3.2,
+2,
+"Jakob Schuh, Max Lang, Johannes Weiland",
+"Zabou Breitman",
+"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
+],
+[
+"Alien, le huitième passager",
+"Science fiction, Épouvante-horreur",
+"1h56",
+"https://all.web.img.acsta.net/medias/nmedia/18/35/14/60/18363837.jpg",
+"62",
+[
+[
+"alt",
+"VO",
+"dim 18h"
+]
+],
+2,
+"https://www.allocine.fr/videos/fichefilm-62/toutes/",
+"Bandes-annonces (Allociné)",
+4.4,
+51611,
+"Ridley Scott",
+"Sigourney Weaver, Tom Skerritt, Veronica Cartwright",
+"Le vaisseau commercial Nostromo et son équipage, sept hommes et femmes, rentrent sur Terre avec une importante cargaison de minerai. Mais lors d'un arrêt forcé sur une planète déserte, l'officier Kane se fait agresser par une forme de vie inconnue, une arachnide qui étouffe son visage.Après que le docteur de bord lui retire le spécimen, l'équipage retrouve le sourire et dîne ensemble. Jusqu'à ce que Kane, pris de convulsions, voit son abdomen perforé par un corps étranger vivant, qui s'échappe dans les couloirs du vaisseau..."
+],
+[
+"Le Corset",
+"Animation",
+"1h30",
+"https://fr.web.img6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
+"321790",
+[
+[
+"alt",
+"VF",
+"dim 10h50"
+]
+],
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/25/11/55/20640472_hd_013.mp4",
+"Bande-annonce",
+4.4,
+2102,
+"Louis Clichy",
+"Gary Clichy, Rod Paradot, Brune Moulin",
+"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
+],
+[
+"Le Noël d'Ernest et Célestine",
+"Animation",
+"1h11",
+"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+"1000041096",
+[
+[
+"erm",
+"VF",
+"mer 15h45 · sam 16h10 · dim 13h40"
+]
+],
+2,
+"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"Bande-annonce",
+3.0,
+5,
+"Aurélie Raphaël",
+"",
+"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
+],
+[
+"Malfaisante",
+"Épouvante-horreur (−12 ans)",
+"1h34",
+"https://fr.web.img3.acsta.net/c_310_420/img/9e/c5/9ec5c971224bc443153c1a8da6c73e07.jpg",
+"1000023068",
+[
+[
+"alt",
+"VF",
+"sam 14h10 · mar 21h"
+]
+],
+2,
+"https://www.allocine.fr/videos/fichefilm-1000023068/toutes/",
+"Bandes-annonces (Allociné)",
+1.9,
+887,
+"Rob Savage",
+"Jessica Chastain, Jay Duplass, Arabella Olivia Clark",
+"MALFAISANTE nous entraine dans l’univers de la très jeune Bela, dont le quotidien se détériore de jour en jour en raison de la relation qu’elle entretient, au cœur de sa propre maison, avec une entité malveillante qui ressemble étrangement à sa propre mère."
+],
+[
+"Mochy",
+"Animation",
+"1h25",
+"https://fr.web.img2.acsta.net/c_310_420/img/2e/29/2e292d36aa0d7fc0efb2e1d08578357d.jpg",
+"1000013643",
+[
+[
+"alt",
+"VF",
+"sam 16h · dim 11h10"
+]
+],
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/07/29/15/06/20641525_hd_013.mp4",
+"Bande-annonce",
+3.3,
+176,
+"Jérémie Degruson, Yanis Belaid",
+"Axel Auriant, Olivier Chauvel, Fanny Chelim",
+"Mochy est un jeune chien au grand cœur… mais il n’a pas un physique facile… Ça ne l’empêche pas d’avoir un rêve : participer au concours du plus beau chien. Défiant tous les obstacles, il va tout faire pour réaliser ce projet fou avec le secret espoir d’y trouver l’humain qui l’aimera pour la vie."
+],
+[
+"Petite Casbah",
+"Animation, Famille",
+"1h24",
+"https://all.web.img.acsta.net/img/17/54/17541c911a486e7b1a8a08911805be6e.jpg",
+"1000047512",
+[
+[
+"alt",
+"VF",
+"sam 14h · dim 11h10"
+]
+],
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/28/09/55/20639366_hd_013.mp4",
+"Bande-annonce",
+3.5,
+36,
+"Antoine Colomb",
+"Alicia Hava, Céline Ronte, Magali Rosenzweig",
+"Algérie, juin 1955.Khadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger.Suite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête."
+],
+[
+"Spider-Man: \"Brand New\" Brand New Day",
+"Science fiction, Action, Aventure",
+"2h37",
+"https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
+"1000055612",
+[
+[
+"alt",
+"VF",
+"ven 20h30 · sam 14h30"
+]
+],
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/03/18/13/54/20635351_hd_013.mp4",
+"Bande-annonce",
+null,
+null,
+"Destin Daniel Cretton",
+"Tom Holland, Zendaya, Sadie Sink",
+""
+]
+],
+"prochainement":[
+[
+"Behemoth!",
+"Drame, Musique, Concert",
+"2h07",
+"https://images.monnaie-services.com/movie_poster/120/FRKPUTE/WP3V413Y.webp",
+"1000021740",
+[
+"par"
+],
+"2026-12-09",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000021740/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Tony Gilroy",
+"Pedro Pascal, Will Arnett, Eva Victor",
+"Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
 ],
 [
 "Changer l'eau des fleurs",
@@ -1002,6 +1212,27 @@ null,
 "Alessandro Carloni, Erica Rivinoja",
 "Bill Hader, Xochitl Gomez, Matt Berry",
 "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville."
+],
+[
+"Little Miss Sunshine",
+"Comédie, Drame, Chronique, Social, satirique",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
+"109815",
+[
+"erm"
+],
+"2026-12-09",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-109815/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+4.1,
+54349,
+"Jonathan Dayton, Valerie Faris",
+"Abigail Breslin, Greg Kinnear, Paul Dano",
+"L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
 ],
 [
 "Wildwood la prophétie de la forêt",
@@ -1236,28 +1467,6 @@ null,
 "Robert Eggers",
 "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
 "Une plongée sombre et envoûtante dans un univers où la dévotion se heurte à la damnation, et où les ténèbres qui habitent les hommes finissent par se révéler."
-],
-[
-"Le Corset",
-"Animation, Familial, Drame",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
-"321790",
-[
-"par",
-"mel"
-],
-"2027-01-09",
-"",
-2,
-"https://www.youtube.com/watch?v=hBG2AybVRXg",
-"Bande-annonce",
-0,
-4.4,
-2102,
-"Louis Clichy",
-"Gary Clichy, Rod Paradot, Brune Moulin",
-"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
 ],
 [
 "Le Faux Soir",

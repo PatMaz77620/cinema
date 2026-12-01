@@ -300,7 +300,8 @@
   "affiche": "https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
   "allocine": "1000052290",
   "cat": 2,
-  "etranger": true
+  "etranger": true,
+  "sortie": "20261125"
  },
  "À la poursuite de l'Affreunard": {
   "genre": "Animation",
@@ -355,7 +356,8 @@
   "affiche": "https://fr.web.img3.acsta.net/c_310_420/img/9e/c5/9ec5c971224bc443153c1a8da6c73e07.jpg",
   "allocine": "1000023068",
   "cat": 2,
-  "etranger": true
+  "etranger": true,
+  "sortie": "20261014"
  },
  "Femmes des Terres": {
   "genre": "Documentaire",
@@ -364,5 +366,176 @@
   "allocine": "",
   "cat": 0,
   "sortie": "20251201"
+ },
+ "Fatherland": {
+  "genre": "Drame, Histoire",
+  "duree": "1h22",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
+  "allocine": "1000031164",
+  "cat": 0,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "Un peu avant minuit": {
+  "genre": "Drame",
+  "duree": "1h47",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRHVBEV/KOSUET99.webp",
+  "allocine": "1000031015",
+  "cat": 0,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "Du fioul dans les artères": {
+  "genre": "Drame, Romance",
+  "duree": "1h31",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR5SE5O/AC40CBN5.webp",
+  "allocine": "302095",
+  "cat": 0,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "Mon fils président": {
+  "genre": "Comédie, Documentaire",
+  "duree": "1h19",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRE7S67/ZBLKCEBN.webp",
+  "allocine": "1000044336",
+  "cat": 0,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "27 ans et demi": {
+  "genre": "Drame, Téléfilm",
+  "duree": "1h25",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR6PHUO/Q7F1C4DV.webp",
+  "allocine": "327394",
+  "cat": 0,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "Voyage Dans Le Grand Ouest Américain": {
+  "genre": "",
+  "duree": "2h00",
+  "affiche": "",
+  "allocine": "",
+  "cat": 0,
+  "sortie": "20261204",
+  "auto": true
+ },
+ "La Bola Negra": {
+  "genre": "Drame, Guerre",
+  "duree": "2h35",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
+  "allocine": "1000024810",
+  "cat": 0,
+  "sortie": "20261216",
+  "auto": true
+ },
+ "Le Pape en France, au cœur d'un voyage historique": {
+  "genre": "Documentaire",
+  "duree": "1h15",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FREMGJY/MU4G7DV7.webp",
+  "allocine": "1000054484",
+  "cat": 0,
+  "sortie": "20261206",
+  "auto": true
+ },
+ "Astérix : Le Royaume de Nubie": {
+  "genre": "Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
+  "duree": "1h26",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
+  "allocine": "313265",
+  "cat": 2,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "Claude": {
+  "genre": "Comédie, Familial",
+  "duree": "1h30",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
+  "allocine": "1000038378",
+  "cat": 2,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "Ruy Blas (Comédie-Française)": {
+  "genre": "Theatre",
+  "duree": "3h05",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRA3IE8/KK8X5H2W.webp",
+  "allocine": "1000047295",
+  "cat": 0,
+  "sortie": "20261203",
+  "auto": true
+ },
+ "Samson et Dalila (Metropolitan Opera)": {
+  "genre": "Opera",
+  "duree": "3h35",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
+  "allocine": "1000043021",
+  "cat": 0,
+  "sortie": "20261205",
+  "auto": true
+ },
+ "Alien, le huitième passager": {
+  "genre": "Science fiction, Épouvante-horreur",
+  "duree": "1h56",
+  "affiche": "https://all.web.img.acsta.net/medias/nmedia/18/35/14/60/18363837.jpg",
+  "allocine": "62",
+  "cat": 2,
+  "sortie": "19790912",
+  "auto": true
+ },
+ "Coup de coeur surprise 1 AFCAE Décembre 2026": {
+  "genre": "Divers",
+  "duree": "1h49",
+  "affiche": "https://all.web.img.acsta.net/pictures/23/09/15/11/38/1205557.jpg",
+  "allocine": "296674",
+  "cat": 0,
+  "sortie": "",
+  "auto": true
+ },
+ "Violent Night 2": {
+  "genre": "Action, Comédie",
+  "duree": "1h50",
+  "affiche": "https://all.web.img.acsta.net/img/5c/71/5c713bfabf643dd093071a507cb30c5a.jpg",
+  "allocine": "312651",
+  "cat": 0,
+  "sortie": "20261202",
+  "auto": true
+ },
+ "Ma toute petite école": {
+  "genre": "Documentaire",
+  "duree": "1h28",
+  "affiche": "https://all.web.img.acsta.net/img/54/a7/54a7b09464573f6df8a94e9ca2cd629e.jpg",
+  "allocine": "1000005161",
+  "cat": 0,
+  "sortie": "20261104",
+  "auto": true
+ },
+ "Quelques mots d'amour": {
+  "genre": "Comédie dramatique",
+  "duree": "1h37",
+  "affiche": "https://all.web.img.acsta.net/img/d2/e4/d2e423fe953024eca9f0ebb7b2552db2.jpg",
+  "allocine": "1000036515",
+  "cat": 0,
+  "sortie": "20261028",
+  "auto": true
+ },
+ "Petite Casbah": {
+  "genre": "Animation, Famille",
+  "duree": "1h24",
+  "affiche": "https://all.web.img.acsta.net/img/17/54/17541c911a486e7b1a8a08911805be6e.jpg",
+  "allocine": "1000047512",
+  "cat": 2,
+  "sortie": "20261014",
+  "auto": true
+ },
+ "Spider-Man: \"Brand New\" Brand New Day": {
+  "genre": "Science fiction, Action, Aventure",
+  "duree": "2h37",
+  "affiche": "https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
+  "allocine": "1000055612",
+  "cat": 2,
+  "sortie": "20261202",
+  "auto": true
  }
 }

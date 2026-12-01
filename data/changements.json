@@ -34,5 +34,67 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-01 19:43",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Nouveau à l'affiche : « 15/18 » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Coup de coeur surprise 1 AFCAE Décembre 2026 » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Les Misérables » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Ma toute petite école » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Papa où t'es ? » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Voyage Dans Le Grand Ouest Américain » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Alien, le huitième passager » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Malfaisante » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Mochy » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Petite Casbah » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Spider-Man: \"Brand New\" Brand New Day » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "« Behemoth! » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« Little Miss Sunshine » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« VOYAGE DANS LE GRAND OUEST AMÉRICAIN » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   }
+  ]
  }
 ]
