@@ -16,8 +16,11 @@ import datetime as dt, json, sys, zoneinfo
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-SALLES = {"erm": "l'Ermitage", "par": "au CinéParadis", "mel": "au Méliès", "alt": "à l'AlTiCiné"}
-NOMS = {"erm": "Ermitage", "par": "CinéParadis", "mel": "Méliès", "alt": "AlTiCiné"}
+# toujours le nom du cinéma suivi de sa ville
+SALLES = {"erm": "à l'Ermitage Fontainebleau", "par": "au CinéParadis Fontainebleau", "mel": "au Méliès Nemours",
+          "alt": "à l'AlTiCiné Montargis"}
+NOMS = {"erm": "Ermitage Fontainebleau", "par": "CinéParadis Fontainebleau", "mel": "Méliès Nemours",
+        "alt": "AlTiCiné Montargis"}
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre",
         "octobre", "novembre", "décembre"]
@@ -34,7 +37,7 @@ def seance(s):  # "2026-12-01 16h45 VO" -> "mardi 1er décembre à 16h45 (VO)"
 
 
 def dans(code):
-    return SALLES[code] if code != "erm" else "à l'Ermitage"
+    return SALLES[code]
 
 
 def comparer(a, b, maintenant):
