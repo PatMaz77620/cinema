@@ -96,5 +96,23 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-02 00:53",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « Le Cid (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 7 mars",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Les Femmes Savantes (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 23 mai",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Les Fausses Confidences (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau) — sortie le jeudi 1er juillet",
+    "cat": 0
+   }
+  ]
  }
 ]

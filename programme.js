@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 2 décembre au mardi 8 décembre 2026",
-"maj":"mardi 1er décembre 2026 à 20h47",
+"maj":"mercredi 2 décembre 2026 à 00h53",
 "note":"",
 "films":[
 [
@@ -1595,6 +1595,29 @@ null,
 "Venise, ses canaux, ses superstitions. Après avoir arpenté pendant des années les rues de la Cité des Doges, Nero, un chat noir au passé bien rempli, commence à se demander s’il a vraiment mené les bonnes vies. Endetté comme jamais auprès de Rocco - le parrain de la pègre locale - il se retrouve dans une situation tellement délicate qu’il n’a plus d’autre choix que de nouer une amitié aussi improbable qu’essentielle qui pourrait enfin lui révéler sa véritable raison d’être… A moins que Venise n’ait le dernier mot !"
 ],
 [
+"Le Cid (Comédie-Française)",
+"Drame, Theatre",
+"2h20",
+"https://images.monnaie-services.com/movie_poster/120/FRVQCPK/9QIM2O3Y.webp",
+"1000033563",
+[
+"erm",
+"par",
+"mel"
+],
+"2027-03-07",
+"",
+0,
+"https://www.youtube.com/watch?v=2WTgNO-QZwg",
+"Bande-annonce",
+0,
+null,
+null,
+"Dominique Thiel, Denis Podalydès",
+"Benjamin Lavernhe",
+"Chimène, fille de Don Gomès, et Rodrigue, dit Le Cid, s'aiment passionnément. Mais une grave querelle oppose leurs familles, Rodrigue doit alors venger l'honneur de Don Diègue, son père, au cours d'un duel inévitable avec celui de Chimène … Un combat qui bouleverse leur histoire d'amour."
+],
+[
 "Silent Night (Metropolitan Opera)",
 "Opera",
 "3h00",
@@ -1742,6 +1765,29 @@ null,
 "Adaptation du jeu vidéo La Légende de Zelda."
 ],
 [
+"Les Femmes Savantes (Comédie-Française)",
+"Theatre, Comédie",
+"",
+"https://images.monnaie-services.com/movie_poster/120/FR7Z4VE/5ZMBUYJT.webp",
+"1000033561",
+[
+"erm",
+"par",
+"mel"
+],
+"2027-05-23",
+"",
+0,
+"https://www.youtube.com/watch?v=Pc_hGLdaHbU",
+"Bande-annonce",
+0,
+null,
+null,
+"Myriam Hoyer, Emma Dante",
+"Éric Génovèse, Laurent Stocker, Elsa Lepoivre",
+"Contrairement à sa sœur Armande, Henriette rêve d'amour et souhaite se marier avec Clitandre. Tandis que son père, Chrysale, est favorable à cette union, sa mère, Philaminte, cherche à imposer le pédant Trissotin en raison de ses supposées lumières en sciences et en lettres… "
+],
+[
 "Parsifal (Metropolitan Opera)",
 "Opera",
 "6h05",
@@ -1824,6 +1870,28 @@ null,
 "Walt Dohrn, Brad Ableson",
 "Mike Myers, Cameron Diaz, Eddie Murphy",
 "Le retour du célèbre ogre vert."
+],
+[
+"Les Fausses Confidences (Comédie-Française)",
+"Theatre",
+"1h45",
+"https://images.monnaie-services.com/movie_poster/120/FR865MP/J5J1TZPI.webp",
+"1000047297",
+[
+"erm",
+"par"
+],
+"2027-07-01",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000047297/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Christophe Honoré",
+"La troupe de la Comédie-Française",
+"Dorante est éperdument amoureux d'Araminte, une riche veuve, mais sa condition modeste lui interdit de la courtiser ouvertement. Son ancien valet Dubois imagine alors un stratagème : faire engager Dorante comme intendant afin qu'il puisse l'approcher et, peut-être, se faire aimer d'elle. Mais Madame Argante pousse sa fille à épouser un comte… Tout repose sur le cœur d'Araminte.<br/><br/>—  Sans Dubois pour les confronter, les personnages resteraient enfermés dans leurs peurs. C’est ce qui touche Christophe Honoré dans cette pièce avec laquelle il retrouve la Troupe qu’il a mise en scène en 2020 dans son adaptation du Côté de Guermantes de Marcel Proust. Auteur cinéaste et metteur en scène, il s’intéresse au mouvement intérieur des textes. Il approche ici la langue de Marivaux pour le mystère qu’elle recèle, loin de tout apparat, au plus vrai. Il souhaite ainsi mettre en lumière les sentiments labyrinthiques qui traversent ces êtres, déjà murs mais vulnérables, peinant à s’avouer leur désir. Ce programme est un contenu Pathé Live."
 ],
 [
 "La Reine des Neiges 3",

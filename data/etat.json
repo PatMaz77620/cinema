@@ -1178,6 +1178,17 @@
 "heure": "",
 "evt": 0
 },
+"Le Cid (Comédie-Française)": {
+"cat": 0,
+"salles": [
+"erm",
+"par",
+"mel"
+],
+"date": "2027-03-07",
+"heure": "",
+"evt": 0
+},
 "Silent Night (Metropolitan Opera)": {
 "cat": 0,
 "salles": [
@@ -1241,6 +1252,17 @@
 "heure": "",
 "evt": 0
 },
+"Les Femmes Savantes (Comédie-Française)": {
+"cat": 0,
+"salles": [
+"erm",
+"par",
+"mel"
+],
+"date": "2027-05-23",
+"heure": "",
+"evt": 0
+},
 "Parsifal (Metropolitan Opera)": {
 "cat": 0,
 "salles": [
@@ -1274,6 +1296,16 @@
 "alt"
 ],
 "date": "2027-06-30",
+"heure": "",
+"evt": 0
+},
+"Les Fausses Confidences (Comédie-Française)": {
+"cat": 0,
+"salles": [
+"erm",
+"par"
+],
+"date": "2027-07-01",
 "heure": "",
 "evt": 0
 },
