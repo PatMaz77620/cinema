@@ -1,28 +1,28 @@
 [
- {
-  "date": "2026-12-01 02:55",
-  "envoye": false,
-  "changements": [
-   {
-    "texte": "« Camembert » au CinéParadis : séance(s) supprimée(s) — mardi 1er décembre à 15h35",
-    "cat": 0
-   },
-   {
-    "texte": "« Gruffalo, de père en fils » (CinéParadis, Méliès) : nouvelle date — sortie le mercredi 2 décembre (au lieu du dimanche 6 décembre)",
-    "cat": 2
-   },
-   {
-    "texte": "Annoncé : « LOCATION » (CinéParadis) — séance unique le jeudi 3 décembre à 19h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Le Pape en France, au cœur d'un voyage historique » (Ermitage) — séance unique le dimanche 6 décembre à 19h45",
-    "cat": 0
-   },
-   {
-    "texte": "« Spider-Man: Beyond The Spider-Verse » (AlTiCiné) : nouvelle date — sortie le mercredi 16 juin (au lieu du mercredi 23 juin)",
-    "cat": 2
-   }
-  ]
- }
+  {
+    "date": "2026-12-01 02:55",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« Camembert » au CinéParadis : séance(s) supprimée(s) — mardi 1er décembre à 15h35",
+        "cat": 0
+      },
+      {
+        "texte": "« Gruffalo, de père en fils » (CinéParadis, Méliès) : nouvelle date — sortie le mercredi 2 décembre (au lieu du dimanche 6 décembre)",
+        "cat": 2
+      },
+      {
+        "texte": "Annoncé : « LOCATION » (CinéParadis) — séance unique le jeudi 3 décembre à 19h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Le Pape en France, au cœur d'un voyage historique » (Ermitage) — séance unique le dimanche 6 décembre à 19h45",
+        "cat": 0
+      },
+      {
+        "texte": "« Spider-Man: Beyond The Spider-Verse » (AlTiCiné) : nouvelle date — sortie le mercredi 16 juin (au lieu du mercredi 23 juin)",
+        "cat": 2
+      }
+    ]
+  }
 ]
