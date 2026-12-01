@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 1er décembre au mardi 1er décembre 2026",
-"maj":"mardi 1er décembre 2026 à 13h39",
+"maj":"mardi 1er décembre 2026 à 19h38",
 "note":"",
 "films":[
 [
@@ -16,12 +16,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 16h45, 19h20"
+"mar 19h20"
 ],
 [
 "mel",
 "VF",
-"mar 16h15, 19h"
+"mar 19h"
 ],
 [
 "alt",
@@ -39,102 +39,6 @@ window.PROGRAMME = {
 "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
 ],
 [
-"Karma",
-"Thriller (−12 ans)",
-"2h29",
-"https://fr.web.img3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
-"1000018384",
-[
-[
-"par",
-"VF",
-"mar 13h40"
-],
-[
-"mel",
-"VF",
-"mar 19h15"
-],
-[
-"alt",
-"VF",
-"mar 18h20"
-]
-],
-0,
-"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
-"Bande-annonce",
-4.1,
-3642,
-"Guillaume Canet",
-"Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
-"Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
-],
-[
-"L'Affaire Marie-Claire",
-"Drame historique, judiciaire",
-"1h42",
-"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
-"323550",
-[
-[
-"par",
-"VF",
-"mar 16h40"
-],
-[
-"mel",
-"VF",
-"mar 14h"
-],
-[
-"alt",
-"VF",
-"mar 16h20"
-]
-],
-0,
-"https://www.youtube.com/watch?v=fR_SxspaIC8",
-"Bande-annonce",
-4.1,
-1835,
-"Lauriane Escaffre, Yvo Muller",
-"Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
-"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
-],
-[
-"Mon beau-père, ma belle-fille et moi",
-"Comédie",
-"1h45",
-"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-"1000016814",
-[
-[
-"par",
-"VF",
-"mar 17h50, 19h50"
-],
-[
-"par",
-"VO",
-"mar 13h30"
-],
-[
-"alt",
-"VF",
-"mar 14h, 16h, 18h30"
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
-"Bande-annonce VOSTFR",
-3.1,
-268,
-"John Hamburg",
-"Robert De Niro, Ben Stiller, Ariana Grande",
-"Un nouveau film de la franchise Mon beau-père et moi."
-],
-[
 "Paper Tiger",
 "Drame, thriller",
 "1h55",
@@ -144,7 +48,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 16h45, 19h30"
+"mar 19h30"
 ],
 [
 "alt",
@@ -167,38 +71,6 @@ window.PROGRAMME = {
 "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
 ],
 [
-"Scrooge",
-"Conte fantastique",
-"1h45",
-"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-"1000034007",
-[
-[
-"par",
-"VF",
-"mar 15h30, 18h05"
-],
-[
-"mel",
-"VF",
-"mar 14h"
-],
-[
-"alt",
-"VF",
-"mar 16h20, 20h40"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
-"Bande-annonce VOSTFR",
-3.8,
-1138,
-"Ti West",
-"Johnny Depp, Rupert Grint, Daisy Ridley",
-"Pour changer son futur, Scrooge va revivre son passé."
-],
-[
 "Camembert",
 "Comédie",
 "1h31",
@@ -208,7 +80,7 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 16h, 20h20"
+"mar 20h20"
 ],
 [
 "alt",
@@ -235,7 +107,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 17h15, 19h45"
+"mar 19h45"
 ],
 [
 "alt",
@@ -262,7 +134,7 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h30, 20h35"
+"mar 20h35"
 ],
 [
 "alt",
@@ -289,7 +161,7 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h25, 18h15, 20h20"
+"mar 20h20"
 ],
 [
 "alt",
@@ -307,31 +179,58 @@ window.PROGRAMME = {
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
-"Moulin",
-"Drame historique",
-"2h14",
-"https://fr.web.img6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
-"1000020311",
+"Karma",
+"Thriller (−12 ans)",
+"2h29",
+"https://fr.web.img3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
+"1000018384",
 [
 [
-"erm",
+"mel",
 "VF",
-"mar 16h30"
+"mar 19h15"
 ],
 [
 "alt",
 "VF",
-"mar 14h"
+"mar 18h20"
 ]
 ],
 0,
-"https://www.youtube.com/watch?v=3c2myYBkYzg",
+"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
 "Bande-annonce",
-3.6,
-2764,
-"László Nemes",
-"Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
-"Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
+4.1,
+3642,
+"Guillaume Canet",
+"Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
+"Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
+],
+[
+"Mon beau-père, ma belle-fille et moi",
+"Comédie",
+"1h45",
+"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+"1000016814",
+[
+[
+"par",
+"VF",
+"mar 19h50"
+],
+[
+"alt",
+"VF",
+"mar 14h, 16h, 18h30"
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR",
+3.1,
+268,
+"John Hamburg",
+"Robert De Niro, Ben Stiller, Ariana Grande",
+"Un nouveau film de la franchise Mon beau-père et moi."
 ],
 [
 "Wild Horse Nine",
@@ -343,7 +242,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 13h45, 19h15"
+"mar 19h15"
 ],
 [
 "alt",
@@ -359,50 +258,6 @@ window.PROGRAMME = {
 "Martin McDonagh",
 "Sam Rockwell, John Malkovich, Steve Buscemi",
 "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
-],
-[
-"15/18",
-"Drame",
-"1h45",
-"https://fr.web.img6.acsta.net/c_160_213/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg",
-"1000040172",
-[
-[
-"erm",
-"VF",
-"mar 15h"
-]
-],
-0,
-"https://www.youtube.com/watch?v=xfBIHypHwCI",
-"Bande-annonce",
-3.7,
-548,
-"Cédric Kahn",
-"Zoé Monpart, Malou Khebizi, Kenji Peyran",
-"Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André… tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser."
-],
-[
-"Carlo Acutis, un saint pour notre temps",
-"Documentaire",
-"1h26",
-"https://fr.web.img6.acsta.net/c_310_420/img/0f/6d/0f6d1761be76a87c75a11fc3248daf4a.jpg",
-"1000040300",
-[
-[
-"mel",
-"VF",
-"mar 16h30"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20644855&cfilm=1000040300.html",
-"Bande-annonce VF",
-4.0,
-96,
-"Luca Salmaso",
-"Carlo Acutis, Antonia Salzano Acutis, Andrea Acutis",
-"Adolescent passionné d’informatique, de jeux vidéo et de football, Carlo Acutis semblait être un jeune comme les autres. Mort à seulement quinze ans, il est canonisé le 7 septembre 2025. À travers les témoignages bouleversants de sa famille et de ses amis, ainsi que des vidéos inédites, ce documentaire poignant dresse le portrait intime d’un jeune saint devenu une source d’inspiration pour des millions de personnes à travers le monde."
 ],
 [
 "Comment braquer une banque",
@@ -449,28 +304,6 @@ window.PROGRAMME = {
 "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
 ],
 [
-"Gabin",
-"Documentaire",
-"1h45",
-"https://fr.web.img4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
-"298873",
-[
-[
-"erm",
-"VF",
-"mar 14h"
-]
-],
-0,
-"https://www.youtube.com/watch?v=IqYpg686N68",
-"Bande-annonce",
-3.9,
-282,
-"Maxence Voiseux",
-"Gabin Jourdel, Patricia Jourdel, Dominique Jourdel",
-"Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
-],
-[
 "Heart of the Beast",
 "Action",
 "1h41",
@@ -491,6 +324,28 @@ window.PROGRAMME = {
 "David Ayer",
 "Brad Pitt, Uber, J.K. Simmons",
 "Après un terrible crash d’avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l’Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu’impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble."
+],
+[
+"L'Affaire Marie-Claire",
+"Drame historique, judiciaire",
+"1h42",
+"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
+"323550",
+[
+[
+"alt",
+"VF",
+"mar 16h20"
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/25/15/00/20642715_hd_013.mp4",
+"Bande-annonce",
+4.1,
+1835,
+"Lauriane Escaffre, Yvo Muller",
+"Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
+"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
 ],
 [
 "La Gradiva",
@@ -537,28 +392,6 @@ window.PROGRAMME = {
 "Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
 ],
 [
-"Les Braves (Coward)",
-"Drame",
-"2h08",
-"https://fr.web.img2.acsta.net/c_310_420/img/f9/87/f9878d8018f1c89eda8fd60351691840.jpg",
-"1000017168",
-[
-[
-"erm",
-"VF",
-"mar 13h30"
-]
-],
-0,
-"https://www.youtube.com/watch?v=f8PDzB_Ssok",
-"Bande-annonce",
-4.0,
-778,
-"Lukas Dhont",
-"Emmanuel Macchia, Valentin Campagne, Jonas Wertz",
-"Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes."
-],
-[
 "Les Nuits fauves (Collard, 1992)",
 "Reprise (−12 ans), rencontre et débat",
 "2h06",
@@ -581,26 +414,48 @@ window.PROGRAMME = {
 "En 1986, Jean a 30 ans. Il vit avec Laura, 17 ans, une histoire d'amour mouvementée et chaotique. Il se jette dans la vie sans parvenir à faire des choix. Jean est séropositif. La passion que lui porte Laura et la menace qui pèse sur lui, l’amènent peu à peu à s’ouvrir aux autres et au monde. Il apprend à aimer, tout en continuant à dévorer la vie."
 ],
 [
-"Malika",
-"Biopic",
-"1h26",
-"https://fr.web.img6.acsta.net/c_160_213/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg",
-"1000018671",
+"Moulin",
+"Drame historique",
+"2h14",
+"https://fr.web.img6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
+"1000020311",
 [
 [
-"erm",
+"alt",
 "VF",
 "mar 14h"
 ]
 ],
 0,
-"https://www.youtube.com/watch?v=UBiV3hGJTuQ",
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/30/10/05/20644676_hd_013.mp4",
 "Bande-annonce",
+3.6,
+2764,
+"László Nemes",
+"Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
+"Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
+],
+[
+"Scrooge",
+"Conte fantastique",
+"1h45",
+"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
+"1000034007",
+[
+[
+"alt",
+"VF",
+"mar 16h20, 20h40"
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
+"Bande-annonce VOSTFR",
 3.8,
-246,
-"Mounia Meddour",
-"Lilya Adad, Camille Razat, Elsa Zylberstein",
-"L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano."
+1138,
+"Ti West",
+"Johnny Depp, Rupert Grint, Daisy Ridley",
+"Pour changer son futur, Scrooge va revivre son passé."
 ],
 [
 "Un bon patron",
@@ -634,7 +489,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 16h30, 19h15"
+"mar 19h15"
 ]
 ],
 1,
@@ -656,12 +511,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h45, 16h20, 20h10"
+"mar 20h10"
 ],
 [
 "mel",
 "VF",
-"mar 14h, 16h30, 20h"
+"mar 20h"
 ],
 [
 "alt",
@@ -677,28 +532,6 @@ window.PROGRAMME = {
 "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
 "Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Le Corset",
-"Animation",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
-"321790",
-[
-[
-"erm",
-"VF",
-"mar 16h30"
-]
-],
-2,
-"https://www.youtube.com/watch?v=hBG2AybVRXg",
-"Bande-annonce",
-4.4,
-2102,
-"Louis Clichy",
-"Gary Clichy, Rod Paradot, Brune Moulin",
-"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
 ],
 [
 "Tombé du ciel",
@@ -1003,27 +836,6 @@ null,
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
-"LOCATION",
-"",
-"4h00",
-"",
-"",
-[
-"par"
-],
-"2026-12-03",
-"19h",
-0,
-"https://www.youtube.com/results?search_query=LOCATION+bande+annonce",
-"Bande-annonce",
-1,
-null,
-null,
-"",
-"",
-""
-],
-[
 "Ruy Blas (Comédie-Française)",
 "Theatre",
 "3h05",
@@ -1043,6 +855,27 @@ null,
 "Dominique Thiel, Julie Duclos",
 "La troupe de la Comédie-Française",
 "Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… <br/><br/>— Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu.  <br/><br/>Durée 3h05 avec 1 entracte"
+],
+[
+"Gabin",
+"Documentaire",
+"1h45",
+"https://fr.web.img4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
+"298873",
+[
+"erm"
+],
+"2026-12-03",
+"",
+0,
+"https://www.youtube.com/watch?v=IqYpg686N68",
+"Bande-annonce",
+0,
+3.9,
+282,
+"Maxence Voiseux",
+"Gabin Jourdel, Patricia Jourdel, Dominique Jourdel",
+"Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
 ],
 [
 "VOYAGE DANS LE GRAND OUEST AMÉRICAIN",
@@ -1403,6 +1236,28 @@ null,
 "Robert Eggers",
 "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
 "Une plongée sombre et envoûtante dans un univers où la dévotion se heurte à la damnation, et où les ténèbres qui habitent les hommes finissent par se révéler."
+],
+[
+"Le Corset",
+"Animation, Familial, Drame",
+"1h30",
+"https://fr.web.img6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
+"321790",
+[
+"par",
+"mel"
+],
+"2027-01-09",
+"",
+2,
+"https://www.youtube.com/watch?v=hBG2AybVRXg",
+"Bande-annonce",
+0,
+4.4,
+2102,
+"Louis Clichy",
+"Gary Clichy, Rod Paradot, Brune Moulin",
+"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
 ],
 [
 "Le Faux Soir",
