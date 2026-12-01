@@ -377,42 +377,42 @@
 "nb": null,
 "de": "Darko Tresnjak",
 "avec": "Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "1000043023": {
 "note": null,
 "nb": null,
 "de": "Richard Jones",
 "avec": "Vida Miknevičiūtė, SeokJong Baek, Christopher Maltman",
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "1000043024": {
 "note": null,
 "nb": null,
 "de": "James Robinson (III)",
 "avec": "Elza van den Heever, Ben Bliss, Rolando Villazón",
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "1000043025": {
 "note": null,
 "nb": null,
 "de": "Laurent Pelly",
 "avec": "Nadine Sierra, Matthew Polenzani, Carlo Bosi",
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "1000043026": {
 "note": null,
 "nb": null,
 "de": "Bartlett Sher",
 "avec": "Ailyn Pérez, Brian Jagde, Artur Rucinski",
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "1000043027": {
 "note": null,
 "nb": null,
 "de": "François Girard",
 "avec": "Elīna Garanča, Piotr Beczala, Peter Mattei",
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "1000043822": {
 "note": 4.2,
@@ -543,7 +543,7 @@
 "296674": {
 "note": null,
 "nb": null,
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "298024": {
 "note": 4.1,
@@ -676,7 +676,7 @@
 "note": null,
 "nb": null,
 "de": "Dominique Thiel, Julie Duclos",
-"date": "2026-11-30"
+"date": "2026-12-01"
 },
 "109815": {
 "note": 4.1,
@@ -693,5 +693,35 @@
 "avec": "Alexis Manenti, Julian Swiezewski, Armindo Alves",
 "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée.",
 "date": "2026-11-30"
+},
+"1000005161": {
+"note": 3.9,
+"nb": 85,
+"de": "Pascal Plisson",
+"synopsis": "Nichée à 1 600 mètres d’altitude dans le minuscule hameau de La Gurraz (35 habitants), en Haute Tarentaise, se trouve la plus petite école de France : huit élèves, de la maternelle au CM2, un seul lieu de savoir et de vie. Le film s’invite dans la vie de ces enfants, de leur unique enseignante et de leurs familles qui, chaque année, font face à la même question : faute d’un nombre suffisant d’élèves, l’école fermera-t-elle ?",
+"date": "2026-12-01"
+},
+"1000047512": {
+"note": 3.5,
+"nb": 36,
+"de": "Antoine Colomb",
+"avec": "Alicia Hava, Céline Ronte, Magali Rosenzweig",
+"synopsis": "Algérie, juin 1955.Khadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger.Suite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête.",
+"date": "2026-12-01"
+},
+"1000055612": {
+"note": null,
+"nb": null,
+"de": "Destin Daniel Cretton",
+"avec": "Tom Holland, Zendaya, Sadie Sink",
+"date": "2026-12-01"
+},
+"62": {
+"note": 4.4,
+"nb": 51611,
+"de": "Ridley Scott",
+"avec": "Sigourney Weaver, Tom Skerritt, Veronica Cartwright",
+"synopsis": "Le vaisseau commercial Nostromo et son équipage, sept hommes et femmes, rentrent sur Terre avec une importante cargaison de minerai. Mais lors d'un arrêt forcé sur une planète déserte, l'officier Kane se fait agresser par une forme de vie inconnue, une arachnide qui étouffe son visage.Après que le docteur de bord lui retire le spécimen, l'équipage retrouve le sourire et dîne ensemble. Jusqu'à ce que Kane, pris de convulsions, voit son abdomen perforé par un corps étranger vivant, qui s'échappe dans les couloirs du vaisseau...",
+"date": "2026-12-01"
 }
 }

@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du lundi 30 novembre au mardi 1er décembre 2026",
-"maj":"lundi 30 novembre 2026 à 17h21",
+"semaine":"Du mardi 1er décembre au mardi 1er décembre 2026",
+"maj":"mardi 1er décembre 2026 à 02h55",
 "note":"",
 "films":[
 [
@@ -16,27 +16,17 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h20, 19h20 · mar 16h45, 19h20"
-],
-[
-"par",
-"VO",
-"lun 16h45"
+"mar 16h45, 19h20"
 ],
 [
 "mel",
 "VF",
-"lun 13h20 · mar 16h15, 19h"
-],
-[
-"mel",
-"VO",
-"lun 19h15"
+"mar 16h15, 19h"
 ],
 [
 "alt",
 "VF",
-"lun 13h45, 17h50, 20h · mar 18h, 20h20"
+"mar 18h, 20h20"
 ]
 ],
 0,
@@ -58,12 +48,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 16h · mar 13h40"
+"mar 13h40"
 ],
 [
 "mel",
 "VF",
-"lun 13h30 · mar 19h15"
+"mar 19h15"
 ],
 [
 "alt",
@@ -90,17 +80,17 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h40 · mar 16h40"
+"mar 16h40"
 ],
 [
 "mel",
 "VF",
-"lun 16h30 · mar 14h"
+"mar 14h"
 ],
 [
 "alt",
 "VF",
-"lun 20h50 · mar 16h20"
+"mar 16h20"
 ]
 ],
 0,
@@ -122,17 +112,17 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h30, 19h50 · mar 17h50, 19h50"
+"mar 17h50, 19h50"
 ],
 [
 "par",
 "VO",
-"lun 15h35 · mar 13h30"
+"mar 13h30"
 ],
 [
 "alt",
 "VF",
-"lun 16h10, 18h20, 20h40 · mar 14h, 16h, 18h30"
+"mar 14h, 16h, 18h30"
 ]
 ],
 1,
@@ -154,17 +144,17 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 16h45, 19h30"
+"mar 16h45, 19h30"
 ],
 [
 "alt",
 "VF",
-"lun 18h30 · mar 14h, 20h50"
+"mar 14h, 20h50"
 ],
 [
 "alt",
 "VO",
-"lun 16h20, 20h50 · mar 16h10"
+"mar 16h10"
 ]
 ],
 1,
@@ -186,17 +176,17 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h30, 18h05 · mar 15h30, 18h05"
+"mar 15h30, 18h05"
 ],
 [
 "mel",
 "VF",
-"lun 16h25 · mar 14h"
+"mar 14h"
 ],
 [
 "alt",
 "VF",
-"lun 14h, 20h50 · mar 16h20, 20h40"
+"mar 16h20, 20h40"
 ]
 ],
 0,
@@ -209,38 +199,6 @@ window.PROGRAMME = {
 "Pour changer son futur, Scrooge va revivre son passé."
 ],
 [
-"Wild Horse Nine",
-"Thriller",
-"1h58",
-"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-"298024",
-[
-[
-"erm",
-"VO",
-"lun → mar : 13h45, 19h15"
-],
-[
-"alt",
-"VF",
-"lun 14h"
-],
-[
-"alt",
-"VO",
-"mar 20h50"
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
-"Bande-annonce VOSTFR",
-4.1,
-2361,
-"Martin McDonagh",
-"Sam Rockwell, John Malkovich, Steve Buscemi",
-"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
-],
-[
 "Camembert",
 "Comédie",
 "1h31",
@@ -250,12 +208,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 16h, 18h05, 20h20 · mar 15h35, 16h, 20h20"
+"mar 16h, 20h20"
 ],
 [
 "alt",
 "VF",
-"lun 14h, 16h, 20h50 · mar 14h10, 16h20, 21h"
+"mar 14h10, 16h20, 21h"
 ]
 ],
 0,
@@ -277,12 +235,12 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun → mar : 17h15, 19h45"
+"mar 17h15, 19h45"
 ],
 [
 "alt",
 "VF",
-"lun 16h20, 18h30, 20h40 · mar 14h10, 16h20, 18h40"
+"mar 14h10, 16h20, 18h40"
 ]
 ],
 1,
@@ -295,33 +253,6 @@ window.PROGRAMME = {
 "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
 ],
 [
-"Gabin",
-"Documentaire",
-"1h45",
-"https://fr.web.img4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
-"298873",
-[
-[
-"erm",
-"VF",
-"lun → mar : 14h"
-],
-[
-"alt",
-"VF",
-"lun 14h10"
-]
-],
-0,
-"https://www.youtube.com/watch?v=IqYpg686N68",
-"Bande-annonce",
-3.9,
-282,
-"Maxence Voiseux",
-"Gabin Jourdel, Patricia Jourdel, Dominique Jourdel",
-"Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
-],
-[
 "Il faut brûler maman",
 "Comédie",
 "1h21",
@@ -331,12 +262,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 16h05, 20h35 · mar 13h30, 20h35"
+"mar 13h30, 20h35"
 ],
 [
 "alt",
 "VF",
-"lun 16h20, 20h40 · mar 16h10, 18h40"
+"mar 16h10, 18h40"
 ]
 ],
 0,
@@ -358,12 +289,12 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun → mar : 13h25, 18h15, 20h20"
+"mar 13h25, 18h15, 20h20"
 ],
 [
 "alt",
 "VF",
-"lun 16h40, 18h10, 20h40 · mar 14h20, 16h, 18h30"
+"mar 14h20, 16h, 18h30"
 ]
 ],
 0,
@@ -376,33 +307,6 @@ window.PROGRAMME = {
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
-"La Gradiva",
-"Drame",
-"2h25",
-"https://fr.web.img2.acsta.net/c_310_420/img/23/a7/23a7c2106f6141b87e1381da3beaf635.jpg",
-"318225",
-[
-[
-"erm",
-"VF",
-"lun 16h30"
-],
-[
-"alt",
-"VF",
-"lun 14h10 · mar 20h"
-]
-],
-0,
-"https://www.youtube.com/watch?v=qC9Keq5biXw",
-"Bande-annonce",
-4.0,
-2298,
-"Marine Atlan",
-"Antonia Buresi, Colas Quignard, Suzanne Gerin",
-"Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
-],
-[
 "Moulin",
 "Drame historique",
 "2h14",
@@ -412,12 +316,12 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun → mar : 16h30"
+"mar 16h30"
 ],
 [
 "alt",
 "VF",
-"lun 18h · mar 14h"
+"mar 14h"
 ]
 ],
 0,
@@ -430,6 +334,33 @@ window.PROGRAMME = {
 "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
 ],
 [
+"Wild Horse Nine",
+"Thriller",
+"1h58",
+"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
+"298024",
+[
+[
+"erm",
+"VO",
+"mar 13h45, 19h15"
+],
+[
+"alt",
+"VO",
+"mar 20h50"
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
+"Bande-annonce VOSTFR",
+4.1,
+2361,
+"Martin McDonagh",
+"Sam Rockwell, John Malkovich, Steve Buscemi",
+"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
+],
+[
 "15/18",
 "Drame",
 "1h45",
@@ -439,7 +370,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun → mar : 15h"
+"mar 15h"
 ]
 ],
 0,
@@ -505,7 +436,7 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun → mar : 20h"
+"mar 20h"
 ]
 ],
 1,
@@ -518,26 +449,26 @@ window.PROGRAMME = {
 "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
 ],
 [
-"Femmes des Terres",
+"Gabin",
 "Documentaire",
-"0h54",
-"https://images.monnaie-services.com/movie_poster/120/FR7I0DZ/DVBD61QF.webp",
-"",
+"1h45",
+"https://fr.web.img4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
+"298873",
 [
 [
-"mel",
+"erm",
 "VF",
-"lun 20h"
+"mar 14h"
 ]
 ],
 0,
-"https://www.youtube.com/watch?v=_M3yshRflIY",
+"https://www.youtube.com/watch?v=IqYpg686N68",
 "Bande-annonce",
-null,
-null,
-"VAN DEN STEENDAM Pyrene",
-"",
-"Femmes des terres est un documentaire réalisé par six étudiantes et étudiants en agronomie, qui, pendant leur année de césure, partagent les récits de vie de paysannes, agricultrices et leurs traditions ancestrales, entre la France, le Togo et la Bolivie.   À travers le monde, Femmes des Terres recueille les expériences de femmes vivant dans des contextes culturels et sociaux très différents, qui partagent pour autant des engagements communs : ainsi, ce documentaire s’intéresse à la manière dont l’organisation collective entre femmes amplifie la portée de leurs luttes, favorise leur autonomie et assure un espace de soutien. "
+3.9,
+282,
+"Maxence Voiseux",
+"Gabin Jourdel, Patricia Jourdel, Dominique Jourdel",
+"Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
 ],
 [
 "Heart of the Beast",
@@ -562,26 +493,26 @@ null,
 "Après un terrible crash d’avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l’Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu’impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble."
 ],
 [
-"L'Éclipse (Antonioni, 1962)",
-"Reprise patrimoine, ciné-débat",
-"1h58",
-"https://fr.web.img3.acsta.net/c_310_420/img/aa/7a/aa7abfcaa6aa903d82f5876cf37c12df.jpg",
-"33488",
+"La Gradiva",
+"Drame",
+"2h25",
+"https://fr.web.img2.acsta.net/c_310_420/img/23/a7/23a7c2106f6141b87e1381da3beaf635.jpg",
+"318225",
 [
 [
 "alt",
-"VO",
-"lun 14h"
+"VF",
+"mar 20h"
 ]
 ],
 0,
-"https://www.allocine.fr/video/player_gen_cmedia=20643870&cfilm=33488.html",
-"Bande-annonce VOSTFR",
-3.7,
-731,
-"Michelangelo Antonioni",
-"Alain Delon, Monica Vitti, Francisco Rabal",
-"À Rome, Vittoria quitte un compagnon avec lequel elle ne partage plus rien. Lorsqu'elle rencontre Piero, un jeune agent de change ambitieux, une nouvelle relation semble possible. Mais dans un monde dominé par la vitesse, l'argent et les apparences, les sentiments peinent à trouver leur place."
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/17/09/26/20643928_hd_013.mp4",
+"Bande-annonce",
+4.0,
+2298,
+"Marine Atlan",
+"Antonia Buresi, Colas Quignard, Suzanne Gerin",
+"Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
 ],
 [
 "La Maison de nos rêves",
@@ -593,7 +524,7 @@ null,
 [
 "alt",
 "VF",
-"lun 14h10 · mar 18h10"
+"mar 18h10"
 ]
 ],
 0,
@@ -615,7 +546,7 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 13h30"
+"mar 13h30"
 ]
 ],
 0,
@@ -626,28 +557,6 @@ null,
 "Lukas Dhont",
 "Emmanuel Macchia, Valentin Campagne, Jonas Wertz",
 "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes."
-],
-[
-"Les Misérables",
-"Drame historique",
-"2h58",
-"https://fr.web.img2.acsta.net/c_310_420/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg",
-"326160",
-[
-[
-"alt",
-"VF",
-"lun 17h30"
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/01/10/45/20643059_hd_013.mp4",
-"Bande-annonce",
-4.1,
-4123,
-"Fred Cavayé",
-"Vincent Lindon, Tahar Rahim, Camille Cottin",
-"Libéré après 19 ans de bagne pour le vol d’un pain, Jean Valjean décide de changer de vie et de faire le bien autour de lui. Sous une fausse identité, il devient avec le temps un notable respecté de tous. Venant en aide à Fantine, une ouvrière mourante, il promet de sauver sa fille, Cosette, des griffes des cruels Thénardier. Mais son passé le rattrape : l’inspecteur Javert, un policier implacable au passé lui aussi tourmenté, le traque sans relâche afin de le renvoyer au bagne. Dans un Paris en pleine révolution, Valjean doit lutter pour protéger Cosette et achever sa rédemption, entre sacrifices et quête de justice."
 ],
 [
 "Les Nuits fauves (Collard, 1992)",
@@ -681,7 +590,7 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 14h"
+"mar 14h"
 ]
 ],
 0,
@@ -703,7 +612,7 @@ null,
 [
 "alt",
 "VF",
-"lun 18h20 · mar 14h10"
+"mar 14h10"
 ]
 ],
 0,
@@ -725,7 +634,7 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 16h30, 19h15"
+"mar 16h30, 19h15"
 ]
 ],
 1,
@@ -747,17 +656,17 @@ null,
 [
 "par",
 "VF",
-"lun → mar : 13h45, 16h20, 20h10"
+"mar 13h45, 16h20, 20h10"
 ],
 [
 "mel",
 "VF",
-"lun 13h50, 16h10, 19h15 · mar 14h, 16h30, 20h"
+"mar 14h, 16h30, 20h"
 ],
 [
 "alt",
 "VF",
-"lun 14h, 16h, 18h30 · mar 14h, 18h30, 21h"
+"mar 14h, 18h30, 21h"
 ]
 ],
 2,
@@ -780,11 +689,6 @@ null,
 "erm",
 "VF",
 "mar 16h30"
-],
-[
-"alt",
-"VF",
-"lun 16h30"
 ]
 ],
 2,
@@ -950,6 +854,28 @@ null,
 "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
 ],
 [
+"Gruffalo, de père en fils",
+"Animation",
+"0h53",
+"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+"1000052290",
+[
+"par",
+"mel"
+],
+"2026-12-02",
+"",
+2,
+"https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+3.2,
+2,
+"Jakob Schuh, Max Lang, Johannes Weiland",
+"Zabou Breitman",
+"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
+],
+[
 "Le Noël d'Ernest et Célestine",
 "Animation, Familial, Aventure, Comédie",
 "1h11",
@@ -1077,6 +1003,27 @@ null,
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
+"LOCATION",
+"",
+"4h00",
+"",
+"",
+[
+"par"
+],
+"2026-12-03",
+"19h",
+0,
+"https://www.youtube.com/results?search_query=LOCATION+bande+annonce",
+"Bande-annonce",
+1,
+null,
+null,
+"",
+"",
+""
+],
+[
 "Ruy Blas (Comédie-Française)",
 "Theatre",
 "3h05",
@@ -1161,26 +1108,25 @@ null,
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
 ],
 [
-"Gruffalo, de père en fils",
-"Animation",
-"0h53",
-"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
-"1000052290",
+"Le Pape en France, au cœur d'un voyage historique",
+"Documentaire",
+"1h15",
+"https://images.monnaie-services.com/movie_poster/120/FREMGJY/MU4G7DV7.webp",
+"1000054484",
 [
-"par",
-"mel"
+"erm"
 ],
 "2026-12-06",
-"",
-2,
-"https://www.allocine.fr/videos/fichefilm-1000052290/toutes/",
-"Bandes-annonces (Allociné)",
+"19h45",
 0,
-3.2,
-2,
-"Jakob Schuh, Max Lang, Johannes Weiland",
-"Zabou Breitman",
-"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
+"https://www.youtube.com/watch?v=eMSClvTCOqg",
+"Bande-annonce",
+1,
+null,
+null,
+"Xavier de Lauzanne",
+"",
+"Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance."
 ],
 [
 "Changer l'eau des fleurs",
@@ -1782,7 +1728,7 @@ null,
 [
 "alt"
 ],
-"2027-06-23",
+"2027-06-16",
 "",
 2,
 "https://www.allocine.fr/videos/fichefilm-299163/toutes/",
