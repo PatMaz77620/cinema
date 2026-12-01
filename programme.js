@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 2 décembre au mardi 8 décembre 2026",
-"maj":"mardi 1er décembre 2026 à 19h43",
+"maj":"mardi 1er décembre 2026 à 20h47",
 "note":"",
 "films":[
 [
@@ -197,6 +197,33 @@ window.PROGRAMME = {
 "Matthieu Rumani, Nicolas Slomka",
 "Kristin Scott Thomas, Alex Lutz, Pascale Arbillot",
 "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
+],
+[
+"Claude",
+"Comédie, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
+"1000038378",
+[
+[
+"par",
+"VF",
+"mer 13h40, 15h50, 20h30 · jeu 13h40, 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40"
+],
+[
+"alt",
+"VF",
+"mer 14h10, 16h10, 20h50 · jeu 14h, 18h40, 20h40 · ven 14h20, 16h20, 18h20 · sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h"
+]
+],
+1,
+"https://www.youtube.com/watch?v=aZPlw_ywJec",
+"Bande-annonce",
+null,
+null,
+"Clément Michel",
+"André Dussollier, Valérie Donzelli, Kyan Khojandi",
+"Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
 ],
 [
 "Demain je tombe amoureux",
@@ -939,33 +966,6 @@ null,
 "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
 "Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Claude",
-"Comédie, Familial",
-"1h30",
-"https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
-"1000038378",
-[
-[
-"par",
-"VF",
-"mer 13h40, 15h50, 20h30 · jeu 13h40, 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40"
-],
-[
-"alt",
-"VF",
-"mer 14h10, 16h10, 20h50 · jeu 14h, 18h40, 20h40 · ven 14h20, 16h20, 18h20 · sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h"
-]
-],
-2,
-"https://www.youtube.com/watch?v=aZPlw_ywJec",
-"Bande-annonce",
-null,
-null,
-"Clément Michel",
-"André Dussollier, Valérie Donzelli, Kyan Khojandi",
-"Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
 ],
 [
 "Gruffalo, de père en fils",

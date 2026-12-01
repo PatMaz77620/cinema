@@ -453,9 +453,8 @@
   "duree": "1h30",
   "affiche": "https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
   "allocine": "1000038378",
-  "cat": 2,
-  "sortie": "20261202",
-  "auto": true
+  "cat": 0,
+  "sortie": "20261202"
  },
  "Ruy Blas (Comédie-Française)": {
   "genre": "Theatre",
