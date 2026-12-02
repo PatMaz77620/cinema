@@ -5,7 +5,7 @@ Ajoute une entrée à data/changements.json : {"date": ..., "envoye": false, "ch
 Chaque changement : {"texte": "...", "cat": 0|2}. Une entrée vide n'est pas ajoutée.
 
 Ce qui compte comme nouveau :
-  - un film qui apparaît (à l'affiche ou annoncé) ;
+  - un film qui apparaît (à l'affiche ou annoncé), ou un film annoncé qui sort ;
   - une séance unique (événement) ajoutée ou déplacée ;
   - un film qui arrive dans une salle de plus ; une date de sortie qui change ;
   - des séances ajoutées ou supprimées pour les jours à venir déjà publiés au passage précédent.
@@ -51,10 +51,11 @@ def comparer(a, b, maintenant):
     for t, f in fb.items():
         cat = f.get("cat", 0)
         if t not in fa:
-            if t in pa:  # film annoncé qui sort comme prévu : pas une surprise
-                continue
             salles = ", ".join(NOMS[k] for k in f["seances"])
-            ajout(f"Nouveau à l'affiche : « {t} » ({salles})", cat)
+            if t in pa:  # film annoncé qui sort : on le signale quand même
+                ajout(f"Sort cette semaine : « {t} » ({salles})", cat)
+            else:
+                ajout(f"Nouveau à l'affiche : « {t} » ({salles})", cat)
             continue
         for k, ss in f["seances"].items():
             anc = fa[t]["seances"].get(k)
