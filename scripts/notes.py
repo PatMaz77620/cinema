@@ -1,17 +1,20 @@
 """Récupère la note des spectateurs Allociné, « De », « Avec » et le synopsis de chaque film (tourne dans la GitHub Action).
 
 Lit les id Allociné de films.json et des données des cinémas (data/), lit la fiche
-https://www.allocine.fr/film/fichefilm_gen_cfilm=<id>.html et écrit data/notes-allocine.json :
-  {"<id>": {"note": 3.7, "nb": 4012, "date": "AAAA-MM-JJ"}}
+https://www.allocine.fr/film/fichefilm_gen_cfilm=<id>.html et la page des vidéos
+https://www.allocine.fr/videos/fichefilm-<id>/toutes/, et écrit data/notes-allocine.json :
+  {"<id>": {"note": 3.7, "nb": 4012, "de": ..., "avec": ..., "synopsis": ..., "nationalite": "U.S.A.",
+            "ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=<n>&cfilm=<id>.html", "ba_vf": ...,
+            "date": "AAAA-MM-JJ"}}
 Une note déjà relevée il y a moins de 3 jours n'est pas redemandée.
 """
-import datetime as dt, html as H, json, re, time, urllib.request
+import base64, datetime as dt, html as H, json, re, time, urllib.request
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
 SORTIE = DATA / "notes-allocine.json"
-DEBUG = ""  # id Allociné dont on garde la page brute, pour contrôle
+DEBUG = "1000031164"  # id Allociné dont on garde la page brute, pour contrôle
 
 
 def ids():
@@ -60,14 +63,84 @@ def fiche(html):
     return out
 
 
+def page(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "fr-FR"})
+    return urllib.request.urlopen(req, timeout=30).read().decode("utf8", "replace")
+
+
+def nationalite(html):
+    m = re.search(r">\s*Nationalit[ée]s?\s*<(.*?)</div>", html, re.S)
+    if not m:
+        return ""
+    pays = [H.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in re.findall(r'nationality[^>]*>(.*?)</', m[1], re.S)]
+    return ", ".join(p for p in pays if p)
+
+
+def _texte(fragment):
+    return re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
+
+
+def bandes_annonces(html, id_):
+    """-> {"ba_vostfr": url, "ba_vf": url} d'après les titres des vidéos (« Bande-annonce VO STFR », « … VF »).
+    Les liens Allociné sont parfois masqués (classe « ACr… » encodée en base64) : on lit les deux formes."""
+    motif = re.compile(r"player_gen_cmedia=(\d+)&(?:amp;)?cfilm=%s\.html" % re.escape(id_))
+    vus = []  # (position, cmedia)
+    for m in motif.finditer(html):
+        vus.append((m.start(), m[1]))
+    for m in re.finditer(r'class="([^"]+)"', html):
+        for tok in m[1].split():
+            if "ACr" not in tok or len(tok) < 20:
+                continue
+            try:
+                dec = base64.b64decode(tok.replace("ACr", "") + "==").decode("utf8", "ignore")
+            except Exception:
+                continue
+            d = motif.search(dec)
+            if d:
+                vus.append((m.start(), d[1]))
+    titres = {}
+    for pos, cm in sorted(vus):
+        if titres.get(cm):
+            continue
+        debut, fin = html.rfind("<", 0, pos), html.find(">", pos)
+        balise = html[debut:fin + 1]
+        t = re.search(r'(?:title|alt)="([^"]+)"', balise)
+        if t:
+            titre = H.unescape(t[1])
+        else:
+            ferme = html.find("</", fin)
+            titre = _texte(html[fin + 1:ferme]) or _texte(html[fin + 1:fin + 600])[:160]
+        titres[cm] = titre
+    out = {}
+    for genre in ("bande-annonce", "teaser"):
+        for cm, titre in titres.items():
+            tl = titre.lower()
+            if genre not in tl:
+                continue
+            url = f"https://www.allocine.fr/video/player_gen_cmedia={cm}&cfilm={id_}.html"
+            if re.search(r"\bVO\s*-?\s*ST\s*FR\b|\bVOSTFR\b", titre, re.I):
+                out.setdefault("ba_vostfr", url)
+            elif re.search(r"\bVF\b", titre):
+                out.setdefault("ba_vf", url)
+    return out
+
+
 def note(id_):
-    req = urllib.request.Request(f"https://www.allocine.fr/film/fichefilm_gen_cfilm={id_}.html",
-                                 headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "fr-FR"})
-    html = urllib.request.urlopen(req, timeout=30).read().decode("utf8", "replace")
+    html = page(f"https://www.allocine.fr/film/fichefilm_gen_cfilm={id_}.html")
     if id_ == DEBUG:
         (DATA / "debug-allocine.html").write_text(html)
     infos = fiche(html)
+    infos["nationalite"] = nationalite(html)
     r = notation(html)
+    try:
+        time.sleep(1)
+        vid = page(f"https://www.allocine.fr/videos/fichefilm-{id_}/toutes/")
+        if id_ == DEBUG:
+            (DATA / "debug-videos.html").write_text(vid)
+        infos.update(bandes_annonces(vid, id_))
+        infos["videos"] = True
+    except Exception as e:
+        print(id_, "vidéos : erreur", e)
     return {**(r or {"note": None, "nb": None}), **infos}
 
 
@@ -93,7 +166,7 @@ def main():
     auj = dt.date.today()
     for id_ in ids():
         deja = notes.get(id_)
-        if deja and "synopsis" in deja and (deja.get("note") or deja.get("synopsis")) \
+        if deja and "synopsis" in deja and "videos" in deja and (deja.get("note") or deja.get("synopsis")) \
                 and (auj - dt.date.fromisoformat(deja["date"])).days < 3:
             continue
         try:

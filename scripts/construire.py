@@ -131,9 +131,12 @@ def bande_annonce(titre, info, youtube, etranger, mp4=""):
     if info.get("ba"):
         return info["ba"], "Bande-annonce " + info.get("ba_label", "")
     allo = info.get("allocine", "")
+    n = NOTES.get(str(allo or ""), {})  # relevé automatique d'Allociné (scripts/notes.py)
+    if etranger and n.get("ba_vostfr"):
+        return n["ba_vostfr"], "Bande-annonce VOSTFR"
     if etranger:  # pas de VOSTFR connue : la VF
-        if info.get("ba_vf"):
-            return info["ba_vf"], "Bande-annonce VF"
+        if info.get("ba_vf") or n.get("ba_vf"):
+            return info.get("ba_vf") or n["ba_vf"], "Bande-annonce VF"
         if allo:
             return f"https://www.allocine.fr/videos/fichefilm-{allo}/toutes/", "Bandes-annonces (Allociné)"
     if youtube and not etranger:
@@ -146,9 +149,13 @@ def bande_annonce(titre, info, youtube, etranger, mp4=""):
             "Bande-annonce")
 
 
-def etranger_par_pays(pays):
+def etranger_par_pays(pays, allocine=""):
+    """Pays de production des cinémas (« FR,BE ») ; à défaut, nationalité relevée sur Allociné."""
     p = [x for x in (pays or "").split(",") if x]
-    return bool(p) and p[0] not in ("FR",)
+    if p:
+        return p[0] not in ("FR",)
+    nat = NOTES.get(str(allocine or ""), {}).get("nationalite", "")
+    return bool(nat) and not nat.lower().startswith("fran")
 
 
 def trouver(nom, catalogue, allocine=""):
@@ -227,7 +234,7 @@ def prochainement(fin, catalogue, deja):
             quand = lendemain + dt.timedelta(days=(2 - lendemain.weekday()) % 7)  # prochain mercredi
         hh = heure(dates[0].hour, f"{dates[0].minute:02d}") if evenement and dates else ""
         cat = info.get("cat", tri_auto(it["titre"], it["genre"]))
-        etr = info.get("etranger", etranger_par_pays(it.get("pays")))
+        etr = info.get("etranger", etranger_par_pays(it.get("pays"), it.get("allocine", "")))
         info2 = dict(info); info2.setdefault("allocine", it.get("allocine", ""))
         url, lib = bande_annonce(it["titre"], info2, it.get("youtube", ""), etr, it.get("trailer_mp4", ""))
         d = it.get("duree")
@@ -318,7 +325,7 @@ def main(debut, fin, maj):
         if t not in rangs:
             continue
         r = sorted(rangs[t], key=lambda x: (ordre[x[0]], x[1]))
-        etr = info.get("etranger", etranger_par_pays(pays.get(t)))
+        etr = info.get("etranger", etranger_par_pays(pays.get(t), info.get("allocine", "")))
         url, lib = bande_annonce(t, info, youtube.get(t, ""), etr, mp4s.get(t, ""))
         so = info.get("sortie", "")
         nouveau = bool(so) and mercredi <= dt.datetime.strptime(so, "%Y%m%d").date() <= fin
