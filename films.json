@@ -374,7 +374,7 @@
   "allocine": "1000031164",
   "cat": 0,
   "sortie": "20261202",
-  "auto": true
+  "etranger": true
  },
  "Un peu avant minuit": {
   "genre": "Drame",
@@ -383,7 +383,7 @@
   "allocine": "1000031015",
   "cat": 0,
   "sortie": "20261202",
-  "auto": true
+  "etranger": false
  },
  "Du fioul dans les artères": {
   "genre": "Drame, Romance",
@@ -392,7 +392,7 @@
   "allocine": "302095",
   "cat": 0,
   "sortie": "20261202",
-  "auto": true
+  "etranger": false
  },
  "Mon fils président": {
   "genre": "Comédie, Documentaire",
@@ -401,7 +401,7 @@
   "allocine": "1000044336",
   "cat": 0,
   "sortie": "20261202",
-  "auto": true
+  "etranger": false
  },
  "27 ans et demi": {
   "genre": "Drame, Téléfilm",
@@ -410,16 +410,16 @@
   "allocine": "327394",
   "cat": 0,
   "sortie": "20261202",
-  "auto": true
+  "etranger": false
  },
  "Voyage Dans Le Grand Ouest Américain": {
-  "genre": "",
+  "genre": "Documentaire, soirée-rencontre",
   "duree": "2h00",
   "affiche": "",
   "allocine": "",
   "cat": 0,
   "sortie": "20261204",
-  "auto": true
+  "etranger": false
  },
  "La Bola Negra": {
   "genre": "Drame, Guerre",
@@ -428,7 +428,7 @@
   "allocine": "1000024810",
   "cat": 0,
   "sortie": "20261216",
-  "auto": true
+  "etranger": true
  },
  "Le Pape en France, au cœur d'un voyage historique": {
   "genre": "Documentaire",
@@ -437,7 +437,7 @@
   "allocine": "1000054484",
   "cat": 0,
   "sortie": "20261206",
-  "auto": true
+  "etranger": false
  },
  "Astérix : Le Royaume de Nubie": {
   "genre": "Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
@@ -446,7 +446,7 @@
   "allocine": "313265",
   "cat": 2,
   "sortie": "20261202",
-  "auto": true
+  "etranger": false
  },
  "Claude": {
   "genre": "Comédie, Familial",
@@ -457,22 +457,22 @@
   "sortie": "20261202"
  },
  "Ruy Blas (Comédie-Française)": {
-  "genre": "Theatre",
+  "genre": "Théâtre",
   "duree": "3h05",
   "affiche": "https://images.monnaie-services.com/movie_poster/120/FRA3IE8/KK8X5H2W.webp",
   "allocine": "1000047295",
   "cat": 0,
   "sortie": "20261203",
-  "auto": true
+  "etranger": false
  },
  "Samson et Dalila (Metropolitan Opera)": {
-  "genre": "Opera",
+  "genre": "Opéra",
   "duree": "3h35",
   "affiche": "https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
   "allocine": "1000043021",
   "cat": 0,
   "sortie": "20261205",
-  "auto": true
+  "etranger": false
  },
  "Alien, le huitième passager": {
   "genre": "Science fiction, Épouvante-horreur",
@@ -481,7 +481,7 @@
   "allocine": "62",
   "cat": 2,
   "sortie": "19790912",
-  "auto": true
+  "etranger": true
  },
  "Coup de coeur surprise 1 AFCAE Décembre 2026": {
   "genre": "Divers",
@@ -499,7 +499,7 @@
   "allocine": "312651",
   "cat": 0,
   "sortie": "20261202",
-  "auto": true
+  "etranger": true
  },
  "Ma toute petite école": {
   "genre": "Documentaire",
@@ -508,7 +508,7 @@
   "allocine": "1000005161",
   "cat": 0,
   "sortie": "20261104",
-  "auto": true
+  "etranger": false
  },
  "Quelques mots d'amour": {
   "genre": "Comédie dramatique",
@@ -517,7 +517,7 @@
   "allocine": "1000036515",
   "cat": 0,
   "sortie": "20261028",
-  "auto": true
+  "etranger": false
  },
  "Petite Casbah": {
   "genre": "Animation, Famille",
@@ -526,7 +526,7 @@
   "allocine": "1000047512",
   "cat": 2,
   "sortie": "20261014",
-  "auto": true
+  "etranger": false
  },
  "Spider-Man: \"Brand New\" Brand New Day": {
   "genre": "Science fiction, Action, Aventure",
@@ -535,6 +535,6 @@
   "allocine": "1000055612",
   "cat": 2,
   "sortie": "20261202",
-  "auto": true
+  "etranger": true
  }
 }
