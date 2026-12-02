@@ -14,7 +14,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
 SORTIE = DATA / "notes-allocine.json"
-DEBUG = "1000031164"  # id Allociné dont on garde la page brute, pour contrôle
+DEBUG = ""  # id Allociné dont on garde la page brute, pour contrôle
 
 
 def ids():
@@ -98,30 +98,30 @@ def bandes_annonces(html, id_):
             d = motif.search(dec)
             if d:
                 vus.append((m.start(), d[1]))
-    titres = {}
+    titres = {}  # cmedia -> titres trouvés autour de ses liens (vignette, titre de la carte…)
     for pos, cm in sorted(vus):
-        if titres.get(cm):
-            continue
         debut, fin = html.rfind("<", 0, pos), html.find(">", pos)
         balise = html[debut:fin + 1]
         t = re.search(r'(?:title|alt)="([^"]+)"', balise)
-        if t:
-            titre = H.unescape(t[1])
-        else:
-            ferme = html.find("</", fin)
-            titre = _texte(html[fin + 1:ferme]) or _texte(html[fin + 1:fin + 600])[:160]
-        titres[cm] = titre
-    out = {}
-    for genre in ("bande-annonce", "teaser"):
-        for cm, titre in titres.items():
+        ferme = html.find("</", fin)
+        titres.setdefault(cm, []).append(H.unescape(t[1]) if t else _texte(html[fin + 1:ferme]))
+    candidats = []  # (rang, ordre, cmedia, titre)
+    for i, (cm, liste) in enumerate(titres.items()):
+        for titre in liste:
             tl = titre.lower()
-            if genre not in tl:
+            rang = 0 if "bande-annonce" in tl else (2 if "teaser" in tl else None)
+            if rang is None:
                 continue
-            url = f"https://www.allocine.fr/video/player_gen_cmedia={cm}&cfilm={id_}.html"
-            if re.search(r"\bVO\s*-?\s*ST\s*FR\b|\bVOSTFR\b", titre, re.I):
-                out.setdefault("ba_vostfr", url)
-            elif re.search(r"\bVF\b", titre):
-                out.setdefault("ba_vf", url)
+            if re.search(r"\(\d+\)", titre):  # « Bande-annonce (2) » après la première
+                rang += 1
+            candidats.append((rang, i, cm, titre))
+    out = {}
+    for _, _, cm, titre in sorted(candidats):
+        url = f"https://www.allocine.fr/video/player_gen_cmedia={cm}&cfilm={id_}.html"
+        if re.search(r"\bVO\s*-?\s*ST\s*FR\b|\bVOSTFR\b", titre, re.I):
+            out.setdefault("ba_vostfr", url)
+        elif re.search(r"\bVF\b", titre):
+            out.setdefault("ba_vf", url)
     return out
 
 
@@ -138,7 +138,7 @@ def note(id_):
         if id_ == DEBUG:
             (DATA / "debug-videos.html").write_text(vid)
         infos.update(bandes_annonces(vid, id_))
-        infos["videos"] = True
+        infos["videos"] = 2  # version de la lecture des vidéos (relire tout si on la change)
     except Exception as e:
         print(id_, "vidéos : erreur", e)
     return {**(r or {"note": None, "nb": None}), **infos}
@@ -166,7 +166,7 @@ def main():
     auj = dt.date.today()
     for id_ in ids():
         deja = notes.get(id_)
-        if deja and "synopsis" in deja and "videos" in deja and (deja.get("note") or deja.get("synopsis")) \
+        if deja and "synopsis" in deja and deja.get("videos") == 2 and (deja.get("note") or deja.get("synopsis")) \
                 and (auj - dt.date.fromisoformat(deja["date"])).days < 3:
             continue
         try:
