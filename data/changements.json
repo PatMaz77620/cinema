@@ -1,118 +1,118 @@
 [
-  {
-    "date": "2026-12-01 02:55",
-    "envoye": true,
-    "changements": [
-      {
-        "texte": "« Camembert » au CinéParadis : séance(s) supprimée(s) — mardi 1er décembre à 15h35",
-        "cat": 0
-      },
-      {
-        "texte": "« Gruffalo, de père en fils » (CinéParadis, Méliès) : nouvelle date — sortie le mercredi 2 décembre (au lieu du dimanche 6 décembre)",
-        "cat": 2
-      },
-      {
-        "texte": "Annoncé : « LOCATION » (CinéParadis) — séance unique le jeudi 3 décembre à 19h",
-        "cat": 0
-      },
-      {
-        "texte": "Annoncé : « Le Pape en France, au cœur d'un voyage historique » (Ermitage) — séance unique le dimanche 6 décembre à 19h45",
-        "cat": 0
-      },
-      {
-        "texte": "« Spider-Man: Beyond The Spider-Verse » (AlTiCiné) : nouvelle date — sortie le mercredi 16 juin (au lieu du mercredi 23 juin)",
-        "cat": 2
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01 19:38",
-    "envoye": true,
-    "changements": [
-      {
-        "texte": "« LOCATION » n'est plus annoncé (CinéParadis Fontainebleau)",
-        "cat": 0
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01 19:43",
-    "envoye": true,
-    "changements": [
-      {
-        "texte": "Nouveau à l'affiche : « 15/18 » (AlTiCiné Montargis)",
-        "cat": 0
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Coup de coeur surprise 1 AFCAE Décembre 2026 » (AlTiCiné Montargis)",
-        "cat": 0
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Les Misérables » (AlTiCiné Montargis)",
-        "cat": 0
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Ma toute petite école » (AlTiCiné Montargis)",
-        "cat": 0
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Papa où t'es ? » (AlTiCiné Montargis)",
-        "cat": 0
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Voyage Dans Le Grand Ouest Américain » (Ermitage Fontainebleau)",
-        "cat": 1
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Alien, le huitième passager » (AlTiCiné Montargis)",
-        "cat": 2
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Malfaisante » (AlTiCiné Montargis)",
-        "cat": 2
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Mochy » (AlTiCiné Montargis)",
-        "cat": 2
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Petite Casbah » (AlTiCiné Montargis)",
-        "cat": 2
-      },
-      {
-        "texte": "Nouveau à l'affiche : « Spider-Man: \"Brand New\" Brand New Day » (AlTiCiné Montargis)",
-        "cat": 2
-      },
-      {
-        "texte": "« Behemoth! » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
-        "cat": 0
-      },
-      {
-        "texte": "« Little Miss Sunshine » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
-        "cat": 0
-      },
-      {
-        "texte": "« VOYAGE DANS LE GRAND OUEST AMÉRICAIN » n'est plus annoncé (Ermitage Fontainebleau)",
-        "cat": 0
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02 00:53",
-    "envoye": true,
-    "changements": [
-      {
-        "texte": "Annoncé : « Le Cid (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 7 mars",
-        "cat": 0
-      },
-      {
-        "texte": "Annoncé : « Les Femmes Savantes (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 23 mai",
-        "cat": 0
-      },
-      {
-        "texte": "Annoncé : « Les Fausses Confidences (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau) — sortie le jeudi 1er juillet",
-        "cat": 0
-      }
-    ]
-  }
+ {
+  "date": "2026-12-01 02:55",
+  "envoye": true,
+  "changements": [
+   {
+    "texte": "« Camembert » au CinéParadis : séance(s) supprimée(s) — mardi 1er décembre à 15h35",
+    "cat": 0
+   },
+   {
+    "texte": "« Gruffalo, de père en fils » (CinéParadis, Méliès) : nouvelle date — sortie le mercredi 2 décembre (au lieu du dimanche 6 décembre)",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « LOCATION » (CinéParadis) — séance unique le jeudi 3 décembre à 19h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le Pape en France, au cœur d'un voyage historique » (Ermitage) — séance unique le dimanche 6 décembre à 19h45",
+    "cat": 0
+   },
+   {
+    "texte": "« Spider-Man: Beyond The Spider-Verse » (AlTiCiné) : nouvelle date — sortie le mercredi 16 juin (au lieu du mercredi 23 juin)",
+    "cat": 2
+   }
+  ]
+ },
+ {
+  "date": "2026-12-01 19:38",
+  "envoye": true,
+  "changements": [
+   {
+    "texte": "« LOCATION » n'est plus annoncé (CinéParadis Fontainebleau)",
+    "cat": 0
+   }
+  ]
+ },
+ {
+  "date": "2026-12-01 19:43",
+  "envoye": true,
+  "changements": [
+   {
+    "texte": "Nouveau à l'affiche : « 15/18 » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Coup de coeur surprise 1 AFCAE Décembre 2026 » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Les Misérables » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Ma toute petite école » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Papa où t'es ? » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Voyage Dans Le Grand Ouest Américain » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Alien, le huitième passager » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Malfaisante » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Mochy » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Petite Casbah » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Spider-Man: \"Brand New\" Brand New Day » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "« Behemoth! » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« Little Miss Sunshine » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« VOYAGE DANS LE GRAND OUEST AMÉRICAIN » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02 00:53",
+  "envoye": true,
+  "changements": [
+   {
+    "texte": "Annoncé : « Le Cid (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 7 mars",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Les Femmes Savantes (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 23 mai",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Les Fausses Confidences (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau) — sortie le jeudi 1er juillet",
+    "cat": 0
+   }
+  ]
+ }
 ]
