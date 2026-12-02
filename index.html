@@ -29,6 +29,9 @@ h1{font:800 clamp(24px,4.4vw,44px)/1.05 Fraunces,Georgia,serif;margin:0}
 .filters button small{font-weight:400;opacity:.75}
 .filters button[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 .filters button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.days{margin-top:8px}
+.days button{min-height:36px;padding:4px 12px;font-size:13px}
+.passe{color:#b3a79c;text-decoration:line-through}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
 .note{font-size:13px;color:#e8c9c0;margin:18px 0 0;max-width:70ch}
 main{padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
@@ -93,10 +96,12 @@ details.non .grid{margin-top:8px}
 <button type="button" role="tab" data-v="prochainement" aria-selected="false">Prochainement<span class="n" id="nb"></span></button>
 </div>
 <nav class="filters" id="filters" aria-label="Filtrer par cinéma"></nav>
+<nav class="filters days" id="days" aria-label="Filtrer par jour"></nav>
 </header>
 <main>
 <div id="v-affiche">
 <p class="note" id="note"></p>
+<p class="note" id="vide" hidden>Aucune séance ce jour-là dans ce cinéma.</p>
 <section id="s-new"><h2>Nouveautés <small>sorties de la semaine</small></h2><div class="grid" id="new"></div></section>
 <section id="s-old"><h2>Toujours à l'affiche</h2><div class="grid" id="old"></div></section>
 <section id="s-nope"><h2>Probablement pas pour nous</h2><div class="grid nope" id="nope"></div></section>
@@ -134,10 +139,12 @@ const credits=(de,av)=>(de||av)?`<p class="credits">${de?`De <b>${esc(de)}</b>`:
 const infos=(de,av,syn)=>(de||av||syn)?`<div class="infos">${de?`<p class="cr"><span class="lab">De</span> <b>${esc(de)}</b></p>`:""}${av?`<p class="cr"><span class="lab">Avec</span> ${esc(av)}</p>`:""}${syn?`<p><span class="lab">Synopsis :</span> ${esc(syn)}</p>`:""}</div>`:"";
 const affiche=(t,img,has)=>has?`<button type="button" class="poster-btn" data-infos aria-label="Infos sur ${esc(t)}">${pic(t,img)}</button>`:pic(t,img);
 const tag=(k,u)=>`<a class="tag" href="${u}" target="_blank" rel="noopener" title="Site du ${S[k][0]}" style="background:${col(k)}">${S[k][0]} ↗</a>`;
-const card=([t,g,d,img,id,ss,cat,ba,lib,n,nb,de,av,syn],only)=>{
+// heures d'un jour ; aujourd'hui, les séances déjà commencées sont barrées
+const heures=(hs,jour)=>hs.map(h=>{const m=/^(\d+)h(\d*)/.exec(h);const fin=jour===AUJ&&m&&(+m[1])*60+(+m[2]||0)<=MAINTENANT;return fin?`<span class="passe">${esc(h)}</span>`:esc(h)}).join(", ");
+const card=([t,g,d,img,id,ss,cat,ba,lib,n,nb,de,av,syn],only,jour)=>{
  const has=!!(de||av||syn);
- const rows=ss.filter(r=>!only||r[0]===only);
- const li=rows.map(([k,v,h])=>`<li>${tag(k,S[k][3])}<span>${v?`<span class="v">${esc(v)}</span> · `:""}${esc(h)}</span></li>`).join("");
+ const rows=ss.filter(r=>(!only||r[0]===only)&&(!jour||(r[3]&&r[3][jour])));
+ const li=rows.map(([k,v,h,pj])=>`<li>${tag(k,S[k][3])}<span>${v?`<span class="v">${esc(v)}</span> · `:""}${jour?heures(pj[jour],jour):esc(h)}</span></li>`).join("");
  return `<article class="film">${affiche(t,img,has)}<div><h3>${esc(t)}</h3><p class="meta">${esc(g)}${d?" · "+esc(d):""}</p>${etoiles(n,nb)}${credits(de,av)}<ul class="sess">${li}</ul>${links(t,id,ba,lib,has)}</div>${infos(de,av,syn)}</article>`;
 };
 const cardPro=([t,g,d,img,id,salles,date,hh,cat,ba,lib,evt,n,nb,de,av,syn],only)=>{
@@ -167,26 +174,43 @@ $("maj").textContent=P.maj?`Page mise à jour le ${P.maj}`:"";
 $("note").textContent=P.note||"";
 const btns=[["tous","Tous les cinémas","",""]].concat(Object.entries(SLUG).slice(1).map(([s,k])=>[s,S[k][0],S[k][1],k]));
 $("filters").innerHTML=btns.map(([s,n,v,k])=>`<button type="button" data-f="${s}" aria-pressed="false">${k?`<span class="dot" style="background:${col(k)}"></span>`:""}${n}${v?` <small>${v}</small>`:""}</button>`).join("");
-// adresse : #ermitage, #prochainement, #prochainement-ermitage…
-const etat=()=>{const h=(location.hash||"").slice(1);const pro=h.startsWith("prochainement");const s=pro?h.slice(14):h;return{pro,s:SLUG[s]!==undefined?s:"tous"}};
-const aller=(pro,s)=>{const h=[pro?"prochainement":"",s!=="tous"?s:""].filter(Boolean).join("-");history.replaceState(null,"",h?"#"+h:location.pathname+location.search);render();window.scrollTo({top:0});};
+// jours : aujourd'hui et les jours suivants publiés
+const isoLocal=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const now=new Date(),AUJ=isoLocal(now),MAINTENANT=now.getHours()*60+now.getMinutes();
+const dem=new Date(now);dem.setDate(dem.getDate()+1);const DEMAIN=isoLocal(dem);
+const JOURS_PROG=[...new Set(P.films.flatMap(f=>f[5].flatMap(r=>r[3]?Object.keys(r[3]):[])))].filter(j=>j>=AUJ).sort();
+const nomJour=j=>j===AUJ?"Aujourd'hui":j===DEMAIN?"Demain":(d=>`${JOURS[d.getDay()].slice(0,3)}. ${d.getDate()}`)(day(j));
+$("days").innerHTML=JOURS_PROG.length?[["","Toute la semaine"]].concat(JOURS_PROG.map(j=>[j,nomJour(j)])).map(([j,n])=>`<button type="button" data-j="${j}" aria-pressed="false">${n}</button>`).join(""):"";
+// adresse : #ermitage, #prochainement, #prochainement-ermitage, #aujourdhui, #ermitage-j20261204…
+const etat=()=>{let pro=false,s="tous",j="";
+ for(const x of (location.hash||"").slice(1).split("-")){
+  if(x==="prochainement")pro=true;else if(SLUG[x]!==undefined)s=x;
+  else if(x==="aujourdhui")j=AUJ;else if(/^j\d{8}$/.test(x))j=`${x.slice(1,5)}-${x.slice(5,7)}-${x.slice(7)}`;}
+ if(!JOURS_PROG.includes(j))j="";
+ return{pro,s,j}};
+const aller=(pro,s,j)=>{const h=[pro?"prochainement":"",s!=="tous"?s:"",!pro&&j?(j===AUJ?"aujourdhui":"j"+j.replace(/-/g,"")):""].filter(Boolean).join("-");history.replaceState(null,"",h?"#"+h:location.pathname+location.search);render();window.scrollTo({top:0});};
 const render=()=>{
- const {pro,s}=etat();const only=SLUG[s]||"";
+ const {pro,s,j}=etat();const only=SLUG[s]||"";
  for(const b of $("filters").children)b.setAttribute("aria-pressed",String(b.dataset.f===s));
+ for(const b of $("days").children)b.setAttribute("aria-pressed",String(b.dataset.j===j));
+ $("days").hidden=pro||!JOURS_PROG.length;
+ const passe=f=>f[5].some(r=>(!only||r[0]===only)&&(!j||(r[3]&&r[3][j])));
  for(const b of $("tabs").children)b.setAttribute("aria-selected",String((b.dataset.v==="prochainement")===pro));
  $("nb").textContent=PRO.filter(x=>!only||x[5].includes(only)).length;
- $("nb-aff").textContent=P.films.filter(f=>!only||f[5].some(r=>r[0]===only)).length;
+ $("nb-aff").textContent=P.films.filter(passe).length;
  $("v-affiche").hidden=pro;$("v-prochainement").hidden=!pro;
  if(pro){$("v-prochainement").innerHTML=renderPro(only);return;}
+ $("vide").hidden=!j||P.films.some(passe);
  [["new",1],["old",0],["nope",2]].forEach(([id,c])=>{
-  const list=P.films.filter(f=>f[6]===c&&(!only||f[5].some(r=>r[0]===only)))
+  const list=P.films.filter(f=>f[6]===c&&passe(f))
    .sort((x,y)=>(y[9]??-1)-(x[9]??-1)||(y[10]??0)-(x[10]??0)); // note spectateurs décroissante
-  $(id).innerHTML=list.map(f=>card(f,only)).join("");
+  $(id).innerHTML=list.map(f=>card(f,only,j)).join("");
   $("s-"+id).hidden=!list.length;
  });
 };
-$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(b)aller(etat().pro,b.dataset.f);});
-$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b)aller(b.dataset.v==="prochainement",etat().s);});
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(b){const x=etat();aller(x.pro,b.dataset.f,x.j);}});
+$("days").addEventListener("click",e=>{const b=e.target.closest("button");if(b){const x=etat();aller(false,x.s,b.dataset.j);}});
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){const x=etat();aller(b.dataset.v==="prochainement",x.s,x.j);}});
 document.querySelector("main").addEventListener("click",e=>{const b=e.target.closest("[data-infos]");if(!b)return;
  const a=b.closest("article");const o=a.classList.toggle("open");const btn=a.querySelector(".infos-btn");if(btn){btn.setAttribute("aria-expanded",String(o));btn.textContent=o?"ⓘ Masquer":"ⓘ Infos";}});
 window.addEventListener("hashchange",render);

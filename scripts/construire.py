@@ -46,6 +46,14 @@ def resume(seances):
     return " · ".join(f"{JOURS[d.weekday()]} {', '.join(v)}" for d, v in jours)
 
 
+def par_jour(seances):
+    """seances : liste de (date, 'HhMM', complément) -> {'AAAA-MM-JJ': ['HhMM', ...]} (filtre « par jour » de la page)."""
+    jours = defaultdict(list)
+    for d, h, c in sorted(seances, key=lambda s: (s[0], int(s[1].split("h")[0]), s[1])):
+        jours[d.isoformat()].append(h + (f" ({c})" if c else ""))
+    return dict(jours)
+
+
 def cineparadis(nom, debut, fin):
     """-> {titre: {version: [(date, heure, '')]}}, meta par titre"""
     brut = json.loads((DATA / f"{nom}.json").read_text())
@@ -305,7 +313,7 @@ def main(debut, fin, maj):
             pays.setdefault(t, meta[titre]["pays"])
             credits.setdefault(t, meta[titre])
             for v, se in versions.items():
-                rangs[t].append([code, v, resume(se)])
+                rangs[t].append([code, v, resume(se), par_jour(se)])
                 brut[t].setdefault(code, []).extend(f"{d.isoformat()} {h}" + (" VO" if v == "VO" else "") for d, h, _ in se)
     films, meta_alt = alticine_api(debut, fin)
     if films is None:  # secours : grille PDF
@@ -315,7 +323,7 @@ def main(debut, fin, maj):
         if meta_alt.get(titre, {}).get("mp4"):
             mp4s.setdefault(t, meta_alt[titre]["mp4"])
         for v, se in sorted(versions.items()):
-            rangs[t].append(["alt", v, resume(se)])
+            rangs[t].append(["alt", v, resume(se), par_jour(se)])
             brut[t].setdefault("alt", []).extend(f"{d.isoformat()} {h}" + (" VO" if v == "VO" else "") for d, h, _ in se)
     # semaine de cinéma en cours : du mercredi au mardi
     mercredi = debut - dt.timedelta(days=(debut.weekday() - 2) % 7)
@@ -338,7 +346,7 @@ def main(debut, fin, maj):
             "prochainement": prochainement(fin, catalogue, set(rangs))}
     (RACINE / "programme.js").write_text(
         "// Programme généré par scripts/construire.py — ne pas modifier à la main.\n"
-        "// films : [titre, genre, durée, affiche, id Allociné, séances, catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]\n"
+        "// films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]\n"
         "// prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]\n"
         "window.PROGRAMME = " + json.dumps(prog, ensure_ascii=False, indent=0, separators=(",", ":")) + ";\n", encoding="utf8")
     fichier.write_text(json.dumps(catalogue, ensure_ascii=False, indent=1), encoding="utf8")
