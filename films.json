@@ -257,7 +257,9 @@
   "allocine": "1000000085",
   "cat": 0,
   "etranger": true,
-  "sortie": "20260923"
+  "sortie": "20260923",
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20639234&cfilm=1000000085.html",
+  "ba_label": "VOSTFR"
  },
  "Papa où t'es ?": {
   "genre": "Documentaire",
@@ -284,7 +286,8 @@
   "allocine": "312529",
   "cat": 2,
   "etranger": true,
-  "sortie": "20261125"
+  "sortie": "20261125",
+  "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20645344&cfilm=312529.html"
  },
  "Le Noël d'Ernest et Célestine": {
   "genre": "Animation",
@@ -301,7 +304,8 @@
   "allocine": "1000052290",
   "cat": 2,
   "etranger": true,
-  "sortie": "20261125"
+  "sortie": "20261125",
+  "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20644082&cfilm=1000052290.html"
  },
  "À la poursuite de l'Affreunard": {
   "genre": "Animation",
@@ -357,7 +361,9 @@
   "allocine": "1000023068",
   "cat": 2,
   "etranger": true,
-  "sortie": "20261014"
+  "sortie": "20261014",
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20641463&cfilm=1000023068.html",
+  "ba_label": "VOSTFR"
  },
  "Femmes des Terres": {
   "genre": "Documentaire",
@@ -374,7 +380,9 @@
   "allocine": "1000031164",
   "cat": 0,
   "sortie": "20261202",
-  "etranger": true
+  "etranger": true,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
+  "ba_label": "VOSTFR"
  },
  "Un peu avant minuit": {
   "genre": "Drame",
@@ -428,7 +436,9 @@
   "allocine": "1000024810",
   "cat": 0,
   "sortie": "20261216",
-  "etranger": true
+  "etranger": true,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
+  "ba_label": "VOSTFR"
  },
  "Le Pape en France, au cœur d'un voyage historique": {
   "genre": "Documentaire",
@@ -481,7 +491,8 @@
   "allocine": "62",
   "cat": 2,
   "sortie": "19790912",
-  "etranger": true
+  "etranger": true,
+  "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=18355736&cfilm=62.html"
  },
  "Coup de coeur surprise 1 AFCAE Décembre 2026": {
   "genre": "Divers",
@@ -499,7 +510,9 @@
   "allocine": "312651",
   "cat": 0,
   "sortie": "20261202",
-  "etranger": true
+  "etranger": true,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20641795&cfilm=312651.html",
+  "ba_label": "VOSTFR"
  },
  "Ma toute petite école": {
   "genre": "Documentaire",
@@ -535,6 +548,8 @@
   "allocine": "1000055612",
   "cat": 2,
   "sortie": "20261202",
-  "etranger": true
+  "etranger": true,
+  "ba": "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
+  "ba_label": "VOSTFR"
  }
 }
