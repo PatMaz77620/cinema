@@ -7,6 +7,8 @@ on:
   schedule:
     - cron: "14 5 * * *"   # tous les jours ~6h (Paris, heure d'hiver ; 7h en été)
     - cron: "13 12 * * *"  # tous les jours ~13h (Paris, heure d'hiver ; 14h en été)
+    # le lundi, jour où les cinémas publient la semaine suivante : ~16h, ~18h et ~21h (Paris, heure d'hiver)
+    - cron: "14 15,17,20 * * 1"
   workflow_dispatch:
 permissions:
   contents: write
@@ -79,6 +81,7 @@ jobs:
           cp data/etat.json /tmp/etat-ancien.json 2>/dev/null || true
           python3 scripts/construire.py
           python3 scripts/changements.py /tmp/etat-ancien.json data/etat.json
+          python3 scripts/publications.py || true
       - name: Enregistrer
         run: |
           git config user.name "github-actions"
