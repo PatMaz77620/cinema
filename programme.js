@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du jeudi 3 décembre au mardi 8 décembre 2026",
-"maj":"jeudi 3 décembre 2026 à 13h40",
+"maj":"jeudi 3 décembre 2026 à 16h03",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 13h30, 19h40 · ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
+"jeu 19h40 · ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
 {
 "2026-12-03":[
-"13h30",
 "19h40"
 ],
 "2026-12-04":[
@@ -72,10 +71,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 14h, 19h15 · ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
+"jeu 19h15 · ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
 {
 "2026-12-03":[
-"14h",
 "19h15"
 ],
 "2026-12-04":[
@@ -249,10 +247,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 13h30, 15h50 · ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
+"jeu 15h50 · ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
 {
 "2026-12-03":[
-"13h30",
 "15h50"
 ],
 "2026-12-04":[
@@ -356,10 +353,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"jeu 13h40, 19h40 · ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"jeu 19h40 · ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
 {
 "2026-12-03":[
-"13h40",
 "19h40"
 ],
 "2026-12-04":[
@@ -525,10 +521,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 13h30, 20h40 · ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"jeu 20h40 · ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
 "2026-12-03":[
-"13h30",
 "20h40"
 ],
 "2026-12-04":[
@@ -606,10 +601,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 13h40, 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"jeu 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
 "2026-12-03":[
-"13h40",
 "15h50",
 "20h40"
 ],
@@ -697,10 +691,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"jeu 13h50, 18h10 · ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"jeu 18h10 · ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
 {
 "2026-12-03":[
-"13h50",
 "18h10"
 ],
 "2026-12-04":[
@@ -898,11 +891,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 13h40 · lun 14h",
+"lun 14h",
 {
-"2026-12-03":[
-"13h40"
-],
 "2026-12-07":[
 "14h"
 ]
@@ -1091,10 +1081,9 @@ null,
 [
 "erm",
 "VO",
-"jeu 13h50, 16h20 · ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
+"jeu 16h20 · ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
 {
 "2026-12-03":[
-"13h50",
 "16h20"
 ],
 "2026-12-04":[
@@ -1410,11 +1399,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 13h50 · sam 13h50 · lun 16h25 · mar 16h25",
+"sam 13h50 · lun 16h25 · mar 16h25",
 {
-"2026-12-03":[
-"13h50"
-],
 "2026-12-05":[
 "13h50"
 ],
@@ -1725,10 +1711,9 @@ null,
 [
 "erm",
 "VF",
-"jeu 13h45, 18h10 · ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"jeu 18h10 · ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
 {
 "2026-12-03":[
-"13h45",
 "18h10"
 ],
 "2026-12-04":[
@@ -1896,10 +1881,9 @@ null,
 [
 "par",
 "VF",
-"jeu 13h40, 16h, 20h30 · ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"jeu 16h, 20h30 · ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
 "2026-12-03":[
-"13h40",
 "16h",
 "20h30"
 ],
@@ -1936,10 +1920,9 @@ null,
 [
 "mel",
 "VF",
-"jeu 13h40, 18h, 19h50 · ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"jeu 18h, 19h50 · ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
 "2026-12-03":[
-"13h40",
 "18h",
 "19h50"
 ],
@@ -2028,10 +2011,9 @@ null,
 [
 "par",
 "VF",
-"jeu 13h30, 16h40, 18h15 · ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"jeu 16h40, 18h15 · ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
 "2026-12-03":[
-"13h30",
 "16h40",
 "18h15"
 ],
@@ -2224,8 +2206,11 @@ null,
 [
 "alt",
 "VF",
-"dim 10h50",
+"jeu 14h · dim 10h50",
 {
+"2026-12-03":[
+"14h"
+],
 "2026-12-06":[
 "10h50"
 ]
@@ -2385,8 +2370,8 @@ null,
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
-3.0,
-2,
+3.2,
+3,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 ""
