@@ -1,0 +1,30 @@
+{
+ "suivi_depuis": "2026-12-03 07:44",
+ "dernier_passage": "2026-12-03 07:44",
+ "semaines": {
+  "erm": {
+   "2026-12-02": {
+    "vu": "2026-12-03 07:44",
+    "passage_precedent": null
+   }
+  },
+  "par": {
+   "2026-12-02": {
+    "vu": "2026-12-03 07:44",
+    "passage_precedent": null
+   }
+  },
+  "mel": {
+   "2026-12-02": {
+    "vu": "2026-12-03 07:44",
+    "passage_precedent": null
+   }
+  },
+  "alt": {
+   "2026-12-02": {
+    "vu": "2026-12-03 07:44",
+    "passage_precedent": null
+   }
+  }
+ }
+}

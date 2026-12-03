@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du mercredi 2 décembre au mardi 8 décembre 2026",
-"maj":"mercredi 2 décembre 2026 à 19h45",
+"semaine":"Du jeudi 3 décembre au mardi 8 décembre 2026",
+"maj":"jeudi 3 décembre 2026 à 07h44",
 "note":"",
 "films":[
 [
@@ -16,12 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 13h15, 16h · jeu 13h30, 19h40 · ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
+"jeu 13h30, 19h40 · ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
 {
-"2026-12-02":[
-"13h15",
-"16h"
-],
 "2026-12-03":[
 "13h30",
 "19h40"
@@ -51,11 +47,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mer 19h40 · jeu 16h · ven 13h20 · sam 20h · dim 13h10 · lun 19h30 · mar 13h15",
+"jeu 16h · ven 13h20 · sam 20h · dim 13h10 · lun 19h30 · mar 13h15",
 {
-"2026-12-02":[
-"19h40"
-],
 "2026-12-03":[
 "16h"
 ],
@@ -79,12 +72,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mer 16h, 19h15 · jeu 14h, 19h15 · ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
+"jeu 14h, 19h15 · ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
 {
-"2026-12-02":[
-"16h",
-"19h15"
-],
 "2026-12-03":[
 "14h",
 "19h15"
@@ -115,13 +104,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h, 17h, 20h10 · jeu 15h45, 17h50, 20h10 · ven 14h, 18h10, 20h50 · sam 14h, 18h, 20h50 · dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
+"jeu 15h45, 17h50, 20h10 · ven 14h, 18h10, 20h50 · sam 14h, 18h, 20h50 · dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
 {
-"2026-12-02":[
-"14h",
-"17h",
-"20h10"
-],
 "2026-12-03":[
 "15h45",
 "17h50",
@@ -174,11 +158,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 18h50 · ven 18h30 · dim 11h · lun 13h30, 18h45 · mar 13h30, 16h30",
+"ven 18h30 · dim 11h · lun 13h30, 18h45 · mar 13h30, 16h30",
 {
-"2026-12-02":[
-"18h50"
-],
 "2026-12-04":[
 "18h30"
 ],
@@ -198,11 +179,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mer 17h50 · jeu 16h15 · ven 14h · sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30",
+"jeu 16h15 · ven 14h · sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30",
 {
-"2026-12-02":[
-"17h50"
-],
 "2026-12-03":[
 "16h15"
 ],
@@ -226,11 +204,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 20h50 · jeu 14h, 18h30 · ven 16h40, 21h · sam 19h30 · dim 16h20 · lun 18h30, 20h40 · mar 16h50",
+"jeu 14h, 18h30 · ven 16h40, 21h · sam 19h30 · dim 16h20 · lun 18h30, 20h40 · mar 16h50",
 {
-"2026-12-02":[
-"20h50"
-],
 "2026-12-03":[
 "14h",
 "18h30"
@@ -274,12 +249,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 15h45, 20h20 · jeu 13h30, 15h50 · ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
+"jeu 13h30, 15h50 · ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
 {
-"2026-12-02":[
-"15h45",
-"20h20"
-],
 "2026-12-03":[
 "13h30",
 "15h50"
@@ -309,11 +280,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mer 18h · jeu 18h · ven 16h · sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05",
+"jeu 18h · ven 16h · sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05",
 {
-"2026-12-02":[
-"18h"
-],
 "2026-12-03":[
 "18h"
 ],
@@ -337,12 +305,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h, 20h40 · jeu 14h10, 16h20, 20h50 · ven 16h20, 21h · sam 18h30, 21h10 · dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
+"jeu 14h10, 16h20, 20h50 · ven 16h20, 21h · sam 18h30, 21h10 · dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
 {
-"2026-12-02":[
-"14h",
-"20h40"
-],
 "2026-12-03":[
 "14h10",
 "16h20",
@@ -392,12 +356,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mer 15h30, 18h · jeu 13h40, 19h40 · ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"jeu 13h40, 19h40 · ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
 {
-"2026-12-02":[
-"15h30",
-"18h"
-],
 "2026-12-03":[
 "13h40",
 "19h40"
@@ -427,11 +387,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 20h40 · jeu 18h20 · ven 16h10 · dim 20h20 · lun 18h30 · mar 20h50",
+"jeu 18h20 · ven 16h10 · dim 20h20 · lun 18h30 · mar 20h50",
 {
-"2026-12-02":[
-"20h40"
-],
 "2026-12-03":[
 "18h20"
 ],
@@ -452,11 +409,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"mer 18h30 · jeu 20h40 · ven 14h, 18h30 · sam 18h30 · dim 18h10 · lun 20h40 · mar 18h30",
+"jeu 20h40 · ven 14h, 18h30 · sam 18h30 · dim 18h10 · lun 20h40 · mar 18h30",
 {
-"2026-12-02":[
-"18h30"
-],
 "2026-12-03":[
 "20h40"
 ],
@@ -527,12 +481,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h, 16h10 · jeu 14h10 · ven 18h30 · sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20",
+"jeu 14h10 · ven 18h30 · sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20",
 {
-"2026-12-02":[
-"14h",
-"16h10"
-],
 "2026-12-03":[
 "14h10"
 ],
@@ -575,12 +525,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 15h50, 20h45 · jeu 13h30, 20h40 · ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"jeu 13h30, 20h40 · ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
-"2026-12-02":[
-"15h50",
-"20h45"
-],
 "2026-12-03":[
 "13h30",
 "20h40"
@@ -612,12 +558,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h10, 16h30 · jeu 14h20, 16h20 · ven 14h10, 18h40 · sam 16h30, 21h · dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30",
+"jeu 14h20, 16h20 · ven 14h10, 18h40 · sam 16h30, 21h · dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30",
 {
-"2026-12-02":[
-"14h10",
-"16h30"
-],
 "2026-12-03":[
 "14h20",
 "16h20"
@@ -664,13 +606,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 13h40, 15h50, 20h30 · jeu 13h40, 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"jeu 13h40, 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
-"2026-12-02":[
-"13h40",
-"15h50",
-"20h30"
-],
 "2026-12-03":[
 "13h40",
 "15h50",
@@ -706,13 +643,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h10, 16h10, 20h50 · jeu 14h, 18h40, 20h40 · ven 14h20, 16h20, 18h20 · sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
+"jeu 14h, 18h40, 20h40 · ven 14h20, 16h20, 18h20 · sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
 {
-"2026-12-02":[
-"14h10",
-"16h10",
-"20h50"
-],
 "2026-12-03":[
 "14h",
 "18h40",
@@ -765,12 +697,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mer 15h40, 18h10 · jeu 13h50, 18h10 · ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"jeu 13h50, 18h10 · ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
 {
-"2026-12-02":[
-"15h40",
-"18h10"
-],
 "2026-12-03":[
 "13h50",
 "18h10"
@@ -800,12 +728,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h10, 18h30 · jeu 14h10, 18h20 · ven 16h20, 18h40 · sam 18h20 · dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
+"jeu 14h10, 18h20 · ven 16h20, 18h40 · sam 18h20 · dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
 {
-"2026-12-02":[
-"14h10",
-"18h30"
-],
 "2026-12-03":[
 "14h10",
 "18h20"
@@ -852,12 +776,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 13h40, 18h10 · jeu 15h50, 18h10 · ven 13h45, 18h30 · sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
+"jeu 15h50, 18h10 · ven 13h45, 18h30 · sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
 {
-"2026-12-02":[
-"13h40",
-"18h10"
-],
 "2026-12-03":[
 "15h50",
 "18h10"
@@ -887,12 +807,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 16h30, 20h50 · jeu 16h30, 20h40 · ven 14h10, 20h50 · sam 14h10, 17h45 · dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50",
+"jeu 16h30, 20h40 · ven 14h10, 20h50 · sam 14h10, 17h45 · dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50",
 {
-"2026-12-02":[
-"16h30",
-"20h50"
-],
 "2026-12-03":[
 "16h30",
 "20h40"
@@ -939,11 +855,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mer 13h30 · ven 13h40 · sam 20h · mar 16h",
+"ven 13h40 · sam 20h · mar 16h",
 {
-"2026-12-02":[
-"13h30"
-],
 "2026-12-04":[
 "13h40"
 ],
@@ -958,11 +871,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 18h10 · ven 15h45",
+"ven 15h45",
 {
-"2026-12-02":[
-"18h10"
-],
 "2026-12-04":[
 "15h45"
 ]
@@ -1001,11 +911,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 18h30 · lun 14h",
+"lun 14h",
 {
-"2026-12-02":[
-"18h30"
-],
 "2026-12-07":[
 "14h"
 ]
@@ -1068,12 +975,8 @@ null,
 [
 "erm",
 "VF",
-"mer 13h45, 20h20 · jeu 16h15, 20h20 · ven 13h45, 18h15 · sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
+"jeu 16h15, 20h20 · ven 13h45, 18h15 · sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
 {
-"2026-12-02":[
-"13h45",
-"20h20"
-],
 "2026-12-03":[
 "16h15",
 "20h20"
@@ -1103,12 +1006,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h, 18h30 · jeu 16h20, 20h40 · ven 14h, 16h30 · sam 15h50, 19h20 · dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50",
+"jeu 16h20, 20h40 · ven 14h, 16h30 · sam 15h50, 19h20 · dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50",
 {
-"2026-12-02":[
-"14h",
-"18h30"
-],
 "2026-12-03":[
 "16h20",
 "20h40"
@@ -1192,12 +1091,8 @@ null,
 [
 "erm",
 "VO",
-"mer 16h10, 17h40 · jeu 13h50, 16h20 · ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
+"jeu 13h50, 16h20 · ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
 {
-"2026-12-02":[
-"16h10",
-"17h40"
-],
 "2026-12-03":[
 "13h50",
 "16h20"
@@ -1221,11 +1116,8 @@ null,
 [
 "alt",
 "VO",
-"mer 20h40 · ven 14h10 · mar 18h30",
+"ven 14h10 · mar 18h30",
 {
-"2026-12-02":[
-"20h40"
-],
 "2026-12-04":[
 "14h10"
 ],
@@ -1293,11 +1185,8 @@ null,
 [
 "erm",
 "VF",
-"mer 13h45 · jeu 20h10 · ven 20h10 · sam 18h · dim 18h · lun 16h10 · mar 20h10",
+"jeu 20h10 · ven 20h10 · sam 18h · dim 18h · lun 16h10 · mar 20h10",
 {
-"2026-12-02":[
-"13h45"
-],
 "2026-12-03":[
 "20h10"
 ],
@@ -1368,11 +1257,8 @@ null,
 [
 "erm",
 "VF",
-"mer 20h · ven 13h30 · lun 13h50",
+"ven 13h30 · lun 13h50",
 {
-"2026-12-02":[
-"20h"
-],
 "2026-12-04":[
 "13h30"
 ],
@@ -1428,12 +1314,8 @@ null,
 [
 "erm",
 "VF",
-"mer 13h40, 20h15 · jeu 16h, 20h15 · ven 13h40, 15h45 · sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
+"jeu 16h, 20h15 · ven 13h40, 15h45 · sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
 {
-"2026-12-02":[
-"13h40",
-"20h15"
-],
 "2026-12-03":[
 "16h",
 "20h15"
@@ -1480,12 +1362,8 @@ null,
 [
 "erm",
 "VO",
-"mer 13h30, 20h20 · jeu 16h10, 20h20 · ven 13h30, 18h10 · sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
+"jeu 16h10, 20h20 · ven 13h30, 18h10 · sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
 {
-"2026-12-02":[
-"13h30",
-"20h20"
-],
 "2026-12-03":[
 "16h10",
 "20h20"
@@ -1691,11 +1569,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h30 · ven 14h20 · dim 11h10 · mar 16h",
+"ven 14h20 · dim 11h10 · mar 16h",
 {
-"2026-12-02":[
-"16h30"
-],
 "2026-12-04":[
 "14h20"
 ],
@@ -1727,11 +1602,8 @@ null,
 [
 "alt",
 "VF",
-"mer 20h30 · ven 14h · dim 20h · mar 14h10",
+"ven 14h · dim 20h · mar 14h10",
 {
-"2026-12-02":[
-"20h30"
-],
 "2026-12-04":[
 "14h"
 ],
@@ -1763,11 +1635,8 @@ null,
 [
 "alt",
 "VF",
-"mer 18h30 · dim 20h20",
+"dim 20h20",
 {
-"2026-12-02":[
-"18h30"
-],
 "2026-12-06":[
 "20h20"
 ]
@@ -1856,12 +1725,8 @@ null,
 [
 "erm",
 "VF",
-"mer 15h50, 18h10 · jeu 13h45, 18h10 · ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"jeu 13h45, 18h10 · ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
 {
-"2026-12-02":[
-"15h50",
-"18h10"
-],
 "2026-12-03":[
 "13h45",
 "18h10"
@@ -1908,12 +1773,8 @@ null,
 [
 "erm",
 "VF",
-"mer 13h40, 20h · jeu 16h30, 18h10 · ven 13h40, 20h · sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
+"jeu 16h30, 18h10 · ven 13h40, 20h · sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
 {
-"2026-12-02":[
-"13h40",
-"20h"
-],
 "2026-12-03":[
 "16h30",
 "18h10"
@@ -1960,12 +1821,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h, 20h50 · jeu 18h30, 20h50 · ven 18h50, 21h10 · sam 16h10, 21h10 · dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50",
+"jeu 18h30, 20h50 · ven 18h50, 21h10 · sam 16h10, 21h10 · dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50",
 {
-"2026-12-02":[
-"16h",
-"20h50"
-],
 "2026-12-03":[
 "18h30",
 "20h50"
@@ -2012,10 +1869,10 @@ null,
 [
 "erm",
 "VF",
-"ven 20h20",
+"ven 20h",
 {
 "2026-12-04":[
-"20h20"
+"20h"
 ]
 }
 ]
@@ -2039,14 +1896,8 @@ null,
 [
 "par",
 "VF",
-"mer 13h40, 15h50, 18h, 20h15 · jeu 13h40, 16h, 20h30 · ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"jeu 13h40, 16h, 20h30 · ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
-"2026-12-02":[
-"13h40",
-"15h50",
-"18h",
-"20h15"
-],
 "2026-12-03":[
 "13h40",
 "16h",
@@ -2085,13 +1936,8 @@ null,
 [
 "mel",
 "VF",
-"mer 13h40, 15h45, 19h30 · jeu 13h40, 18h, 19h50 · ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"jeu 13h40, 18h, 19h50 · ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
-"2026-12-02":[
-"13h40",
-"15h45",
-"19h30"
-],
 "2026-12-03":[
 "13h40",
 "18h",
@@ -2128,13 +1974,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h20, 16h20, 18h20 · jeu 16h, 18h20 · ven 17h, 19h, 21h · sam 14h20, 16h20, 18h20, 21h · dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
+"jeu 16h, 18h20 · ven 17h, 19h, 21h · sam 14h20, 16h20, 18h20, 21h · dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
 {
-"2026-12-02":[
-"14h20",
-"16h20",
-"18h20"
-],
 "2026-12-03":[
 "16h",
 "18h20"
@@ -2187,14 +2028,8 @@ null,
 [
 "par",
 "VF",
-"mer 13h30, 16h30, 18h10, 20h30 · jeu 13h30, 16h40, 18h15 · ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"jeu 13h30, 16h40, 18h15 · ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
-"2026-12-02":[
-"13h30",
-"16h30",
-"18h10",
-"20h30"
-],
 "2026-12-03":[
 "13h30",
 "16h40",
@@ -2233,13 +2068,8 @@ null,
 [
 "mel",
 "VF",
-"mer 13h30, 16h30, 20h · jeu 15h40, 17h30, 20h · ven 16h30, 18h, 20h50 · sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"jeu 15h40, 17h30, 20h · ven 16h30, 18h, 20h50 · sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
 {
-"2026-12-02":[
-"13h30",
-"16h30",
-"20h"
-],
 "2026-12-03":[
 "15h40",
 "17h30",
@@ -2276,13 +2106,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h10, 16h20, 18h30 · jeu 14h, 16h10, 18h10 · ven 18h30, 21h10 · sam 14h10, 16h20, 18h30, 21h10 · dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
+"jeu 14h, 16h10, 18h10 · ven 18h30, 21h10 · sam 14h10, 16h20, 18h30, 21h10 · dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
 {
-"2026-12-02":[
-"14h10",
-"16h20",
-"18h30"
-],
 "2026-12-03":[
 "14h",
 "16h10",
@@ -2335,11 +2160,8 @@ null,
 [
 "par",
 "VF",
-"mer 14h · dim 11h",
+"dim 11h",
 {
-"2026-12-02":[
-"14h"
-],
 "2026-12-06":[
 "11h"
 ]
@@ -2429,11 +2251,8 @@ null,
 [
 "erm",
 "VF",
-"mer 15h45 · sam 16h10 · dim 13h40",
+"sam 16h10 · dim 13h40",
 {
-"2026-12-02":[
-"15h45"
-],
 "2026-12-05":[
 "16h10"
 ],
@@ -2567,7 +2386,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
 3.0,
-1,
+2,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 ""
@@ -2914,6 +2733,258 @@ null,
 "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d’articles ridiculisant l’occupant. Ceci est la folle aventure et l’histoire vraie du faux numéro d’un vrai journal…"
 ],
 [
+"Club Kid",
+"Drame, Comédie",
+"2h02",
+"https://images.monnaie-services.com/movie_poster/120/FRIFRW7/KTIJ0LSL.webp",
+"1000036932",
+[
+"par"
+],
+"2027-01-20",
+"13h30 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20642608&cfilm=1000036932.html",
+"Bande-annonce VOSTFR",
+1,
+4.3,
+1940,
+"Jordan Firstman",
+"Jordan Firstman, Reggie Absolom, Diego Calva",
+"Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
+],
+[
+"L'Etre Aimé",
+"Drame",
+"2h15",
+"https://images.monnaie-services.com/movie_poster/120/FR61N83/L09RHAG6.webp",
+"325965",
+[
+"erm"
+],
+"2027-01-20",
+"16h (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20636665&cfilm=325965.html",
+"Bande-annonce VOSTFR",
+1,
+3.9,
+1823,
+"Rodrigo Sorogoyen",
+"Javier Bardem, Victoria Luengo, Raúl Arévalo",
+"Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
+],
+[
+"La Corde au cou",
+"Thriller, Drame, Crime, Suspense, Policier",
+"1h45",
+"https://images.monnaie-services.com/movie_poster/120/FRXVQ58/LXYQ1DV7.webp",
+"328280",
+[
+"erm"
+],
+"2027-01-20",
+"20h (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20628896&cfilm=328280.html",
+"Bande-annonce VOSTFR",
+1,
+3.6,
+1776,
+"Gus Van Sant",
+"Bill Skarsgård, Dacre Montgomery, Colman Domingo",
+"Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
+],
+[
+"La vie d'une femme",
+"Drame, Comédie",
+"1h38",
+"https://images.monnaie-services.com/movie_poster/120/FRVEGE0/Q990NBN5.webp",
+"327941",
+[
+"par"
+],
+"2027-01-20",
+"21h (+ 1 autre séance)",
+0,
+"https://www.youtube.com/watch?v=ba4jiv6BIuk",
+"Bande-annonce",
+1,
+3.7,
+1887,
+"Charline Bourgeois-Tacquet",
+"Léa Drucker, Mélanie Thierry, Charles Berling",
+"Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
+],
+[
+"Blaise",
+"Animation, Comédie, Drame",
+"1h22",
+"https://images.monnaie-services.com/movie_poster/120/FRIMPQL/61S9R3TK.webp",
+"1000041526",
+[
+"par"
+],
+"2027-01-21",
+"20h",
+2,
+"https://www.allocine.fr/videos/fichefilm-1000041526/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Dimitri Planchon, Jean-Paul Guigue",
+"Léa Drucker, Timéo Beasse, Jacques Gamblin",
+"La famille Sauvage aimerait juste qu’on l’aime. Carole tente d’améliorer sa mauvaise réputation auprès de ses employés, Jacques la sienne auprès de ses amis. Quant à leur fils Blaise, entraîné par une jeune fille, il se lance dans une croisade révolutionnaire par pure politesse."
+],
+[
+"Pillion",
+"Drame, Romance, Comédie, Erotique",
+"1h43",
+"https://images.monnaie-services.com/movie_poster/120/FRYG4E4/2ED0QBYJ.webp",
+"1000004467",
+[
+"par"
+],
+"2027-01-21",
+"13h30 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20627418&cfilm=1000004467.html",
+"Bande-annonce VOSTFR",
+1,
+3.7,
+1267,
+"Harry Lighton",
+"Harry Melling, Alexander Skarsgård, Douglas Hodge",
+"Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
+],
+[
+"Une année italienne",
+"Drame, Comédie",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRPITHI/1PJVV3YJ.webp",
+"327942",
+[
+"par"
+],
+"2027-01-21",
+"15h45 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20638042&cfilm=327942.html",
+"Bande-annonce VOSTFR",
+1,
+3.4,
+435,
+"Laura Samani",
+"Stella Wendick, Giacomo Covi, Pietro Giustolisi",
+"Septembre 2007. Fred, jeune Suédoise de dix-sept ans, emménage à Trieste et commence une année de terminale au lycée technique de la ville. Seule fille de sa classe, elle se retrouve au centre de l'attention, en particulier de celle d'un trio inséparable de garçons. Ensemble, ils expérimentent de nouveaux sentiments, confrontent leurs doutes, et soumettent leur amitié à rude épreuve. Cette année du bac les marquera pour toujours."
+],
+[
+"Viendra la révolution",
+"Documentaire",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRKDW6T/O8SYE48Z.webp",
+"1000043825",
+[
+"erm"
+],
+"2027-01-21",
+"15h50 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
+"Bande-annonce VOSTFR",
+1,
+null,
+null,
+"Pegah Ahangarani",
+"Pegah Ahangarani, Manijeh Hekmat",
+"À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
+],
+[
+"Josephine",
+"Drame, Crime",
+"2h00",
+"https://images.monnaie-services.com/movie_poster/120/FRC11AU/L23RIN5C.webp",
+"1000010349",
+[
+"erm"
+],
+"2027-01-22",
+"20h",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646479&cfilm=1000010349.html",
+"Bande-annonce VOSTFR",
+1,
+null,
+null,
+"Beth de Araújo",
+"Mason Lily Reeves, Channing Tatum, Gemma Chan",
+"Alors qu'elle se promène avec son père dans le Golden Gate Park de San Francisco, Josephine, huit ans, est témoin d'une agression sexuelle. Incapable de mettre des mots sur ce qu'elle a vu, elle est pourtant la seule personne dont le témoignage pourrait permettre d’inculper l’agresseur..."
+],
+[
+"Soudain",
+"Drame",
+"3h15",
+"https://images.monnaie-services.com/movie_poster/120/FRLLFLU/87LZL48Z.webp",
+"1000024105",
+[
+"par"
+],
+"2027-01-22",
+"16h",
+0,
+"https://www.youtube.com/watch?v=jTPjA5DqzDc",
+"Bande-annonce",
+1,
+4.0,
+1962,
+"Ryūsuke Hamaguchi",
+"Virginie Efira, Tao Okamoto, Kodai Kurosaki",
+"Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
+],
+[
+"La Gradiva",
+"Drame, Comédie",
+"2h25",
+"https://fr.web.img2.acsta.net/c_310_420/img/23/a7/23a7c2106f6141b87e1381da3beaf635.jpg",
+"318225",
+[
+"par"
+],
+"2027-01-23",
+"15h45 (+ 1 autre séance)",
+0,
+"https://www.youtube.com/watch?v=qC9Keq5biXw",
+"Bande-annonce",
+1,
+4.0,
+2334,
+"Marine Atlan",
+"Antonia Buresi, Colas Quignard, Suzanne Gerin",
+"Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
+],
+[
+"La Vénus électrique",
+"Comédie, Romance, Drame",
+"2h02",
+"https://images.monnaie-services.com/movie_poster/120/FRMNLDP/AR0RZQFH.webp",
+"1000017998",
+[
+"erm"
+],
+"2027-01-23",
+"16h15 (+ 1 autre séance)",
+0,
+"https://www.youtube.com/watch?v=T3IiNgAyLPo",
+"Bande-annonce",
+1,
+3.9,
+4385,
+"Pierre Salvadori",
+"Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
+"Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
+],
+[
 "La fille du Far-West (Metropolitan Opera)",
 "Opera, Musique",
 "3h15",
@@ -2933,6 +3004,153 @@ null,
 "Richard Jones",
 "Vida Miknevičiūtė, SeokJong Baek, Christopher Maltman",
 "Dans les montagnes de Californie pendant la ruée vers l'or, Minnie tient d'une main de fer la taverne du camp de mineurs. Sa vie bascule le jour où elle tombe amoureuse de Dick Johnson, un séduisant inconnu qui se révèle être un bandit recherché. Le shérif Jack Rance, lui aussi épris de Minnie, est bien décidé à le capturer. Entre amour, trahison et rédemption, le destin de tous trois se jouera dans un final haletant.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Puccini au Far West, c'est une aventure lyrique épique et spectaculaire comme aucune autre. Cette nouvelle production de Richard Jones — la première au Met depuis plus de 30 ans — marque la prise de rôle très attendue de la soprano Sondra Radvanovsky en Minnie, sous la direction musicale de Keri-Lynn Wilson. Un opéra d'une richesse musicale extraordinaire, haletant de bout en bout.<br/>Opéra en 2 actes, présenté en italien sous-titré en français (1 entracte).<br/>Musique Giacomo Puccini<br/>Mise en scène Richard Jones<br/>Direction musicale Keri-Lynn Wilson"
+],
+[
+"Le mal est fait",
+"Drame, Thriller",
+"1h45",
+"https://images.monnaie-services.com/movie_poster/120/FRW6U3Y/MU3M3G6X.webp",
+"1000048613",
+[
+"erm"
+],
+"2027-01-23",
+"19h",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000048613/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"François Ozon",
+"Pio Marmaï, Sandor Funtek, Grégoire Danvin-Sellier",
+"Ariel, 12 ans, passe en conseil de discipline pour avoir allumé un feu dans les toilettes de son collège. Sa mère, jeune divorcée à bout et enceinte, ne sait plus comment s’y prendre et demande à son ex de le garder pendant les vacances d’été. Furieux, le jeune garçon se retrouve à la campagne chez son père, qui retape une vieille ferme en Normandie. Confronté à la nouvelle vie de son père et à des rencontres étranges et maléfiques, Ariel entre avec fracas dans l’adolescence, le temps d’un été brûlant."
+],
+[
+"Romería",
+"Drame",
+"1h52",
+"https://images.monnaie-services.com/movie_poster/120/FR9DDWP/L27DSCJT.webp",
+"304130",
+[
+"erm"
+],
+"2027-01-23",
+"13h30 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20634377&cfilm=304130.html",
+"Bande-annonce VOSTFR",
+1,
+3.4,
+763,
+"Carla Simón",
+"Llúcia Garcia, Mitch, Tristán Ulloa",
+"Afin d’obtenir un document d’état civil pour ses études supérieures, Marina, adoptée depuis l’enfance, doit renouer avec une partie de sa véritable famille. Guidée par le journal intime de sa mère qui ne l’a jamais quittée, elle se rend sur la côte atlantique et rencontre tout un pan de sa famille paternelle qu’elle ne connait pas. L’arrivée de Marina va faire ressurgir le passé. En ravivant le souvenir de ses parents, elle va découvrir les secrets de cette famille, les non-dits et les hontes…"
+],
+[
+"Minotaure",
+"Drame, Crime, Thriller",
+"2h22",
+"https://images.monnaie-services.com/movie_poster/120/FRX6EJK/E5JYYJ48.webp",
+"1000022205",
+[
+"par"
+],
+"2027-01-24",
+"13h30 (+ 1 autre séance)",
+0,
+"https://www.youtube.com/watch?v=SceYxrLYj9I",
+"Bande-annonce",
+1,
+3.9,
+1653,
+"Andreï Zviaguintsev",
+"Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
+"Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
+],
+[
+"Notre salut",
+"Drame, Histoire, Comédie",
+"2h39",
+"https://images.monnaie-services.com/movie_poster/120/FRA02S6/I0GBTXO4.webp",
+"1000007388",
+[
+"erm"
+],
+"2027-01-24",
+"16h",
+0,
+"https://www.youtube.com/watch?v=05K1u_0j9YA",
+"Bande-annonce",
+1,
+3.7,
+3556,
+"Emmanuel Marre",
+"Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
+"Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
+],
+[
+"Voilà, c'est fini",
+"Comédie, Drame, Romance",
+"1h41",
+"https://images.monnaie-services.com/movie_poster/120/FR9CLHT/YCKHDREB.webp",
+"1000017999",
+[
+"par"
+],
+"2027-01-24",
+"16h",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000017999/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Gustave Kervern",
+"Loïc Mandere, Suzanne Lindon, Léa Drucker",
+"Île Maurice. Une histoire d’amour nait entre Pierre, employé d’hôtel, et Louise, touriste française. Il lui montre une autre facette de son pays : plages sauvages, vie nocturne, rues populaires... Chacun à sa manière rêve d’ailleurs et d’émancipation. Mais le départ de Louise approche et Pierre se tend à l’idée de rester sur cette île qu’il veut quitter à tout prix. Il jouera le tout pour le tout pour tenter d’échapper à un futur programmé d’avance."
+],
+[
+"The Man I Love",
+"Drame, Romance",
+"1h36",
+"https://images.monnaie-services.com/movie_poster/120/FRGRB1T/U60LWKO4.webp",
+"1000032383",
+[
+"erm"
+],
+"2027-01-25",
+"20h",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000032383/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Ira Sachs",
+"Rami Malek, Tom Sturridge, Rebecca Hall",
+"New York, fin des années 1980, Jimmy George, figure iconique de la scène théâtrale, vit en couple avec le plus tendre et attentionné des amants. Mais devant la mort qui lui est promise, la soif de vivre et de créer, de désirer et d’aimer, une dernière fois, est plus forte que tout."
+],
+[
+"Beaux Seigneurs",
+"Drame, Comédie, Crime",
+"1h32",
+"https://images.monnaie-services.com/movie_poster/120/FRJ92C5/EGQEYJTK.webp",
+"300592",
+[
+"par"
+],
+"2027-01-26",
+"20h",
+0,
+"https://www.allocine.fr/videos/fichefilm-300592/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Maxime Roy",
+"Anthony Bajon, Olivier Gourmet, Ella Benoit",
+"Vincent, stéphanois utopiste mais habitué aux galères, se retrouve endetté après une énième tentative de sauver le monde. Pour rembourser, il embarque Gaby, pilier de bar notoire au coup de gueule facile, et Avril, reine des combines qui se serait bien passée d'eux. L'idée est simple : braquer un fourgon blindé, sans armes, sans violence, sans faire de mal à personne. Assurément un bon plan... à condition de savoir s'y prendre."
 ],
 [
 "L'Âge de glace : le réveil du volcan",

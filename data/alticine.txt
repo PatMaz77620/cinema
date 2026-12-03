@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-MER.
-2
 JEU.
 3
 VEN.
@@ -48,8 +46,7 @@ Réalisation :Alexandre Heboyan
 Casting :Christian Clavier, François-Xavier Demaison, Eye Haïdara
 Aujourd’hui
 ?
-14:20
-16:20
+16:00
 18:20
 Claude
 •
@@ -61,9 +58,9 @@ Réalisation :Clément Michel
 Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
 Aujourd’hui
 ?
-14:10
-16:10
-20:50
+14:00
+18:40
+20:40
 Mon fils président
 •
 1h 19min
@@ -74,8 +71,8 @@ Réalisation :Mathias Mlekuz
 Casting :Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz
 Aujourd’hui
 ?
-14:00
-18:30
+16:20
+20:40
 Violent Night 2
 Interdit -12 ans
 •
@@ -87,7 +84,7 @@ Réalisation :Tommy Wirkola
 Casting :David Harbour, Kristen Bell, Jared Harris
 Aujourd’hui
 ?
-16:00
+18:30
 20:50
 Billie, à la croisée des mondes
 •
@@ -98,9 +95,9 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
-14:10
-16:20
-18:30
+14:00
+16:10
+18:10
 Demain je tombe amoureux
 •
 1h 47min
@@ -111,7 +108,7 @@ Casting :Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni
 Aujourd’hui
 ?
 14:10
-18:30
+18:20
 Mon beau-père, ma belle-fille et moi
 •
 1h 46min
@@ -121,8 +118,9 @@ Réalisation :John Hamburg
 Casting :Robert De Niro, Ben Stiller, Ariana Grande
 Aujourd’hui
 ?
-14:00
-20:40
+14:10
+16:20
+20:50
 Paper Tiger
 Tous publics avec avertissement
 •
@@ -134,9 +132,9 @@ Réalisation :James Gray
 Casting :Adam Driver, Scarlett Johansson, Miles Teller
 Aujourd’hui
 ?
-20:40
+18:20
 ?
-18:30
+20:40
 Camembert
 •
 1h 31min
@@ -146,8 +144,8 @@ Réalisation :Matthieu Rumani, Nicolas Slomka
 Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
 Aujourd’hui
 ?
-14:10
-16:30
+14:20
+16:20
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -158,8 +156,8 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-14:00
-17:00
+15:45
+17:50
 20:10
 Jupiter
 •
@@ -171,7 +169,20 @@ Casting :Denis Ménochet, André Dussollier, Reda Kateb
 Aujourd’hui
 ?
 16:30
-20:50
+20:40
+15/18
+Interdit -12 ans avec avertissement
+•
+1h 44min
+•
+Drame
+NOUVEAU
+L'évocation de violence sexuelles et de tentatives de suicide qui concernent des adolescents peut troubler un jeune public non averti.
+Réalisation :Cédric Kahn
+Casting :Zoé Monpart, Malou Khebizi, Kenji Peyran
+Aujourd’hui
+?
+20:40
 Il faut brûler Maman
 •
 1h 21min
@@ -186,7 +197,8 @@ jeudi 3 décembre 2026 à 14:00
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-20:50
+14:00
+18:30
 Scrooge
 Tous publics avec avertissement
 •
@@ -198,73 +210,52 @@ Réalisation :Ti West
 Casting :Johnny Depp, Rupert Grint, Daisy Ridley
 Aujourd’hui
 ?
-14:00
-16:10
-L'Affaire Marie-Claire
+14:10
+Quelques mots d'amour
 •
-1h 42min
+1h 37min
 •
-Thriller, Judiciaire, Historique
-Réalisation :Lauriane Escaffre, Yvo Muller
-Casting :Charlotte Gainsbourg, Cécile de France, Grégory Gadebois
+Comédie dramatique
+NOUVEAU
+Réalisation :Rudi Rosenberg
+Casting :Hafsia Herzi, Nour Salam, Ella Bedoucha
+Programmation hebdomadaire de "Les Cramés de la Bobine"
+Les Cramés de la bobine
+Découvrez la sélection de l’association des spectateurs de l'AlTiCiné
+EN SAVOIR PLUS
 Aujourd’hui
 ?
-18:30
-Ma toute petite école
+18:00
+Les Misérables
 •
-1h 28min
+2h 56min
 •
-Documentaire
-NOUVEAU
-Réalisation :Pascal Plisson
+Drame, Historique
+Réalisation :Fred Cavayé
+Casting :Vincent Lindon, Tahar Rahim, Camille Cottin
+Aujourd’hui
+?
+14:20
+La Maison de nos rêves
+•
+1h 30min
+•
+Comédie
+Réalisation :Claude Zidi Jr.
+Casting :Kev Adams, Chantal Ladesou, Camille Aguilar
 Aujourd’hui
 ?
 16:30
-Wild Horse Nine
-Tous publics avec avertissement
-•
-1h 58min
-•
-Thriller
-Plusieurs scènes de meurtres peuvent heurter un public sensible.
-Réalisation :Martin McDonagh
-Casting :Sam Rockwell, John Malkovich, Steve Buscemi
-Aujourd’hui
-?
-20:40
-Moulin
-Tous publics avec avertissement
-•
-2h 14min
-•
-Drame, Historique
-Certaines scènes de torture sont susceptibles de heurter la sensibilité des plus jeunes spectateurs.
-Réalisation :László Nemes
-Casting :Gilles Lellouche, Lars Eidinger, Louise Bourgoin
-Aujourd’hui
-?
-20:30
-Papa où t'es ?
+Heart Of The Beast
 •
 1h 41min
 •
-Documentaire
-Réalisation :Basile Monnot, Samy Bouyssié
-Casting :Nicolas Trouvé
+Action, Aventure
+Réalisation :David Ayer
+Casting :Brad Pitt, Uber, J.K. Simmons
 Aujourd’hui
 ?
-18:30
-Karma
-Interdit -12 ans
-•
-2h 20min
-•
-Thriller, Drame
-Réalisation :Guillaume Canet
-Casting :Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia
-Aujourd’hui
-?
-18:10
+20:50
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données

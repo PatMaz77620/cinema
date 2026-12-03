@@ -114,5 +114,95 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-03 07:44",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Voyage Dans Le Grand Ouest Américain » à l'Ermitage Fontainebleau : séance(s) ajoutée(s) — vendredi 4 décembre à 20h",
+    "cat": 1
+   },
+   {
+    "texte": "« Voyage Dans Le Grand Ouest Américain » à l'Ermitage Fontainebleau : séance(s) supprimée(s) — vendredi 4 décembre à 20h20",
+    "cat": 1
+   },
+   {
+    "texte": "Annoncé : « Club Kid » (CinéParadis Fontainebleau) — séance unique le mercredi 20 janvier à 13h30 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « L'Etre Aimé » (Ermitage Fontainebleau) — séance unique le mercredi 20 janvier à 16h (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « La Corde au cou » (Ermitage Fontainebleau) — séance unique le mercredi 20 janvier à 20h (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « La vie d'une femme » (CinéParadis Fontainebleau) — séance unique le mercredi 20 janvier à 21h (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Blaise » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 20h",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « Pillion » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 13h30 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Une année italienne » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 15h45 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Viendra la révolution » (Ermitage Fontainebleau) — séance unique le jeudi 21 janvier à 15h50 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Josephine » (Ermitage Fontainebleau) — séance unique le vendredi 22 janvier à 20h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Soudain » (CinéParadis Fontainebleau) — séance unique le vendredi 22 janvier à 16h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « La Gradiva » (CinéParadis Fontainebleau) — séance unique le samedi 23 janvier à 15h45 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « La Vénus électrique » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 16h15 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le mal est fait » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 19h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Romería » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 13h30 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Minotaure » (CinéParadis Fontainebleau) — séance unique le dimanche 24 janvier à 13h30 (+ 1 autre séance)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Notre salut » (Ermitage Fontainebleau) — séance unique le dimanche 24 janvier à 16h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Voilà, c'est fini » (CinéParadis Fontainebleau) — séance unique le dimanche 24 janvier à 16h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « The Man I Love » (Ermitage Fontainebleau) — séance unique le lundi 25 janvier à 20h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Beaux Seigneurs » (CinéParadis Fontainebleau) — séance unique le mardi 26 janvier à 20h",
+    "cat": 0
+   }
+  ]
  }
 ]
