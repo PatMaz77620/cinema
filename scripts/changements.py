@@ -12,6 +12,7 @@ Ce qui compte comme nouveau :
 Ce qui ne compte pas : les séances passées qui disparaissent, la publication en bloc des
 horaires d'une nouvelle semaine, les notes Allociné.
 """
+import re
 import datetime as dt, json, sys, zoneinfo
 from pathlib import Path
 
@@ -36,6 +37,12 @@ def seance(s):  # "2026-12-01 16h45 VO" -> "mardi 1er décembre à 16h45 (VO)"
     return f"{jour(d)} à {h}" + (" (VO)" if v else "")
 
 
+def quand(s):  # "2026-12-01 16h45 VO", "2026-12-02 18h VO" ou "2026-12-01" -> datetime
+    d = dt.datetime.strptime(s[:10], "%Y-%m-%d")
+    m = re.match(r"\s*(\d{1,2})\s*[h:]\s*(\d{2})?", s[10:])
+    return d.replace(hour=int(m[1]), minute=int(m[2] or 0)) if m else d
+
+
 def dans(code):
     return SALLES[code]
 
@@ -46,8 +53,7 @@ def comparer(a, b, maintenant):
     fa, fb, pa, pb = a.get("films", {}), b.get("films", {}), a.get("prochainement", {}), b.get("prochainement", {})
     # jours comparables : publiés aux deux passages, et pas encore passés
     limite = min(a.get("fin", ""), b.get("fin", ""))
-    futur = lambda s: s[:10] <= limite and dt.datetime.strptime(s[:16].replace("h", ":") if len(s) > 15 else s[:10],
-                                                                  "%Y-%m-%d %H:%M" if len(s) > 15 else "%Y-%m-%d") > maintenant
+    futur = lambda s: s[:10] <= limite and quand(s) > maintenant
     for t, f in fb.items():
         cat = f.get("cat", 0)
         if t not in fa:
