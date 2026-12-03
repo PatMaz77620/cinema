@@ -37,7 +37,7 @@ def seance(s):  # "2026-12-01 16h45 VO" -> "mardi 1er décembre à 16h45 (VO)"
     return f"{jour(d)} à {h}" + (" (VO)" if v else "")
 
 
-def quand(s):  # "2026-12-01 16h45 VO", "2026-12-02 18h VO" ou "2026-12-01" -> datetime
+def horaire(s):  # "2026-12-01 16h45 VO", "2026-12-02 18h VO" ou "2026-12-01" -> datetime
     d = dt.datetime.strptime(s[:10], "%Y-%m-%d")
     m = re.match(r"\s*(\d{1,2})\s*[h:]\s*(\d{2})?", s[10:])
     return d.replace(hour=int(m[1]), minute=int(m[2] or 0)) if m else d
@@ -53,7 +53,7 @@ def comparer(a, b, maintenant):
     fa, fb, pa, pb = a.get("films", {}), b.get("films", {}), a.get("prochainement", {}), b.get("prochainement", {})
     # jours comparables : publiés aux deux passages, et pas encore passés
     limite = min(a.get("fin", ""), b.get("fin", ""))
-    futur = lambda s: s[:10] <= limite and quand(s) > maintenant
+    futur = lambda s: s[:10] <= limite and horaire(s) > maintenant
     for t, f in fb.items():
         cat = f.get("cat", 0)
         if t not in fa:
