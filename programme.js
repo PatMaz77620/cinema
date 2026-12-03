@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du jeudi 3 décembre au mardi 8 décembre 2026",
-"maj":"jeudi 3 décembre 2026 à 07h44",
+"maj":"jeudi 3 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -2417,7 +2417,7 @@ null,
 [
 "Changer l'eau des fleurs",
 "Drame",
-"2h12",
+"2h18",
 "https://all.web.img.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
 "1000018371",
 [
