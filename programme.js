@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du vendredi 4 décembre au mardi 8 décembre 2026",
-"maj":"vendredi 4 décembre 2026 à 13h40",
+"maj":"vendredi 4 décembre 2026 à 21h46",
 "note":"",
 "films":[
 [
@@ -16,12 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
+"sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
 {
-"2026-12-04":[
-"16h35",
-"20h"
-],
 "2026-12-05":[
 "13h20",
 "16h35"
@@ -43,11 +39,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"ven 13h20 · sam 20h · dim 13h10 · lun 19h30 · mar 13h15",
+"sam 20h · dim 13h10 · lun 19h30 · mar 13h15",
 {
-"2026-12-04":[
-"13h20"
-],
 "2026-12-05":[
 "20h"
 ],
@@ -65,13 +58,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
+"sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
 {
-"2026-12-04":[
-"13h45",
-"17h",
-"20h15"
-],
 "2026-12-05":[
 "16h10",
 "19h45"
@@ -142,11 +130,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 18h30 · dim 11h · lun 13h30, 18h45 · mar 13h30, 16h30",
+"dim 11h · lun 13h30, 18h45 · mar 13h30, 16h30",
 {
-"2026-12-04":[
-"18h30"
-],
 "2026-12-06":[
 "11h"
 ],
@@ -163,11 +148,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 14h · sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30",
+"sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30",
 {
-"2026-12-04":[
-"14h"
-],
 "2026-12-05":[
 "18h20"
 ],
@@ -226,10 +208,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
+"ven 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
 {
 "2026-12-04":[
-"13h45",
 "20h50"
 ],
 "2026-12-05":[
@@ -253,11 +234,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"ven 16h · sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05",
+"sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05",
 {
-"2026-12-04":[
-"16h"
-],
 "2026-12-05":[
 "13h30"
 ],
@@ -321,12 +299,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
 {
-"2026-12-04":[
-"15h30",
-"20h"
-],
 "2026-12-05":[
 "13h40",
 "19h50"
@@ -407,11 +381,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 18h20 · dim 10h45 · lun 18h · mar 18h",
+"dim 10h45 · lun 18h · mar 18h",
 {
-"2026-12-04":[
-"18h20"
-],
 "2026-12-06":[
 "10h45"
 ],
@@ -477,10 +448,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"ven 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
 "2026-12-04":[
-"16h10",
 "21h"
 ],
 "2026-12-05":[
@@ -550,11 +520,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"ven 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
 "2026-12-04":[
-"13h45",
-"16h",
 "21h"
 ],
 "2026-12-05":[
@@ -631,12 +599,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
 {
-"2026-12-04":[
-"15h40",
-"20h"
-],
 "2026-12-05":[
 "13h50",
 "18h10"
@@ -702,12 +666,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 13h45, 18h30 · sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
+"sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
 {
-"2026-12-04":[
-"13h45",
-"18h30"
-],
 "2026-12-05":[
 "13h30",
 "18h30"
@@ -773,11 +733,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 13h40 · sam 20h · mar 16h",
+"sam 20h · mar 16h",
 {
-"2026-12-04":[
-"13h40"
-],
 "2026-12-05":[
 "20h"
 ],
@@ -890,12 +847,8 @@ null,
 [
 "erm",
 "VF",
-"ven 13h45, 18h15 · sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
+"sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
 {
-"2026-12-04":[
-"13h45",
-"18h15"
-],
 "2026-12-05":[
 "16h15",
 "20h20"
@@ -998,11 +951,8 @@ null,
 [
 "erm",
 "VO",
-"ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
+"sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
 {
-"2026-12-04":[
-"16h10"
-],
 "2026-12-05":[
 "13h50",
 "19h45"
@@ -1085,11 +1035,8 @@ null,
 [
 "erm",
 "VF",
-"ven 20h10 · sam 18h · dim 18h · lun 16h10 · mar 20h10",
+"sam 18h · dim 18h · lun 16h10 · mar 20h10",
 {
-"2026-12-04":[
-"20h10"
-],
 "2026-12-05":[
 "18h"
 ],
@@ -1154,11 +1101,8 @@ null,
 [
 "erm",
 "VF",
-"ven 13h30 · lun 13h50",
+"lun 13h50",
 {
-"2026-12-04":[
-"13h30"
-],
 "2026-12-07":[
 "13h50"
 ]
@@ -1211,12 +1155,8 @@ null,
 [
 "erm",
 "VF",
-"ven 13h40, 15h45 · sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
+"sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
 {
-"2026-12-04":[
-"13h40",
-"15h45"
-],
 "2026-12-05":[
 "16h",
 "20h15"
@@ -1255,12 +1195,8 @@ null,
 [
 "erm",
 "VO",
-"ven 13h30, 18h10 · sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
+"sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
 {
-"2026-12-04":[
-"13h30",
-"18h10"
-],
 "2026-12-05":[
 "16h10",
 "20h20"
@@ -1572,12 +1508,8 @@ null,
 [
 "erm",
 "VF",
-"ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
 {
-"2026-12-04":[
-"15h50",
-"18h"
-],
 "2026-12-05":[
 "13h45",
 "18h10"
@@ -1616,12 +1548,8 @@ null,
 [
 "erm",
 "VF",
-"ven 13h40, 20h · sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
+"sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
 {
-"2026-12-04":[
-"13h40",
-"20h"
-],
 "2026-12-05":[
 "16h30",
 "18h10"
@@ -1695,33 +1623,6 @@ null,
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
-"Voyage Dans Le Grand Ouest Américain",
-"Documentaire, soirée-rencontre",
-"2h00",
-"",
-"",
-[
-[
-"erm",
-"VF",
-"ven 20h",
-{
-"2026-12-04":[
-"20h"
-]
-}
-]
-],
-1,
-"https://www.youtube.com/results?search_query=Voyage+Dans+Le+Grand+Ouest+Américain+bande+annonce",
-"Bande-annonce",
-null,
-null,
-"Voyage dans le grand ouest américain",
-"",
-"A l'occasion du salon du livre NATURE ET AVENTURE de Barbizon, Cinéparadis s'associe à l'événement et vous propose une soirée spéciale autour du film VOYAGE DANS LE GRAND OUEST AMERICAIN de Christophe RAYLAT \r\n \r\nNous accompagnons Louis-Marie Blanchard sur le chemin de John Muir (1838–1914), naturaliste pionnier et l'un des pères fondateurs des parcs nationaux américains et de l'écologie.\r\nDes grands parcs de la Sierra Nevada, en passant par les anciens villages fantômes de la ruée vers l'or, jusqu'aux forêts sauvages et brumeuses d'Alaska, voici une réflexion poétique et engagée sur la wilderness (la nature sauvage absolue) et la façon dont ces espaces protégés résistent face à la fréquentation humaine et au changement climatique. \r\n \r\nNous aurons la chance d'accueillir Louis-Marie Blanchard auteur, conférencier, aventurier, photographe et réalisateur \r\nSoirée proposée par Rémy Marion, Fondateur du Salon du livre NATURE ET AVENTURE de Barbizon les 5 et 6 décembre 2026. \r\n"
-],
-[
 "Astérix : Le Royaume de Nubie",
 "Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
 "1h26",
@@ -1731,14 +1632,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
-"2026-12-04":[
-"13h45",
-"16h10",
-"18h20",
-"20h30"
-],
 "2026-12-05":[
 "13h45",
 "16h",
@@ -1766,13 +1661,8 @@ null,
 [
 "mel",
 "VF",
-"ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
-"2026-12-04":[
-"16h",
-"18h50",
-"20h30"
-],
 "2026-12-05":[
 "13h30",
 "15h35",
@@ -1849,14 +1739,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
-"2026-12-04":[
-"13h45",
-"16h10",
-"18h30",
-"20h40"
-],
 "2026-12-05":[
 "13h30",
 "15h50",
@@ -1884,11 +1768,9 @@ null,
 [
 "mel",
 "VF",
-"ven 16h30, 18h, 20h50 · sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"ven 20h50 · sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
 {
 "2026-12-04":[
-"16h30",
-"18h",
 "20h50"
 ],
 "2026-12-05":[
@@ -2191,8 +2073,8 @@ null,
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
-3.4,
-5,
+3.2,
+4,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 ""
@@ -2374,7 +2256,7 @@ null,
 "Angry Birds - La grande envolée",
 "Animation, Famille, Comédie, Aventure",
 "1h38",
-"https://all.web.img.acsta.net/img/a9/97/a997c76544a3d83bfdb4a59cdd4db7d9.jpg",
+"https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
 "1000004507",
 [
 "alt"
@@ -2415,7 +2297,7 @@ null,
 [
 "Jumanji : Bienvenue dans notre monde",
 "Aventure, Comédie, Action",
-"",
+"2h00",
 "https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
 "274111",
 [
