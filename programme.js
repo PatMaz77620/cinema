@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du vendredi 4 décembre au mardi 8 décembre 2026",
-"maj":"vendredi 4 décembre 2026 à 06h59",
+"maj":"vendredi 4 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -2191,8 +2191,8 @@ null,
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
-3.2,
-4,
+3.4,
+5,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 ""
@@ -2244,7 +2244,7 @@ null,
 [
 "Le Chat chapeauté",
 "Animation, Aventure, Comédie",
-"1h54",
+"1h47",
 "https://all.web.img.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
 "204864",
 [
@@ -2499,7 +2499,7 @@ null,
 [
 "Werwulf : La Bête Maudite",
 "Épouvante-horreur, Historique",
-"2h00",
+"2h01",
 "https://all.web.img.acsta.net/img/ce/26/ce26d4103b6ce3af22abfca7d36bb8f5.jpg",
 "1000018715",
 [
