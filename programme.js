@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du vendredi 4 décembre au mardi 8 décembre 2026",
-"maj":"vendredi 4 décembre 2026 à 06h39",
+"maj":"vendredi 4 décembre 2026 à 06h59",
 "note":"",
 "films":[
 [
