@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du jeudi 3 décembre au mardi 8 décembre 2026",
-"maj":"jeudi 3 décembre 2026 à 16h03",
+"semaine":"Du vendredi 4 décembre au mardi 8 décembre 2026",
+"maj":"vendredi 4 décembre 2026 à 06h39",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 19h40 · ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
+"ven 16h35, 20h · sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
 {
-"2026-12-03":[
-"19h40"
-],
 "2026-12-04":[
 "16h35",
 "20h"
@@ -46,11 +43,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"jeu 16h · ven 13h20 · sam 20h · dim 13h10 · lun 19h30 · mar 13h15",
+"ven 13h20 · sam 20h · dim 13h10 · lun 19h30 · mar 13h15",
 {
-"2026-12-03":[
-"16h"
-],
 "2026-12-04":[
 "13h20"
 ],
@@ -71,11 +65,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 19h15 · ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
+"ven 13h45, 17h, 20h15 · sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
 {
-"2026-12-03":[
-"19h15"
-],
 "2026-12-04":[
 "13h45",
 "17h",
@@ -102,13 +93,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 15h45, 17h50, 20h10 · ven 14h, 18h10, 20h50 · sam 14h, 18h, 20h50 · dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
+"ven 14h, 18h10, 20h50 · sam 14h, 18h, 20h50 · dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
 {
-"2026-12-03":[
-"15h45",
-"17h50",
-"20h10"
-],
 "2026-12-04":[
 "14h",
 "18h10",
@@ -177,11 +163,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 16h15 · ven 14h · sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30",
+"ven 14h · sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30",
 {
-"2026-12-03":[
-"16h15"
-],
 "2026-12-04":[
 "14h"
 ],
@@ -202,12 +185,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h, 18h30 · ven 16h40, 21h · sam 19h30 · dim 16h20 · lun 18h30, 20h40 · mar 16h50",
+"ven 16h40, 21h · sam 19h30 · dim 16h20 · lun 18h30, 20h40 · mar 16h50",
 {
-"2026-12-03":[
-"14h",
-"18h30"
-],
 "2026-12-04":[
 "16h40",
 "21h"
@@ -247,11 +226,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 15h50 · ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
+"ven 13h45, 20h50 · sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
 {
-"2026-12-03":[
-"15h50"
-],
 "2026-12-04":[
 "13h45",
 "20h50"
@@ -277,11 +253,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"jeu 18h · ven 16h · sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05",
+"ven 16h · sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05",
 {
-"2026-12-03":[
-"18h"
-],
 "2026-12-04":[
 "16h"
 ],
@@ -302,13 +275,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h10, 16h20, 20h50 · ven 16h20, 21h · sam 18h30, 21h10 · dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
+"ven 16h20, 21h · sam 18h30, 21h10 · dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
 {
-"2026-12-03":[
-"14h10",
-"16h20",
-"20h50"
-],
 "2026-12-04":[
 "16h20",
 "21h"
@@ -353,11 +321,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"jeu 19h40 · ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"ven 15h30, 20h · sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
 {
-"2026-12-03":[
-"19h40"
-],
 "2026-12-04":[
 "15h30",
 "20h"
@@ -383,11 +348,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 18h20 · ven 16h10 · dim 20h20 · lun 18h30 · mar 20h50",
+"ven 16h10 · dim 20h20 · lun 18h30 · mar 20h50",
 {
-"2026-12-03":[
-"18h20"
-],
 "2026-12-04":[
 "16h10"
 ],
@@ -405,11 +367,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"jeu 20h40 · ven 14h, 18h30 · sam 18h30 · dim 18h10 · lun 20h40 · mar 18h30",
+"ven 14h, 18h30 · sam 18h30 · dim 18h10 · lun 20h40 · mar 18h30",
 {
-"2026-12-03":[
-"20h40"
-],
 "2026-12-04":[
 "14h",
 "18h30"
@@ -477,11 +436,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h10 · ven 18h30 · sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20",
+"ven 18h30 · sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20",
 {
-"2026-12-03":[
-"14h10"
-],
 "2026-12-04":[
 "18h30"
 ],
@@ -521,11 +477,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 20h40 · ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"ven 16h10, 21h · sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
-"2026-12-03":[
-"20h40"
-],
 "2026-12-04":[
 "16h10",
 "21h"
@@ -553,12 +506,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h20, 16h20 · ven 14h10, 18h40 · sam 16h30, 21h · dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30",
+"ven 14h10, 18h40 · sam 16h30, 21h · dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30",
 {
-"2026-12-03":[
-"14h20",
-"16h20"
-],
 "2026-12-04":[
 "14h10",
 "18h40"
@@ -601,12 +550,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 15h50, 20h40 · ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"ven 13h45, 16h, 21h · sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
-"2026-12-03":[
-"15h50",
-"20h40"
-],
 "2026-12-04":[
 "13h45",
 "16h",
@@ -637,13 +582,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h, 18h40, 20h40 · ven 14h20, 16h20, 18h20 · sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
+"ven 14h20, 16h20, 18h20 · sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
 {
-"2026-12-03":[
-"14h",
-"18h40",
-"20h40"
-],
 "2026-12-04":[
 "14h20",
 "16h20",
@@ -691,11 +631,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"jeu 18h10 · ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"ven 15h40, 20h · sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
 {
-"2026-12-03":[
-"18h10"
-],
 "2026-12-04":[
 "15h40",
 "20h"
@@ -721,12 +658,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h10, 18h20 · ven 16h20, 18h40 · sam 18h20 · dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
+"ven 16h20, 18h40 · sam 18h20 · dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
 {
-"2026-12-03":[
-"14h10",
-"18h20"
-],
 "2026-12-04":[
 "16h20",
 "18h40"
@@ -769,12 +702,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 15h50, 18h10 · ven 13h45, 18h30 · sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
+"ven 13h45, 18h30 · sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
 {
-"2026-12-03":[
-"15h50",
-"18h10"
-],
 "2026-12-04":[
 "13h45",
 "18h30"
@@ -800,12 +729,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 16h30, 20h40 · ven 14h10, 20h50 · sam 14h10, 17h45 · dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50",
+"ven 14h10, 20h50 · sam 14h10, 17h45 · dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50",
 {
-"2026-12-03":[
-"16h30",
-"20h40"
-],
 "2026-12-04":[
 "14h10",
 "20h50"
@@ -965,12 +890,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 16h15, 20h20 · ven 13h45, 18h15 · sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
+"ven 13h45, 18h15 · sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
 {
-"2026-12-03":[
-"16h15",
-"20h20"
-],
 "2026-12-04":[
 "13h45",
 "18h15"
@@ -996,12 +917,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 16h20, 20h40 · ven 14h, 16h30 · sam 15h50, 19h20 · dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50",
+"ven 14h, 16h30 · sam 15h50, 19h20 · dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50",
 {
-"2026-12-03":[
-"16h20",
-"20h40"
-],
 "2026-12-04":[
 "14h",
 "16h30"
@@ -1081,11 +998,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 16h20 · ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
+"ven 16h10 · sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
 {
-"2026-12-03":[
-"16h20"
-],
 "2026-12-04":[
 "16h10"
 ],
@@ -1135,11 +1049,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 20h40 · ven 16h10 · dim 18h10 · lun 16h · mar 14h20",
+"ven 16h10 · dim 18h10 · lun 16h · mar 14h20",
 {
-"2026-12-03":[
-"20h40"
-],
 "2026-12-04":[
 "16h10"
 ],
@@ -1174,11 +1085,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 20h10 · ven 20h10 · sam 18h · dim 18h · lun 16h10 · mar 20h10",
+"ven 20h10 · sam 18h · dim 18h · lun 16h10 · mar 20h10",
 {
-"2026-12-03":[
-"20h10"
-],
 "2026-12-04":[
 "20h10"
 ],
@@ -1303,12 +1211,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 16h, 20h15 · ven 13h40, 15h45 · sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
+"ven 13h40, 15h45 · sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
 {
-"2026-12-03":[
-"16h",
-"20h15"
-],
 "2026-12-04":[
 "13h40",
 "15h45"
@@ -1351,12 +1255,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 16h10, 20h20 · ven 13h30, 18h10 · sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
+"ven 13h30, 18h10 · sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
 {
-"2026-12-03":[
-"16h10",
-"20h20"
-],
 "2026-12-04":[
 "13h30",
 "18h10"
@@ -1432,11 +1332,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 20h50 · dim 20h10",
+"dim 20h10",
 {
-"2026-12-03":[
-"20h50"
-],
 "2026-12-06":[
 "20h10"
 ]
@@ -1489,11 +1386,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 16h30 · sam 14h · dim 14h20 · lun 14h10",
+"sam 14h · dim 14h20 · lun 14h10",
 {
-"2026-12-03":[
-"16h30"
-],
 "2026-12-05":[
 "14h"
 ],
@@ -1525,11 +1419,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 14h20 · lun 20h",
+"lun 20h",
 {
-"2026-12-03":[
-"14h20"
-],
 "2026-12-07":[
 "20h"
 ]
@@ -1648,11 +1539,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 18h · dim 18h10 · lun 14h · mar 20h30",
+"dim 18h10 · lun 14h · mar 20h30",
 {
-"2026-12-03":[
-"18h"
-],
 "2026-12-06":[
 "18h10"
 ],
@@ -1675,33 +1563,6 @@ null,
 "Sarcelles, 1995. Erika élève seule ses deux enfants. Sa fille Abigaëlle se persuade que son père, qu’elle n’a jamais connu, l’aime en silence quelque part. Lorsqu’elle se met en tête de le retrouver, Erika se sent obligée de l’aider, tout en cherchant à la protéger. En grandissant, la quête d’Abigaëlle se transforme en obsession, entraînant avec elle sa mère, sa meilleure amie, et tous ceux qui comptent."
 ],
 [
-"Ruy Blas (Comédie-Française)",
-"Théâtre",
-"3h05",
-"https://images.monnaie-services.com/movie_poster/120/FRA3IE8/KK8X5H2W.webp",
-"1000047295",
-[
-[
-"par",
-"VF",
-"jeu 20h10",
-{
-"2026-12-03":[
-"20h10"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/videos/fichefilm-1000047295/toutes/",
-"Bandes-annonces (Allociné)",
-null,
-null,
-"Dominique Thiel, Julie Duclos",
-"La troupe de la Comédie-Française",
-"Disgracié par la reine d’Espagne, Don Salluste veut se venger. Pour cela, il force son valet Ruy Blas à se faire passer pour un noble afin d’approcher la jeune reine. Secrètement amoureux d’elle, Ruy Blas accepte. Devenu homme de pouvoir, il met son intelligence au profit de l’Etat et veut en finir avec la corruption. Mais le plan machiavélique de Salluste se resserre… <br/><br/>— Cette œuvre centrale du répertoire, joué dès 1879 à la Comédie-Française, n’y a pas été donnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos, qui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du drame au comique, du concret au lyrique, sans jamais perdre de vue que c’est la vie d’un homme qui est en jeu.  <br/><br/>Durée 3h05 avec 1 entracte"
-],
-[
 "Un bon petit soldat",
 "Drame",
 "1h42",
@@ -1711,11 +1572,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 18h10 · ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"ven 15h50, 18h · sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
 {
-"2026-12-03":[
-"18h10"
-],
 "2026-12-04":[
 "15h50",
 "18h"
@@ -1758,12 +1616,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 16h30, 18h10 · ven 13h40, 20h · sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
+"ven 13h40, 20h · sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
 {
-"2026-12-03":[
-"16h30",
-"18h10"
-],
 "2026-12-04":[
 "13h40",
 "20h"
@@ -1806,12 +1660,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 18h30, 20h50 · ven 18h50, 21h10 · sam 16h10, 21h10 · dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50",
+"ven 18h50, 21h10 · sam 16h10, 21h10 · dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50",
 {
-"2026-12-03":[
-"18h30",
-"20h50"
-],
 "2026-12-04":[
 "18h50",
 "21h10"
@@ -1881,12 +1731,8 @@ null,
 [
 "par",
 "VF",
-"jeu 16h, 20h30 · ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"ven 13h45, 16h10, 18h20, 20h30 · sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
-"2026-12-03":[
-"16h",
-"20h30"
-],
 "2026-12-04":[
 "13h45",
 "16h10",
@@ -1920,12 +1766,8 @@ null,
 [
 "mel",
 "VF",
-"jeu 18h, 19h50 · ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"ven 16h, 18h50, 20h30 · sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
-"2026-12-03":[
-"18h",
-"19h50"
-],
 "2026-12-04":[
 "16h",
 "18h50",
@@ -1957,12 +1799,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 16h, 18h20 · ven 17h, 19h, 21h · sam 14h20, 16h20, 18h20, 21h · dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
+"ven 17h, 19h, 21h · sam 14h20, 16h20, 18h20, 21h · dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
 {
-"2026-12-03":[
-"16h",
-"18h20"
-],
 "2026-12-04":[
 "17h",
 "19h",
@@ -2011,12 +1849,8 @@ null,
 [
 "par",
 "VF",
-"jeu 16h40, 18h15 · ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"ven 13h45, 16h10, 18h30, 20h40 · sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
-"2026-12-03":[
-"16h40",
-"18h15"
-],
 "2026-12-04":[
 "13h45",
 "16h10",
@@ -2050,13 +1884,8 @@ null,
 [
 "mel",
 "VF",
-"jeu 15h40, 17h30, 20h · ven 16h30, 18h, 20h50 · sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"ven 16h30, 18h, 20h50 · sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
 {
-"2026-12-03":[
-"15h40",
-"17h30",
-"20h"
-],
 "2026-12-04":[
 "16h30",
 "18h",
@@ -2088,13 +1917,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 14h, 16h10, 18h10 · ven 18h30, 21h10 · sam 14h10, 16h20, 18h30, 21h10 · dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
+"ven 18h30, 21h10 · sam 14h10, 16h20, 18h30, 21h10 · dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
 {
-"2026-12-03":[
-"14h",
-"16h10",
-"18h10"
-],
 "2026-12-04":[
 "18h30",
 "21h10"
@@ -2206,11 +2030,8 @@ null,
 [
 "alt",
 "VF",
-"jeu 14h · dim 10h50",
+"dim 10h50",
 {
-"2026-12-03":[
-"14h"
-],
 "2026-12-06":[
 "10h50"
 ]
@@ -2371,7 +2192,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
 3.2,
-3,
+4,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 ""
