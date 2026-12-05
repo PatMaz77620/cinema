@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 5 décembre au mardi 8 décembre 2026",
-"maj":"samedi 5 décembre 2026 à 06h43",
+"maj":"samedi 5 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -1985,6 +1985,27 @@ null,
 ],
 "prochainement":[
 [
+"BARCA ZOU",
+"Comédie, Drame",
+"1h26",
+"https://images.monnaie-services.com/movie_poster/120/FRAAAFR/W10K8FW0.webp",
+"1000044048",
+[
+"erm"
+],
+"2026-12-09",
+"",
+0,
+"https://www.youtube.com/watch?v=MMik3nbb49k",
+"Bande-annonce",
+0,
+null,
+null,
+"Paul Nouhet",
+"Gaspar Bellegarde, Noah Harray, Lukas Larrue",
+"L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent et se refont le film."
+],
+[
 "Behemoth!",
 "Drame, Musique, Concert",
 "2h07",
@@ -2025,6 +2046,27 @@ null,
 "Jean-Pierre Jeunet",
 "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
 "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+],
+[
+"Everybody Digs Bill Evans",
+"Drame, Musique, Biopic, Concert",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/D7C9K3YJ.webp",
+"1000014226",
+[
+"erm"
+],
+"2026-12-09",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Grant Gee",
+"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
+"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
 ],
 [
 "Le Chat chapeauté",
@@ -2069,12 +2111,34 @@ null,
 "L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
 ],
 [
+"Mariage au goût d'orange",
+"Drame, Comédie",
+"1h55",
+"https://images.monnaie-services.com/movie_poster/120/FR97CUT/6XN8NLSL.webp",
+"1000033622",
+[
+"erm"
+],
+"2026-12-09",
+"",
+0,
+"https://www.youtube.com/watch?v=ilO1tr-yuKM",
+"Bande-annonce",
+0,
+null,
+null,
+"Christophe Honoré",
+"Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
+"La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
+],
+[
 "Wildwood la prophétie de la forêt",
-"Animation, Aventure, Fantastique, Famille",
-"2h11",
-"https://all.web.img.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
+"Animation, Aventure, Fantastique, Familial, Drame",
+"2h12",
+"https://images.monnaie-services.com/movie_poster/120/FR2OC88/7NDBMM2W.webp",
 "296439",
 [
+"erm",
 "alt"
 ],
 "2026-12-09",

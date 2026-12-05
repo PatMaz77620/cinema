@@ -204,5 +204,27 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-05 13:40",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « BARCA ZOU » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Everybody Digs Bill Evans » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Mariage au goût d'orange » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« Wildwood la prophétie de la forêt » sera aussi projeté à l'Ermitage Fontainebleau — sortie le mercredi 9 décembre",
+    "cat": 2
+   }
+  ]
  }
 ]

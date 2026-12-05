@@ -713,6 +713,15 @@
 }
 },
 "prochainement": {
+"BARCA ZOU": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
 "Behemoth!": {
 "cat": 0,
 "salles": [
@@ -726,6 +735,15 @@
 "cat": 0,
 "salles": [
 "alt"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
+"Everybody Digs Bill Evans": {
+"cat": 0,
+"salles": [
+"erm"
 ],
 "date": "2026-12-09",
 "heure": "",
@@ -749,9 +767,19 @@
 "heure": "",
 "evt": 0
 },
+"Mariage au goût d'orange": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
 "Wildwood la prophétie de la forêt": {
 "cat": 2,
 "salles": [
+"erm",
 "alt"
 ],
 "date": "2026-12-09",
