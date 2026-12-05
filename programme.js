@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 5 décembre au mardi 8 décembre 2026",
-"maj":"samedi 5 décembre 2026 à 13h40",
+"maj":"samedi 5 décembre 2026 à 15h23",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h20, 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
+"sam 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
 {
 "2026-12-05":[
-"13h20",
 "16h35"
 ],
 "2026-12-06":[
@@ -222,11 +221,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 13h30 · dim 18h20 · lun 13h25 · mar 18h05",
+"dim 18h20 · lun 13h25 · mar 18h05",
 {
-"2026-12-05":[
-"13h30"
-],
 "2026-12-06":[
 "18h20"
 ],
@@ -283,10 +279,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 13h40, 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"sam 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
 {
 "2026-12-05":[
-"13h40",
 "19h50"
 ],
 "2026-12-06":[
@@ -347,70 +342,6 @@ window.PROGRAMME = {
 "James Gray",
 "Adam Driver, Scarlett Johansson, Miles Teller",
 "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-],
-[
-"Scrooge",
-"Conte fantastique",
-"1h45",
-"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-"1000034007",
-[
-[
-"par",
-"VF",
-"dim 10h45 · lun 18h · mar 18h",
-{
-"2026-12-06":[
-"10h45"
-],
-"2026-12-07":[
-"18h"
-],
-"2026-12-08":[
-"18h"
-]
-}
-],
-[
-"mel",
-"VF",
-"sam 13h30",
-{
-"2026-12-05":[
-"13h30"
-]
-}
-],
-[
-"alt",
-"VF",
-"sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20",
-{
-"2026-12-05":[
-"16h",
-"21h"
-],
-"2026-12-06":[
-"10h50",
-"16h"
-],
-"2026-12-07":[
-"16h10"
-],
-"2026-12-08":[
-"18h20"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
-"Bande-annonce VOSTFR",
-3.7,
-1228,
-"Ti West",
-"Johnny Depp, Rupert Grint, Daisy Ridley",
-"Pour changer son futur, Scrooge va revivre son passé."
 ],
 [
 "Camembert",
@@ -487,10 +418,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h30, 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"sam 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
 "2026-12-05":[
-"13h30",
 "15h45",
 "21h"
 ],
@@ -558,10 +488,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 13h50, 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"sam 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
 {
 "2026-12-05":[
-"13h50",
 "18h10"
 ],
 "2026-12-06":[
@@ -621,10 +550,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h30, 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
+"sam 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
 {
 "2026-12-05":[
-"13h30",
 "18h30"
 ],
 "2026-12-06":[
@@ -849,6 +777,60 @@ null,
 "Dans la Palestine antique, Samson, héros hébreu d'une force légendaire, mène la révolte de son peuple contre les Philistins. La séduisante Dalila, envoyée par le Grand-Prêtre de Dagon, use de tous ses charmes pour découvrir la source de sa puissance. Samson, aveuglé par l'amour, finit par lui révéler son secret.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Un spectacle grandiose pour les yeux et les oreilles : Samson et Dalila déploie un orchestre et des chœurs imposants au service d'une musique envoûtante, dont le célèbre air « Mon cœur s'ouvre à ta voix ». La mise en scène de Darko Tresnjak, sous la direction musicale de Giacomo Sagripanti, met en lumière un duo de choc : la mezzo-soprano Aigul Akhmetshina face au ténor Clay Hilley, dans sa prise de rôle au Met.<br/>Opéra en trois actes, présenté en français sous-titré en français (2 entractes).<br/>Musique Camille Saint-Saëns<br/>Mise en scène Darko Tresnjak<br/>Direction musicale Giacomo Sagripanti Ce programme est un contenu Pathé Live."
 ],
 [
+"Scrooge",
+"Conte fantastique",
+"1h45",
+"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
+"1000034007",
+[
+[
+"par",
+"VF",
+"dim 10h45 · lun 18h · mar 18h",
+{
+"2026-12-06":[
+"10h45"
+],
+"2026-12-07":[
+"18h"
+],
+"2026-12-08":[
+"18h"
+]
+}
+],
+[
+"alt",
+"VF",
+"sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20",
+{
+"2026-12-05":[
+"16h",
+"21h"
+],
+"2026-12-06":[
+"10h50",
+"16h"
+],
+"2026-12-07":[
+"16h10"
+],
+"2026-12-08":[
+"18h20"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
+"Bande-annonce VOSTFR",
+3.7,
+1228,
+"Ti West",
+"Johnny Depp, Rupert Grint, Daisy Ridley",
+"Pour changer son futur, Scrooge va revivre son passé."
+],
+[
 "Wild Horse Nine",
 "Thriller",
 "1h58",
@@ -858,10 +840,9 @@ null,
 [
 "erm",
 "VO",
-"sam 13h50, 19h45 · dim 13h50 · lun 13h40, 19h50",
+"sam 19h45 · dim 13h50 · lun 13h40, 19h50",
 {
 "2026-12-05":[
-"13h50",
 "19h45"
 ],
 "2026-12-06":[
@@ -1133,11 +1114,8 @@ null,
 [
 "erm",
 "VF",
-"sam 13h50 · lun 16h25 · mar 16h25",
+"lun → mar : 16h25",
 {
-"2026-12-05":[
-"13h50"
-],
 "2026-12-07":[
 "16h25"
 ],
@@ -1430,10 +1408,9 @@ null,
 [
 "erm",
 "VF",
-"sam 13h45, 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"sam 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
 {
 "2026-12-05":[
-"13h45",
 "18h10"
 ],
 "2026-12-06":[
@@ -1550,10 +1527,9 @@ null,
 [
 "par",
 "VF",
-"sam 13h45, 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"sam 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
 "2026-12-05":[
-"13h45",
 "16h",
 "18h15",
 "20h30"
@@ -1579,10 +1555,9 @@ null,
 [
 "mel",
 "VF",
-"sam 13h30, 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"sam 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
 "2026-12-05":[
-"13h30",
 "15h35",
 "20h30"
 ],
@@ -1652,10 +1627,9 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"sam 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
 "2026-12-05":[
-"13h30",
 "15h50",
 "18h30",
 "20h45"
@@ -1681,10 +1655,9 @@ null,
 [
 "mel",
 "VF",
-"sam 13h30, 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"sam 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
 {
 "2026-12-05":[
-"13h30",
 "15h50",
 "17h40"
 ],
@@ -2088,27 +2061,6 @@ null,
 "Alessandro Carloni, Erica Rivinoja",
 "Ahmed Sylla, Bill Hader, Xochitl Gomez",
 "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
-],
-[
-"Little Miss Sunshine",
-"Comédie, Drame, Chronique, Social, satirique",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
-"109815",
-[
-"erm"
-],
-"2026-12-09",
-"",
-0,
-"https://www.allocine.fr/videos/fichefilm-109815/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-4.1,
-54356,
-"Jonathan Dayton, Valerie Faris",
-"Abigail Breslin, Greg Kinnear, Paul Dano",
-"L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
 ],
 [
 "Mariage au goût d'orange",
