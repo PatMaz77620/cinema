@@ -236,5 +236,43 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-05 21:25",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Changer l'eau des fleurs » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 9 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le chat chapeauté » (CinéParadis Fontainebleau, AlTiCiné Montargis) — sortie le mercredi 9 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "« Wildwood la prophétie de la forêt » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 9 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "« Retour au collège » (Ermitage Fontainebleau) : nouvelle date — séance unique le jeudi 10 décembre à 20h (+ 1 autre séance) (au lieu du jeudi 10 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« Angry Birds - La grande envolée » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "« Jumanji : Bienvenue dans notre monde » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« Avis de tempête » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 30 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« Le Chat chapeauté » n'est plus annoncé (AlTiCiné Montargis)",
+    "cat": 2
+   }
+  ]
  }
 ]

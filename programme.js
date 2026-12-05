@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 5 décembre au mardi 8 décembre 2026",
-"maj":"samedi 5 décembre 2026 à 15h23",
+"maj":"samedi 5 décembre 2026 à 21h25",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 16h35 · dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
+"dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
 {
-"2026-12-05":[
-"16h35"
-],
 "2026-12-06":[
 "15h50",
 "18h"
@@ -38,11 +35,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 20h · dim 13h10 · lun 19h30 · mar 13h15",
+"dim 13h10 · lun 19h30 · mar 13h15",
 {
-"2026-12-05":[
-"20h"
-],
 "2026-12-06":[
 "13h10"
 ],
@@ -57,12 +51,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 16h10, 19h45 · dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
+"dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
 {
-"2026-12-05":[
-"16h10",
-"19h45"
-],
 "2026-12-06":[
 "10h40",
 "15h25"
@@ -142,11 +132,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 18h20 · dim 18h45 · lun 16h05 · mar 16h30",
+"dim 18h45 · lun 16h05 · mar 16h30",
 {
-"2026-12-05":[
-"18h20"
-],
 "2026-12-06":[
 "18h45"
 ],
@@ -198,12 +185,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 16h, 18h15 · dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
+"dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
 {
-"2026-12-05":[
-"16h",
-"18h15"
-],
 "2026-12-06":[
 "10h50",
 "13h30"
@@ -279,11 +262,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 19h50 · dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
 {
-"2026-12-05":[
-"19h50"
-],
 "2026-12-06":[
 "13h40",
 "18h"
@@ -353,10 +333,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 15h40, 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"sam 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
 "2026-12-05":[
-"15h40",
 "20h45"
 ],
 "2026-12-06":[
@@ -418,10 +397,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 15h45, 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"sam 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
 "2026-12-05":[
-"15h45",
 "21h"
 ],
 "2026-12-06":[
@@ -488,11 +466,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 18h10 · dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
 {
-"2026-12-05":[
-"18h10"
-],
 "2026-12-06":[
 "13h50",
 "18h10"
@@ -550,11 +525,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 18h30 · dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
+"dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
 {
-"2026-12-05":[
-"18h30"
-],
 "2026-12-06":[
 "13h30",
 "16h"
@@ -686,12 +658,8 @@ null,
 [
 "erm",
 "VF",
-"sam 16h15, 20h20 · dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
+"dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
 {
-"2026-12-05":[
-"16h15",
-"20h20"
-],
 "2026-12-06":[
 "16h15",
 "20h20"
@@ -738,43 +706,6 @@ null,
 "Mathias Mlekuz",
 "Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
 "Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
-],
-[
-"Samson et Dalila (Metropolitan Opera)",
-"Opéra",
-"3h35",
-"https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
-"1000043021",
-[
-[
-"par",
-"VF",
-"sam 17h55",
-{
-"2026-12-05":[
-"17h55"
-]
-}
-],
-[
-"alt",
-"VO",
-"sam 17h55",
-{
-"2026-12-05":[
-"17h55"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/videos/fichefilm-1000043021/toutes/",
-"Bandes-annonces (Allociné)",
-null,
-null,
-"Darko Tresnjak",
-"Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
-"Dans la Palestine antique, Samson, héros hébreu d'une force légendaire, mène la révolte de son peuple contre les Philistins. La séduisante Dalila, envoyée par le Grand-Prêtre de Dagon, use de tous ses charmes pour découvrir la source de sa puissance. Samson, aveuglé par l'amour, finit par lui révéler son secret.<br/><br/>Pourquoi aller voir cet opéra ?<br/>Un spectacle grandiose pour les yeux et les oreilles : Samson et Dalila déploie un orchestre et des chœurs imposants au service d'une musique envoûtante, dont le célèbre air « Mon cœur s'ouvre à ta voix ». La mise en scène de Darko Tresnjak, sous la direction musicale de Giacomo Sagripanti, met en lumière un duo de choc : la mezzo-soprano Aigul Akhmetshina face au ténor Clay Hilley, dans sa prise de rôle au Met.<br/>Opéra en trois actes, présenté en français sous-titré en français (2 entractes).<br/>Musique Camille Saint-Saëns<br/>Mise en scène Darko Tresnjak<br/>Direction musicale Giacomo Sagripanti Ce programme est un contenu Pathé Live."
 ],
 [
 "Scrooge",
@@ -840,11 +771,8 @@ null,
 [
 "erm",
 "VO",
-"sam 19h45 · dim 13h50 · lun 13h40, 19h50",
+"dim 13h50 · lun 13h40, 19h50",
 {
-"2026-12-05":[
-"19h45"
-],
 "2026-12-06":[
 "13h50"
 ],
@@ -917,11 +845,8 @@ null,
 [
 "erm",
 "VF",
-"sam 18h · dim 18h · lun 16h10 · mar 20h10",
+"dim 18h · lun 16h10 · mar 20h10",
 {
-"2026-12-05":[
-"18h"
-],
 "2026-12-06":[
 "18h"
 ],
@@ -1034,12 +959,8 @@ null,
 [
 "erm",
 "VF",
-"sam 16h, 20h15 · dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
+"dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
 {
-"2026-12-05":[
-"16h",
-"20h15"
-],
 "2026-12-06":[
 "16h",
 "20h15"
@@ -1074,12 +995,8 @@ null,
 [
 "erm",
 "VO",
-"sam 16h10, 20h20 · dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
+"dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
 {
-"2026-12-05":[
-"16h10",
-"20h20"
-],
 "2026-12-06":[
 "16h10",
 "20h20"
@@ -1171,11 +1088,8 @@ null,
 [
 "mel",
 "VF",
-"sam 20h · mar 16h",
+"mar 16h",
 {
-"2026-12-05":[
-"20h"
-],
 "2026-12-08":[
 "16h"
 ]
@@ -1399,6 +1313,33 @@ null,
 "Sarcelles, 1995. Erika élève seule ses deux enfants. Sa fille Abigaëlle se persuade que son père, qu’elle n’a jamais connu, l’aime en silence quelque part. Lorsqu’elle se met en tête de le retrouver, Erika se sent obligée de l’aider, tout en cherchant à la protéger. En grandissant, la quête d’Abigaëlle se transforme en obsession, entraînant avec elle sa mère, sa meilleure amie, et tous ceux qui comptent."
 ],
 [
+"Samson et Dalila (Metropolitan Opera)",
+"Opéra",
+"3h35",
+"https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
+"1000043021",
+[
+[
+"alt",
+"VO",
+"sam 17h55",
+{
+"2026-12-05":[
+"17h55"
+]
+}
+]
+],
+1,
+"https://www.allocine.fr/videos/fichefilm-1000043021/toutes/",
+"Bandes-annonces (Allociné)",
+null,
+null,
+"Darko Tresnjak",
+"Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
+""
+],
+[
 "Un bon petit soldat",
 "Drame",
 "1h42",
@@ -1408,11 +1349,8 @@ null,
 [
 "erm",
 "VF",
-"sam 18h10 · dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
 {
-"2026-12-05":[
-"18h10"
-],
 "2026-12-06":[
 "13h45",
 "18h10"
@@ -1447,12 +1385,8 @@ null,
 [
 "erm",
 "VF",
-"sam 16h30, 18h10 · dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
+"dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
 {
-"2026-12-05":[
-"16h30",
-"18h10"
-],
 "2026-12-06":[
 "15h30",
 "20h"
@@ -1527,11 +1461,9 @@ null,
 [
 "par",
 "VF",
-"sam 16h, 18h15, 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"sam 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
 "2026-12-05":[
-"16h",
-"18h15",
 "20h30"
 ],
 "2026-12-06":[
@@ -1555,10 +1487,9 @@ null,
 [
 "mel",
 "VF",
-"sam 15h35, 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"sam 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
 "2026-12-05":[
-"15h35",
 "20h30"
 ],
 "2026-12-06":[
@@ -1627,11 +1558,9 @@ null,
 [
 "par",
 "VF",
-"sam 15h50, 18h30, 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"sam 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
 "2026-12-05":[
-"15h50",
-"18h30",
 "20h45"
 ],
 "2026-12-06":[
@@ -1655,12 +1584,8 @@ null,
 [
 "mel",
 "VF",
-"sam 15h50, 17h40 · dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
 {
-"2026-12-05":[
-"15h50",
-"17h40"
-],
 "2026-12-06":[
 "11h10",
 "14h",
@@ -1818,11 +1743,8 @@ null,
 [
 "erm",
 "VF",
-"sam 16h10 · dim 13h40",
+"dim 13h40",
 {
-"2026-12-05":[
-"16h10"
-],
 "2026-12-06":[
 "13h40"
 ]
@@ -2003,15 +1925,16 @@ null,
 "Changer l'eau des fleurs",
 "Drame",
 "2h18",
-"https://all.web.img.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
+"https://images.monnaie-services.com/movie_poster/120/FRSR6ZF/2IUZ05CQ.webp",
 "1000018371",
 [
+"par",
 "alt"
 ],
 "2026-12-09",
 "",
 0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/11/23/15/36/20647424_hd_013.mp4",
+"https://www.youtube.com/watch?v=lHrrReEcTAM",
 "Bande-annonce",
 0,
 null,
@@ -2042,12 +1965,13 @@ null,
 "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
 ],
 [
-"Le Chat chapeauté",
-"Animation, Aventure, Comédie",
+"Le chat chapeauté",
+"Animation, Aventure, Familial, Comédie, Fantastique",
 "1h47",
-"https://all.web.img.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
+"https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
 "204864",
 [
+"par",
 "alt"
 ],
 "2026-12-09",
@@ -2091,6 +2015,7 @@ null,
 "296439",
 [
 "erm",
+"par",
 "alt"
 ],
 "2026-12-09",
@@ -2115,7 +2040,7 @@ null,
 "erm"
 ],
 "2026-12-10",
-"20h",
+"20h (+ 1 autre séance)",
 0,
 "https://www.youtube.com/watch?v=eSpSurB_V_w",
 "Bande-annonce",
@@ -2173,11 +2098,12 @@ null,
 ],
 [
 "Angry Birds - La grande envolée",
-"Animation, Famille, Comédie, Aventure",
-"1h38",
-"https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
+"Animation, Familial, Aventure, Comédie, Action",
+"1h36",
+"https://images.monnaie-services.com/movie_poster/120/FRBRB61/DRCE5W6X.webp",
 "1000004507",
 [
+"par",
 "alt"
 ],
 "2026-12-23",
@@ -2215,11 +2141,12 @@ null,
 ],
 [
 "Jumanji : Bienvenue dans notre monde",
-"Aventure, Comédie, Action",
-"2h00",
-"https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
+"Aventure, Comédie, Action, Fantastique",
+"2h06",
+"https://images.monnaie-services.com/movie_poster/120/FRDHPGQ/NIQA0M2W.webp",
 "274111",
 [
+"par",
 "alt"
 ],
 "2026-12-23",
@@ -2236,17 +2163,18 @@ null,
 ],
 [
 "Avis de tempête",
-"Comédie",
-"",
-"https://all.web.img.acsta.net/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
+"Comédie, Histoire",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FROHLC4/ZE4N1W0D.webp",
 "1000031926",
 [
+"par",
 "alt"
 ],
 "2026-12-30",
 "",
 0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/11/13/16/42/20646920_hd_013.mp4",
+"https://www.youtube.com/watch?v=Id-9aEC9IIM",
 "Bande-annonce",
 0,
 null,
@@ -3020,7 +2948,6 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR7Z4VE/5ZMBUYJT.webp",
 "1000033561",
 [
-"erm",
 "par",
 "mel"
 ],
