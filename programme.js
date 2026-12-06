@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 6 décembre au mardi 8 décembre 2026",
-"maj":"dimanche 6 décembre 2026 à 13h39",
+"maj":"dimanche 6 décembre 2026 à 15h27",
 "note":"",
 "films":[
 [
@@ -35,11 +35,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 13h10 · lun 19h30 · mar 13h15",
+"lun 19h30 · mar 13h15",
 {
-"2026-12-06":[
-"13h10"
-],
 "2026-12-07":[
 "19h30"
 ],
@@ -173,11 +170,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
+"lun 15h45, 20h20 · mar 13h30, 15h40",
 {
-"2026-12-06":[
-"13h30"
-],
 "2026-12-07":[
 "15h45",
 "20h20"
@@ -245,10 +239,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 13h40, 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"dim 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
 {
 "2026-12-06":[
-"13h40",
 "18h"
 ],
 "2026-12-07":[
@@ -370,10 +363,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"dim 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
 "2026-12-06":[
-"13h30",
 "16h",
 "18h15"
 ],
@@ -431,10 +423,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 13h50, 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"dim 18h10 · lun 17h50, 20h · mar 16h10, 20h",
 {
 "2026-12-06":[
-"13h50",
 "18h10"
 ],
 "2026-12-07":[
@@ -487,10 +478,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h30, 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
+"dim 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
 {
 "2026-12-06":[
-"13h30",
 "16h"
 ],
 "2026-12-07":[
@@ -718,11 +708,8 @@ null,
 [
 "erm",
 "VO",
-"dim 13h50 · lun 13h40, 19h50",
+"lun 13h40, 19h50",
 {
-"2026-12-06":[
-"13h50"
-],
 "2026-12-07":[
 "13h40",
 "19h50"
@@ -1266,10 +1253,9 @@ null,
 [
 "erm",
 "VF",
-"dim 13h45, 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"dim 18h10 · lun 15h50, 20h · mar 15h50, 20h",
 {
 "2026-12-06":[
-"13h45",
 "18h10"
 ],
 "2026-12-07":[
@@ -1374,10 +1360,9 @@ null,
 [
 "par",
 "VF",
-"dim 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"dim 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
 "2026-12-06":[
-"13h30",
 "16h",
 "18h10"
 ],
@@ -1396,10 +1381,9 @@ null,
 [
 "mel",
 "VF",
-"dim 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"dim 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
 "2026-12-06":[
-"13h50",
 "16h",
 "18h"
 ],
@@ -1457,10 +1441,9 @@ null,
 [
 "par",
 "VF",
-"dim 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"dim 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
 "2026-12-06":[
-"13h30",
 "16h20",
 "19h"
 ],
@@ -1479,10 +1462,9 @@ null,
 [
 "mel",
 "VF",
-"dim 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"dim 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
 {
 "2026-12-06":[
-"14h",
 "16h20",
 "18h40"
 ],
@@ -1558,33 +1540,6 @@ null,
 "Le vaisseau commercial Nostromo et son équipage, sept hommes et femmes, rentrent sur Terre avec une importante cargaison de minerai. Mais lors d'un arrêt forcé sur une planète déserte, l'officier Kane se fait agresser par une forme de vie inconnue, une arachnide qui étouffe son visage.Après que le docteur de bord lui retire le spécimen, l'équipage retrouve le sourire et dîne ensemble. Jusqu'à ce que Kane, pris de convulsions, voit son abdomen perforé par un corps étranger vivant, qui s'échappe dans les couloirs du vaisseau..."
 ],
 [
-"Gruffalo, de père en fils",
-"Animation",
-"0h53",
-"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
-"1000052290",
-[
-[
-"mel",
-"VF",
-"dim 14h",
-{
-"2026-12-06":[
-"14h"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20644082&cfilm=1000052290.html",
-"Bande-annonce VF",
-3.2,
-2,
-"Jakob Schuh, Max Lang, Johannes Weiland",
-"Zabou Breitman",
-"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
-],
-[
 "Le Corset",
 "Animation",
 "1h30",
@@ -1610,33 +1565,6 @@ null,
 "Louis Clichy",
 "Gary Clichy, Rod Paradot, Brune Moulin",
 "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
-],
-[
-"Le Noël d'Ernest et Célestine",
-"Animation",
-"1h11",
-"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
-"1000041096",
-[
-[
-"erm",
-"VF",
-"dim 13h40",
-{
-"2026-12-06":[
-"13h40"
-]
-}
-]
-],
-2,
-"https://www.youtube.com/watch?v=HuHGcT1eE_o",
-"Bande-annonce",
-3.2,
-8,
-"Aurélie Raphaël",
-"",
-"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
 ],
 [
 "Malfaisante",
