@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du samedi 5 décembre au mardi 8 décembre 2026",
-"maj":"samedi 5 décembre 2026 à 21h25",
+"semaine":"Du dimanche 6 décembre au mardi 8 décembre 2026",
+"maj":"dimanche 6 décembre 2026 à 06h41",
 "note":"",
 "films":[
 [
@@ -70,13 +70,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 18h, 20h50 · dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
+"dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
 {
-"2026-12-05":[
-"14h",
-"18h",
-"20h50"
-],
 "2026-12-06":[
 "10h45",
 "16h30",
@@ -148,11 +143,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 19h30 · dim 16h20 · lun 18h30, 20h40 · mar 16h50",
+"dim 16h20 · lun 18h30, 20h40 · mar 16h50",
 {
-"2026-12-05":[
-"19h30"
-],
 "2026-12-06":[
 "16h20"
 ],
@@ -220,12 +212,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 18h30, 21h10 · dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
+"dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
 {
-"2026-12-05":[
-"18h30",
-"21h10"
-],
 "2026-12-06":[
 "14h10",
 "16h"
@@ -297,11 +285,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"sam 18h30 · dim 18h10 · lun 20h40 · mar 18h30",
+"dim 18h10 · lun 20h40 · mar 18h30",
 {
-"2026-12-05":[
-"18h30"
-],
 "2026-12-06":[
 "18h10"
 ],
@@ -333,11 +318,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 20h45 · dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
-"2026-12-05":[
-"20h45"
-],
 "2026-12-06":[
 "15h50",
 "19h10"
@@ -357,12 +339,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 16h30, 21h · dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30",
+"dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30",
 {
-"2026-12-05":[
-"16h30",
-"21h"
-],
 "2026-12-06":[
 "14h",
 "16h20"
@@ -397,11 +375,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 21h · dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"dim 13h30, 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
-"2026-12-05":[
-"21h"
-],
 "2026-12-06":[
 "13h30",
 "16h",
@@ -422,13 +397,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 17h30, 21h · dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
+"dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
 {
-"2026-12-05":[
-"14h",
-"17h30",
-"21h"
-],
 "2026-12-06":[
 "14h",
 "16h20",
@@ -485,11 +455,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 18h20 · dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
+"dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
 {
-"2026-12-05":[
-"18h20"
-],
 "2026-12-06":[
 "14h10",
 "18h15"
@@ -544,12 +511,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h10, 17h45 · dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50",
+"dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50",
 {
-"2026-12-05":[
-"14h10",
-"17h45"
-],
 "2026-12-06":[
 "16h20",
 "20h20"
@@ -677,12 +640,8 @@ null,
 [
 "alt",
 "VF",
-"sam 15h50, 19h20 · dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50",
+"dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50",
 {
-"2026-12-05":[
-"15h50",
-"19h20"
-],
 "2026-12-06":[
 "14h10",
 "20h10"
@@ -733,12 +692,8 @@ null,
 [
 "alt",
 "VF",
-"sam 16h, 21h · dim 10h50, 16h · lun 16h10 · mar 18h20",
+"dim 10h50, 16h · lun 16h10 · mar 18h20",
 {
-"2026-12-05":[
-"16h",
-"21h"
-],
 "2026-12-06":[
 "10h50",
 "16h"
@@ -1142,11 +1097,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h · dim 14h20 · lun 14h10",
+"dim 14h20 · lun 14h10",
 {
-"2026-12-05":[
-"14h"
-],
 "2026-12-06":[
 "14h20"
 ],
@@ -1313,33 +1265,6 @@ null,
 "Sarcelles, 1995. Erika élève seule ses deux enfants. Sa fille Abigaëlle se persuade que son père, qu’elle n’a jamais connu, l’aime en silence quelque part. Lorsqu’elle se met en tête de le retrouver, Erika se sent obligée de l’aider, tout en cherchant à la protéger. En grandissant, la quête d’Abigaëlle se transforme en obsession, entraînant avec elle sa mère, sa meilleure amie, et tous ceux qui comptent."
 ],
 [
-"Samson et Dalila (Metropolitan Opera)",
-"Opéra",
-"3h35",
-"https://images.monnaie-services.com/movie_poster/120/FROFBO8/3KACWNIA.webp",
-"1000043021",
-[
-[
-"alt",
-"VO",
-"sam 17h55",
-{
-"2026-12-05":[
-"17h55"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/videos/fichefilm-1000043021/toutes/",
-"Bandes-annonces (Allociné)",
-null,
-null,
-"Darko Tresnjak",
-"Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
-""
-],
-[
 "Un bon petit soldat",
 "Drame",
 "1h42",
@@ -1421,12 +1346,8 @@ null,
 [
 "alt",
 "VF",
-"sam 16h10, 21h10 · dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50",
+"dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50",
 {
-"2026-12-05":[
-"16h10",
-"21h10"
-],
 "2026-12-06":[
 "14h",
 "20h10"
@@ -1461,11 +1382,8 @@ null,
 [
 "par",
 "VF",
-"sam 20h30 · dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
-"2026-12-05":[
-"20h30"
-],
 "2026-12-06":[
 "11h",
 "13h30",
@@ -1487,11 +1405,8 @@ null,
 [
 "mel",
 "VF",
-"sam 20h30 · dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
-"2026-12-05":[
-"20h30"
-],
 "2026-12-06":[
 "11h10",
 "13h50",
@@ -1513,14 +1428,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h20, 16h20, 18h20, 21h · dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
+"dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
 {
-"2026-12-05":[
-"14h20",
-"16h20",
-"18h20",
-"21h"
-],
 "2026-12-06":[
 "11h",
 "14h30",
@@ -1558,11 +1467,8 @@ null,
 [
 "par",
 "VF",
-"sam 20h45 · dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
-"2026-12-05":[
-"20h45"
-],
 "2026-12-06":[
 "10h50",
 "13h30",
@@ -1607,14 +1513,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h10, 16h20, 18h30, 21h10 · dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
+"dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
 {
-"2026-12-05":[
-"14h10",
-"16h20",
-"18h30",
-"21h10"
-],
 "2026-12-06":[
 "10h50",
 "14h20",
@@ -1770,11 +1670,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h10 · mar 21h",
+"mar 21h",
 {
-"2026-12-05":[
-"14h10"
-],
 "2026-12-08":[
 "21h"
 ]
@@ -1800,11 +1697,8 @@ null,
 [
 "alt",
 "VF",
-"sam 16h · dim 11h10",
+"dim 11h10",
 {
-"2026-12-05":[
-"16h"
-],
 "2026-12-06":[
 "11h10"
 ]
@@ -1830,11 +1724,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h · dim 11h10",
+"dim 11h10",
 {
-"2026-12-05":[
-"14h"
-],
 "2026-12-06":[
 "11h10"
 ]
@@ -1849,33 +1740,6 @@ null,
 "Antoine Colomb",
 "Alicia Hava, Céline Ronte, Magali Rosenzweig",
 "Algérie, juin 1955.Khadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger.Suite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête."
-],
-[
-"Spider-Man: \"Brand New\" Brand New Day",
-"Science fiction, Action, Aventure",
-"2h37",
-"https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
-"1000055612",
-[
-[
-"alt",
-"VF",
-"sam 14h30",
-{
-"2026-12-05":[
-"14h30"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
-"Bande-annonce VOSTFR",
-3.4,
-6,
-"Destin Daniel Cretton",
-"Tom Holland, Zendaya, Sadie Sink",
-""
 ]
 ],
 "prochainement":[
@@ -2040,7 +1904,7 @@ null,
 "erm"
 ],
 "2026-12-10",
-"20h (+ 1 autre séance)",
+"20h",
 0,
 "https://www.youtube.com/watch?v=eSpSurB_V_w",
 "Bande-annonce",
@@ -2142,7 +2006,7 @@ null,
 [
 "Jumanji : Bienvenue dans notre monde",
 "Aventure, Comédie, Action, Fantastique",
-"2h06",
+"2h01",
 "https://images.monnaie-services.com/movie_poster/120/FRDHPGQ/NIQA0M2W.webp",
 "274111",
 [
@@ -2283,7 +2147,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 4.3,
-1940,
+2024,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
@@ -2304,7 +2168,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.9,
-1823,
+1824,
 "Rodrigo Sorogoyen",
 "Javier Bardem, Victoria Luengo, Raúl Arévalo",
 "Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
@@ -2325,7 +2189,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.6,
-1776,
+1785,
 "Gus Van Sant",
 "Bill Skarsgård, Dacre Montgomery, Colman Domingo",
 "Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
@@ -2346,7 +2210,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-1887,
+1890,
 "Charline Bourgeois-Tacquet",
 "Léa Drucker, Mélanie Thierry, Charles Berling",
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
@@ -2388,7 +2252,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-1267,
+1268,
 "Harry Lighton",
 "Harry Melling, Alexander Skarsgård, Douglas Hodge",
 "Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
@@ -2409,7 +2273,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-435,
+436,
 "Laura Samani",
 "Stella Wendick, Giacomo Covi, Pietro Giustolisi",
 "Septembre 2007. Fred, jeune Suédoise de dix-sept ans, emménage à Trieste et commence une année de terminale au lycée technique de la ville. Seule fille de sa classe, elle se retrouve au centre de l'attention, en particulier de celle d'un trio inséparable de garçons. Ensemble, ils expérimentent de nouveaux sentiments, confrontent leurs doutes, et soumettent leur amitié à rude épreuve. Cette année du bac les marquera pour toujours."
@@ -2472,7 +2336,7 @@ null,
 "Bande-annonce",
 1,
 4.0,
-1962,
+1969,
 "Ryūsuke Hamaguchi",
 "Virginie Efira, Tao Okamoto, Kodai Kurosaki",
 "Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
@@ -2514,7 +2378,7 @@ null,
 "Bande-annonce",
 1,
 3.9,
-4385,
+4389,
 "Pierre Salvadori",
 "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
 "Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
@@ -2577,7 +2441,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-763,
+765,
 "Carla Simón",
 "Llúcia Garcia, Mitch, Tristán Ulloa",
 "Afin d’obtenir un document d’état civil pour ses études supérieures, Marina, adoptée depuis l’enfance, doit renouer avec une partie de sa véritable famille. Guidée par le journal intime de sa mère qui ne l’a jamais quittée, elle se rend sur la côte atlantique et rencontre tout un pan de sa famille paternelle qu’elle ne connait pas. L’arrivée de Marina va faire ressurgir le passé. En ravivant le souvenir de ses parents, elle va découvrir les secrets de cette famille, les non-dits et les hontes…"
@@ -2598,7 +2462,7 @@ null,
 "Bande-annonce",
 1,
 3.9,
-1653,
+1661,
 "Andreï Zviaguintsev",
 "Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
 "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
@@ -2619,7 +2483,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-3556,
+3566,
 "Emmanuel Marre",
 "Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
 "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
@@ -2948,6 +2812,7 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR7Z4VE/5ZMBUYJT.webp",
 "1000033561",
 [
+"erm",
 "par",
 "mel"
 ],

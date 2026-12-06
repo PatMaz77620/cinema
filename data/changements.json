@@ -274,5 +274,19 @@
     "cat": 2
    }
   ]
+ },
+ {
+  "date": "2026-12-06 06:41",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Retour au collège » (Ermitage Fontainebleau) : nouvelle date — séance unique le jeudi 10 décembre à 20h (au lieu du jeudi 10 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« Les Femmes Savantes (Comédie-Française) » sera aussi projeté à l'Ermitage Fontainebleau — sortie le dimanche 23 mai",
+    "cat": 0
+   }
+  ]
  }
 ]
