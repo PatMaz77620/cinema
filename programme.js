@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 6 décembre au mardi 8 décembre 2026",
-"maj":"dimanche 6 décembre 2026 à 06h41",
+"maj":"dimanche 6 décembre 2026 à 13h39",
 "note":"",
 "films":[
 [
@@ -51,10 +51,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 10h40, 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
+"dim 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
 {
 "2026-12-06":[
-"10h40",
 "15h25"
 ],
 "2026-12-07":[
@@ -109,11 +108,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 11h · lun 13h30, 18h45 · mar 13h30, 16h30",
+"lun 13h30, 18h45 · mar 13h30, 16h30",
 {
-"2026-12-06":[
-"11h"
-],
 "2026-12-07":[
 "13h30",
 "18h45"
@@ -177,10 +173,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h50, 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
+"dim 13h30 · lun 15h45, 20h20 · mar 13h30, 15h40",
 {
 "2026-12-06":[
-"10h50",
 "13h30"
 ],
 "2026-12-07":[
@@ -676,11 +671,8 @@ null,
 [
 "par",
 "VF",
-"dim 10h45 · lun 18h · mar 18h",
+"lun → mar : 18h",
 {
-"2026-12-06":[
-"10h45"
-],
 "2026-12-07":[
 "18h"
 ],
@@ -1382,10 +1374,9 @@ null,
 [
 "par",
 "VF",
-"dim 11h, 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"dim 13h30, 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
 "2026-12-06":[
-"11h",
 "13h30",
 "16h",
 "18h10"
@@ -1405,10 +1396,9 @@ null,
 [
 "mel",
 "VF",
-"dim 11h10, 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"dim 13h50, 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
 "2026-12-06":[
-"11h10",
 "13h50",
 "16h",
 "18h"
@@ -1467,10 +1457,9 @@ null,
 [
 "par",
 "VF",
-"dim 10h50, 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"dim 13h30, 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
 "2026-12-06":[
-"10h50",
 "13h30",
 "16h20",
 "19h"
@@ -1490,10 +1479,9 @@ null,
 [
 "mel",
 "VF",
-"dim 11h10, 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"dim 14h, 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
 {
 "2026-12-06":[
-"11h10",
 "14h",
 "16h20",
 "18h40"
@@ -1543,43 +1531,6 @@ null,
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
 ],
 [
-"Gruffalo, de père en fils",
-"Animation",
-"0h53",
-"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
-"1000052290",
-[
-[
-"par",
-"VF",
-"dim 11h",
-{
-"2026-12-06":[
-"11h"
-]
-}
-],
-[
-"mel",
-"VF",
-"dim 14h",
-{
-"2026-12-06":[
-"14h"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20644082&cfilm=1000052290.html",
-"Bande-annonce VF",
-3.2,
-2,
-"Jakob Schuh, Max Lang, Johannes Weiland",
-"Zabou Breitman",
-"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
-],
-[
 "Alien, le huitième passager",
 "Science fiction, Épouvante-horreur",
 "1h56",
@@ -1605,6 +1556,33 @@ null,
 "Ridley Scott",
 "Sigourney Weaver, Tom Skerritt, Veronica Cartwright",
 "Le vaisseau commercial Nostromo et son équipage, sept hommes et femmes, rentrent sur Terre avec une importante cargaison de minerai. Mais lors d'un arrêt forcé sur une planète déserte, l'officier Kane se fait agresser par une forme de vie inconnue, une arachnide qui étouffe son visage.Après que le docteur de bord lui retire le spécimen, l'équipage retrouve le sourire et dîne ensemble. Jusqu'à ce que Kane, pris de convulsions, voit son abdomen perforé par un corps étranger vivant, qui s'échappe dans les couloirs du vaisseau..."
+],
+[
+"Gruffalo, de père en fils",
+"Animation",
+"0h53",
+"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+"1000052290",
+[
+[
+"mel",
+"VF",
+"dim 14h",
+{
+"2026-12-06":[
+"14h"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20644082&cfilm=1000052290.html",
+"Bande-annonce VF",
+3.2,
+2,
+"Jakob Schuh, Max Lang, Johannes Weiland",
+"Zabou Breitman",
+"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
 ],
 [
 "Le Corset",
