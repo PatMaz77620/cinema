@@ -984,8 +984,8 @@
 "date": "2026-12-05"
 },
 "1000055612": {
-"note": 3.4,
-"nb": 6,
+"note": 3.7,
+"nb": 8,
 "de": "Destin Daniel Cretton",
 "avec": "Tom Holland, Zendaya, Sadie Sink",
 "nationalite": "U.S.A.",
@@ -1289,5 +1289,16 @@
 "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20646678&cfilm=1000044048.html",
 "videos": 2,
 "date": "2026-12-05"
+},
+"1000012486": {
+"note": null,
+"nb": null,
+"de": "Geneviève Dulude-De Celles",
+"avec": "Galin Stoev, Sofia Stanina, Ekatarina Stanina",
+"synopsis": "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé.",
+"nationalite": "Canada, Belgique, Bulgarie, Italie",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20644237&cfilm=1000012486.html",
+"videos": 2,
+"date": "2026-12-06"
 }
 }

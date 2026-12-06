@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 6 décembre au mardi 8 décembre 2026",
-"maj":"dimanche 6 décembre 2026 à 15h27",
+"maj":"dimanche 6 décembre 2026 à 21h27",
 "note":"",
 "films":[
 [
@@ -16,12 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 15h50, 18h · lun 13h15, 16h · mar 16h, 19h30",
+"lun 13h15, 16h · mar 16h, 19h30",
 {
-"2026-12-06":[
-"15h50",
-"18h"
-],
 "2026-12-07":[
 "13h15",
 "16h"
@@ -48,11 +44,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 15h25 · lun 16h30, 19h15 · mar 13h20, 19h15",
+"lun 16h30, 19h15 · mar 13h20, 19h15",
 {
-"2026-12-06":[
-"15h25"
-],
 "2026-12-07":[
 "16h30",
 "19h15"
@@ -120,11 +113,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 18h45 · lun 16h05 · mar 16h30",
+"lun 16h05 · mar 16h30",
 {
-"2026-12-06":[
-"18h45"
-],
 "2026-12-07":[
 "16h05"
 ],
@@ -185,11 +175,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 18h20 · lun 13h25 · mar 18h05",
+"lun 13h25 · mar 18h05",
 {
-"2026-12-06":[
-"18h20"
-],
 "2026-12-07":[
 "13h25"
 ],
@@ -239,11 +226,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 18h · lun 15h30, 19h55 · mar 15h30, 19h55",
+"lun → mar : 15h30, 19h55",
 {
-"2026-12-06":[
-"18h"
-],
 "2026-12-07":[
 "15h30",
 "19h55"
@@ -306,12 +290,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 15h50, 19h10 · lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
-"2026-12-06":[
-"15h50",
-"19h10"
-],
 "2026-12-07":[
 "15h40",
 "18h10",
@@ -363,12 +343,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 16h, 18h15 · lun 13h30, 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"lun → mar : 13h30, 15h50, 20h40",
 {
-"2026-12-06":[
-"16h",
-"18h15"
-],
 "2026-12-07":[
 "13h30",
 "15h50",
@@ -423,11 +399,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 18h10 · lun 17h50, 20h · mar 16h10, 20h",
+"lun 17h50, 20h · mar 16h10, 20h",
 {
-"2026-12-06":[
-"18h10"
-],
 "2026-12-07":[
 "17h50",
 "20h"
@@ -478,11 +451,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 16h · lun 13h45, 20h40 · mar 13h30, 20h40",
+"lun 13h45, 20h40 · mar 13h30, 20h40",
 {
-"2026-12-06":[
-"16h"
-],
 "2026-12-07":[
 "13h45",
 "20h40"
@@ -560,43 +530,6 @@ window.PROGRAMME = {
 "Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
 ],
 [
-"Le Pape en France, au cœur d'un voyage historique",
-"Documentaire",
-"1h15",
-"https://images.monnaie-services.com/movie_poster/120/FREMGJY/MU4G7DV7.webp",
-"1000054484",
-[
-[
-"erm",
-"VF",
-"dim 19h45",
-{
-"2026-12-06":[
-"19h45"
-]
-}
-],
-[
-"alt",
-"VF",
-"dim 18h",
-{
-"2026-12-06":[
-"18h"
-]
-}
-]
-],
-1,
-"https://www.youtube.com/watch?v=eMSClvTCOqg",
-"Bande-annonce",
-null,
-null,
-"Xavier de Lauzanne",
-"",
-"Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance."
-],
-[
 "Mon fils président",
 "Comédie, Documentaire",
 "1h19",
@@ -606,12 +539,8 @@ null,
 [
 "erm",
 "VF",
-"dim 16h15, 20h20 · lun 16h, 18h15 · mar 13h50, 18h15",
+"lun 16h, 18h15 · mar 13h50, 18h15",
 {
-"2026-12-06":[
-"16h15",
-"20h20"
-],
 "2026-12-07":[
 "16h",
 "18h15"
@@ -779,11 +708,8 @@ null,
 [
 "erm",
 "VF",
-"dim 18h · lun 16h10 · mar 20h10",
+"lun 16h10 · mar 20h10",
 {
-"2026-12-06":[
-"18h"
-],
 "2026-12-07":[
 "16h10"
 ],
@@ -893,12 +819,8 @@ null,
 [
 "erm",
 "VF",
-"dim 16h, 20h15 · lun 13h40, 18h10 · mar 13h40, 18h10",
+"lun → mar : 13h40, 18h10",
 {
-"2026-12-06":[
-"16h",
-"20h15"
-],
 "2026-12-07":[
 "13h40",
 "18h10"
@@ -929,12 +851,8 @@ null,
 [
 "erm",
 "VO",
-"dim 16h10, 20h20 · lun 13h30, 18h10 · mar 13h30, 18h10",
+"lun → mar : 13h30, 18h10",
 {
-"2026-12-06":[
-"16h10",
-"20h20"
-],
 "2026-12-07":[
 "13h30",
 "18h10"
@@ -1040,33 +958,6 @@ null,
 "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
 ],
 [
-"La Bola Negra",
-"Drame, Guerre",
-"2h35",
-"https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
-"1000024810",
-[
-[
-"erm",
-"VO",
-"dim 16h30",
-{
-"2026-12-06":[
-"16h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
-"Bande-annonce VOSTFR",
-null,
-null,
-"Javier Calvo, Javier Ambrossi",
-"Guitarricadelafuente, Miguel Bernardeau, Carlos González",
-"Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
-],
-[
 "La Maison de nos rêves",
 "Comédie",
 "1h30",
@@ -1095,6 +986,33 @@ null,
 "Claude Zidi Jr.",
 "Kev Adams, Chantal Ladesou, Camille Aguilar",
 "Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
+],
+[
+"Le Pape en France, au cœur d'un voyage historique",
+"Documentaire",
+"1h15",
+"https://images.monnaie-services.com/movie_poster/120/FREMGJY/MU4G7DV7.webp",
+"1000054484",
+[
+[
+"alt",
+"VF",
+"dim 18h",
+{
+"2026-12-06":[
+"18h"
+]
+}
+]
+],
+1,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/12/12/53/20646892_hd_013.mp4",
+"Bande-annonce",
+null,
+null,
+"Xavier de Lauzanne",
+"",
+"Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance."
 ],
 [
 "Les Misérables",
@@ -1253,11 +1171,8 @@ null,
 [
 "erm",
 "VF",
-"dim 18h10 · lun 15h50, 20h · mar 15h50, 20h",
+"lun → mar : 15h50, 20h",
 {
-"2026-12-06":[
-"18h10"
-],
 "2026-12-07":[
 "15h50",
 "20h"
@@ -1288,12 +1203,8 @@ null,
 [
 "erm",
 "VF",
-"dim 15h30, 20h · lun 13h40, 20h · mar 13h40, 20h",
+"lun → mar : 13h40, 20h",
 {
-"2026-12-06":[
-"15h30",
-"20h"
-],
 "2026-12-07":[
 "13h40",
 "20h"
@@ -1360,12 +1271,8 @@ null,
 [
 "par",
 "VF",
-"dim 16h, 18h10 · lun 16h, 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"lun → mar : 16h, 18h10, 20h15",
 {
-"2026-12-06":[
-"16h",
-"18h10"
-],
 "2026-12-07":[
 "16h",
 "18h10",
@@ -1381,12 +1288,8 @@ null,
 [
 "mel",
 "VF",
-"dim 16h, 18h · lun 13h40, 18h, 20h10 · mar 13h40, 18h, 20h10",
+"lun → mar : 13h40, 18h, 20h10",
 {
-"2026-12-06":[
-"16h",
-"18h"
-],
 "2026-12-07":[
 "13h40",
 "18h",
@@ -1441,12 +1344,8 @@ null,
 [
 "par",
 "VF",
-"dim 16h20, 19h · lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
 {
-"2026-12-06":[
-"16h20",
-"19h"
-],
 "2026-12-07":[
 "13h30",
 "16h25",
@@ -1462,12 +1361,8 @@ null,
 [
 "mel",
 "VF",
-"dim 16h20, 18h40 · lun 13h30, 15h40, 20h · mar 13h30, 15h40, 20h",
+"lun → mar : 13h30, 15h40, 20h",
 {
-"2026-12-06":[
-"16h20",
-"18h40"
-],
 "2026-12-07":[
 "13h30",
 "15h40",
@@ -1778,6 +1673,27 @@ null,
 "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
 ],
 [
+"Nina Roza",
+"Drame",
+"1h43",
+"https://images.monnaie-services.com/movie_poster/120/FRH4ATG/XH62GZPI.webp",
+"1000012486",
+[
+"erm"
+],
+"2026-12-09",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20644237&cfilm=1000012486.html",
+"Bande-annonce VF",
+0,
+null,
+null,
+"Geneviève Dulude-De Celles",
+"Galin Stoev, Sofia Stanina, Ekatarina Stanina",
+"La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé."
+],
+[
 "Wildwood la prophétie de la forêt",
 "Animation, Aventure, Fantastique, Familial, Drame",
 "2h12",
@@ -1865,6 +1781,27 @@ null,
 "Joe Russo, Anthony Russo",
 "Robert Downey Jr., Chris Evans, Chris Hemsworth",
 "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent."
+],
+[
+"La Bola Negra",
+"Drame, Guerre",
+"2h35",
+"https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
+"1000024810",
+[
+"erm"
+],
+"2026-12-16",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Javier Calvo, Javier Ambrossi",
+"Guitarricadelafuente, Miguel Bernardeau, Carlos González",
+"Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
 ],
 [
 "Angry Birds - La grande envolée",
