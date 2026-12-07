@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 7 décembre au mardi 8 décembre 2026",
-"maj":"lundi 7 décembre 2026 à 13h40",
+"maj":"lundi 7 décembre 2026 à 16h40",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h15, 16h · mar 16h, 19h30",
+"lun 16h · mar 16h, 19h30",
 {
 "2026-12-07":[
-"13h15",
 "16h"
 ],
 "2026-12-08":[
@@ -93,10 +92,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h30, 18h45 · mar 13h30, 16h30",
+"lun 18h45 · mar 13h30, 16h30",
 {
 "2026-12-07":[
-"13h30",
 "18h45"
 ],
 "2026-12-08":[
@@ -167,11 +165,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 13h25 · mar 18h05",
+"mar 18h05",
 {
-"2026-12-07":[
-"13h25"
-],
 "2026-12-08":[
 "18h05"
 ]
@@ -214,10 +209,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 15h30, 19h55",
+"lun 19h55 · mar 15h30, 19h55",
 {
 "2026-12-07":[
-"15h30",
 "19h55"
 ],
 "2026-12-08":[
@@ -321,10 +315,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun → mar : 13h30, 15h50, 20h40",
+"lun 15h50, 20h40 · mar 13h30, 15h50, 20h40",
 {
 "2026-12-07":[
-"13h30",
 "15h50",
 "20h40"
 ],
@@ -420,10 +413,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h45, 20h40 · mar 13h30, 20h40",
+"lun 20h40 · mar 13h30, 20h40",
 {
 "2026-12-07":[
-"13h45",
 "20h40"
 ],
 "2026-12-08":[
@@ -456,43 +448,6 @@ window.PROGRAMME = {
 "Alexandre Smia",
 "Denis Ménochet, André Dussollier, Reda Kateb",
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
-],
-[
-"L'Affaire Marie-Claire",
-"Drame historique, judiciaire",
-"1h42",
-"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
-"323550",
-[
-[
-"mel",
-"VF",
-"lun 14h",
-{
-"2026-12-07":[
-"14h"
-]
-}
-],
-[
-"alt",
-"VF",
-"lun 14h",
-{
-"2026-12-07":[
-"14h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=fR_SxspaIC8",
-"Bande-annonce",
-4.1,
-1924,
-"Lauriane Escaffre, Yvo Muller",
-"Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
-"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
 ],
 [
 "Mon fils président",
@@ -594,10 +549,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 13h40, 19h50",
+"lun 19h50",
 {
 "2026-12-07":[
-"13h40",
 "19h50"
 ]
 }
@@ -683,33 +637,6 @@ window.PROGRAMME = {
 "Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue… et au passage, un peu du sel de la vie. À 27 ans, Ari commence à douter : et si ce n’était pas lui, mais plutôt le monde qui ne tournait pas rond ?"
 ],
 [
-"Congo Boy",
-"Drame",
-"1h30",
-"https://fr.web.img4.acsta.net/c_160_213/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg",
-"1000043822",
-[
-[
-"erm",
-"VF",
-"lun 13h50",
-{
-"2026-12-07":[
-"13h50"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20637920&cfilm=1000043822.html",
-"Bande-annonce VOSTFR",
-4.1,
-256,
-"Rafiki Fariala",
-"Bradley Fiomona, Dieufera Sana, Hubert Ngbolo",
-"Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir."
-],
-[
 "Coup de coeur surprise 1 AFCAE Décembre 2026",
 "Divers",
 "1h49",
@@ -746,10 +673,9 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 13h40, 18h10",
+"lun 18h10 · mar 13h40, 18h10",
 {
 "2026-12-07":[
-"13h40",
 "18h10"
 ],
 "2026-12-08":[
@@ -778,10 +704,9 @@ null,
 [
 "erm",
 "VO",
-"lun → mar : 13h30, 18h10",
+"lun 18h10 · mar 13h30, 18h10",
 {
 "2026-12-07":[
-"13h30",
 "18h10"
 ],
 "2026-12-08":[
@@ -856,6 +781,33 @@ null,
 "Guillaume Canet",
 "Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
 "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
+],
+[
+"L'Affaire Marie-Claire",
+"Drame historique, judiciaire",
+"1h42",
+"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
+"323550",
+[
+[
+"alt",
+"VF",
+"lun 14h",
+{
+"2026-12-07":[
+"14h"
+]
+}
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/25/15/00/20642715_hd_013.mp4",
+"Bande-annonce",
+4.1,
+1924,
+"Lauriane Escaffre, Yvo Muller",
+"Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
+"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
 ],
 [
 "La Maison de nos rêves",
@@ -1037,10 +989,9 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 13h40, 20h",
+"lun 20h · mar 13h40, 20h",
 {
 "2026-12-07":[
-"13h40",
 "20h"
 ],
 "2026-12-08":[
@@ -1118,10 +1069,9 @@ null,
 [
 "mel",
 "VF",
-"lun → mar : 13h40, 18h, 20h10",
+"lun 18h, 20h10 · mar 13h40, 18h, 20h10",
 {
 "2026-12-07":[
-"13h40",
 "18h",
 "20h10"
 ],
@@ -1168,10 +1118,9 @@ null,
 [
 "par",
 "VF",
-"lun 13h30, 16h25, 18h · mar 15h30, 18h, 20h20",
+"lun 16h25, 18h · mar 15h30, 18h, 20h20",
 {
 "2026-12-07":[
-"13h30",
 "16h25",
 "18h"
 ],
@@ -1185,10 +1134,9 @@ null,
 [
 "mel",
 "VF",
-"lun → mar : 13h30, 15h40, 20h",
+"lun 15h40, 20h · mar 13h30, 15h40, 20h",
 {
 "2026-12-07":[
-"13h30",
 "15h40",
 "20h"
 ],
@@ -1256,6 +1204,48 @@ null,
 ],
 "prochainement":[
 [
+"Everybody Digs Bill Evans",
+"Drame, Musique, Biopic, Concert",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
+"1000014226",
+[
+"erm"
+],
+"2026-12-09",
+"13h50",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
+"Bande-annonce VOSTFR",
+1,
+null,
+null,
+"Grant Gee",
+"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
+"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
+],
+[
+"LOCATION",
+"",
+"3h00",
+"",
+"",
+[
+"par"
+],
+"2026-12-09",
+"18h30",
+0,
+"https://www.youtube.com/results?search_query=LOCATION+bande+annonce",
+"Bande-annonce",
+1,
+null,
+null,
+"",
+"",
+""
+],
+[
 "BARCA ZOU",
 "Comédie, Drame",
 "1h26",
@@ -1320,25 +1310,25 @@ null,
 "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
 ],
 [
-"Everybody Digs Bill Evans",
-"Drame, Musique, Biopic, Concert",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
-"1000014226",
+"Le Noël d'Ernest et Célestine",
+"Animation, Familial, Aventure, Comédie",
+"1h11",
+"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+"1000041096",
 [
 "erm"
 ],
 "2026-12-09",
 "",
+2,
+"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"Bande-annonce",
 0,
-"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Grant Gee",
-"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
-"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
+3.2,
+8,
+"Aurélie Raphaël",
+"",
+"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
 ],
 [
 "Le chat chapeauté",
@@ -1361,6 +1351,27 @@ null,
 "Alessandro Carloni, Erica Rivinoja",
 "Ahmed Sylla, Bill Hader, Xochitl Gomez",
 "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
+],
+[
+"Little Miss Sunshine",
+"Comédie, Drame, Chronique, Social, satirique",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
+"109815",
+[
+"par"
+],
+"2026-12-09",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-109815/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+4.1,
+54356,
+"Jonathan Dayton, Valerie Faris",
+"Abigail Breslin, Greg Kinnear, Paul Dano",
+"L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
 ],
 [
 "Mariage au goût d'orange",
@@ -1403,6 +1414,70 @@ null,
 "Geneviève Dulude-De Celles",
 "Galin Stoev, Sofia Stanina, Ekatarina Stanina",
 "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé."
+],
+[
+"Nuremberg",
+"Histoire, Drame, Thriller, Guerre",
+"2h28",
+"https://images.monnaie-services.com/movie_poster/120/FRQCD3G/7VF4M2W0.webp",
+"324466",
+[
+"erm"
+],
+"2026-12-09",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20627766&cfilm=324466.html",
+"Bande-annonce VOSTFR",
+0,
+4.1,
+4521,
+"James Vanderbilt",
+"Russell Crowe, Rami Malek, Richard E. Grant",
+"1945. Il est temps d’instruire le procès du régime nazi à Nuremberg. Le psychiatre américain Douglas Kelley doit évaluer la santé mentale des dignitaires du IIIᵉ Reich. Face au manipulateur Hermann Göring, il se retrouve pris dans un rapport de force. S'ouvre alors un duel avec le mal absolu."
+],
+[
+"Spider-Man: \"Brand New\" Brand New Day",
+"Fantastique, Action, Aventure, Science-Fiction, Horreur",
+"2h37",
+"https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
+"276608",
+[
+"par",
+"mel"
+],
+"2026-12-09",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
+"Bande-annonce VOSTFR",
+0,
+4.1,
+9906,
+"Destin Daniel Cretton",
+"Tom Holland, Zendaya, Sadie Sink",
+"C’est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d’avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu’il n’est peut-être pas en mesure de contrôler. Et pourtant, c’est cette mutation qui pourrait être sa seule chance de s’opposer à un adversaire terrifiant, capable d’agir sans jamais être repéré et prêt à s’attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l’a pas oublié…"
+],
+[
+"Viendra la révolution",
+"Documentaire",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRKDW6T/O8SYE48Z.webp",
+"1000043825",
+[
+"erm"
+],
+"2026-12-09",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Pegah Ahangarani",
+"Pegah Ahangarani, Manijeh Hekmat",
+"À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
 ],
 [
 "Wildwood la prophétie de la forêt",
@@ -1449,6 +1524,48 @@ null,
 "Au collège Auguste Renoir, deux élèves de 3ème risquent de passer devant le conseil de discipline. Sarah, c’est pour une histoire de tipex qui s’est terminée en bagarre dans la salle de classe. Quant à Yasmine, sa prof d’arts plastiques est à bout après que la jeune fille l’a traitée de « bipolaire ». Autour de monsieur Comès, le principal haut en couleur qui s’apprête à prendre sa retraite, l’équipe pédagogique se démène pour trouver une solution."
 ],
 [
+"La La Land",
+"Romance, Comédie, Comédie musicale, Musique, Drame, Musical",
+"2h08",
+"https://images.monnaie-services.com/movie_poster/120/FRV8JNO/UC8UV05C.webp",
+"229490",
+[
+"par"
+],
+"2026-12-11",
+"21h",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=19566461&cfilm=229490.html",
+"Bande-annonce VF",
+1,
+4.2,
+39245,
+"Damien Chazelle",
+"Ryan Gosling, Emma Stone, John Legend",
+"Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspirent…Le destin va réunir ces doux rêveurs, mais leur coup de foudre résistera-t-il aux tentations, aux déceptions, et à la vie trépidante d’Hollywood ?"
+],
+[
+"Le lac des cygnes (Opéra de Paris)",
+"Danse, Show, Musique, Fantastique, Romance",
+"2h20",
+"https://images.monnaie-services.com/movie_poster/120/FRR28IQ/QAJUONIA.webp",
+"1000046257",
+[
+"par"
+],
+"2026-12-13",
+"16h",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000046257/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Isabelle Julien",
+"Sae Eun Park, Paul Marque, Pablo Legasa",
+"Le prince Siegfried est sommé par ses parents de choisir une épouse, mais au bord d'un lac il rencontre une mystérieuse femme-cygne, Odette, ensorcelée par le sorcier Rothbart. Seul un serment sincère peut la sauver. Captivé, il lui jure un amour éternel, jusqu'à sa rencontre avec Odile, le cygne noir..."
+],
+[
 "Dune : Troisième partie",
 "Science-Fiction, Aventure, Action",
 "2h30",
@@ -1492,27 +1609,6 @@ null,
 "Joe Russo, Anthony Russo",
 "Robert Downey Jr., Chris Evans, Chris Hemsworth",
 "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent."
-],
-[
-"La Bola Negra",
-"Drame, Guerre",
-"2h35",
-"https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
-"1000024810",
-[
-"erm"
-],
-"2026-12-16",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Javier Calvo, Javier Ambrossi",
-"Guitarricadelafuente, Miguel Bernardeau, Carlos González",
-"Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
 ],
 [
 "Angry Birds - La grande envolée",
@@ -1708,27 +1804,6 @@ null,
 "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d’articles ridiculisant l’occupant. Ceci est la folle aventure et l’histoire vraie du faux numéro d’un vrai journal…"
 ],
 [
-"Club Kid",
-"Drame, Comédie",
-"2h02",
-"https://images.monnaie-services.com/movie_poster/120/FRIFRW7/KTIJ0LSL.webp",
-"1000036932",
-[
-"par"
-],
-"2027-01-20",
-"13h30 (+ 1 autre séance)",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20642608&cfilm=1000036932.html",
-"Bande-annonce VOSTFR",
-1,
-4.3,
-2024,
-"Jordan Firstman",
-"Jordan Firstman, Reggie Absolom, Diego Calva",
-"Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
-],
-[
 "L'Etre Aimé",
 "Drame",
 "2h15",
@@ -1790,6 +1865,28 @@ null,
 "Charline Bourgeois-Tacquet",
 "Léa Drucker, Mélanie Thierry, Charles Berling",
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
+],
+[
+"Club Kid",
+"Drame, Comédie",
+"2h02",
+"https://images.monnaie-services.com/movie_poster/120/FRIFRW7/KTIJ0LSL.webp",
+"1000036932",
+[
+"par",
+"mel"
+],
+"2027-01-20",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20642608&cfilm=1000036932.html",
+"Bande-annonce VOSTFR",
+0,
+4.3,
+2024,
+"Jordan Firstman",
+"Jordan Firstman, Reggie Absolom, Diego Calva",
+"Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
 ],
 [
 "Blaise",
@@ -1855,27 +1952,6 @@ null,
 "Septembre 2007. Fred, jeune Suédoise de dix-sept ans, emménage à Trieste et commence une année de terminale au lycée technique de la ville. Seule fille de sa classe, elle se retrouve au centre de l'attention, en particulier de celle d'un trio inséparable de garçons. Ensemble, ils expérimentent de nouveaux sentiments, confrontent leurs doutes, et soumettent leur amitié à rude épreuve. Cette année du bac les marquera pour toujours."
 ],
 [
-"Viendra la révolution",
-"Documentaire",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRKDW6T/O8SYE48Z.webp",
-"1000043825",
-[
-"erm"
-],
-"2027-01-21",
-"15h50 (+ 1 autre séance)",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
-"Bande-annonce VOSTFR",
-1,
-null,
-null,
-"Pegah Ahangarani",
-"Pegah Ahangarani, Manijeh Hekmat",
-"À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
-],
-[
 "Josephine",
 "Drame, Crime",
 "2h00",
@@ -1903,14 +1979,15 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FRLLFLU/87LZL48Z.webp",
 "1000024105",
 [
-"par"
+"par",
+"mel"
 ],
 "2027-01-22",
-"16h",
+"",
 0,
 "https://www.youtube.com/watch?v=jTPjA5DqzDc",
 "Bande-annonce",
-1,
+0,
 4.0,
 1969,
 "Ryūsuke Hamaguchi",
@@ -1937,27 +2014,6 @@ null,
 "Marine Atlan",
 "Antonia Buresi, Colas Quignard, Suzanne Gerin",
 "Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
-],
-[
-"La Vénus électrique",
-"Comédie, Romance, Drame",
-"2h02",
-"https://images.monnaie-services.com/movie_poster/120/FRMNLDP/AR0RZQFH.webp",
-"1000017998",
-[
-"erm"
-],
-"2027-01-23",
-"16h15 (+ 1 autre séance)",
-0,
-"https://www.youtube.com/watch?v=T3IiNgAyLPo",
-"Bande-annonce",
-1,
-3.9,
-4389,
-"Pierre Salvadori",
-"Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
-"Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
 ],
 [
 "La fille du Far-West (Metropolitan Opera)",
@@ -2023,25 +2079,26 @@ null,
 "Afin d’obtenir un document d’état civil pour ses études supérieures, Marina, adoptée depuis l’enfance, doit renouer avec une partie de sa véritable famille. Guidée par le journal intime de sa mère qui ne l’a jamais quittée, elle se rend sur la côte atlantique et rencontre tout un pan de sa famille paternelle qu’elle ne connait pas. L’arrivée de Marina va faire ressurgir le passé. En ravivant le souvenir de ses parents, elle va découvrir les secrets de cette famille, les non-dits et les hontes…"
 ],
 [
-"Minotaure",
-"Drame, Crime, Thriller",
-"2h22",
-"https://images.monnaie-services.com/movie_poster/120/FRX6EJK/E5JYYJ48.webp",
-"1000022205",
+"La Vénus électrique",
+"Comédie, Romance, Drame",
+"2h02",
+"https://images.monnaie-services.com/movie_poster/120/FRMNLDP/AR0RZQFH.webp",
+"1000017998",
 [
-"par"
+"erm",
+"mel"
 ],
-"2027-01-24",
-"13h30 (+ 1 autre séance)",
+"2027-01-23",
+"",
 0,
-"https://www.youtube.com/watch?v=SceYxrLYj9I",
+"https://www.youtube.com/watch?v=T3IiNgAyLPo",
 "Bande-annonce",
-1,
+0,
 3.9,
-1661,
-"Andreï Zviaguintsev",
-"Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
-"Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
+4389,
+"Pierre Salvadori",
+"Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
+"Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
 ],
 [
 "Notre salut",
@@ -2084,6 +2141,28 @@ null,
 "Gustave Kervern",
 "Loïc Mandere, Suzanne Lindon, Léa Drucker",
 "Île Maurice. Une histoire d’amour nait entre Pierre, employé d’hôtel, et Louise, touriste française. Il lui montre une autre facette de son pays : plages sauvages, vie nocturne, rues populaires... Chacun à sa manière rêve d’ailleurs et d’émancipation. Mais le départ de Louise approche et Pierre se tend à l’idée de rester sur cette île qu’il veut quitter à tout prix. Il jouera le tout pour le tout pour tenter d’échapper à un futur programmé d’avance."
+],
+[
+"Minotaure",
+"Drame, Crime, Thriller",
+"2h22",
+"https://images.monnaie-services.com/movie_poster/120/FRX6EJK/E5JYYJ48.webp",
+"1000022205",
+[
+"par",
+"mel"
+],
+"2027-01-24",
+"",
+0,
+"https://www.youtube.com/watch?v=SceYxrLYj9I",
+"Bande-annonce",
+0,
+3.9,
+1661,
+"Andreï Zviaguintsev",
+"Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
+"Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
 ],
 [
 "The Man I Love",
@@ -2450,7 +2529,7 @@ null,
 "Spider-Man: Beyond The Spider-Verse",
 "Animation, Fantastique, Action",
 "",
-"https://all.web.img.acsta.net/img/a4/f0/a4f00961c038fe4d88d489f47936e0f4.jpg",
+"https://all.web.img.acsta.net/img/8a/80/8a8073043626845007e36cd579093b2a.jpg",
 "299163",
 [
 "alt"

@@ -8,19 +8,19 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-Du fioul dans les artères
+Fatherland
 Réserver ma place
 NOS ÉVÉNEMENTS
 FILMS AU CINÉMA À L'ERMITAGE FONTAINEBLEAU
 À L'affiche Cette Semaine
 La Semaine Prochaine
 Prochainement
-Un peu avant minuit
-Drame
-Du fioul dans les artères
-Drame, Romance
 Fatherland
 Drame, Histoire
+Du fioul dans les artères
+Drame, Romance
+Un peu avant minuit
+Drame
 Mon fils président
 Comédie, Documentaire
 27 ans et demi
@@ -31,8 +31,6 @@ Un bon petit soldat
 Drame
 Demain je tombe amoureux
 Comédie
-Congo Boy
-Drame, Musique
 Gabin
 Documentaire
 Wild Horse Nine

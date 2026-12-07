@@ -6,7 +6,6 @@
 "cat": 0,
 "seances": {
 "par": [
-"2026-12-07 13h15",
 "2026-12-07 16h",
 "2026-12-07 19h30 VO",
 "2026-12-08 13h15 VO",
@@ -33,7 +32,6 @@
 "cat": 0,
 "seances": {
 "par": [
-"2026-12-07 13h30",
 "2026-12-07 18h45",
 "2026-12-08 13h30",
 "2026-12-08 16h30"
@@ -53,7 +51,6 @@
 "cat": 0,
 "seances": {
 "par": [
-"2026-12-07 13h25 VO",
 "2026-12-07 15h45",
 "2026-12-07 20h20",
 "2026-12-08 13h30",
@@ -74,7 +71,6 @@
 "cat": 0,
 "seances": {
 "erm": [
-"2026-12-07 15h30 VO",
 "2026-12-07 19h55 VO",
 "2026-12-08 15h30 VO",
 "2026-12-08 19h55 VO"
@@ -110,7 +106,6 @@
 "cat": 1,
 "seances": {
 "par": [
-"2026-12-07 13h30",
 "2026-12-07 15h50",
 "2026-12-07 20h40",
 "2026-12-08 13h30",
@@ -149,7 +144,6 @@
 "cat": 0,
 "seances": {
 "par": [
-"2026-12-07 13h45",
 "2026-12-07 20h40",
 "2026-12-08 13h30",
 "2026-12-08 20h40"
@@ -159,17 +153,6 @@
 "2026-12-07 20h50",
 "2026-12-08 16h30",
 "2026-12-08 20h50"
-]
-}
-},
-"L'Affaire Marie-Claire": {
-"cat": 0,
-"seances": {
-"mel": [
-"2026-12-07 14h"
-],
-"alt": [
-"2026-12-07 14h"
 ]
 }
 },
@@ -207,7 +190,6 @@
 "cat": 0,
 "seances": {
 "erm": [
-"2026-12-07 13h40 VO",
 "2026-12-07 19h50 VO"
 ],
 "alt": [
@@ -233,14 +215,6 @@
 ]
 }
 },
-"Congo Boy": {
-"cat": 0,
-"seances": {
-"erm": [
-"2026-12-07 13h50"
-]
-}
-},
 "Coup de coeur surprise 1 AFCAE Décembre 2026": {
 "cat": 0,
 "seances": {
@@ -253,7 +227,6 @@
 "cat": 1,
 "seances": {
 "erm": [
-"2026-12-07 13h40",
 "2026-12-07 18h10",
 "2026-12-08 13h40",
 "2026-12-08 18h10"
@@ -264,7 +237,6 @@
 "cat": 1,
 "seances": {
 "erm": [
-"2026-12-07 13h30 VO",
 "2026-12-07 18h10 VO",
 "2026-12-08 13h30 VO",
 "2026-12-08 18h10 VO"
@@ -285,6 +257,14 @@
 "seances": {
 "mel": [
 "2026-12-08 16h"
+]
+}
+},
+"L'Affaire Marie-Claire": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-12-07 14h"
 ]
 }
 },
@@ -344,7 +324,6 @@
 "cat": 1,
 "seances": {
 "erm": [
-"2026-12-07 13h40",
 "2026-12-07 20h",
 "2026-12-08 13h40",
 "2026-12-08 20h"
@@ -374,7 +353,6 @@
 "2026-12-08 20h15"
 ],
 "mel": [
-"2026-12-07 13h40",
 "2026-12-07 18h",
 "2026-12-07 20h10",
 "2026-12-08 13h40",
@@ -394,7 +372,6 @@
 "cat": 2,
 "seances": {
 "par": [
-"2026-12-07 13h30",
 "2026-12-07 16h25",
 "2026-12-07 18h",
 "2026-12-08 15h30",
@@ -402,7 +379,6 @@
 "2026-12-08 20h20"
 ],
 "mel": [
-"2026-12-07 13h30",
 "2026-12-07 15h40",
 "2026-12-07 20h",
 "2026-12-08 13h30",
@@ -429,6 +405,24 @@
 }
 },
 "prochainement": {
+"Everybody Digs Bill Evans": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-09",
+"heure": "13h50",
+"evt": 1
+},
+"LOCATION": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2026-12-09",
+"heure": "18h30",
+"evt": 1
+},
 "BARCA ZOU": {
 "cat": 0,
 "salles": [
@@ -457,8 +451,8 @@
 "heure": "",
 "evt": 0
 },
-"Everybody Digs Bill Evans": {
-"cat": 0,
+"Le Noël d'Ernest et Célestine": {
+"cat": 2,
 "salles": [
 "erm"
 ],
@@ -476,6 +470,15 @@
 "heure": "",
 "evt": 0
 },
+"Little Miss Sunshine": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
 "Mariage au goût d'orange": {
 "cat": 0,
 "salles": [
@@ -486,6 +489,34 @@
 "evt": 0
 },
 "Nina Roza": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
+"Nuremberg": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
+"Spider-Man: \"Brand New\" Brand New Day": {
+"cat": 2,
+"salles": [
+"par",
+"mel"
+],
+"date": "2026-12-09",
+"heure": "",
+"evt": 0
+},
+"Viendra la révolution": {
 "cat": 0,
 "salles": [
 "erm"
@@ -514,6 +545,24 @@
 "heure": "20h",
 "evt": 1
 },
+"La La Land": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2026-12-11",
+"heure": "21h",
+"evt": 1
+},
+"Le lac des cygnes (Opéra de Paris)": {
+"cat": 0,
+"salles": [
+"par"
+],
+"date": "2026-12-13",
+"heure": "16h",
+"evt": 1
+},
 "Dune : Troisième partie": {
 "cat": 0,
 "salles": [
@@ -530,15 +579,6 @@
 "salles": [
 "par",
 "alt"
-],
-"date": "2026-12-16",
-"heure": "",
-"evt": 0
-},
-"La Bola Negra": {
-"cat": 0,
-"salles": [
-"erm"
 ],
 "date": "2026-12-16",
 "heure": "",
@@ -629,15 +669,6 @@
 "heure": "",
 "evt": 0
 },
-"Club Kid": {
-"cat": 0,
-"salles": [
-"par"
-],
-"date": "2027-01-20",
-"heure": "13h30 (+ 1 autre séance)",
-"evt": 1
-},
 "L'Etre Aimé": {
 "cat": 0,
 "salles": [
@@ -664,6 +695,16 @@
 "date": "2027-01-20",
 "heure": "21h (+ 1 autre séance)",
 "evt": 1
+},
+"Club Kid": {
+"cat": 0,
+"salles": [
+"par",
+"mel"
+],
+"date": "2027-01-20",
+"heure": "",
+"evt": 0
 },
 "Blaise": {
 "cat": 2,
@@ -692,15 +733,6 @@
 "heure": "15h45 (+ 1 autre séance)",
 "evt": 1
 },
-"Viendra la révolution": {
-"cat": 0,
-"salles": [
-"erm"
-],
-"date": "2027-01-21",
-"heure": "15h50 (+ 1 autre séance)",
-"evt": 1
-},
 "Josephine": {
 "cat": 0,
 "salles": [
@@ -713,11 +745,12 @@
 "Soudain": {
 "cat": 0,
 "salles": [
-"par"
+"par",
+"mel"
 ],
 "date": "2027-01-22",
-"heure": "16h",
-"evt": 1
+"heure": "",
+"evt": 0
 },
 "La Gradiva": {
 "cat": 0,
@@ -726,15 +759,6 @@
 ],
 "date": "2027-01-23",
 "heure": "15h45 (+ 1 autre séance)",
-"evt": 1
-},
-"La Vénus électrique": {
-"cat": 0,
-"salles": [
-"erm"
-],
-"date": "2027-01-23",
-"heure": "16h15 (+ 1 autre séance)",
 "evt": 1
 },
 "La fille du Far-West (Metropolitan Opera)": {
@@ -764,14 +788,15 @@
 "heure": "13h30 (+ 1 autre séance)",
 "evt": 1
 },
-"Minotaure": {
+"La Vénus électrique": {
 "cat": 0,
 "salles": [
-"par"
+"erm",
+"mel"
 ],
-"date": "2027-01-24",
-"heure": "13h30 (+ 1 autre séance)",
-"evt": 1
+"date": "2027-01-23",
+"heure": "",
+"evt": 0
 },
 "Notre salut": {
 "cat": 0,
@@ -790,6 +815,16 @@
 "date": "2027-01-24",
 "heure": "16h",
 "evt": 1
+},
+"Minotaure": {
+"cat": 0,
+"salles": [
+"par",
+"mel"
+],
+"date": "2027-01-24",
+"heure": "",
+"evt": 0
 },
 "The Man I Love": {
 "cat": 0,

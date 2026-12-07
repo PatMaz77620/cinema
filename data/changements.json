@@ -298,5 +298,83 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-07 16:40",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Everybody Digs Bill Evans » (Ermitage Fontainebleau) : nouvelle date — séance unique le mercredi 9 décembre à 13h50 (au lieu du mercredi 9 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « LOCATION » (CinéParadis Fontainebleau) — séance unique le mercredi 9 décembre à 18h30",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le Noël d'Ernest et Célestine » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « Little Miss Sunshine » (CinéParadis Fontainebleau) — sortie le mercredi 9 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Nuremberg » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Spider-Man: \"Brand New\" Brand New Day » (CinéParadis Fontainebleau, Méliès Nemours) — sortie le mercredi 9 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "« Viendra la révolution » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du jeudi 21 janvier)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « La La Land » (CinéParadis Fontainebleau) — séance unique le vendredi 11 décembre à 21h",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le lac des cygnes (Opéra de Paris) » (CinéParadis Fontainebleau) — séance unique le dimanche 13 décembre à 16h",
+    "cat": 0
+   },
+   {
+    "texte": "« Club Kid » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le mercredi 20 janvier (au lieu du mercredi 20 janvier)",
+    "cat": 0
+   },
+   {
+    "texte": "« Club Kid » sera aussi projeté au Méliès Nemours — sortie le mercredi 20 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "« Soudain » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le vendredi 22 janvier (au lieu du vendredi 22 janvier)",
+    "cat": 0
+   },
+   {
+    "texte": "« Soudain » sera aussi projeté au Méliès Nemours — sortie le vendredi 22 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "« La Vénus électrique » (Ermitage Fontainebleau, Méliès Nemours) : nouvelle date — sortie le samedi 23 janvier (au lieu du samedi 23 janvier)",
+    "cat": 0
+   },
+   {
+    "texte": "« La Vénus électrique » sera aussi projeté au Méliès Nemours — sortie le samedi 23 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "« Minotaure » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le dimanche 24 janvier (au lieu du dimanche 24 janvier)",
+    "cat": 0
+   },
+   {
+    "texte": "« Minotaure » sera aussi projeté au Méliès Nemours — sortie le dimanche 24 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "« La Bola Negra » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   }
+  ]
  }
 ]
