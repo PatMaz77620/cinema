@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 7 décembre au mardi 8 décembre 2026",
-"maj":"lundi 7 décembre 2026 à 18h00",
+"maj":"lundi 7 décembre 2026 à 21h42",
 "note":"",
 "films":[
 [
@@ -27,11 +27,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 19h30 · mar 13h15",
+"mar 13h15",
 {
-"2026-12-07":[
-"19h30"
-],
 "2026-12-08":[
 "13h15"
 ]
@@ -40,11 +37,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 19h15 · mar 13h20, 19h15",
+"mar 13h20, 19h15",
 {
-"2026-12-07":[
-"19h15"
-],
 "2026-12-08":[
 "13h20",
 "19h15"
@@ -88,11 +82,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h45 · mar 13h30, 16h30",
+"mar 13h30, 16h30",
 {
-"2026-12-07":[
-"18h45"
-],
 "2026-12-08":[
 "13h30",
 "16h30"
@@ -143,11 +134,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 20h20 · mar 13h30, 15h40",
+"mar 13h30, 15h40",
 {
-"2026-12-07":[
-"20h20"
-],
 "2026-12-08":[
 "13h30",
 "15h40"
@@ -201,11 +189,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 19h55 · mar 15h30, 19h55",
+"mar 15h30, 19h55",
 {
-"2026-12-07":[
-"19h55"
-],
 "2026-12-08":[
 "15h30",
 "19h55"
@@ -258,12 +243,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"mar 13h40, 18h30, 20h30",
 {
-"2026-12-07":[
-"18h10",
-"20h30"
-],
 "2026-12-08":[
 "13h40",
 "18h30",
@@ -306,11 +287,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 20h40 · mar 13h30, 15h50, 20h40",
+"mar 13h30, 15h50, 20h40",
 {
-"2026-12-07":[
-"20h40"
-],
 "2026-12-08":[
 "13h30",
 "15h50",
@@ -355,12 +333,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 17h50, 20h · mar 16h10, 20h",
+"mar 16h10, 20h",
 {
-"2026-12-07":[
-"17h50",
-"20h"
-],
 "2026-12-08":[
 "16h10",
 "20h"
@@ -403,11 +377,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 20h40 · mar 13h30, 20h40",
+"mar 13h30, 20h40",
 {
-"2026-12-07":[
-"20h40"
-],
 "2026-12-08":[
 "13h30",
 "20h40"
@@ -449,11 +420,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 18h15 · mar 13h50, 18h15",
+"mar 13h50, 18h15",
 {
-"2026-12-07":[
-"18h15"
-],
 "2026-12-08":[
 "13h50",
 "18h15"
@@ -495,11 +463,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun → mar : 18h",
+"mar 18h",
 {
-"2026-12-07":[
-"18h"
-],
 "2026-12-08":[
 "18h"
 ]
@@ -527,43 +492,6 @@ window.PROGRAMME = {
 "Ti West",
 "Johnny Depp, Rupert Grint, Daisy Ridley",
 "Pour changer son futur, Scrooge va revivre son passé."
-],
-[
-"Wild Horse Nine",
-"Thriller",
-"1h58",
-"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-"298024",
-[
-[
-"erm",
-"VO",
-"lun 19h50",
-{
-"2026-12-07":[
-"19h50"
-]
-}
-],
-[
-"alt",
-"VO",
-"mar 18h30",
-{
-"2026-12-08":[
-"18h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
-"Bande-annonce VOSTFR",
-4.1,
-2560,
-"Martin McDonagh",
-"Sam Rockwell, John Malkovich, Steve Buscemi",
-"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
 ],
 [
 "15/18",
@@ -659,11 +587,8 @@ null,
 [
 "erm",
 "VF",
-"lun 18h10 · mar 13h40, 18h10",
+"mar 13h40, 18h10",
 {
-"2026-12-07":[
-"18h10"
-],
 "2026-12-08":[
 "13h40",
 "18h10"
@@ -690,11 +615,8 @@ null,
 [
 "erm",
 "VO",
-"lun 18h10 · mar 13h30, 18h10",
+"mar 13h30, 18h10",
 {
-"2026-12-07":[
-"18h10"
-],
 "2026-12-08":[
 "13h30",
 "18h10"
@@ -940,11 +862,8 @@ null,
 [
 "erm",
 "VF",
-"lun 20h · mar 15h50, 20h",
+"mar 15h50, 20h",
 {
-"2026-12-07":[
-"20h"
-],
 "2026-12-08":[
 "15h50",
 "20h"
@@ -971,11 +890,8 @@ null,
 [
 "erm",
 "VF",
-"lun 20h · mar 13h40, 20h",
+"mar 13h40, 20h",
 {
-"2026-12-07":[
-"20h"
-],
 "2026-12-08":[
 "13h40",
 "20h"
@@ -1025,6 +941,33 @@ null,
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
+"Wild Horse Nine",
+"Thriller",
+"1h58",
+"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
+"298024",
+[
+[
+"alt",
+"VO",
+"mar 18h30",
+{
+"2026-12-08":[
+"18h30"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
+"Bande-annonce VOSTFR",
+4.1,
+2560,
+"Martin McDonagh",
+"Sam Rockwell, John Malkovich, Steve Buscemi",
+"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
+],
+[
 "Astérix : Le Royaume de Nubie",
 "Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
 "1h26",
@@ -1034,12 +977,8 @@ null,
 [
 "par",
 "VF",
-"lun 18h10, 20h15 · mar 16h, 18h10, 20h15",
+"mar 16h, 18h10, 20h15",
 {
-"2026-12-07":[
-"18h10",
-"20h15"
-],
 "2026-12-08":[
 "16h",
 "18h10",
@@ -1050,12 +989,8 @@ null,
 [
 "mel",
 "VF",
-"lun 18h, 20h10 · mar 13h40, 18h, 20h10",
+"mar 13h40, 18h, 20h10",
 {
-"2026-12-07":[
-"18h",
-"20h10"
-],
 "2026-12-08":[
 "13h40",
 "18h",
@@ -1099,11 +1034,8 @@ null,
 [
 "par",
 "VF",
-"lun 18h · mar 15h30, 18h, 20h20",
+"mar 15h30, 18h, 20h20",
 {
-"2026-12-07":[
-"18h"
-],
 "2026-12-08":[
 "15h30",
 "18h",
@@ -1114,11 +1046,8 @@ null,
 [
 "mel",
 "VF",
-"lun 20h · mar 13h30, 15h40, 20h",
+"mar 13h30, 15h40, 20h",
 {
-"2026-12-07":[
-"20h"
-],
 "2026-12-08":[
 "13h30",
 "15h40",
@@ -2186,6 +2115,27 @@ null,
 "Vincent, stéphanois utopiste mais habitué aux galères, se retrouve endetté après une énième tentative de sauver le monde. Pour rembourser, il embarque Gaby, pilier de bar notoire au coup de gueule facile, et Avril, reine des combines qui se serait bien passée d'eux. L'idée est simple : braquer un fourgon blindé, sans armes, sans violence, sans faire de mal à personne. Assurément un bon plan... à condition de savoir s'y prendre."
 ],
 [
+"La Bayadère  (Opéra de Paris)",
+"Opera, Show, Danse",
+"2h05",
+"https://images.monnaie-services.com/movie_poster/120/FR5EAZO/H5VQWFW0.webp",
+"1000046330",
+[
+"par"
+],
+"2027-01-31",
+"16h",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000046330/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Julien Condemine",
+"Dorothée Gilbert, Hugo Marchand, Roxane Stojanov",
+"Dans une Inde fantasmée où un gigantesque éléphant parade devant le somptueux palais du rajah et où une idole dorée succède à une danse des éventails, le ballet raconte les amours contrariées du guerrier Solor avec la bayadère Nikiya, une danseuse sacrée.<br/> <br/>Présentation<br/>Joyau du répertoire de l’Opéra national de Paris, La Bayadère éblouit par ses variations virtuoses, ses ensembles impressionnants et la pureté de son « Acte des Ombres » au cours duquel 32 danseuses en tutus blancs dessinent lentement leurs arabesques, avec une poésie qui tient de la magie.<br/><br/>Ballet en trois actes. <br/><br/>Chorégraphie Rudolf Noureev, d’après Marius Petipa<br/>Musique Ludwig Minkus<br/>Adaptation, arrangement John Lanchberry<br/>Direction Musicale Koen Kessels. Ce programme est un contenu Pathé Live."
+],
+[
 "L'Âge de glace : le réveil du volcan",
 "Animation, Comédie, Aventure, Famille",
 "",
@@ -2291,6 +2241,27 @@ null,
 "Dominique Thiel, Denis Podalydès",
 "Benjamin Lavernhe",
 "Chimène, fille de Don Gomès, et Rodrigue, dit Le Cid, s'aiment passionnément. Mais une grave querelle oppose leurs familles, Rodrigue doit alors venger l'honneur de Don Diègue, son père, au cours d'un duel inévitable avec celui de Chimène … Un combat qui bouleverse leur histoire d'amour."
+],
+[
+"Notre-Dame de Paris (Opéra de Paris)",
+"Show, Opera",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRVXZJ9/5HY14N5C.webp",
+"1000046331",
+[
+"par"
+],
+"2027-03-14",
+"16h",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000046331/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Myriam Hoyer",
+"Amandine Albisson, Hugo Marchand, Pablo Legasa",
+"Du roman foisonnant de Victor Hugo, Roland Petit construit une fresque haute en couleurs aussi théâtrale qu'intense. Entre Esmeralda amoureuse du capitaine Phoebus, Frollo tourmenté par son désir et le bossu Quasimodo, une histoire tragique se noue devant une foule versatile qui oscille entre allégresse et cruauté.<br/><br/>Présentation <br/>Alliant langage néoclassique et esprit du music-hall, Roland Petit s’entoure de créateurs marquants de son époque : Maurice Jarre pour la musique, René Allio pour les décors et Yves Saint Laurent pour les costumes qu’il voulait « colorés comme les vitraux d’une cathédrale ».<br/><br/>Ballet en deux actes<br/><br/>Chorégraphie et mise en scène Roland Petit <br/>Musique Maurice Jarre<br/>Direction musicale Jean-François Verdier <br/>Costumes Yves Saint Laurent. Ce programme est un contenu Pathé Live."
 ],
 [
 "Silent Night (Metropolitan Opera)",
@@ -2588,6 +2559,27 @@ null,
 "Jennifer Lee, Marc Smith",
 "Kristen Bell, Jonathan Groff, Josh Gad",
 "Troisième volet des aventures de La Reine des Neiges."
+],
+[
+"Les Jours d'après",
+"Drame",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRLS5WU/K2JJ2IAG.webp",
+"1000037190",
+[
+"erm"
+],
+"2027-12-05",
+"20h",
+0,
+"https://www.youtube.com/watch?v=AlU_FNNNKzk",
+"Bande-annonce",
+1,
+null,
+null,
+"Stéphanie Pillonca",
+"Valérie Donzelli, Jalil Lespert, Thierry Godard",
+"Dans un charmant village de campagne, Louise, la cinquantaine, revient seule dans sa maison natale pour la vider. Entre les retrouvailles avec ses amis d’enfance, la beauté de la nature, les passages de ses enfants et de son mari, et la complicité renaissante avec Marc, son amour de jeunesse, elle se découvre portée vers un nouvel élan : se réinventer, interroger ses désirs, se réconcilier avec soi-même. Une étape de vie charnière où toutes les femmes peuvent choisir d'avancer, s'autoriser à rebondir et ouvrir un nouveau chapitre vers l'avenir."
 ],
 [
 "Avengers: Secret Wars",

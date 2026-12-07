@@ -984,8 +984,8 @@
 "date": "2026-12-05"
 },
 "1000055612": {
-"note": 3.7,
-"nb": 12,
+"note": 3.8,
+"nb": 14,
 "de": "Destin Daniel Cretton",
 "avec": "Tom Holland, Zendaya, Sadie Sink",
 "nationalite": "U.S.A.",
@@ -1386,6 +1386,35 @@
 "nationalite": "U.S.A., Hongrie",
 "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20625517&cfilm=324466.html",
 "ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20627766&cfilm=324466.html",
+"videos": 2,
+"date": "2026-12-07"
+},
+"1000037190": {
+"note": null,
+"nb": null,
+"de": "Stéphanie Pillonca",
+"avec": "Valérie Donzelli, Jalil Lespert, Thierry Godard",
+"synopsis": "Dans un charmant village de campagne, Louise, la cinquantaine, revient seule dans sa maison natale pour la vider. Entre les retrouvailles avec ses amis d’enfance, la beauté de la nature, les passages de ses enfants et de son mari, et la complicité renaissante avec Marc, son amour de jeunesse, elle se découvre portée vers un nouvel élan : se réinventer, interroger ses désirs, se réconcilier avec soi-même. Une étape de vie charnière où toutes les femmes peuvent choisir d'avancer, s'autoriser à rebondir et ouvrir un nouveau chapitre vers l'avenir.",
+"nationalite": "France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20647142&cfilm=1000037190.html",
+"videos": 2,
+"date": "2026-12-07"
+},
+"1000046330": {
+"note": null,
+"nb": null,
+"de": "Julien Condemine",
+"avec": "Dorothée Gilbert, Hugo Marchand, Roxane Stojanov",
+"nationalite": "France",
+"videos": 2,
+"date": "2026-12-07"
+},
+"1000046331": {
+"note": null,
+"nb": null,
+"de": "Myriam Hoyer",
+"avec": "Amandine Albisson, Hugo Marchand, Pablo Legasa",
+"nationalite": "France",
 "videos": 2,
 "date": "2026-12-07"
 }
