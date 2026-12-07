@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 7 décembre au mardi 8 décembre 2026",
-"maj":"lundi 7 décembre 2026 à 16h40",
+"maj":"lundi 7 décembre 2026 à 18h00",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 16h · mar 16h, 19h30",
+"mar 16h, 19h30",
 {
-"2026-12-07":[
-"16h"
-],
 "2026-12-08":[
 "16h",
 "19h30"
@@ -43,10 +40,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 16h30, 19h15 · mar 13h20, 19h15",
+"lun 19h15 · mar 13h20, 19h15",
 {
 "2026-12-07":[
-"16h30",
 "19h15"
 ],
 "2026-12-08":[
@@ -106,11 +102,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 16h05 · mar 16h30",
+"mar 16h30",
 {
-"2026-12-07":[
-"16h05"
-],
 "2026-12-08":[
 "16h30"
 ]
@@ -150,10 +143,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 15h45, 20h20 · mar 13h30, 15h40",
+"lun 20h20 · mar 13h30, 15h40",
 {
 "2026-12-07":[
-"15h45",
 "20h20"
 ],
 "2026-12-08":[
@@ -266,10 +258,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 15h40, 18h10, 20h30 · mar 13h40, 18h30, 20h30",
+"lun 18h10, 20h30 · mar 13h40, 18h30, 20h30",
 {
 "2026-12-07":[
-"15h40",
 "18h10",
 "20h30"
 ],
@@ -315,10 +306,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 15h50, 20h40 · mar 13h30, 15h50, 20h40",
+"lun 20h40 · mar 13h30, 15h50, 20h40",
 {
 "2026-12-07":[
-"15h50",
 "20h40"
 ],
 "2026-12-08":[
@@ -459,10 +449,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 16h, 18h15 · mar 13h50, 18h15",
+"lun 18h15 · mar 13h50, 18h15",
 {
 "2026-12-07":[
-"16h",
 "18h15"
 ],
 "2026-12-08":[
@@ -616,11 +605,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 16h10 · mar 20h10",
+"mar 20h10",
 {
-"2026-12-07":[
-"16h10"
-],
 "2026-12-08":[
 "20h10"
 ]
@@ -735,11 +721,8 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 16h25",
+"mar 16h25",
 {
-"2026-12-07":[
-"16h25"
-],
 "2026-12-08":[
 "16h25"
 ]
@@ -957,10 +940,9 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 15h50, 20h",
+"lun 20h · mar 15h50, 20h",
 {
 "2026-12-07":[
-"15h50",
 "20h"
 ],
 "2026-12-08":[
@@ -1052,10 +1034,9 @@ null,
 [
 "par",
 "VF",
-"lun → mar : 16h, 18h10, 20h15",
+"lun 18h10, 20h15 · mar 16h, 18h10, 20h15",
 {
 "2026-12-07":[
-"16h",
 "18h10",
 "20h15"
 ],
@@ -1118,10 +1099,9 @@ null,
 [
 "par",
 "VF",
-"lun 16h25, 18h · mar 15h30, 18h, 20h20",
+"lun 18h · mar 15h30, 18h, 20h20",
 {
 "2026-12-07":[
-"16h25",
 "18h"
 ],
 "2026-12-08":[
@@ -1134,10 +1114,9 @@ null,
 [
 "mel",
 "VF",
-"lun 15h40, 20h · mar 13h30, 15h40, 20h",
+"lun 20h · mar 13h30, 15h40, 20h",
 {
 "2026-12-07":[
-"15h40",
 "20h"
 ],
 "2026-12-08":[
