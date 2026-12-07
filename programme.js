@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du dimanche 6 décembre au mardi 8 décembre 2026",
-"maj":"dimanche 6 décembre 2026 à 21h27",
+"semaine":"Du lundi 7 décembre au mardi 8 décembre 2026",
+"maj":"lundi 7 décembre 2026 à 06h39",
 "note":"",
 "films":[
 [
@@ -59,13 +59,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h45, 16h30, 19h40 · lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
+"lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
 {
-"2026-12-06":[
-"10h45",
-"16h30",
-"19h40"
-],
 "2026-12-07":[
 "16h30",
 "17h50",
@@ -126,11 +121,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h20 · lun 18h30, 20h40 · mar 16h50",
+"lun 18h30, 20h40 · mar 16h50",
 {
-"2026-12-06":[
-"16h20"
-],
 "2026-12-07":[
 "18h30",
 "20h40"
@@ -188,12 +180,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h10, 16h · lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
+"lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
 {
-"2026-12-06":[
-"14h10",
-"16h"
-],
 "2026-12-07":[
 "14h",
 "16h10",
@@ -241,11 +229,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h20 · lun 18h30 · mar 20h50",
+"lun 18h30 · mar 20h50",
 {
-"2026-12-06":[
-"20h20"
-],
 "2026-12-07":[
 "18h30"
 ],
@@ -257,11 +242,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"dim 18h10 · lun 20h40 · mar 18h30",
+"lun 20h40 · mar 18h30",
 {
-"2026-12-06":[
-"18h10"
-],
 "2026-12-07":[
 "20h40"
 ],
@@ -307,12 +289,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h, 16h20 · lun 14h20, 16h30 · mar 14h, 16h30",
+"lun 14h20, 16h30 · mar 14h, 16h30",
 {
-"2026-12-06":[
-"14h",
-"16h20"
-],
 "2026-12-07":[
 "14h20",
 "16h30"
@@ -360,13 +338,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h, 16h20, 18h20 · lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
+"lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
 {
-"2026-12-06":[
-"14h",
-"16h20",
-"18h20"
-],
 "2026-12-07":[
 "14h",
 "16h",
@@ -414,12 +387,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h10, 18h15 · lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
+"lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
 {
-"2026-12-06":[
-"14h10",
-"18h15"
-],
 "2026-12-07":[
 "14h10",
 "18h20"
@@ -466,12 +435,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h20, 20h20 · lun 16h20, 20h50 · mar 16h30, 20h50",
+"lun 16h20, 20h50 · mar 16h30, 20h50",
 {
-"2026-12-06":[
-"16h20",
-"20h20"
-],
 "2026-12-07":[
 "16h20",
 "20h50"
@@ -554,12 +519,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h10, 20h10 · lun 16h20, 20h50 · mar 14h20, 16h50",
+"lun 16h20, 20h50 · mar 14h20, 16h50",
 {
-"2026-12-06":[
-"14h10",
-"20h10"
-],
 "2026-12-07":[
 "16h20",
 "20h50"
@@ -603,12 +564,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h50, 16h · lun 16h10 · mar 18h20",
+"lun 16h10 · mar 18h20",
 {
-"2026-12-06":[
-"10h50",
-"16h"
-],
 "2026-12-07":[
 "16h10"
 ],
@@ -675,11 +632,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 18h10 · lun 16h · mar 14h20",
+"lun 16h · mar 14h20",
 {
-"2026-12-06":[
-"18h10"
-],
 "2026-12-07":[
 "16h"
 ],
@@ -727,33 +681,6 @@ window.PROGRAMME = {
 "Léonor Serraille",
 "Andranic Manet, Pascal Rénéric, Ryad Ferrad",
 "Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue… et au passage, un peu du sel de la vie. À 27 ans, Ari commence à douter : et si ce n’était pas lui, mais plutôt le monde qui ne tournait pas rond ?"
-],
-[
-"Comment braquer une banque",
-"Thriller",
-"2h02",
-"https://fr.web.img2.acsta.net/c_310_420/img/12/bb/12bb4f199e78e6b5d5d1bcbcbe702acb.jpg",
-"1000020289",
-[
-[
-"alt",
-"VF",
-"dim 20h20",
-{
-"2026-12-06":[
-"20h20"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20638734&cfilm=1000020289.html",
-"Bande-annonce VOSTFR",
-3.3,
-345,
-"David Leitch",
-"Nicholas Hoult, Pete Davidson, Zoë Kravitz",
-"Une équipe de braqueurs filme ses hold-up en direct et devient viral. Mais leur célébrité grandissante attire l'attention d'un agent du FBI et d'une ingénieure informatique déterminés à les arrêter. Alors que cet improbable duo se rapproche dangereusement d’eux, le gang décide de tout miser sur le braquage le plus ambitieux de leur carrière."
 ],
 [
 "Congo Boy",
@@ -904,33 +831,6 @@ null,
 "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
 ],
 [
-"Heart of the Beast",
-"Action",
-"1h41",
-"https://fr.web.img6.acsta.net/c_310_420/img/6f/af/6faf7d9aa879bd9374e773f31db44956.jpg",
-"1000000085",
-[
-[
-"alt",
-"VF",
-"dim 20h10",
-{
-"2026-12-06":[
-"20h10"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20639234&cfilm=1000000085.html",
-"Bande-annonce VOSTFR",
-3.7,
-4079,
-"David Ayer",
-"Brad Pitt, Uber, J.K. Simmons",
-"Après un terrible crash d’avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l’Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu’impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble."
-],
-[
 "Karma",
 "Thriller (−12 ans)",
 "2h29",
@@ -967,11 +867,8 @@ null,
 [
 "alt",
 "VF",
-"dim 14h20 · lun 14h10",
+"lun 14h10",
 {
-"2026-12-06":[
-"14h20"
-],
 "2026-12-07":[
 "14h10"
 ]
@@ -986,33 +883,6 @@ null,
 "Claude Zidi Jr.",
 "Kev Adams, Chantal Ladesou, Camille Aguilar",
 "Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
-],
-[
-"Le Pape en France, au cœur d'un voyage historique",
-"Documentaire",
-"1h15",
-"https://images.monnaie-services.com/movie_poster/120/FREMGJY/MU4G7DV7.webp",
-"1000054484",
-[
-[
-"alt",
-"VF",
-"dim 18h",
-{
-"2026-12-06":[
-"18h"
-]
-}
-]
-],
-1,
-"https://fr.vid.web.acsta.net/nmedia/33/26/11/12/12/53/20646892_hd_013.mp4",
-"Bande-annonce",
-null,
-null,
-"Xavier de Lauzanne",
-"",
-"Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance."
 ],
 [
 "Les Misérables",
@@ -1051,11 +921,8 @@ null,
 [
 "alt",
 "VF",
-"dim 11h10 · mar 16h",
+"mar 16h",
 {
-"2026-12-06":[
-"11h10"
-],
 "2026-12-08":[
 "16h"
 ]
@@ -1081,11 +948,8 @@ null,
 [
 "alt",
 "VF",
-"dim 20h · mar 14h10",
+"mar 14h10",
 {
-"2026-12-06":[
-"20h"
-],
 "2026-12-08":[
 "14h10"
 ]
@@ -1102,33 +966,6 @@ null,
 "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
 ],
 [
-"Papa où t'es ?",
-"Documentaire",
-"1h41",
-"https://fr.web.img6.acsta.net/c_310_420/img/2d/5b/2d5be7939e2b342391de951db5694ca7.jpg",
-"1000051934",
-[
-[
-"alt",
-"VF",
-"dim 20h20",
-{
-"2026-12-06":[
-"20h20"
-]
-}
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/16/12/50/20643876_hd_013.mp4",
-"Bande-annonce",
-4.3,
-685,
-"Basile Monnot, Samy Bouyssié",
-"Nicolas Trouvé",
-"À 27 ans, Nicolas n’a presque aucun souvenir de son enfance et n’a jamais connu son père. Séparé de sa mère à l’âge de trois ans, il a grandi placé entre familles d’accueil et foyers. Décidé à retrouver ce père qui l’a abandonné à la naissance, Nicolas récupère son dossier de l’Aide sociale à l’enfance et se lance sur sa trace. Une enquête qui va le mener jusqu’au Sénégal, à la rencontre de sa famille et d’une histoire qu’il connaît à peine."
-],
-[
 "Quelques mots d'amour",
 "Comédie dramatique",
 "1h37",
@@ -1138,11 +975,8 @@ null,
 [
 "alt",
 "VF",
-"dim 18h10 · lun 14h · mar 20h30",
+"lun 14h · mar 20h30",
 {
-"2026-12-06":[
-"18h10"
-],
 "2026-12-07":[
 "14h"
 ],
@@ -1235,12 +1069,8 @@ null,
 [
 "alt",
 "VF",
-"dim 14h, 20h10 · lun 18h20, 20h40 · mar 18h30, 20h50",
+"lun 18h20, 20h40 · mar 18h30, 20h50",
 {
-"2026-12-06":[
-"14h",
-"20h10"
-],
 "2026-12-07":[
 "18h20",
 "20h40"
@@ -1305,14 +1135,8 @@ null,
 [
 "alt",
 "VF",
-"dim 11h, 14h30, 16h, 18h20 · lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
+"lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
 {
-"2026-12-06":[
-"11h",
-"14h30",
-"16h",
-"18h20"
-],
 "2026-12-07":[
 "14h20",
 "18h20"
@@ -1378,13 +1202,8 @@ null,
 [
 "alt",
 "VF",
-"dim 10h50, 14h20, 16h20 · lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
+"lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
 {
-"2026-12-06":[
-"10h50",
-"14h20",
-"16h20"
-],
 "2026-12-07":[
 "14h10",
 "16h10",
@@ -1406,60 +1225,6 @@ null,
 "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
 "Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Alien, le huitième passager",
-"Science fiction, Épouvante-horreur",
-"1h56",
-"https://all.web.img.acsta.net/medias/nmedia/18/35/14/60/18363837.jpg",
-"62",
-[
-[
-"alt",
-"VO",
-"dim 18h",
-{
-"2026-12-06":[
-"18h"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=18355736&cfilm=62.html",
-"Bande-annonce VF",
-4.4,
-51618,
-"Ridley Scott",
-"Sigourney Weaver, Tom Skerritt, Veronica Cartwright",
-"Le vaisseau commercial Nostromo et son équipage, sept hommes et femmes, rentrent sur Terre avec une importante cargaison de minerai. Mais lors d'un arrêt forcé sur une planète déserte, l'officier Kane se fait agresser par une forme de vie inconnue, une arachnide qui étouffe son visage.Après que le docteur de bord lui retire le spécimen, l'équipage retrouve le sourire et dîne ensemble. Jusqu'à ce que Kane, pris de convulsions, voit son abdomen perforé par un corps étranger vivant, qui s'échappe dans les couloirs du vaisseau..."
-],
-[
-"Le Corset",
-"Animation",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
-"321790",
-[
-[
-"alt",
-"VF",
-"dim 10h50",
-{
-"2026-12-06":[
-"10h50"
-]
-}
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/25/11/55/20640472_hd_013.mp4",
-"Bande-annonce",
-4.4,
-2157,
-"Louis Clichy",
-"Gary Clichy, Rod Paradot, Brune Moulin",
-"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
 ],
 [
 "Malfaisante",
@@ -1487,60 +1252,6 @@ null,
 "Rob Savage",
 "Jessica Chastain, Jay Duplass, Arabella Olivia Clark",
 "MALFAISANTE nous entraine dans l’univers de la très jeune Bela, dont le quotidien se détériore de jour en jour en raison de la relation qu’elle entretient, au cœur de sa propre maison, avec une entité malveillante qui ressemble étrangement à sa propre mère."
-],
-[
-"Mochy",
-"Animation",
-"1h25",
-"https://fr.web.img2.acsta.net/c_310_420/img/2e/29/2e292d36aa0d7fc0efb2e1d08578357d.jpg",
-"1000013643",
-[
-[
-"alt",
-"VF",
-"dim 11h10",
-{
-"2026-12-06":[
-"11h10"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20641525&cfilm=1000013643.html",
-"Bande-annonce VF",
-3.3,
-178,
-"Jérémie Degruson, Yanis Belaid",
-"Axel Auriant, Olivier Chauvel, Fanny Chelim",
-"Mochy est un jeune chien au grand cœur… mais il n’a pas un physique facile… Ça ne l’empêche pas d’avoir un rêve : participer au concours du plus beau chien. Défiant tous les obstacles, il va tout faire pour réaliser ce projet fou avec le secret espoir d’y trouver l’humain qui l’aimera pour la vie."
-],
-[
-"Petite Casbah",
-"Animation, Famille",
-"1h24",
-"https://all.web.img.acsta.net/img/17/54/17541c911a486e7b1a8a08911805be6e.jpg",
-"1000047512",
-[
-[
-"alt",
-"VF",
-"dim 11h10",
-{
-"2026-12-06":[
-"11h10"
-]
-}
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/28/09/55/20639366_hd_013.mp4",
-"Bande-annonce",
-3.5,
-37,
-"Antoine Colomb",
-"Alicia Hava, Céline Ronte, Magali Rosenzweig",
-"Algérie, juin 1955.Khadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger.Suite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête."
 ]
 ],
 "prochainement":[
@@ -1612,7 +1323,7 @@ null,
 "Everybody Digs Bill Evans",
 "Drame, Musique, Biopic, Concert",
 "1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/D7C9K3YJ.webp",
+"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/SCJYT6XR.webp",
 "1000014226",
 [
 "erm"
@@ -1805,7 +1516,7 @@ null,
 ],
 [
 "Angry Birds - La grande envolée",
-"Animation, Familial, Aventure, Comédie, Action",
+"Animation, Familial, Aventure, Comédie, Science-Fiction, Action",
 "1h36",
 "https://images.monnaie-services.com/movie_poster/120/FRBRB61/DRCE5W6X.webp",
 "1000004507",
@@ -1952,6 +1663,28 @@ null,
 "Robert Eggers",
 "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
 "Le film raconte l’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village."
+],
+[
+"Le Corset",
+"Animation, Familial, Drame",
+"1h30",
+"https://fr.web.img6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
+"321790",
+[
+"par",
+"mel"
+],
+"2027-01-09",
+"",
+2,
+"https://www.youtube.com/watch?v=hBG2AybVRXg",
+"Bande-annonce",
+0,
+4.4,
+2157,
+"Louis Clichy",
+"Gary Clichy, Rod Paradot, Brune Moulin",
+"Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
 ],
 [
 "Le Faux Soir",
