@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 7 décembre au mardi 8 décembre 2026",
-"maj":"lundi 7 décembre 2026 à 06h39",
+"maj":"lundi 7 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -1323,7 +1323,7 @@ null,
 "Everybody Digs Bill Evans",
 "Drame, Musique, Biopic, Concert",
 "1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/SCJYT6XR.webp",
+"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
 "1000014226",
 [
 "erm"
