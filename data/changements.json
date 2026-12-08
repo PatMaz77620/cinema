@@ -422,5 +422,139 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-09 00:31",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Sort cette semaine : « Dune : Troisième partie » (CinéParadis Fontainebleau, Méliès Nemours, AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Changer l'eau des fleurs » (CinéParadis Fontainebleau, AlTiCiné Montargis)",
+    "cat": 1
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Barca Zou » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Ce qui nous mène à toi » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Everybody Digs Bill Evans » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « I Play Rocky » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Irish Travellers » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Karma » (Méliès Nemours)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « La La Land » (CinéParadis Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « La Maison de nos rêves » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « La Panthère Rose » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Le lac des cygnes (Opéra de Paris) » (CinéParadis Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « Mariage au goût d'orange » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Marie Madeleine » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Nina Roza » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Qui vit encore » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Retour au collège » (Ermitage Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Rocky » (AlTiCiné Montargis)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Viendra la révolution » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « Spider-Man: \"Brand New\" Brand New Day » (CinéParadis Fontainebleau, Méliès Nemours, AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Sort cette semaine : « Le Noël d'Ernest et Célestine » (Ermitage Fontainebleau, AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Sort cette semaine : « Le chat chapeauté » (CinéParadis Fontainebleau, AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Sort cette semaine : « Wildwood la prophétie de la forêt » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "« Behemoth! » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 16 décembre (au lieu du mercredi 9 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Les Héros du Louvre » (Ermitage Fontainebleau) — sortie le mercredi 16 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« Little Miss Sunshine » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 16 décembre (au lieu du mercredi 9 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« Nuremberg » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 16 décembre (au lieu du mercredi 9 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« Le mal est fait » (Ermitage Fontainebleau, Méliès Nemours) : nouvelle date — sortie le samedi 23 janvier (au lieu du samedi 23 janvier)",
+    "cat": 0
+   },
+   {
+    "texte": "« Le mal est fait » sera aussi projeté au Méliès Nemours — sortie le samedi 23 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "« Voilà, c'est fini » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le dimanche 24 janvier (au lieu du dimanche 24 janvier)",
+    "cat": 0
+   },
+   {
+    "texte": "« Voilà, c'est fini » sera aussi projeté au Méliès Nemours — sortie le dimanche 24 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "« BARCA ZOU » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   }
+  ]
  }
 ]

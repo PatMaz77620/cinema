@@ -985,7 +985,7 @@
 },
 "1000055612": {
 "note": 3.8,
-"nb": 15,
+"nb": 14,
 "de": "Destin Daniel Cretton",
 "avec": "Tom Holland, Zendaya, Sadie Sink",
 "nationalite": "U.S.A.",
@@ -1426,6 +1426,17 @@
 "synopsis": "Dino est un chat qui partage sa vie entre deux maisons. Le jour, il vit avec Zoé, la fillette d’une commissaire de police. La nuit, il escalade les toits de Paris en compagnie de Nico, un cambrioleur d’une grande habileté. Jeanne, la commissaire de police, est sur les dents. Elle doit à la fois arrêter l’auteur de nombreux vols de bijoux, et s’occuper de la surveillance du Colosse de Nairobi, une statue géante convoitée par Costa, le criminel responsable de la mort de son mari policier. Depuis ce drame, la fillette ne dit plus un mot. Les événements vont se précipiter la nuit où Zoé surprend Costa et sa bande. Une poursuite s’engage, qui durera jusqu’au matin, et qui verra tous les personnages se croiser, s’entraider ou se combattre, jusque sur les toits de Notre-Dame…",
 "nationalite": "France",
 "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=19151290&cfilm=125119.html",
+"videos": 2,
+"date": "2026-12-08"
+},
+"323826": {
+"note": 3.2,
+"nb": 614,
+"de": "Élie Chouraqui",
+"avec": "Kad Merad, Marie Gillain, Julia de Nunez",
+"synopsis": "Paris 1939. Amoureux des arts, Babi Maklouf Benhamou exerce le plus beau métier du monde : il est gardien de nuit au musée du Louvre. Mais alors que la Seconde Guerre mondiale éclate et que l’invasion allemande est imminente, Jacques Jaujard, le conservateur du musée, organise le sauvetage secret des œuvres d’art afin qu’elles ne tombent pas aux mains des nazis. Il confie alors à Babi l’un des camions chargés de transporter les chefs-d'œuvre hors de Paris. Babi accepte, à une condition : que toute sa famille l’accompagne… C’est le début d’une aventure familiale épique et dangereuse à travers la France occupée, qui va lier à jamais le destin des trésors du Louvre à celui de la famille de Babi Maklouf…",
+"nationalite": "France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20640052&cfilm=323826.html",
 "videos": 2,
 "date": "2026-12-08"
 }

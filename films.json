@@ -560,5 +560,176 @@
   "cat": 2,
   "sortie": "20101215",
   "auto": true
+ },
+ "Viendra la révolution": {
+  "genre": "Documentaire",
+  "duree": "1h42",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRKDW6T/O8SYE48Z.webp",
+  "allocine": "1000043825",
+  "cat": 0,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "Mariage au goût d'orange": {
+  "genre": "Drame, Comédie",
+  "duree": "1h55",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR97CUT/6XN8NLSL.webp",
+  "allocine": "1000033622",
+  "cat": 0,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "Nina Roza": {
+  "genre": "Drame",
+  "duree": "1h43",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRH4ATG/XH62GZPI.webp",
+  "allocine": "1000012486",
+  "cat": 0,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "Everybody Digs Bill Evans": {
+  "genre": "Drame, Musique, Biopic, Concert",
+  "duree": "1h42",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
+  "allocine": "1000014226",
+  "cat": 0,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "Barca Zou": {
+  "genre": "Comédie, Drame",
+  "duree": "1h26",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRAAAFR/W10K8FW0.webp",
+  "allocine": "1000044048",
+  "cat": 0,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "Retour au collège": {
+  "genre": "Documentaire",
+  "duree": "1h25",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRMR3YP/0C7N7FW0.webp",
+  "allocine": "1000039641",
+  "cat": 0,
+  "sortie": "20261007",
+  "auto": true
+ },
+ "Le chat chapeauté": {
+  "genre": "Animation, Aventure, Familial, Comédie, Fantastique",
+  "duree": "1h47",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
+  "allocine": "204864",
+  "cat": 2,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "Changer l'eau des fleurs": {
+  "genre": "Drame",
+  "duree": "2h18",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRSR6ZF/2IUZ05CQ.webp",
+  "allocine": "1000018371",
+  "cat": 0,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "La La Land": {
+  "genre": "Romance, Comédie, Comédie musicale, Musique, Drame, Musical",
+  "duree": "2h08",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRV8JNO/UC8UV05C.webp",
+  "allocine": "229490",
+  "cat": 0,
+  "sortie": "20170125",
+  "auto": true
+ },
+ "Le lac des cygnes (Opéra de Paris)": {
+  "genre": "Danse, Show, Musique, Fantastique, Romance",
+  "duree": "2h20",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRR28IQ/QAJUONIA.webp",
+  "allocine": "1000046257",
+  "cat": 0,
+  "sortie": "20261213",
+  "auto": true
+ },
+ "Dune : Troisième partie": {
+  "genre": "Science-Fiction, Aventure, Action",
+  "duree": "2h30",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRI7FBI/RCY3ZFW0.webp",
+  "allocine": "324508",
+  "cat": 0,
+  "sortie": "20261216",
+  "auto": true
+ },
+ "La Panthère Rose": {
+  "genre": "Comédie, Policier",
+  "duree": "1h55",
+  "affiche": "https://all.web.img.acsta.net/img/e5/87/e587c0ff66450c86956ffd861c145fb7.jpg",
+  "allocine": "15189",
+  "cat": 0,
+  "sortie": "19640304",
+  "auto": true
+ },
+ "Rocky": {
+  "genre": "Drame",
+  "duree": "1h59",
+  "affiche": "https://all.web.img.acsta.net/img/0c/23/0c234267401d128600aae7acfbddbada.jpg",
+  "allocine": "28251",
+  "cat": 0,
+  "sortie": "19770323",
+  "auto": true
+ },
+ "Wildwood la prophétie de la forêt": {
+  "genre": "Animation, Aventure, Fantastique, Famille",
+  "duree": "2h11",
+  "affiche": "https://all.web.img.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
+  "allocine": "296439",
+  "cat": 2,
+  "sortie": "20261209",
+  "auto": true
+ },
+ "I Play Rocky": {
+  "genre": "Biopic",
+  "duree": "2h08",
+  "affiche": "https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+  "allocine": "1000002678",
+  "cat": 0,
+  "sortie": "20261223",
+  "auto": true
+ },
+ "Qui vit encore": {
+  "genre": "Documentaire",
+  "duree": "1h54",
+  "affiche": "https://all.web.img.acsta.net/img/a0/0b/a00be891bd44c7cf75a75ba00a8787f5.jpg",
+  "allocine": "1000028085",
+  "cat": 0,
+  "sortie": "20261014",
+  "auto": true
+ },
+ "Irish Travellers": {
+  "genre": "Documentaire",
+  "duree": "1h36",
+  "affiche": "https://all.web.img.acsta.net/img/68/57/6857fdb3b89fdd00da7d32b5f2faea69.jpg",
+  "allocine": "1000033620",
+  "cat": 0,
+  "sortie": "20261028",
+  "auto": true
+ },
+ "Ce qui nous mène à toi": {
+  "genre": "Drame",
+  "duree": "1h35",
+  "affiche": "https://all.web.img.acsta.net/img/0a/18/0a18acf83e57e18b7826971f3720dfc4.jpg",
+  "allocine": "1000037363",
+  "cat": 0,
+  "sortie": "20261111",
+  "auto": true
+ },
+ "Marie Madeleine": {
+  "genre": "Comédie dramatique",
+  "duree": "1h44",
+  "affiche": "https://all.web.img.acsta.net/img/3c/93/3c933da5bda613a5d56df5eedc51278e.jpg",
+  "allocine": "1000043220",
+  "cat": 0,
+  "sortie": "20261021",
+  "auto": true
  }
 }
