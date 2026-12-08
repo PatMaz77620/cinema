@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du lundi 7 décembre au mardi 8 décembre 2026",
-"maj":"lundi 7 décembre 2026 à 21h42",
+"semaine":"Du mardi 8 décembre au mardi 8 décembre 2026",
+"maj":"mardi 8 décembre 2026 à 03h01",
 "note":"",
 "films":[
 [
@@ -48,13 +48,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 16h30, 17h50, 20h20 · mar 13h50, 18h, 20h20",
+"mar 13h50, 18h, 20h20",
 {
-"2026-12-07":[
-"16h30",
-"17h50",
-"20h20"
-],
 "2026-12-08":[
 "13h50",
 "18h",
@@ -67,7 +62,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
 "Bande-annonce VOSTFR",
 3.8,
-2472,
+2712,
 "Francis Lawrence",
 "Joseph Zada, Whitney Peak, Mckenna Grace",
 "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
@@ -103,12 +98,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 18h30, 20h40 · mar 16h50",
+"mar 16h50",
 {
-"2026-12-07":[
-"18h30",
-"20h40"
-],
 "2026-12-08":[
 "16h50"
 ]
@@ -118,8 +109,8 @@ window.PROGRAMME = {
 0,
 "https://www.youtube.com/watch?v=9eGfc13W2TQ",
 "Bande-annonce",
-2.9,
-2157,
+3.0,
+2238,
 "Albert Dupontel",
 "Louise Coldefy, Julia Piaton, Artus",
 "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
@@ -155,13 +146,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h, 16h10, 18h10 · mar 14h, 16h10, 21h",
+"mar 14h, 16h10, 21h",
 {
-"2026-12-07":[
-"14h",
-"16h10",
-"18h10"
-],
 "2026-12-08":[
 "14h",
 "16h10",
@@ -174,7 +160,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
 "Bande-annonce VOSTFR",
 3.0,
-427,
+522,
 "John Hamburg",
 "Robert De Niro, Ben Stiller, Ariana Grande",
 "Un nouveau film de la franchise Mon beau-père et moi."
@@ -200,11 +186,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 18h30 · mar 20h50",
+"mar 20h50",
 {
-"2026-12-07":[
-"18h30"
-],
 "2026-12-08":[
 "20h50"
 ]
@@ -213,11 +196,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"lun 20h40 · mar 18h30",
+"mar 18h30",
 {
-"2026-12-07":[
-"20h40"
-],
 "2026-12-08":[
 "18h30"
 ]
@@ -228,7 +208,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
 "Bande-annonce VOSTFR",
 3.9,
-1341,
+1672,
 "James Gray",
 "Adam Driver, Scarlett Johansson, Miles Teller",
 "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
@@ -255,12 +235,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h20, 16h30 · mar 14h, 16h30",
+"mar 14h, 16h30",
 {
-"2026-12-07":[
-"14h20",
-"16h30"
-],
 "2026-12-08":[
 "14h",
 "16h30"
@@ -272,7 +248,7 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=DYZ2khfWJVI",
 "Bande-annonce",
 3.7,
-1506,
+1641,
 "Matthieu Rumani, Nicolas Slomka",
 "Kristin Scott Thomas, Alex Lutz, Pascale Arbillot",
 "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
@@ -299,13 +275,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h, 16h, 20h40 · mar 14h, 18h, 21h",
+"mar 14h, 18h, 21h",
 {
-"2026-12-07":[
-"14h",
-"16h",
-"20h40"
-],
 "2026-12-08":[
 "14h",
 "18h",
@@ -317,8 +288,8 @@ window.PROGRAMME = {
 1,
 "https://www.youtube.com/watch?v=aZPlw_ywJec",
 "Bande-annonce",
-3.1,
-160,
+3.0,
+288,
 "Clément Michel",
 "André Dussollier, Valérie Donzelli, Kyan Khojandi",
 "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
@@ -344,12 +315,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h10, 18h20 · mar 14h10, 16h, 18h20",
+"mar 14h10, 16h, 18h20",
 {
-"2026-12-07":[
-"14h10",
-"18h20"
-],
 "2026-12-08":[
 "14h10",
 "16h",
@@ -362,7 +329,7 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=1Si4fKiHbXU",
 "Bande-annonce",
 3.3,
-279,
+318,
 "Martin Provost",
 "Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni",
 "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
@@ -388,12 +355,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 16h20, 20h50 · mar 16h30, 20h50",
+"mar 16h30, 20h50",
 {
-"2026-12-07":[
-"16h20",
-"20h50"
-],
 "2026-12-08":[
 "16h30",
 "20h50"
@@ -405,7 +368,7 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=HGFGaIfIM0g",
 "Bande-annonce",
 3.6,
-2166,
+2374,
 "Alexandre Smia",
 "Denis Ménochet, André Dussollier, Reda Kateb",
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
@@ -431,12 +394,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 16h20, 20h50 · mar 14h20, 16h50",
+"mar 14h20, 16h50",
 {
-"2026-12-07":[
-"16h20",
-"20h50"
-],
 "2026-12-08":[
 "14h20",
 "16h50"
@@ -447,8 +406,8 @@ window.PROGRAMME = {
 1,
 "https://www.youtube.com/watch?v=PJ6wDr3XMLc",
 "Bande-annonce",
-3.9,
-143,
+3.8,
+171,
 "Mathias Mlekuz",
 "Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
 "Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
@@ -473,11 +432,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 16h10 · mar 18h20",
+"mar 18h20",
 {
-"2026-12-07":[
-"16h10"
-],
 "2026-12-08":[
 "18h20"
 ]
@@ -487,8 +443,8 @@ window.PROGRAMME = {
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
 "Bande-annonce VOSTFR",
-3.7,
-1228,
+3.8,
+1287,
 "Ti West",
 "Johnny Depp, Rupert Grint, Daisy Ridley",
 "Pour changer son futur, Scrooge va revivre son passé."
@@ -503,11 +459,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 16h · mar 14h20",
+"mar 14h20",
 {
-"2026-12-07":[
-"16h"
-],
 "2026-12-08":[
 "14h20"
 ]
@@ -518,7 +471,7 @@ window.PROGRAMME = {
 "https://fr.vid.web.acsta.net/nmedia/33/26/10/01/17/13/20643296_hd_013.mp4",
 "Bande-annonce",
 3.7,
-601,
+620,
 "Cédric Kahn",
 "Zoé Monpart, Malou Khebizi, Kenji Peyran",
 "Lucia, 17 ans, est amenée par la police dans une unité de soins pédopsychiatriques de l’hôpital public. Ici tous les patients ont entre 15 et 18 ans. Lucia connaît l’endroit, elle y a fait de nombreux séjours. Elle retrouve son amie Eloïse, en hospitalisation longue durée, mais aussi Yasmine, Camilia, Ulysse, André… tous ont des pathologies et des parcours différents. Les médecins les soignent, les écoutent, reçoivent leurs parents, tout en gérant un service en surchauffe. Mais un jour, l’arrivée du mystérieux Enzo menace de tout bouleverser."
@@ -544,38 +497,11 @@ window.PROGRAMME = {
 1,
 "https://www.youtube.com/watch?v=H0WykKT2YSM",
 "Bande-annonce",
-3.3,
-84,
+3.1,
+106,
 "Léonor Serraille",
 "Andranic Manet, Pascal Rénéric, Ryad Ferrad",
 "Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue… et au passage, un peu du sel de la vie. À 27 ans, Ari commence à douter : et si ce n’était pas lui, mais plutôt le monde qui ne tournait pas rond ?"
-],
-[
-"Coup de coeur surprise 1 AFCAE Décembre 2026",
-"Divers",
-"1h49",
-"https://all.web.img.acsta.net/pictures/23/09/15/11/38/1205557.jpg",
-"296674",
-[
-[
-"alt",
-"VO",
-"lun 20h15",
-{
-"2026-12-07":[
-"20h15"
-]
-}
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/23/08/01/16/19601996_hd_013.mp4",
-"Bande-annonce",
-null,
-null,
-"",
-"",
-""
 ],
 [
 "Du fioul dans les artères",
@@ -600,7 +526,7 @@ null,
 "https://www.youtube.com/watch?v=hpV8k89BZNk",
 "Bande-annonce",
 4.2,
-313,
+528,
 "Pierre Le Gall",
 "Alexis Manenti, Julian Swiezewski, Armindo Alves",
 "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
@@ -628,7 +554,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
 "Bande-annonce VOSTFR",
 3.7,
-258,
+469,
 "Pawel Pawlikowski",
 "Sandra Hüller, Hanns Zischler, August Diehl",
 "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
@@ -655,7 +581,7 @@ null,
 "https://www.youtube.com/watch?v=IqYpg686N68",
 "Bande-annonce",
 3.9,
-338,
+364,
 "Maxence Voiseux",
 "Gabin Jourdel, Patricia Jourdel, Dominique Jourdel",
 "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
@@ -682,91 +608,10 @@ null,
 "https://www.youtube.com/watch?v=Zd6ylgh9qk4",
 "Bande-annonce",
 4.1,
-3725,
+3754,
 "Guillaume Canet",
 "Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
 "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
-],
-[
-"L'Affaire Marie-Claire",
-"Drame historique, judiciaire",
-"1h42",
-"https://fr.web.img3.acsta.net/c_160_213/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
-"323550",
-[
-[
-"alt",
-"VF",
-"lun 14h",
-{
-"2026-12-07":[
-"14h"
-]
-}
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/25/15/00/20642715_hd_013.mp4",
-"Bande-annonce",
-4.1,
-1924,
-"Lauriane Escaffre, Yvo Muller",
-"Charlotte Gainsbourg, Cécile de France, Grégory Gadebois",
-"Novembre 1972. Au tribunal de Bobigny, un procès hors norme secoue la France entière. Marie-Claire Chevalier, 16 ans, est accusée d’avoir avorté illégalement. À la barre, sa mère et toutes les femmes qui l’ont aidée. Leur avocate, Gisèle Halimi, fait un pari fou, insensé : elle leur demande de ne pas plaider coupable. Gisèle va faire ce qui n’a jamais été fait auparavant, elle va accuser et attaquer la loi, au risque de tout perdre."
-],
-[
-"La Maison de nos rêves",
-"Comédie",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg",
-"1000031247",
-[
-[
-"alt",
-"VF",
-"lun 14h10",
-{
-"2026-12-07":[
-"14h10"
-]
-}
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
-"Bande-annonce",
-2.6,
-678,
-"Claude Zidi Jr.",
-"Kev Adams, Chantal Ladesou, Camille Aguilar",
-"Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
-],
-[
-"Les Misérables",
-"Drame historique",
-"2h58",
-"https://fr.web.img2.acsta.net/c_310_420/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg",
-"326160",
-[
-[
-"alt",
-"VF",
-"lun 20h",
-{
-"2026-12-07":[
-"20h"
-]
-}
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/01/10/45/20643059_hd_013.mp4",
-"Bande-annonce",
-4.1,
-4171,
-"Fred Cavayé",
-"Vincent Lindon, Tahar Rahim, Camille Cottin",
-"Libéré après 19 ans de bagne pour le vol d’un pain, Jean Valjean décide de changer de vie et de faire le bien autour de lui. Sous une fausse identité, il devient avec le temps un notable respecté de tous. Venant en aide à Fantine, une ouvrière mourante, il promet de sauver sa fille, Cosette, des griffes des cruels Thénardier. Mais son passé le rattrape : l’inspecteur Javert, un policier implacable au passé lui aussi tourmenté, le traque sans relâche afin de le renvoyer au bagne. Dans un Paris en pleine révolution, Valjean doit lutter pour protéger Cosette et achever sa rédemption, entre sacrifices et quête de justice."
 ],
 [
 "Ma toute petite école",
@@ -817,7 +662,7 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/30/10/05/20644676_hd_013.mp4",
 "Bande-annonce",
 3.6,
-2838,
+2878,
 "László Nemes",
 "Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
 "Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
@@ -832,11 +677,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h · mar 20h30",
+"mar 20h30",
 {
-"2026-12-07":[
-"14h"
-],
 "2026-12-08":[
 "20h30"
 ]
@@ -847,7 +689,7 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/23/10/44/20643573_hd_013.mp4",
 "Bande-annonce",
 4.0,
-1245,
+1258,
 "Rudi Rosenberg",
 "Hafsia Herzi, Nour Salam, Ella Bedoucha",
 "Sarcelles, 1995. Erika élève seule ses deux enfants. Sa fille Abigaëlle se persuade que son père, qu’elle n’a jamais connu, l’aime en silence quelque part. Lorsqu’elle se met en tête de le retrouver, Erika se sent obligée de l’aider, tout en cherchant à la protéger. En grandissant, la quête d’Abigaëlle se transforme en obsession, entraînant avec elle sa mère, sa meilleure amie, et tous ceux qui comptent."
@@ -875,7 +717,7 @@ null,
 "https://www.youtube.com/watch?v=L0M9XFQZHs0",
 "Bande-annonce",
 4.0,
-881,
+1033,
 "Stéphane Brizé",
 "Alba Rohrwacher, Vincent Lindon, Sharif Andoura",
 "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
@@ -902,8 +744,8 @@ null,
 1,
 "https://www.youtube.com/watch?v=SmTFQexauwI",
 "Bande-annonce",
-3.0,
-119,
+3.1,
+215,
 "Nicolas Pariser",
 "Melvil Poupaud, Chiara Mastroianni, Golshifteh Farahani",
 "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
@@ -918,12 +760,8 @@ null,
 [
 "alt",
 "VF",
-"lun 18h20, 20h40 · mar 18h30, 20h50",
+"mar 18h30, 20h50",
 {
-"2026-12-07":[
-"18h20",
-"20h40"
-],
 "2026-12-08":[
 "18h30",
 "20h50"
@@ -935,7 +773,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20641795&cfilm=312651.html",
 "Bande-annonce VOSTFR",
 3.3,
-50,
+108,
 "Tommy Wirkola",
 "David Harbour, Kristen Bell, Jared Harris",
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
@@ -962,7 +800,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
 "Bande-annonce VOSTFR",
 4.1,
-2560,
+2682,
 "Martin McDonagh",
 "Sam Rockwell, John Malkovich, Steve Buscemi",
 "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
@@ -1001,12 +839,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h20, 18h20 · mar 16h20, 18h20, 20h50",
+"mar 16h20, 18h20, 20h50",
 {
-"2026-12-07":[
-"14h20",
-"18h20"
-],
 "2026-12-08":[
 "16h20",
 "18h20",
@@ -1018,8 +852,8 @@ null,
 2,
 "https://www.youtube.com/watch?v=OoObyOm2rfI",
 "Bande-annonce",
-3.7,
-214,
+3.6,
+471,
 "Alexandre Heboyan",
 "Christian Clavier, François-Xavier Demaison, Eye Haïdara",
 "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
@@ -1058,13 +892,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h10, 16h10, 18h30 · mar 14h10, 16h, 18h30",
+"mar 14h10, 16h, 18h30",
 {
-"2026-12-07":[
-"14h10",
-"16h10",
-"18h30"
-],
 "2026-12-08":[
 "14h10",
 "16h",
@@ -1077,7 +906,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20645344&cfilm=312529.html",
 "Bande-annonce VF",
 3.6,
-402,
+488,
 "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
 "Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
@@ -1104,7 +933,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20641463&cfilm=1000023068.html",
 "Bande-annonce VOSTFR",
 1.9,
-906,
+917,
 "Rob Savage",
 "Jessica Chastain, Jay Duplass, Arabella Olivia Clark",
 "MALFAISANTE nous entraine dans l’univers de la très jeune Bela, dont le quotidien se détériore de jour en jour en raison de la relation qu’elle entretient, au cœur de sa propre maison, avec une entité malveillante qui ressemble étrangement à sa propre mère."
@@ -1189,8 +1018,8 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20646372&cfilm=1000021740.html",
 "Bande-annonce VOSTFR",
 0,
-3.0,
-81,
+3.1,
+175,
 "Tony Gilroy",
 "Pedro Pascal, Will Arnett, Eva Victor",
 "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
@@ -1233,7 +1062,7 @@ null,
 "Bande-annonce",
 0,
 3.2,
-8,
+12,
 "Aurélie Raphaël",
 "",
 "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
@@ -1276,7 +1105,7 @@ null,
 "Bandes-annonces (Allociné)",
 0,
 4.1,
-54356,
+54359,
 "Jonathan Dayton, Valerie Faris",
 "Abigail Breslin, Greg Kinnear, Paul Dano",
 "L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
@@ -1685,7 +1514,7 @@ null,
 "Bande-annonce",
 0,
 4.4,
-2157,
+2180,
 "Louis Clichy",
 "Gary Clichy, Rod Paradot, Brune Moulin",
 "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
@@ -1918,7 +1747,7 @@ null,
 "Bande-annonce",
 1,
 4.0,
-2379,
+2438,
 "Marine Atlan",
 "Antonia Buresi, Colas Quignard, Suzanne Gerin",
 "Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
