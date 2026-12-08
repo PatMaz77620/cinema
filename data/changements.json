@@ -1,412 +1,412 @@
 [
- {
-  "date": "2026-12-01 02:55",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "« Camembert » au CinéParadis : séance(s) supprimée(s) — mardi 1er décembre à 15h35",
-    "cat": 0
-   },
-   {
-    "texte": "« Gruffalo, de père en fils » (CinéParadis, Méliès) : nouvelle date — sortie le mercredi 2 décembre (au lieu du dimanche 6 décembre)",
-    "cat": 2
-   },
-   {
-    "texte": "Annoncé : « LOCATION » (CinéParadis) — séance unique le jeudi 3 décembre à 19h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Le Pape en France, au cœur d'un voyage historique » (Ermitage) — séance unique le dimanche 6 décembre à 19h45",
-    "cat": 0
-   },
-   {
-    "texte": "« Spider-Man: Beyond The Spider-Verse » (AlTiCiné) : nouvelle date — sortie le mercredi 16 juin (au lieu du mercredi 23 juin)",
-    "cat": 2
-   }
-  ]
- },
- {
-  "date": "2026-12-01 19:38",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "« LOCATION » n'est plus annoncé (CinéParadis Fontainebleau)",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-01 19:43",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "Nouveau à l'affiche : « 15/18 » (AlTiCiné Montargis)",
-    "cat": 0
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Coup de coeur surprise 1 AFCAE Décembre 2026 » (AlTiCiné Montargis)",
-    "cat": 0
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Les Misérables » (AlTiCiné Montargis)",
-    "cat": 0
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Ma toute petite école » (AlTiCiné Montargis)",
-    "cat": 0
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Papa où t'es ? » (AlTiCiné Montargis)",
-    "cat": 0
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Voyage Dans Le Grand Ouest Américain » (Ermitage Fontainebleau)",
-    "cat": 1
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Alien, le huitième passager » (AlTiCiné Montargis)",
-    "cat": 2
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Malfaisante » (AlTiCiné Montargis)",
-    "cat": 2
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Mochy » (AlTiCiné Montargis)",
-    "cat": 2
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Petite Casbah » (AlTiCiné Montargis)",
-    "cat": 2
-   },
-   {
-    "texte": "Nouveau à l'affiche : « Spider-Man: \"Brand New\" Brand New Day » (AlTiCiné Montargis)",
-    "cat": 2
-   },
-   {
-    "texte": "« Behemoth! » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
-    "cat": 0
-   },
-   {
-    "texte": "« Little Miss Sunshine » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
-    "cat": 0
-   },
-   {
-    "texte": "« VOYAGE DANS LE GRAND OUEST AMÉRICAIN » n'est plus annoncé (Ermitage Fontainebleau)",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-02 00:53",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "Annoncé : « Le Cid (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 7 mars",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Les Femmes Savantes (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 23 mai",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Les Fausses Confidences (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau) — sortie le jeudi 1er juillet",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-03 07:44",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "« Voyage Dans Le Grand Ouest Américain » à l'Ermitage Fontainebleau : séance(s) ajoutée(s) — vendredi 4 décembre à 20h",
-    "cat": 1
-   },
-   {
-    "texte": "« Voyage Dans Le Grand Ouest Américain » à l'Ermitage Fontainebleau : séance(s) supprimée(s) — vendredi 4 décembre à 20h20",
-    "cat": 1
-   },
-   {
-    "texte": "Annoncé : « Club Kid » (CinéParadis Fontainebleau) — séance unique le mercredi 20 janvier à 13h30 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « L'Etre Aimé » (Ermitage Fontainebleau) — séance unique le mercredi 20 janvier à 16h (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « La Corde au cou » (Ermitage Fontainebleau) — séance unique le mercredi 20 janvier à 20h (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « La vie d'une femme » (CinéParadis Fontainebleau) — séance unique le mercredi 20 janvier à 21h (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Blaise » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 20h",
-    "cat": 2
-   },
-   {
-    "texte": "Annoncé : « Pillion » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 13h30 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Une année italienne » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 15h45 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Viendra la révolution » (Ermitage Fontainebleau) — séance unique le jeudi 21 janvier à 15h50 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Josephine » (Ermitage Fontainebleau) — séance unique le vendredi 22 janvier à 20h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Soudain » (CinéParadis Fontainebleau) — séance unique le vendredi 22 janvier à 16h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « La Gradiva » (CinéParadis Fontainebleau) — séance unique le samedi 23 janvier à 15h45 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « La Vénus électrique » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 16h15 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Le mal est fait » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 19h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Romería » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 13h30 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Minotaure » (CinéParadis Fontainebleau) — séance unique le dimanche 24 janvier à 13h30 (+ 1 autre séance)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Notre salut » (Ermitage Fontainebleau) — séance unique le dimanche 24 janvier à 16h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Voilà, c'est fini » (CinéParadis Fontainebleau) — séance unique le dimanche 24 janvier à 16h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « The Man I Love » (Ermitage Fontainebleau) — séance unique le lundi 25 janvier à 20h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Beaux Seigneurs » (CinéParadis Fontainebleau) — séance unique le mardi 26 janvier à 20h",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-05 13:40",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "Annoncé : « BARCA ZOU » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Everybody Digs Bill Evans » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Mariage au goût d'orange » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "« Wildwood la prophétie de la forêt » sera aussi projeté à l'Ermitage Fontainebleau — sortie le mercredi 9 décembre",
-    "cat": 2
-   }
-  ]
- },
- {
-  "date": "2026-12-05 15:23",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "« Little Miss Sunshine » n'est plus annoncé (Ermitage Fontainebleau)",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-05 21:25",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "« Changer l'eau des fleurs » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 9 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Le chat chapeauté » (CinéParadis Fontainebleau, AlTiCiné Montargis) — sortie le mercredi 9 décembre",
-    "cat": 2
-   },
-   {
-    "texte": "« Wildwood la prophétie de la forêt » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 9 décembre",
-    "cat": 2
-   },
-   {
-    "texte": "« Retour au collège » (Ermitage Fontainebleau) : nouvelle date — séance unique le jeudi 10 décembre à 20h (+ 1 autre séance) (au lieu du jeudi 10 décembre)",
-    "cat": 0
-   },
-   {
-    "texte": "« Angry Birds - La grande envolée » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
-    "cat": 2
-   },
-   {
-    "texte": "« Jumanji : Bienvenue dans notre monde » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "« Avis de tempête » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 30 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "« Le Chat chapeauté » n'est plus annoncé (AlTiCiné Montargis)",
-    "cat": 2
-   }
-  ]
- },
- {
-  "date": "2026-12-06 06:41",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "« Retour au collège » (Ermitage Fontainebleau) : nouvelle date — séance unique le jeudi 10 décembre à 20h (au lieu du jeudi 10 décembre)",
-    "cat": 0
-   },
-   {
-    "texte": "« Les Femmes Savantes (Comédie-Française) » sera aussi projeté à l'Ermitage Fontainebleau — sortie le dimanche 23 mai",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-06 21:27",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "Annoncé : « Nina Roza » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-07 16:40",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "« Everybody Digs Bill Evans » (Ermitage Fontainebleau) : nouvelle date — séance unique le mercredi 9 décembre à 13h50 (au lieu du mercredi 9 décembre)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « LOCATION » (CinéParadis Fontainebleau) — séance unique le mercredi 9 décembre à 18h30",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Le Noël d'Ernest et Célestine » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
-    "cat": 2
-   },
-   {
-    "texte": "Annoncé : « Little Miss Sunshine » (CinéParadis Fontainebleau) — sortie le mercredi 9 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Nuremberg » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Spider-Man: \"Brand New\" Brand New Day » (CinéParadis Fontainebleau, Méliès Nemours) — sortie le mercredi 9 décembre",
-    "cat": 2
-   },
-   {
-    "texte": "« Viendra la révolution » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du jeudi 21 janvier)",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « La La Land » (CinéParadis Fontainebleau) — séance unique le vendredi 11 décembre à 21h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Le lac des cygnes (Opéra de Paris) » (CinéParadis Fontainebleau) — séance unique le dimanche 13 décembre à 16h",
-    "cat": 0
-   },
-   {
-    "texte": "« Club Kid » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le mercredi 20 janvier (au lieu du mercredi 20 janvier)",
-    "cat": 0
-   },
-   {
-    "texte": "« Club Kid » sera aussi projeté au Méliès Nemours — sortie le mercredi 20 janvier",
-    "cat": 0
-   },
-   {
-    "texte": "« Soudain » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le vendredi 22 janvier (au lieu du vendredi 22 janvier)",
-    "cat": 0
-   },
-   {
-    "texte": "« Soudain » sera aussi projeté au Méliès Nemours — sortie le vendredi 22 janvier",
-    "cat": 0
-   },
-   {
-    "texte": "« La Vénus électrique » (Ermitage Fontainebleau, Méliès Nemours) : nouvelle date — sortie le samedi 23 janvier (au lieu du samedi 23 janvier)",
-    "cat": 0
-   },
-   {
-    "texte": "« La Vénus électrique » sera aussi projeté au Méliès Nemours — sortie le samedi 23 janvier",
-    "cat": 0
-   },
-   {
-    "texte": "« Minotaure » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le dimanche 24 janvier (au lieu du dimanche 24 janvier)",
-    "cat": 0
-   },
-   {
-    "texte": "« Minotaure » sera aussi projeté au Méliès Nemours — sortie le dimanche 24 janvier",
-    "cat": 0
-   },
-   {
-    "texte": "« La Bola Negra » n'est plus annoncé (Ermitage Fontainebleau)",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-07 21:42",
-  "envoye": true,
-  "changements": [
-   {
-    "texte": "Annoncé : « La Bayadère  (Opéra de Paris) » (CinéParadis Fontainebleau) — séance unique le dimanche 31 janvier à 16h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Notre-Dame de Paris (Opéra de Paris) » (CinéParadis Fontainebleau) — séance unique le dimanche 14 mars à 16h",
-    "cat": 0
-   },
-   {
-    "texte": "Annoncé : « Les Jours d'après » (Ermitage Fontainebleau) — séance unique le dimanche 5 décembre à 20h",
-    "cat": 0
-   }
-  ]
- },
- {
-  "date": "2026-12-08 13:40",
-  "envoye": false,
-  "changements": [
-   {
-    "texte": "Nouveau à l'affiche : « Une vie de chat » (AlTiCiné Montargis)",
-    "cat": 2
-   },
-   {
-    "texte": "« Shrek 5 » (AlTiCiné Montargis) : nouvelle date — sortie le mercredi 7 juillet (au lieu du mercredi 30 juin)",
-    "cat": 2
-   }
-  ]
- }
+  {
+    "date": "2026-12-01 02:55",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« Camembert » au CinéParadis : séance(s) supprimée(s) — mardi 1er décembre à 15h35",
+        "cat": 0
+      },
+      {
+        "texte": "« Gruffalo, de père en fils » (CinéParadis, Méliès) : nouvelle date — sortie le mercredi 2 décembre (au lieu du dimanche 6 décembre)",
+        "cat": 2
+      },
+      {
+        "texte": "Annoncé : « LOCATION » (CinéParadis) — séance unique le jeudi 3 décembre à 19h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Le Pape en France, au cœur d'un voyage historique » (Ermitage) — séance unique le dimanche 6 décembre à 19h45",
+        "cat": 0
+      },
+      {
+        "texte": "« Spider-Man: Beyond The Spider-Verse » (AlTiCiné) : nouvelle date — sortie le mercredi 16 juin (au lieu du mercredi 23 juin)",
+        "cat": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01 19:38",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« LOCATION » n'est plus annoncé (CinéParadis Fontainebleau)",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01 19:43",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "Nouveau à l'affiche : « 15/18 » (AlTiCiné Montargis)",
+        "cat": 0
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Coup de coeur surprise 1 AFCAE Décembre 2026 » (AlTiCiné Montargis)",
+        "cat": 0
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Les Misérables » (AlTiCiné Montargis)",
+        "cat": 0
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Ma toute petite école » (AlTiCiné Montargis)",
+        "cat": 0
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Papa où t'es ? » (AlTiCiné Montargis)",
+        "cat": 0
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Voyage Dans Le Grand Ouest Américain » (Ermitage Fontainebleau)",
+        "cat": 1
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Alien, le huitième passager » (AlTiCiné Montargis)",
+        "cat": 2
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Malfaisante » (AlTiCiné Montargis)",
+        "cat": 2
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Mochy » (AlTiCiné Montargis)",
+        "cat": 2
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Petite Casbah » (AlTiCiné Montargis)",
+        "cat": 2
+      },
+      {
+        "texte": "Nouveau à l'affiche : « Spider-Man: \"Brand New\" Brand New Day » (AlTiCiné Montargis)",
+        "cat": 2
+      },
+      {
+        "texte": "« Behemoth! » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
+        "cat": 0
+      },
+      {
+        "texte": "« Little Miss Sunshine » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du mercredi 2 décembre)",
+        "cat": 0
+      },
+      {
+        "texte": "« VOYAGE DANS LE GRAND OUEST AMÉRICAIN » n'est plus annoncé (Ermitage Fontainebleau)",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02 00:53",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "Annoncé : « Le Cid (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 7 mars",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Les Femmes Savantes (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau, Méliès Nemours) — sortie le dimanche 23 mai",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Les Fausses Confidences (Comédie-Française) » (Ermitage Fontainebleau, CinéParadis Fontainebleau) — sortie le jeudi 1er juillet",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03 07:44",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« Voyage Dans Le Grand Ouest Américain » à l'Ermitage Fontainebleau : séance(s) ajoutée(s) — vendredi 4 décembre à 20h",
+        "cat": 1
+      },
+      {
+        "texte": "« Voyage Dans Le Grand Ouest Américain » à l'Ermitage Fontainebleau : séance(s) supprimée(s) — vendredi 4 décembre à 20h20",
+        "cat": 1
+      },
+      {
+        "texte": "Annoncé : « Club Kid » (CinéParadis Fontainebleau) — séance unique le mercredi 20 janvier à 13h30 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « L'Etre Aimé » (Ermitage Fontainebleau) — séance unique le mercredi 20 janvier à 16h (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « La Corde au cou » (Ermitage Fontainebleau) — séance unique le mercredi 20 janvier à 20h (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « La vie d'une femme » (CinéParadis Fontainebleau) — séance unique le mercredi 20 janvier à 21h (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Blaise » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 20h",
+        "cat": 2
+      },
+      {
+        "texte": "Annoncé : « Pillion » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 13h30 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Une année italienne » (CinéParadis Fontainebleau) — séance unique le jeudi 21 janvier à 15h45 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Viendra la révolution » (Ermitage Fontainebleau) — séance unique le jeudi 21 janvier à 15h50 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Josephine » (Ermitage Fontainebleau) — séance unique le vendredi 22 janvier à 20h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Soudain » (CinéParadis Fontainebleau) — séance unique le vendredi 22 janvier à 16h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « La Gradiva » (CinéParadis Fontainebleau) — séance unique le samedi 23 janvier à 15h45 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « La Vénus électrique » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 16h15 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Le mal est fait » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 19h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Romería » (Ermitage Fontainebleau) — séance unique le samedi 23 janvier à 13h30 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Minotaure » (CinéParadis Fontainebleau) — séance unique le dimanche 24 janvier à 13h30 (+ 1 autre séance)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Notre salut » (Ermitage Fontainebleau) — séance unique le dimanche 24 janvier à 16h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Voilà, c'est fini » (CinéParadis Fontainebleau) — séance unique le dimanche 24 janvier à 16h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « The Man I Love » (Ermitage Fontainebleau) — séance unique le lundi 25 janvier à 20h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Beaux Seigneurs » (CinéParadis Fontainebleau) — séance unique le mardi 26 janvier à 20h",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05 13:40",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "Annoncé : « BARCA ZOU » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Everybody Digs Bill Evans » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Mariage au goût d'orange » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "« Wildwood la prophétie de la forêt » sera aussi projeté à l'Ermitage Fontainebleau — sortie le mercredi 9 décembre",
+        "cat": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05 15:23",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« Little Miss Sunshine » n'est plus annoncé (Ermitage Fontainebleau)",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05 21:25",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« Changer l'eau des fleurs » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 9 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Le chat chapeauté » (CinéParadis Fontainebleau, AlTiCiné Montargis) — sortie le mercredi 9 décembre",
+        "cat": 2
+      },
+      {
+        "texte": "« Wildwood la prophétie de la forêt » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 9 décembre",
+        "cat": 2
+      },
+      {
+        "texte": "« Retour au collège » (Ermitage Fontainebleau) : nouvelle date — séance unique le jeudi 10 décembre à 20h (+ 1 autre séance) (au lieu du jeudi 10 décembre)",
+        "cat": 0
+      },
+      {
+        "texte": "« Angry Birds - La grande envolée » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
+        "cat": 2
+      },
+      {
+        "texte": "« Jumanji : Bienvenue dans notre monde » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "« Avis de tempête » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 30 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "« Le Chat chapeauté » n'est plus annoncé (AlTiCiné Montargis)",
+        "cat": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06 06:41",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« Retour au collège » (Ermitage Fontainebleau) : nouvelle date — séance unique le jeudi 10 décembre à 20h (au lieu du jeudi 10 décembre)",
+        "cat": 0
+      },
+      {
+        "texte": "« Les Femmes Savantes (Comédie-Française) » sera aussi projeté à l'Ermitage Fontainebleau — sortie le dimanche 23 mai",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06 21:27",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "Annoncé : « Nina Roza » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07 16:40",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "« Everybody Digs Bill Evans » (Ermitage Fontainebleau) : nouvelle date — séance unique le mercredi 9 décembre à 13h50 (au lieu du mercredi 9 décembre)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « LOCATION » (CinéParadis Fontainebleau) — séance unique le mercredi 9 décembre à 18h30",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Le Noël d'Ernest et Célestine » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+        "cat": 2
+      },
+      {
+        "texte": "Annoncé : « Little Miss Sunshine » (CinéParadis Fontainebleau) — sortie le mercredi 9 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Nuremberg » (Ermitage Fontainebleau) — sortie le mercredi 9 décembre",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Spider-Man: \"Brand New\" Brand New Day » (CinéParadis Fontainebleau, Méliès Nemours) — sortie le mercredi 9 décembre",
+        "cat": 2
+      },
+      {
+        "texte": "« Viendra la révolution » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 9 décembre (au lieu du jeudi 21 janvier)",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « La La Land » (CinéParadis Fontainebleau) — séance unique le vendredi 11 décembre à 21h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Le lac des cygnes (Opéra de Paris) » (CinéParadis Fontainebleau) — séance unique le dimanche 13 décembre à 16h",
+        "cat": 0
+      },
+      {
+        "texte": "« Club Kid » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le mercredi 20 janvier (au lieu du mercredi 20 janvier)",
+        "cat": 0
+      },
+      {
+        "texte": "« Club Kid » sera aussi projeté au Méliès Nemours — sortie le mercredi 20 janvier",
+        "cat": 0
+      },
+      {
+        "texte": "« Soudain » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le vendredi 22 janvier (au lieu du vendredi 22 janvier)",
+        "cat": 0
+      },
+      {
+        "texte": "« Soudain » sera aussi projeté au Méliès Nemours — sortie le vendredi 22 janvier",
+        "cat": 0
+      },
+      {
+        "texte": "« La Vénus électrique » (Ermitage Fontainebleau, Méliès Nemours) : nouvelle date — sortie le samedi 23 janvier (au lieu du samedi 23 janvier)",
+        "cat": 0
+      },
+      {
+        "texte": "« La Vénus électrique » sera aussi projeté au Méliès Nemours — sortie le samedi 23 janvier",
+        "cat": 0
+      },
+      {
+        "texte": "« Minotaure » (CinéParadis Fontainebleau, Méliès Nemours) : nouvelle date — sortie le dimanche 24 janvier (au lieu du dimanche 24 janvier)",
+        "cat": 0
+      },
+      {
+        "texte": "« Minotaure » sera aussi projeté au Méliès Nemours — sortie le dimanche 24 janvier",
+        "cat": 0
+      },
+      {
+        "texte": "« La Bola Negra » n'est plus annoncé (Ermitage Fontainebleau)",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07 21:42",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "Annoncé : « La Bayadère  (Opéra de Paris) » (CinéParadis Fontainebleau) — séance unique le dimanche 31 janvier à 16h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Notre-Dame de Paris (Opéra de Paris) » (CinéParadis Fontainebleau) — séance unique le dimanche 14 mars à 16h",
+        "cat": 0
+      },
+      {
+        "texte": "Annoncé : « Les Jours d'après » (Ermitage Fontainebleau) — séance unique le dimanche 5 décembre à 20h",
+        "cat": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08 13:40",
+    "envoye": true,
+    "changements": [
+      {
+        "texte": "Nouveau à l'affiche : « Une vie de chat » (AlTiCiné Montargis)",
+        "cat": 2
+      },
+      {
+        "texte": "« Shrek 5 » (AlTiCiné Montargis) : nouvelle date — sortie le mercredi 7 juillet (au lieu du mercredi 30 juin)",
+        "cat": 2
+      }
+    ]
+  }
 ]
