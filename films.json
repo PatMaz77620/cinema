@@ -551,5 +551,14 @@
   "etranger": true,
   "ba": "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
   "ba_label": "VOSTFR"
+ },
+ "Une vie de chat": {
+  "genre": "Animation, Policier",
+  "duree": "1h10",
+  "affiche": "https://all.web.img.acsta.net/medias/nmedia/18/63/78/79/19510694.jpg",
+  "allocine": "125119",
+  "cat": 2,
+  "sortie": "20101215",
+  "auto": true
  }
 }

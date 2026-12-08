@@ -521,8 +521,8 @@
 "date": "2026-12-08"
 },
 "1000043021": {
-"note": 3.1,
-"nb": 2,
+"note": 3.2,
+"nb": 3,
 "de": "Darko Tresnjak",
 "avec": "Aigul Akhmetshina, Clay Hilley, Quinn Kelsey",
 "nationalite": "U.S.A.",
@@ -1415,6 +1415,17 @@
 "de": "Myriam Hoyer",
 "avec": "Amandine Albisson, Hugo Marchand, Pablo Legasa",
 "nationalite": "France",
+"videos": 2,
+"date": "2026-12-08"
+},
+"125119": {
+"note": 3.8,
+"nb": 880,
+"de": "Alain Gagnol, Jean-Loup Felicioli",
+"avec": "Dominique Blanc, Bruno Salomone, Jean Benguigui",
+"synopsis": "Dino est un chat qui partage sa vie entre deux maisons. Le jour, il vit avec Zoé, la fillette d’une commissaire de police. La nuit, il escalade les toits de Paris en compagnie de Nico, un cambrioleur d’une grande habileté. Jeanne, la commissaire de police, est sur les dents. Elle doit à la fois arrêter l’auteur de nombreux vols de bijoux, et s’occuper de la surveillance du Colosse de Nairobi, une statue géante convoitée par Costa, le criminel responsable de la mort de son mari policier. Depuis ce drame, la fillette ne dit plus un mot. Les événements vont se précipiter la nuit où Zoé surprend Costa et sa bande. Une poursuite s’engage, qui durera jusqu’au matin, et qui verra tous les personnages se croiser, s’entraider ou se combattre, jusque sur les toits de Notre-Dame…",
+"nationalite": "France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=19151290&cfilm=125119.html",
 "videos": 2,
 "date": "2026-12-08"
 }

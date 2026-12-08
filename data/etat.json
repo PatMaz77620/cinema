@@ -300,6 +300,14 @@
 "2026-12-08 21h"
 ]
 }
+},
+"Une vie de chat": {
+"cat": 2,
+"seances": {
+"alt": [
+"2026-12-08 10h"
+]
+}
 }
 },
 "prochainement": {
@@ -908,15 +916,6 @@
 "heure": "",
 "evt": 0
 },
-"Shrek 5": {
-"cat": 2,
-"salles": [
-"alt"
-],
-"date": "2027-06-30",
-"heure": "",
-"evt": 0
-},
 "Les Fausses Confidences (Comédie-Française)": {
 "cat": 0,
 "salles": [
@@ -924,6 +923,15 @@
 "par"
 ],
 "date": "2027-07-01",
+"heure": "",
+"evt": 0
+},
+"Shrek 5": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-07-07",
 "heure": "",
 "evt": 0
 },

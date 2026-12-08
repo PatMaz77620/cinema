@@ -394,5 +394,19 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-08 13:40",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Nouveau à l'affiche : « Une vie de chat » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "« Shrek 5 » (AlTiCiné Montargis) : nouvelle date — sortie le mercredi 7 juillet (au lieu du mercredi 30 juin)",
+    "cat": 2
+   }
+  ]
  }
 ]

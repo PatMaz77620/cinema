@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 8 décembre au mardi 8 décembre 2026",
-"maj":"mardi 8 décembre 2026 à 06h39",
+"maj":"mardi 8 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -937,6 +937,33 @@ window.PROGRAMME = {
 "Rob Savage",
 "Jessica Chastain, Jay Duplass, Arabella Olivia Clark",
 "MALFAISANTE nous entraine dans l’univers de la très jeune Bela, dont le quotidien se détériore de jour en jour en raison de la relation qu’elle entretient, au cœur de sa propre maison, avec une entité malveillante qui ressemble étrangement à sa propre mère."
+],
+[
+"Une vie de chat",
+"Animation, Policier",
+"1h10",
+"https://all.web.img.acsta.net/medias/nmedia/18/63/78/79/19510694.jpg",
+"125119",
+[
+[
+"alt",
+"VF",
+"mar 10h",
+{
+"2026-12-08":[
+"10h"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/videos/fichefilm-125119/toutes/",
+"Bandes-annonces (Allociné)",
+3.8,
+880,
+"Alain Gagnol, Jean-Loup Felicioli",
+"Dominique Blanc, Bruno Salomone, Jean Benguigui",
+"Dino est un chat qui partage sa vie entre deux maisons. Le jour, il vit avec Zoé, la fillette d’une commissaire de police. La nuit, il escalade les toits de Paris en compagnie de Nico, un cambrioleur d’une grande habileté. Jeanne, la commissaire de police, est sur les dents. Elle doit à la fois arrêter l’auteur de nombreux vols de bijoux, et s’occuper de la surveillance du Colosse de Nairobi, une statue géante convoitée par Costa, le criminel responsable de la mort de son mari policier. Depuis ce drame, la fillette ne dit plus un mot. Les événements vont se précipiter la nuit où Zoé surprend Costa et sa bande. Une poursuite s’engage, qui durera jusqu’au matin, et qui verra tous les personnages se croiser, s’entraider ou se combattre, jusque sur les toits de Notre-Dame…"
 ]
 ],
 "prochainement":[
@@ -2326,27 +2353,6 @@ null,
 "Troisième volet des aventures de l'homme-araignée dans le multivers."
 ],
 [
-"Shrek 5",
-"Animation, Comédie, Famille, Aventure, Fantastique",
-"",
-"https://all.web.img.acsta.net/img/e3/a7/e3a7301541b6f49755a031d8c0d4a99d.jpg",
-"227363",
-[
-"alt"
-],
-"2027-06-30",
-"",
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20639490&cfilm=227363.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Walt Dohrn, Brad Ableson",
-"Mike Myers, Cameron Diaz, Eddie Murphy",
-"Le retour du célèbre ogre vert."
-],
-[
 "Les Fausses Confidences (Comédie-Française)",
 "Theatre",
 "1h45",
@@ -2367,6 +2373,27 @@ null,
 "Christophe Honoré",
 "La troupe de la Comédie-Française",
 "Dorante est éperdument amoureux d'Araminte, une riche veuve, mais sa condition modeste lui interdit de la courtiser ouvertement. Son ancien valet Dubois imagine alors un stratagème : faire engager Dorante comme intendant afin qu'il puisse l'approcher et, peut-être, se faire aimer d'elle. Mais Madame Argante pousse sa fille à épouser un comte… Tout repose sur le cœur d'Araminte.<br/><br/>—  Sans Dubois pour les confronter, les personnages resteraient enfermés dans leurs peurs. C’est ce qui touche Christophe Honoré dans cette pièce avec laquelle il retrouve la Troupe qu’il a mise en scène en 2020 dans son adaptation du Côté de Guermantes de Marcel Proust. Auteur cinéaste et metteur en scène, il s’intéresse au mouvement intérieur des textes. Il approche ici la langue de Marivaux pour le mystère qu’elle recèle, loin de tout apparat, au plus vrai. Il souhaite ainsi mettre en lumière les sentiments labyrinthiques qui traversent ces êtres, déjà murs mais vulnérables, peinant à s’avouer leur désir. Ce programme est un contenu Pathé Live."
+],
+[
+"Shrek 5",
+"Animation, Comédie, Famille, Aventure, Fantastique",
+"",
+"https://all.web.img.acsta.net/img/e3/a7/e3a7301541b6f49755a031d8c0d4a99d.jpg",
+"227363",
+[
+"alt"
+],
+"2027-07-07",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20639490&cfilm=227363.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Walt Dohrn, Brad Ableson",
+"Mike Myers, Cameron Diaz, Eddie Murphy",
+"Le retour du célèbre ogre vert."
 ],
 [
 "La Reine des Neiges 3",
