@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 8 décembre au mardi 8 décembre 2026",
-"maj":"mardi 8 décembre 2026 à 13h40",
+"maj":"mardi 8 décembre 2026 à 17h44",
 "note":"",
 "films":[
 [
@@ -16,31 +16,19 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 16h, 19h30",
+"mar 19h30",
 {
 "2026-12-08":[
-"16h",
 "19h30"
-]
-}
-],
-[
-"par",
-"VO",
-"mar 13h15",
-{
-"2026-12-08":[
-"13h15"
 ]
 }
 ],
 [
 "mel",
 "VF",
-"mar 13h20, 19h15",
+"mar 19h15",
 {
 "2026-12-08":[
-"13h20",
 "19h15"
 ]
 }
@@ -68,104 +56,6 @@ window.PROGRAMME = {
 "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
 ],
 [
-"Il faut brûler maman",
-"Comédie",
-"1h21",
-"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-"1000039483",
-[
-[
-"par",
-"VF",
-"mar 13h30, 16h30",
-{
-"2026-12-08":[
-"13h30",
-"16h30"
-]
-}
-],
-[
-"mel",
-"VF",
-"mar 16h30",
-{
-"2026-12-08":[
-"16h30"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 16h50",
-{
-"2026-12-08":[
-"16h50"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=9eGfc13W2TQ",
-"Bande-annonce",
-3.0,
-2238,
-"Albert Dupontel",
-"Louise Coldefy, Julia Piaton, Artus",
-"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
-],
-[
-"Mon beau-père, ma belle-fille et moi",
-"Comédie",
-"1h45",
-"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-"1000016814",
-[
-[
-"par",
-"VF",
-"mar 13h30, 15h40",
-{
-"2026-12-08":[
-"13h30",
-"15h40"
-]
-}
-],
-[
-"par",
-"VO",
-"mar 18h05",
-{
-"2026-12-08":[
-"18h05"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 14h, 16h10, 21h",
-{
-"2026-12-08":[
-"14h",
-"16h10",
-"21h"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
-"Bande-annonce VOSTFR",
-3.0,
-522,
-"John Hamburg",
-"Robert De Niro, Ben Stiller, Ariana Grande",
-"Un nouveau film de la franchise Mon beau-père et moi."
-],
-[
 "Paper Tiger",
 "Drame, thriller",
 "1h55",
@@ -175,10 +65,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 15h30, 19h55",
+"mar 19h55",
 {
 "2026-12-08":[
-"15h30",
 "19h55"
 ]
 }
@@ -223,10 +112,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h40, 18h30, 20h30",
+"mar 18h30, 20h30",
 {
 "2026-12-08":[
-"13h40",
 "18h30",
 "20h30"
 ]
@@ -263,11 +151,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h30, 15h50, 20h40",
+"mar 20h40",
 {
 "2026-12-08":[
-"13h30",
-"15h50",
 "20h40"
 ]
 }
@@ -304,10 +190,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 16h10, 20h",
+"mar 20h",
 {
 "2026-12-08":[
-"16h10",
 "20h"
 ]
 }
@@ -344,10 +229,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h30, 20h40",
+"mar 20h40",
 {
 "2026-12-08":[
-"13h30",
 "20h40"
 ]
 }
@@ -374,6 +258,45 @@ window.PROGRAMME = {
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
+"Mon beau-père, ma belle-fille et moi",
+"Comédie",
+"1h45",
+"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+"1000016814",
+[
+[
+"par",
+"VO",
+"mar 18h05",
+{
+"2026-12-08":[
+"18h05"
+]
+}
+],
+[
+"alt",
+"VF",
+"mar 14h, 16h10, 21h",
+{
+"2026-12-08":[
+"14h",
+"16h10",
+"21h"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR",
+3.0,
+522,
+"John Hamburg",
+"Robert De Niro, Ben Stiller, Ariana Grande",
+"Un nouveau film de la franchise Mon beau-père et moi."
+],
+[
 "Mon fils président",
 "Comédie, Documentaire",
 "1h19",
@@ -383,10 +306,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 13h50, 18h15",
+"mar 18h15",
 {
 "2026-12-08":[
-"13h50",
 "18h15"
 ]
 }
@@ -513,10 +435,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 13h40, 18h10",
+"mar 18h10",
 {
 "2026-12-08":[
-"13h40",
 "18h10"
 ]
 }
@@ -541,10 +462,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 13h30, 18h10",
+"mar 18h10",
 {
 "2026-12-08":[
-"13h30",
 "18h10"
 ]
 }
@@ -560,58 +480,31 @@ window.PROGRAMME = {
 "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
 ],
 [
-"Gabin",
-"Documentaire",
-"1h45",
-"https://fr.web.img4.acsta.net/c_160_213/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
-"298873",
+"Il faut brûler maman",
+"Comédie",
+"1h21",
+"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
+"1000039483",
 [
 [
-"erm",
+"alt",
 "VF",
-"mar 16h25",
+"mar 16h50",
 {
 "2026-12-08":[
-"16h25"
+"16h50"
 ]
 }
 ]
 ],
 0,
-"https://www.youtube.com/watch?v=IqYpg686N68",
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/08/12/02/20645145_hd_013.mp4",
 "Bande-annonce",
-3.9,
-364,
-"Maxence Voiseux",
-"Gabin Jourdel, Patricia Jourdel, Dominique Jourdel",
-"Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans."
-],
-[
-"Karma",
-"Thriller (−12 ans)",
-"2h29",
-"https://fr.web.img3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
-"1000018384",
-[
-[
-"mel",
-"VF",
-"mar 16h",
-{
-"2026-12-08":[
-"16h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
-"Bande-annonce",
-4.1,
-3754,
-"Guillaume Canet",
-"Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
-"Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
+3.0,
+2238,
+"Albert Dupontel",
+"Louise Coldefy, Julia Piaton, Artus",
+"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
 ],
 [
 "Ma toute petite école",
@@ -704,10 +597,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 15h50, 20h",
+"mar 20h",
 {
 "2026-12-08":[
-"15h50",
 "20h"
 ]
 }
@@ -732,10 +624,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 13h40, 20h",
+"mar 20h",
 {
 "2026-12-08":[
-"13h40",
 "20h"
 ]
 }
@@ -815,10 +706,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 16h, 18h10, 20h15",
+"mar 18h10, 20h15",
 {
 "2026-12-08":[
-"16h",
 "18h10",
 "20h15"
 ]
@@ -827,10 +717,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 13h40, 18h, 20h10",
+"mar 18h, 20h10",
 {
 "2026-12-08":[
-"13h40",
 "18h",
 "20h10"
 ]
@@ -868,10 +757,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 15h30, 18h, 20h20",
+"mar 18h, 20h20",
 {
 "2026-12-08":[
-"15h30",
 "18h",
 "20h20"
 ]
@@ -880,11 +768,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 13h30, 15h40, 20h",
+"mar 20h",
 {
 "2026-12-08":[
-"13h30",
-"15h40",
 "20h"
 ]
 }
@@ -989,27 +875,6 @@ null,
 "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
 ],
 [
-"LOCATION",
-"",
-"3h00",
-"",
-"",
-[
-"par"
-],
-"2026-12-09",
-"18h30",
-0,
-"https://www.youtube.com/results?search_query=LOCATION+bande+annonce",
-"Bande-annonce",
-1,
-null,
-null,
-"",
-"",
-""
-],
-[
 "BARCA ZOU",
 "Comédie, Drame",
 "1h26",
@@ -1072,6 +937,27 @@ null,
 "Jean-Pierre Jeunet",
 "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
 "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+],
+[
+"Karma",
+"Thriller, Drame, Suspense",
+"2h29",
+"https://fr.web.img3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
+"1000018384",
+[
+"mel"
+],
+"2026-12-09",
+"",
+0,
+"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
+"Bande-annonce",
+0,
+4.1,
+3754,
+"Guillaume Canet",
+"Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
+"Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
 ],
 [
 "Le Noël d'Ernest et Célestine",
@@ -1481,6 +1367,27 @@ null,
 "Olivier Ducray",
 "Yvan Attal, Charlotte Gainsbourg, Pierre Deladonchamps",
 "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise.  À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…"
+],
+[
+"Les Jours d'après",
+"Drame",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRLS5WU/K2JJ2IAG.webp",
+"1000037190",
+[
+"erm"
+],
+"2027-01-05",
+"20h",
+0,
+"https://www.youtube.com/watch?v=AlU_FNNNKzk",
+"Bande-annonce",
+1,
+null,
+null,
+"Stéphanie Pillonca",
+"Valérie Donzelli, Jalil Lespert, Thierry Godard",
+"Dans un charmant village de campagne, Louise, la cinquantaine, revient seule dans sa maison natale pour la vider. Entre les retrouvailles avec ses amis d’enfance, la beauté de la nature, les passages de ses enfants et de son mari, et la complicité renaissante avec Marc, son amour de jeunesse, elle se découvre portée vers un nouvel élan : se réinventer, interroger ses désirs, se réconcilier avec soi-même. Une étape de vie charnière où toutes les femmes peuvent choisir d'avancer, s'autoriser à rebondir et ouvrir un nouveau chapitre vers l'avenir."
 ],
 [
 "En haut de la pile",
@@ -2415,27 +2322,6 @@ null,
 "Jennifer Lee, Marc Smith",
 "Kristen Bell, Jonathan Groff, Josh Gad",
 "Troisième volet des aventures de La Reine des Neiges."
-],
-[
-"Les Jours d'après",
-"Drame",
-"1h30",
-"https://images.monnaie-services.com/movie_poster/120/FRLS5WU/K2JJ2IAG.webp",
-"1000037190",
-[
-"erm"
-],
-"2027-12-05",
-"20h",
-0,
-"https://www.youtube.com/watch?v=AlU_FNNNKzk",
-"Bande-annonce",
-1,
-null,
-null,
-"Stéphanie Pillonca",
-"Valérie Donzelli, Jalil Lespert, Thierry Godard",
-"Dans un charmant village de campagne, Louise, la cinquantaine, revient seule dans sa maison natale pour la vider. Entre les retrouvailles avec ses amis d’enfance, la beauté de la nature, les passages de ses enfants et de son mari, et la complicité renaissante avec Marc, son amour de jeunesse, elle se découvre portée vers un nouvel élan : se réinventer, interroger ses désirs, se réconcilier avec soi-même. Une étape de vie charnière où toutes les femmes peuvent choisir d'avancer, s'autoriser à rebondir et ouvrir un nouveau chapitre vers l'avenir."
 ],
 [
 "Avengers: Secret Wars",

@@ -408,5 +408,19 @@
     "cat": 2
    }
   ]
+ },
+ {
+  "date": "2026-12-08 17:44",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Les Jours d'après » (Ermitage Fontainebleau) : nouvelle date — séance unique le mardi 5 janvier à 20h (au lieu du dimanche 5 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« LOCATION » n'est plus annoncé (CinéParadis Fontainebleau)",
+    "cat": 0
+   }
+  ]
  }
 ]
