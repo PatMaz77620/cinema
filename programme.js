@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 9 décembre au mardi 15 décembre 2026",
-"maj":"mercredi 9 décembre 2026 à 07h53",
+"maj":"mercredi 9 décembre 2026 à 13h39",
 "note":"",
 "films":[
 [
@@ -2078,8 +2078,8 @@ null,
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
-3.8,
-15,
+3.9,
+16,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 "C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…"
