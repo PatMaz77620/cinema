@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 9 décembre au mardi 15 décembre 2026",
-"maj":"mercredi 9 décembre 2026 à 13h39",
+"maj":"mercredi 9 décembre 2026 à 19h59",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 16h · jeu 19h30 · ven 15h40 · sam 20h30 · dim 16h · lun 16h · mar 19h30",
+"jeu 19h30 · ven 15h40 · sam 20h30 · dim 16h · lun 16h · mar 19h30",
 {
-"2026-12-09":[
-"16h"
-],
 "2026-12-10":[
 "19h30"
 ],
@@ -73,10 +70,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mer 15h30, 19h15 · jeu 15h30, 19h20 · ven 15h30, 20h50 · sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"mer 19h15 · jeu 15h30, 19h20 · ven 15h30, 20h50 · sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
 {
 "2026-12-09":[
-"15h30",
 "19h15"
 ],
 "2026-12-10":[
@@ -298,10 +294,9 @@ null,
 [
 "par",
 "VF",
-"mer 13h30, 20h15 · jeu 13h30, 20h15 · ven 15h50, 18h15 · sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
+"mer 20h15 · jeu 13h30, 20h15 · ven 15h50, 18h15 · sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
 {
 "2026-12-09":[
-"13h30",
 "20h15"
 ],
 "2026-12-10":[
@@ -396,11 +391,8 @@ null,
 [
 "erm",
 "VO",
-"mer 15h45 · jeu 13h30, 16h · ven 13h30, 16h10 · sam 13h30, 16h · dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
+"jeu 13h30, 16h · ven 13h30, 16h10 · sam 13h30, 16h · dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
 {
-"2026-12-09":[
-"15h45"
-],
 "2026-12-10":[
 "13h30",
 "16h"
@@ -562,11 +554,9 @@ null,
 [
 "par",
 "VF",
-"mer 13h30, 16h30, 19h45 · jeu 13h30, 16h30, 19h45 · ven 13h30, 16h30, 20h45 · sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"mer 19h45 · jeu 13h30, 16h30, 19h45 · ven 13h30, 16h30, 20h45 · sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
 "2026-12-09":[
-"13h30",
-"16h30",
 "19h45"
 ],
 "2026-12-10":[
@@ -663,11 +653,9 @@ null,
 [
 "par",
 "VF",
-"mer 13h30, 16h, 20h10 · jeu 13h40, 16h, 20h10 · ven 13h30, 16h, 18h20 · sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"mer 20h10 · jeu 13h40, 16h, 20h10 · ven 13h30, 16h, 18h20 · sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
 "2026-12-09":[
-"13h30",
-"16h",
 "20h10"
 ],
 "2026-12-10":[
@@ -838,11 +826,8 @@ null,
 [
 "par",
 "VF",
-"mer 18h10 · jeu 13h40 · ven 13h45 · sam 18h30 · dim 10h50, 18h45 · lun 20h30 · mar 15h50",
+"jeu 13h40 · ven 13h45 · sam 18h30 · dim 10h50, 18h45 · lun 20h30 · mar 15h50",
 {
-"2026-12-09":[
-"18h10"
-],
 "2026-12-10":[
 "13h40"
 ],
@@ -912,11 +897,8 @@ null,
 [
 "erm",
 "VF",
-"mer 18h · ven 18h30 · dim 18h",
+"ven 18h30 · dim 18h",
 {
-"2026-12-09":[
-"18h"
-],
 "2026-12-11":[
 "18h30"
 ],
@@ -1048,11 +1030,8 @@ null,
 [
 "erm",
 "VF",
-"mer 18h20 · sam 18h10 · lun 13h50",
+"sam 18h10 · lun 13h50",
 {
-"2026-12-09":[
-"18h20"
-],
 "2026-12-12":[
 "18h10"
 ],
@@ -1081,12 +1060,8 @@ null,
 [
 "erm",
 "VF",
-"mer 13h50, 16h · jeu 18h10 · ven 18h20, 20h15 · sam 18h15, 20h15 · dim 16h, 18h · lun 18h · mar 18h20",
+"jeu 18h10 · ven 18h20, 20h15 · sam 18h15, 20h15 · dim 16h, 18h · lun 18h · mar 18h20",
 {
-"2026-12-09":[
-"13h50",
-"16h"
-],
 "2026-12-10":[
 "18h10"
 ],
@@ -1166,11 +1141,8 @@ null,
 [
 "erm",
 "VF",
-"mer → mar : 18h10",
+"jeu → mar : 18h10",
 {
-"2026-12-09":[
-"18h10"
-],
 "2026-12-10":[
 "18h10"
 ],
@@ -1211,10 +1183,9 @@ null,
 [
 "erm",
 "VO",
-"mer 13h50, 20h · jeu 15h50 · ven 15h50, 20h05 · sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
+"mer 20h · jeu 15h50 · ven 15h50, 20h05 · sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
 {
 "2026-12-09":[
-"13h50",
 "20h"
 ],
 "2026-12-10":[
@@ -1260,10 +1231,9 @@ null,
 [
 "erm",
 "VO",
-"mer 16h10, 20h15 · jeu 16h, 20h15 · ven 13h45, 20h20 · sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
+"mer 20h15 · jeu 16h, 20h15 · ven 13h45, 20h20 · sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
 {
 "2026-12-09":[
-"16h10",
 "20h15"
 ],
 "2026-12-10":[
@@ -1531,10 +1501,9 @@ null,
 [
 "erm",
 "VF",
-"mer 13h30, 19h50 · jeu 13h30, 19h50 · ven 13h30, 19h40 · sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
+"mer 19h50 · jeu 13h30, 19h50 · ven 13h30, 19h40 · sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
 {
 "2026-12-09":[
-"13h30",
 "19h50"
 ],
 "2026-12-10":[
@@ -1652,11 +1621,8 @@ null,
 [
 "erm",
 "VO",
-"mer 13h45 · jeu 15h50 · ven 16h · sam 15h50 · dim 15h45 · lun 20h · mar 13h45",
+"jeu 15h50 · ven 16h · sam 15h50 · dim 15h45 · lun 20h · mar 13h45",
 {
-"2026-12-09":[
-"13h45"
-],
 "2026-12-10":[
 "15h50"
 ],
@@ -1829,11 +1795,8 @@ null,
 [
 "erm",
 "VF",
-"mer 16h · jeu 13h30, 18h · ven 13h30 · sam 13h30 · dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
+"jeu 13h30, 18h · ven 13h30 · sam 13h30 · dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
 {
-"2026-12-09":[
-"16h"
-],
 "2026-12-10":[
 "13h30",
 "18h"
@@ -1877,11 +1840,8 @@ null,
 [
 "erm",
 "VO",
-"mer 13h30 · jeu 16h · ven 20h05 · sam 16h · dim 20h05 · lun 20h05 · mar 20h05",
+"jeu 16h · ven 20h05 · sam 16h · dim 20h05 · lun 20h05 · mar 20h05",
 {
-"2026-12-09":[
-"13h30"
-],
 "2026-12-10":[
 "16h"
 ],
@@ -2032,11 +1992,8 @@ null,
 [
 "mel",
 "VF",
-"mer 13h25 · ven 20h45 · sam 20h45 · dim 18h15",
+"ven 20h45 · sam 20h45 · dim 18h15",
 {
-"2026-12-09":[
-"13h25"
-],
 "2026-12-11":[
 "20h45"
 ],
@@ -2094,13 +2051,8 @@ null,
 [
 "par",
 "VF",
-"mer 13h40, 15h50, 18h · jeu 15h50, 18h, 20h10 · ven 16h15, 18h20, 20h30 · sam 13h30, 16h, 18h20, 20h30 · dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
+"jeu 15h50, 18h, 20h10 · ven 16h15, 18h20, 20h30 · sam 13h30, 16h, 18h20, 20h30 · dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
 {
-"2026-12-09":[
-"13h40",
-"15h50",
-"18h"
-],
 "2026-12-10":[
 "15h50",
 "18h",
@@ -2137,11 +2089,9 @@ null,
 [
 "mel",
 "VF",
-"mer 13h30, 16h40, 20h · jeu 13h30, 16h10, 20h · ven 16h10, 18h40, 20h50 · sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"mer 20h · jeu 13h30, 16h10, 20h · ven 16h10, 18h40, 20h50 · sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
 {
 "2026-12-09":[
-"13h30",
-"16h40",
 "20h"
 ],
 "2026-12-10":[
@@ -2238,13 +2188,8 @@ null,
 [
 "par",
 "VF",
-"mer 13h30, 15h50, 18h · jeu 13h30, 15h50, 18h10 · ven 13h30, 15h50, 18h10 · sam 13h30, 16h, 18h10 · dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
+"jeu 13h30, 15h50, 18h10 · ven 13h30, 15h50, 18h10 · sam 13h30, 16h, 18h10 · dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
 {
-"2026-12-09":[
-"13h30",
-"15h50",
-"18h"
-],
 "2026-12-10":[
 "13h30",
 "15h50",
@@ -2280,12 +2225,8 @@ null,
 [
 "mel",
 "VF",
-"mer 13h45, 16h10 · jeu 13h45, 16h30 · ven 13h45, 15h30, 18h15 · sam 13h45, 15h30, 18h15 · dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
+"jeu 13h45, 16h30 · ven 13h45, 15h30, 18h15 · sam 13h45, 15h30, 18h15 · dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
 {
-"2026-12-09":[
-"13h45",
-"16h10"
-],
 "2026-12-10":[
 "13h45",
 "16h30"
@@ -2377,11 +2318,8 @@ null,
 [
 "erm",
 "VF",
-"mer 16h · sam 16h · dim 13h50",
+"sam 16h · dim 13h50",
 {
-"2026-12-09":[
-"16h"
-],
 "2026-12-12":[
 "16h"
 ],
@@ -2427,12 +2365,8 @@ null,
 [
 "par",
 "VF",
-"mer 13h30, 15h40 · sam 13h30, 16h · dim 10h50, 13h30, 16h",
+"sam 13h30, 16h · dim 10h50, 13h30, 16h",
 {
-"2026-12-09":[
-"13h30",
-"15h40"
-],
 "2026-12-12":[
 "13h30",
 "16h"
@@ -3442,7 +3376,7 @@ null,
 "Sonic 4 le film",
 "Action, Aventure, Animation",
 "",
-"https://all.web.img.acsta.net/img/89/40/894079f0a212dbe2b36226eccdb5dbcb.jpg",
+"https://all.web.img.acsta.net/img/d4/0a/d40ae44c9c31b1ecf7f5ec5ca2d36dcc.jpg",
 "1000017329",
 [
 "alt"
