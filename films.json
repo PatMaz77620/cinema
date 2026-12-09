@@ -501,7 +501,7 @@
   "allocine": "296674",
   "cat": 0,
   "sortie": "",
-  "auto": true
+  "etranger": false
  },
  "Violent Night 2": {
   "genre": "Action, Comédie",
@@ -559,7 +559,7 @@
   "allocine": "125119",
   "cat": 2,
   "sortie": "20101215",
-  "auto": true
+  "etranger": false
  },
  "Viendra la révolution": {
   "genre": "Documentaire",
@@ -568,7 +568,7 @@
   "allocine": "1000043825",
   "cat": 0,
   "sortie": "20261209",
-  "auto": true
+  "etranger": true
  },
  "Mariage au goût d'orange": {
   "genre": "Drame, Comédie",
@@ -577,7 +577,7 @@
   "allocine": "1000033622",
   "cat": 0,
   "sortie": "20261209",
-  "auto": true
+  "etranger": false
  },
  "Nina Roza": {
   "genre": "Drame",
@@ -586,7 +586,7 @@
   "allocine": "1000012486",
   "cat": 0,
   "sortie": "20261209",
-  "auto": true
+  "etranger": true
  },
  "Everybody Digs Bill Evans": {
   "genre": "Drame, Musique, Biopic, Concert",
@@ -595,7 +595,7 @@
   "allocine": "1000014226",
   "cat": 0,
   "sortie": "20261209",
-  "auto": true
+  "etranger": true
  },
  "Barca Zou": {
   "genre": "Comédie, Drame",
@@ -604,7 +604,7 @@
   "allocine": "1000044048",
   "cat": 0,
   "sortie": "20261209",
-  "auto": true
+  "etranger": false
  },
  "Retour au collège": {
   "genre": "Documentaire",
@@ -613,7 +613,7 @@
   "allocine": "1000039641",
   "cat": 0,
   "sortie": "20261007",
-  "auto": true
+  "etranger": false
  },
  "Le chat chapeauté": {
   "genre": "Animation, Aventure, Familial, Comédie, Fantastique",
@@ -622,7 +622,7 @@
   "allocine": "204864",
   "cat": 2,
   "sortie": "20261209",
-  "auto": true
+  "etranger": true
  },
  "Changer l'eau des fleurs": {
   "genre": "Drame",
@@ -631,7 +631,7 @@
   "allocine": "1000018371",
   "cat": 0,
   "sortie": "20261209",
-  "auto": true
+  "etranger": false
  },
  "La La Land": {
   "genre": "Romance, Comédie, Comédie musicale, Musique, Drame, Musical",
@@ -640,7 +640,7 @@
   "allocine": "229490",
   "cat": 0,
   "sortie": "20170125",
-  "auto": true
+  "etranger": true
  },
  "Le lac des cygnes (Opéra de Paris)": {
   "genre": "Danse, Show, Musique, Fantastique, Romance",
@@ -649,7 +649,7 @@
   "allocine": "1000046257",
   "cat": 0,
   "sortie": "20261213",
-  "auto": true
+  "etranger": false
  },
  "Dune : Troisième partie": {
   "genre": "Science-Fiction, Aventure, Action",
@@ -658,7 +658,7 @@
   "allocine": "324508",
   "cat": 0,
   "sortie": "20261216",
-  "auto": true
+  "etranger": true
  },
  "La Panthère Rose": {
   "genre": "Comédie, Policier",
@@ -667,7 +667,7 @@
   "allocine": "15189",
   "cat": 0,
   "sortie": "19640304",
-  "auto": true
+  "etranger": true
  },
  "Rocky": {
   "genre": "Drame",
@@ -676,7 +676,7 @@
   "allocine": "28251",
   "cat": 0,
   "sortie": "19770323",
-  "auto": true
+  "etranger": true
  },
  "Wildwood la prophétie de la forêt": {
   "genre": "Animation, Aventure, Fantastique, Famille",
@@ -685,7 +685,7 @@
   "allocine": "296439",
   "cat": 2,
   "sortie": "20261209",
-  "auto": true
+  "etranger": true
  },
  "I Play Rocky": {
   "genre": "Biopic",
@@ -694,7 +694,7 @@
   "allocine": "1000002678",
   "cat": 0,
   "sortie": "20261223",
-  "auto": true
+  "etranger": true
  },
  "Qui vit encore": {
   "genre": "Documentaire",
@@ -703,7 +703,7 @@
   "allocine": "1000028085",
   "cat": 0,
   "sortie": "20261014",
-  "auto": true
+  "etranger": true
  },
  "Irish Travellers": {
   "genre": "Documentaire",
@@ -712,7 +712,7 @@
   "allocine": "1000033620",
   "cat": 0,
   "sortie": "20261028",
-  "auto": true
+  "etranger": true
  },
  "Ce qui nous mène à toi": {
   "genre": "Drame",
@@ -721,7 +721,7 @@
   "allocine": "1000037363",
   "cat": 0,
   "sortie": "20261111",
-  "auto": true
+  "etranger": false
  },
  "Marie Madeleine": {
   "genre": "Comédie dramatique",
@@ -730,6 +730,6 @@
   "allocine": "1000043220",
   "cat": 0,
   "sortie": "20261021",
-  "auto": true
+  "etranger": true
  }
 }
