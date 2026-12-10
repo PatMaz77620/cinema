@@ -566,5 +566,19 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-10 21:55",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Il faut brûler maman » au Méliès Nemours : séance(s) supprimée(s) — vendredi 11 décembre à 13h30",
+    "cat": 0
+   },
+   {
+    "texte": "« Avengers : Doomsday » sera aussi projeté au Méliès Nemours — sortie le mercredi 16 décembre",
+    "cat": 2
+   }
+  ]
  }
 ]

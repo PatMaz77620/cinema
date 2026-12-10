@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du jeudi 10 décembre au mardi 15 décembre 2026",
-"maj":"jeudi 10 décembre 2026 à 13h39",
+"maj":"jeudi 10 décembre 2026 à 21h55",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 19h30 · ven 15h40 · sam 20h30 · dim 16h · lun 16h · mar 19h30",
+"ven 15h40 · sam 20h30 · dim 16h · lun 16h · mar 19h30",
 {
-"2026-12-10":[
-"19h30"
-],
 "2026-12-11":[
 "15h40"
 ],
@@ -41,11 +38,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"jeu 16h · ven 20h30 · sam 16h · dim 10h30, 18h35 · lun 19h30 · mar 16h",
+"ven 20h30 · sam 16h · dim 10h30, 18h35 · lun 19h30 · mar 16h",
 {
-"2026-12-10":[
-"16h"
-],
 "2026-12-11":[
 "20h30"
 ],
@@ -67,12 +61,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 15h30, 19h20 · ven 15h30, 20h50 · sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"ven 15h30, 20h50 · sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
 {
-"2026-12-10":[
-"15h30",
-"19h20"
-],
 "2026-12-11":[
 "15h30",
 "20h50"
@@ -200,11 +190,8 @@ null,
 [
 "par",
 "VF",
-"jeu 18h10 · ven 13h45, 19h · lun 13h40 · mar 13h45",
+"ven 13h45, 19h · lun 13h40 · mar 13h45",
 {
-"2026-12-10":[
-"18h10"
-],
 "2026-12-11":[
 "13h45",
 "19h"
@@ -220,11 +207,8 @@ null,
 [
 "mel",
 "VF",
-"ven 13h30 · sam 13h30 · dim 13h15",
+"sam 13h30 · dim 13h15",
 {
-"2026-12-11":[
-"13h30"
-],
 "2026-12-12":[
 "13h30"
 ],
@@ -278,12 +262,8 @@ null,
 [
 "par",
 "VF",
-"jeu 13h30, 20h15 · ven 15h50, 18h15 · sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
+"ven 15h50, 18h15 · sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
 {
-"2026-12-10":[
-"13h30",
-"20h15"
-],
 "2026-12-11":[
 "15h50",
 "18h15"
@@ -368,12 +348,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 13h30, 16h · ven 13h30, 16h10 · sam 13h30, 16h · dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
+"ven 13h30, 16h10 · sam 13h30, 16h · dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
 {
-"2026-12-10":[
-"13h30",
-"16h"
-],
 "2026-12-11":[
 "13h30",
 "16h10"
@@ -447,12 +423,8 @@ null,
 [
 "par",
 "VF",
-"jeu 13h40, 20h30 · ven 13h40, 20h50 · sam 18h30 · dim 18h25 · lun 16h10, 18h · mar 13h30, 18h",
+"ven 13h40, 20h50 · sam 18h30 · dim 18h25 · lun 16h10, 18h · mar 13h30, 18h",
 {
-"2026-12-10":[
-"13h40",
-"20h30"
-],
 "2026-12-11":[
 "13h40",
 "20h50"
@@ -525,13 +497,8 @@ null,
 [
 "par",
 "VF",
-"jeu 13h30, 16h30, 19h45 · ven 13h30, 16h30, 20h45 · sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"ven 13h30, 16h30, 20h45 · sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
-"2026-12-10":[
-"13h30",
-"16h30",
-"19h45"
-],
 "2026-12-11":[
 "13h30",
 "16h30",
@@ -616,13 +583,8 @@ null,
 [
 "par",
 "VF",
-"jeu 13h40, 16h, 20h10 · ven 13h30, 16h, 18h20 · sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"ven 13h30, 16h, 18h20 · sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
-"2026-12-10":[
-"13h40",
-"16h",
-"20h10"
-],
 "2026-12-11":[
 "13h30",
 "16h",
@@ -707,12 +669,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 13h30, 20h · ven 16h · sam 20h · dim 13h40 · lun 13h30 · mar 15h50",
+"ven 16h · sam 20h · dim 13h40 · lun 13h30 · mar 15h50",
 {
-"2026-12-10":[
-"13h30",
-"20h"
-],
 "2026-12-11":[
 "16h"
 ],
@@ -775,11 +733,8 @@ null,
 [
 "par",
 "VF",
-"jeu 13h40 · ven 13h45 · sam 18h30 · dim 10h50, 18h45 · lun 20h30 · mar 15h50",
+"ven 13h45 · sam 18h30 · dim 10h50, 18h45 · lun 20h30 · mar 15h50",
 {
-"2026-12-10":[
-"13h40"
-],
 "2026-12-11":[
 "13h45"
 ],
@@ -898,12 +853,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 18h, 20h05 · ven 16h, 18h · sam 17h45 · dim 18h · lun 16h, 18h10 · mar 13h30, 16h15",
+"ven 16h, 18h · sam 17h45 · dim 18h · lun 16h, 18h10 · mar 13h30, 16h15",
 {
-"2026-12-10":[
-"18h",
-"20h05"
-],
 "2026-12-11":[
 "16h",
 "18h"
@@ -1000,11 +951,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 18h10 · ven 18h20, 20h15 · sam 18h15, 20h15 · dim 16h, 18h · lun 18h · mar 18h20",
+"ven 18h20, 20h15 · sam 18h15, 20h15 · dim 16h, 18h · lun 18h · mar 18h20",
 {
-"2026-12-10":[
-"18h10"
-],
 "2026-12-11":[
 "18h20",
 "20h15"
@@ -1078,11 +1026,8 @@ null,
 [
 "erm",
 "VF",
-"jeu → mar : 18h10",
+"ven → mar : 18h10",
 {
-"2026-12-10":[
-"18h10"
-],
 "2026-12-11":[
 "18h10"
 ],
@@ -1120,11 +1065,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 15h50 · ven 15h50, 20h05 · sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
+"ven 15h50, 20h05 · sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
 {
-"2026-12-10":[
-"15h50"
-],
 "2026-12-11":[
 "15h50",
 "20h05"
@@ -1165,12 +1107,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 16h, 20h15 · ven 13h45, 20h20 · sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
+"ven 13h45, 20h20 · sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
 {
-"2026-12-10":[
-"16h",
-"20h15"
-],
 "2026-12-11":[
 "13h45",
 "20h20"
@@ -1273,11 +1211,8 @@ null,
 [
 "mel",
 "VF",
-"jeu 13h30 · ven 17h50 · sam 21h10 · dim 18h30 · lun 13h40",
+"ven 17h50 · sam 21h10 · dim 18h30 · lun 13h40",
 {
-"2026-12-10":[
-"13h30"
-],
 "2026-12-11":[
 "17h50"
 ],
@@ -1426,12 +1361,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 13h30, 19h50 · ven 13h30, 19h40 · sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
+"ven 13h30, 19h40 · sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
 {
-"2026-12-10":[
-"13h30",
-"19h50"
-],
 "2026-12-11":[
 "13h30",
 "19h40"
@@ -1540,11 +1471,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 15h50 · ven 16h · sam 15h50 · dim 15h45 · lun 20h · mar 13h45",
+"ven 16h · sam 15h50 · dim 15h45 · lun 20h · mar 13h45",
 {
-"2026-12-10":[
-"15h50"
-],
 "2026-12-11":[
 "16h"
 ],
@@ -1598,33 +1526,6 @@ null,
 "Nicolas Wadimoff",
 "",
 "Profondément émouvant et d’une force tranquille, ce film poignant traite de la perte au milieu de l'enfer et de la préservation de l’identité dans les moments sombres. Une carte dessinée à la craie, esquissée, les contours de Gaza et rien d’autre que des mots : neuf réfugiés palestiniens racontent leur vie dans la bande de Gaza avant la guerre et avant leur fuite de cet enfer. Ils parlent de leur profond attachement à leur patrie, Gaza, à leur famille et à leurs amis. Leur ancienne vie est réduite en cendres. En partageant leurs expériences dans le cadre de conversations, les réfugiés se retrouvent eux-mêmes et renouent avec la vie. Ils ne sont plus des fantômes."
-],
-[
-"Retour au collège",
-"Documentaire",
-"1h25",
-"https://images.monnaie-services.com/movie_poster/120/FRMR3YP/0C7N7FW0.webp",
-"1000039641",
-[
-[
-"erm",
-"VF",
-"jeu 20h",
-{
-"2026-12-10":[
-"20h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=eSpSurB_V_w",
-"Bande-annonce",
-3.9,
-39,
-"Antoine Fromental",
-"",
-"Au collège Auguste Renoir, deux élèves de 3ème risquent de passer devant le conseil de discipline. Sarah, c’est pour une histoire de tipex qui s’est terminée en bagarre dans la salle de classe. Quant à Yasmine, sa prof d’arts plastiques est à bout après que la jeune fille l’a traitée de « bipolaire ». Autour de monsieur Comès, le principal haut en couleur qui s’apprête à prendre sa retraite, l’équipe pédagogique se démène pour trouver une solution."
 ],
 [
 "Rocky",
@@ -1711,12 +1612,8 @@ null,
 [
 "erm",
 "VF",
-"jeu 13h30, 18h · ven 13h30 · sam 13h30 · dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
+"ven 13h30 · sam 13h30 · dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
 {
-"2026-12-10":[
-"13h30",
-"18h"
-],
 "2026-12-11":[
 "13h30"
 ],
@@ -1756,11 +1653,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 16h · ven 20h05 · sam 16h · dim 20h05 · lun 20h05 · mar 20h05",
+"ven 20h05 · sam 16h · dim 20h05 · lun 20h05 · mar 20h05",
 {
-"2026-12-10":[
-"16h"
-],
 "2026-12-11":[
 "20h05"
 ],
@@ -1846,11 +1740,8 @@ null,
 [
 "erm",
 "VO",
-"jeu 13h30 · ven 13h30 · sam 13h30 · dim 13h30 · lun 13h40",
+"ven 13h30 · sam 13h30 · dim 13h30 · lun 13h40",
 {
-"2026-12-10":[
-"13h30"
-],
 "2026-12-11":[
 "13h30"
 ],
@@ -1885,11 +1776,8 @@ null,
 [
 "par",
 "VO",
-"jeu 16h30 · ven 20h30 · sam 20h30 · lun 19h20",
+"ven 20h30 · sam 20h30 · lun 19h20",
 {
-"2026-12-10":[
-"16h30"
-],
 "2026-12-11":[
 "20h30"
 ],
@@ -1920,11 +1808,8 @@ null,
 [
 "mel",
 "VO",
-"jeu 19h15 · lun 19h15",
+"lun 19h15",
 {
-"2026-12-10":[
-"19h15"
-],
 "2026-12-14":[
 "19h15"
 ]
@@ -1948,7 +1833,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
 3.9,
-16,
+18,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 "C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…"
@@ -1963,13 +1848,8 @@ null,
 [
 "par",
 "VF",
-"jeu 15h50, 18h, 20h10 · ven 16h15, 18h20, 20h30 · sam 13h30, 16h, 18h20, 20h30 · dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
+"ven 16h15, 18h20, 20h30 · sam 13h30, 16h, 18h20, 20h30 · dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
 {
-"2026-12-10":[
-"15h50",
-"18h",
-"20h10"
-],
 "2026-12-11":[
 "16h15",
 "18h20",
@@ -2001,13 +1881,8 @@ null,
 [
 "mel",
 "VF",
-"jeu 13h30, 16h10, 20h · ven 16h10, 18h40, 20h50 · sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"ven 16h10, 18h40, 20h50 · sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
 {
-"2026-12-10":[
-"13h30",
-"16h10",
-"20h"
-],
 "2026-12-11":[
 "16h10",
 "18h40",
@@ -2092,13 +1967,8 @@ null,
 [
 "par",
 "VF",
-"jeu 13h30, 15h50, 18h10 · ven 13h30, 15h50, 18h10 · sam 13h30, 16h, 18h10 · dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
+"ven 13h30, 15h50, 18h10 · sam 13h30, 16h, 18h10 · dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
 {
-"2026-12-10":[
-"13h30",
-"15h50",
-"18h10"
-],
 "2026-12-11":[
 "13h30",
 "15h50",
@@ -2129,12 +1999,8 @@ null,
 [
 "mel",
 "VF",
-"jeu 13h45, 16h30 · ven 13h45, 15h30, 18h15 · sam 13h45, 15h30, 18h15 · dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
+"ven 13h45, 15h30, 18h15 · sam 13h45, 15h30, 18h15 · dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
 {
-"2026-12-10":[
-"13h45",
-"16h30"
-],
 "2026-12-11":[
 "13h45",
 "15h30",
@@ -2372,6 +2238,7 @@ null,
 "269068",
 [
 "par",
+"mel",
 "alt"
 ],
 "2026-12-16",
@@ -3412,7 +3279,7 @@ null,
 "Dragons 2",
 "Aventure, Fantastique",
 "",
-"",
+"https://all.web.img.acsta.net/img/92/21/9221e66166a4425a31bef107bbc072da.jpg",
 "1000022350",
 [
 "alt"
