@@ -27,7 +27,7 @@ Animation, Aventure, Familial, Comédie, Fantastique
 Changer l'eau des fleurs
 Drame
 Claude
-Comédie, Familial
+Comédie, Familial, Drame
 Astérix : Le Royaume de Nubie
 Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique
 Mon beau-père, ma belle-fille et moi
@@ -47,18 +47,19 @@ Fantastique, Action, Aventure, Science-Fiction, Horreur
 La La Land
 Romance, Comédie, Comédie Musicale, Musique, Drame, Musical
 À L'AFFICHE AUJOURD'HUI
-Il faut brûler Maman
+Spider-Man: "Brand New" Brand New Day
 Tout public
 •
-(1h22)
+(2h37)
 •
-Comédie, Drame
+Fantastique, Action, Aventure, Science-Fiction, Horreur
 Synopsis
-Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler maman ?
+C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…
+Lire la suite
 Réalisateur
-Albert Dupontel
+Destin Daniel Cretton
 Acteurs
-Louise Coldefy, Julia Piaton, Artus, Albert Dupontel, Johann Dionnet
+Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon
 Infos & Réservations
 PROGRAMME
 Cinéparadis

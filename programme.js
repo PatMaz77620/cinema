@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du mercredi 9 décembre au mardi 15 décembre 2026",
-"maj":"mercredi 9 décembre 2026 à 19h59",
+"semaine":"Du jeudi 10 décembre au mardi 15 décembre 2026",
+"maj":"jeudi 10 décembre 2026 à 03h59",
 "note":"",
 "films":[
 [
@@ -41,11 +41,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mer 19h30 · jeu 16h · ven 20h30 · sam 16h · dim 10h30, 18h35 · lun 19h30 · mar 16h",
+"jeu 16h · ven 20h30 · sam 16h · dim 10h30, 18h35 · lun 19h30 · mar 16h",
 {
-"2026-12-09":[
-"19h30"
-],
 "2026-12-10":[
 "16h"
 ],
@@ -70,11 +67,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mer 19h15 · jeu 15h30, 19h20 · ven 15h30, 20h50 · sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"jeu 15h30, 19h20 · ven 15h30, 20h50 · sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
 {
-"2026-12-09":[
-"19h15"
-],
 "2026-12-10":[
 "15h30",
 "19h20"
@@ -105,12 +99,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h20, 20h · jeu 14h, 17h, 20h · ven 14h20, 17h30, 20h40 · sam 14h, 16h, 20h40 · dim 10h45, 16h30, 19h30 · lun 14h, 17h, 20h · mar 14h, 18h, 20h30",
+"jeu 14h, 17h, 20h · ven 14h20, 17h30, 20h40 · sam 14h, 16h, 20h40 · dim 10h45, 16h30, 19h30 · lun 14h, 17h, 20h · mar 14h, 18h, 20h30",
 {
-"2026-12-09":[
-"14h20",
-"20h"
-],
 "2026-12-10":[
 "14h",
 "17h",
@@ -210,11 +200,8 @@ null,
 [
 "par",
 "VF",
-"mer 20h20 · jeu 18h10 · ven 13h45, 19h · lun 13h40 · mar 13h45",
+"jeu 18h10 · ven 13h45, 19h · lun 13h40 · mar 13h45",
 {
-"2026-12-09":[
-"20h20"
-],
 "2026-12-10":[
 "18h10"
 ],
@@ -249,11 +236,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h20 · jeu 20h50 · ven 16h40 · sam 16h30 · dim 18h30 · lun 18h30 · mar 21h",
+"jeu 20h50 · ven 16h40 · sam 16h30 · dim 18h30 · lun 18h30 · mar 21h",
 {
-"2026-12-09":[
-"16h20"
-],
 "2026-12-10":[
 "20h50"
 ],
@@ -294,11 +278,8 @@ null,
 [
 "par",
 "VF",
-"mer 20h15 · jeu 13h30, 20h15 · ven 15h50, 18h15 · sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
+"jeu 13h30, 20h15 · ven 15h50, 18h15 · sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
 {
-"2026-12-09":[
-"20h15"
-],
 "2026-12-10":[
 "13h30",
 "20h15"
@@ -339,12 +320,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h20, 20h40 · jeu 16h15, 20h50 · ven 14h10, 16h20 · sam 16h20, 21h · dim 14h10, 18h20 · lun 16h20, 20h40 · mar 14h20, 18h30",
+"jeu 16h15, 20h50 · ven 14h10, 16h20 · sam 16h20, 21h · dim 14h10, 18h20 · lun 16h20, 20h40 · mar 14h20, 18h30",
 {
-"2026-12-09":[
-"16h20",
-"20h40"
-],
 "2026-12-10":[
 "16h15",
 "20h50"
@@ -421,11 +398,8 @@ null,
 [
 "alt",
 "VF",
-"mer 20h40 · lun 14h",
+"lun 14h",
 {
-"2026-12-09":[
-"20h40"
-],
 "2026-12-14":[
 "14h"
 ]
@@ -502,11 +476,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h20 · jeu 14h20, 16h30 · ven 14h20, 16h40 · sam 14h, 21h10 · dim 11h10, 14h10 · lun 14h20, 20h50 · mar 14h20, 16h, 18h30",
+"jeu 14h20, 16h30 · ven 14h20, 16h40 · sam 14h, 21h10 · dim 11h10, 14h10 · lun 14h20, 20h50 · mar 14h20, 16h, 18h30",
 {
-"2026-12-09":[
-"16h20"
-],
 "2026-12-10":[
 "14h20",
 "16h30"
@@ -554,11 +525,8 @@ null,
 [
 "par",
 "VF",
-"mer 19h45 · jeu 13h30, 16h30, 19h45 · ven 13h30, 16h30, 20h45 · sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"jeu 13h30, 16h30, 19h45 · ven 13h30, 16h30, 20h45 · sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
-"2026-12-09":[
-"19h45"
-],
 "2026-12-10":[
 "13h30",
 "16h30",
@@ -594,13 +562,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h, 18h10, 20h30 · jeu 14h, 16h, 20h30 · ven 14h, 16h, 20h50 · sam 14h, 18h20, 20h50 · dim 16h, 18h, 20h10 · lun 14h, 16h, 20h30 · mar 14h, 16h, 20h50",
+"jeu 14h, 16h, 20h30 · ven 14h, 16h, 20h50 · sam 14h, 18h20, 20h50 · dim 16h, 18h, 20h10 · lun 14h, 16h, 20h30 · mar 14h, 16h, 20h50",
 {
-"2026-12-09":[
-"14h",
-"18h10",
-"20h30"
-],
 "2026-12-10":[
 "14h",
 "16h",
@@ -653,11 +616,8 @@ null,
 [
 "par",
 "VF",
-"mer 20h10 · jeu 13h40, 16h, 20h10 · ven 13h30, 16h, 18h20 · sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"jeu 13h40, 16h, 20h10 · ven 13h30, 16h, 18h20 · sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
-"2026-12-09":[
-"20h10"
-],
 "2026-12-10":[
 "13h40",
 "16h",
@@ -693,13 +653,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h30, 18h30, 20h50 · jeu 14h, 16h30, 20h40 · ven 14h, 16h30, 21h · sam 14h10, 17h, 19h · dim 14h20, 16h20, 20h30 · lun 16h15, 18h30, 20h50 · mar 16h10, 18h40, 21h",
+"jeu 14h, 16h30, 20h40 · ven 14h, 16h30, 21h · sam 14h10, 17h, 19h · dim 14h20, 16h20, 20h30 · lun 16h15, 18h30, 20h50 · mar 16h10, 18h40, 21h",
 {
-"2026-12-09":[
-"16h30",
-"18h30",
-"20h50"
-],
 "2026-12-10":[
 "14h",
 "16h30",
@@ -752,11 +707,8 @@ null,
 [
 "erm",
 "VF",
-"mer 20h · jeu 13h30, 20h · ven 16h · sam 20h · dim 13h40 · lun 13h30 · mar 15h50",
+"jeu 13h30, 20h · ven 16h · sam 20h · dim 13h40 · lun 13h30 · mar 15h50",
 {
-"2026-12-09":[
-"20h"
-],
 "2026-12-10":[
 "13h30",
 "20h"
@@ -781,11 +733,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h10 · jeu 16h20 · ven 14h20 · sam 14h20 · dim 14h10 · lun 14h10 · mar 16h20",
+"jeu 16h20 · ven 14h20 · sam 14h20 · dim 14h10 · lun 14h10 · mar 16h20",
 {
-"2026-12-09":[
-"14h10"
-],
 "2026-12-10":[
 "16h20"
 ],
@@ -852,11 +801,8 @@ null,
 [
 "alt",
 "VF",
-"mer 18h · jeu 14h20 · ven 21h10 · sam 19h · dim 16h20 · lun 18h30 · mar 16h30",
+"jeu 14h20 · ven 21h10 · sam 19h · dim 16h20 · lun 18h30 · mar 16h30",
 {
-"2026-12-09":[
-"18h"
-],
 "2026-12-10":[
 "14h20"
 ],
@@ -910,11 +856,8 @@ null,
 [
 "alt",
 "VF",
-"mer 20h50 · jeu 20h50 · ven 16h10 · sam 17h30 · dim 20h20 · lun 16h15 · mar 17h",
+"jeu 20h50 · ven 16h10 · sam 17h30 · dim 20h20 · lun 16h15 · mar 17h",
 {
-"2026-12-09":[
-"20h50"
-],
 "2026-12-10":[
 "20h50"
 ],
@@ -984,11 +927,8 @@ null,
 [
 "alt",
 "VF",
-"mer 18h30 · jeu 14h10 · ven 18h40 · sam 21h · dim 11h, 16h20 · lun 16h20 · mar 14h10",
+"jeu 14h10 · ven 18h40 · sam 21h · dim 11h, 16h20 · lun 16h20 · mar 14h10",
 {
-"2026-12-09":[
-"18h30"
-],
 "2026-12-10":[
 "14h10"
 ],
@@ -1105,11 +1045,8 @@ null,
 [
 "alt",
 "VF",
-"mer 20h50 · dim 20h20 · lun 16h10 · mar 14h10",
+"dim 20h20 · lun 16h10 · mar 14h10",
 {
-"2026-12-09":[
-"20h50"
-],
 "2026-12-13":[
 "20h20"
 ],
@@ -1126,7 +1063,7 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/10/08/10/54/20645138_hd_013.mp4",
 "Bande-annonce",
 4.0,
-473,
+478,
 "Khalil Cherti",
 "Nina Meurisse, Sofian Khammes, Maria de Medeiros",
 "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…"
@@ -1183,11 +1120,8 @@ null,
 [
 "erm",
 "VO",
-"mer 20h · jeu 15h50 · ven 15h50, 20h05 · sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
+"jeu 15h50 · ven 15h50, 20h05 · sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
 {
-"2026-12-09":[
-"20h"
-],
 "2026-12-10":[
 "15h50"
 ],
@@ -1231,11 +1165,8 @@ null,
 [
 "erm",
 "VO",
-"mer 20h15 · jeu 16h, 20h15 · ven 13h45, 20h20 · sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
+"jeu 16h, 20h15 · ven 13h45, 20h20 · sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
 {
-"2026-12-09":[
-"20h15"
-],
 "2026-12-10":[
 "16h",
 "20h15"
@@ -1327,7 +1258,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20642785&cfilm=1000033620.html",
 "Bande-annonce VOSTFR",
 3.9,
-322,
+324,
 "Alexander Murphy",
 "Lisa O'Reilly",
 "Le long d'une route oubliée, la famille O'Reilly vit dans une vieille caravane échouée au milieu des champs. Pa, Lisa et leurs dix enfants traversent les saisons dans ce fragile château de tôle, héritiers d'un mode de vie en sursis. Menacés d'expulsion, leur équilibre de fortune vacille mais ils résistent, fidèles à leurs traditions. Les enfants rient, les chiens aboient, la caravane tient encore, mais pour combien de temps ?"
@@ -1342,11 +1273,8 @@ null,
 [
 "mel",
 "VF",
-"mer 19h30 · jeu 13h30 · ven 17h50 · sam 21h10 · dim 18h30 · lun 13h40",
+"jeu 13h30 · ven 17h50 · sam 21h10 · dim 18h30 · lun 13h40",
 {
-"2026-12-09":[
-"19h30"
-],
 "2026-12-10":[
 "13h30"
 ],
@@ -1396,7 +1324,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=19566461&cfilm=229490.html",
 "Bande-annonce VF",
 4.2,
-39245,
+39272,
 "Damien Chazelle",
 "Ryan Gosling, Emma Stone, John Legend",
 "Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspirent…Le destin va réunir ces doux rêveurs, mais leur coup de foudre résistera-t-il aux tentations, aux déceptions, et à la vie trépidante d’Hollywood ?"
@@ -1444,11 +1372,8 @@ null,
 [
 "alt",
 "VO",
-"mer 18h10 · dim 20h30",
+"dim 20h30",
 {
-"2026-12-09":[
-"18h10"
-],
 "2026-12-13":[
 "20h30"
 ]
@@ -1501,11 +1426,8 @@ null,
 [
 "erm",
 "VF",
-"mer 19h50 · jeu 13h30, 19h50 · ven 13h30, 19h40 · sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
+"jeu 13h30, 19h50 · ven 13h30, 19h40 · sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
 {
-"2026-12-09":[
-"19h50"
-],
 "2026-12-10":[
 "13h30",
 "19h50"
@@ -1572,8 +1494,8 @@ null,
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20643088&cfilm=1000043220.html",
 "Bande-annonce VOSTFR",
-3.6,
-192,
+3.7,
+195,
 "Gessica Généus",
 "Gessica Généus, Béonard Monteau, Edouard Baptiste",
 "À Jacmel, en Haïti, la mer, les églises et les esprits façonnent la vie. Marie Madeleine est une femme libre. Elle vit de la prostitution et traverse les nuits sans se soumettre aux règles de ceux qui sauvent les âmes. Sa route croise celle de Joseph, un jeune évangéliste. Une relation se noue entre ces deux êtres que tout oppose. Alors que Joseph vacille dans sa foi, Marie Madeleine l’entraîne vers un monde dans lequel désir et quête de liberté ouvrent un espace où tout peut être réinventé."
@@ -1588,11 +1510,8 @@ null,
 [
 "alt",
 "VF",
-"mer 20h30 · jeu 14h20 · dim 18h30",
+"jeu 14h20 · dim 18h30",
 {
-"2026-12-09":[
-"20h30"
-],
 "2026-12-10":[
 "14h20"
 ],
@@ -1750,11 +1669,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h · jeu 18h30 · ven 18h40 · sam 21h10 · dim 14h · lun 18h20 · mar 20h50",
+"jeu 18h30 · ven 18h40 · sam 21h10 · dim 14h · lun 18h20 · mar 20h50",
 {
-"2026-12-09":[
-"14h"
-],
 "2026-12-10":[
 "18h30"
 ],
@@ -1882,12 +1798,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h10, 20h40 · jeu 18h30, 20h50 · ven 18h40, 21h10 · sam 14h10, 18h30 · dim 18h20, 20h30 · lun 16h20, 18h30 · mar 16h10, 21h",
+"jeu 18h30, 20h50 · ven 18h40, 21h10 · sam 14h10, 18h30 · dim 18h20, 20h30 · lun 16h20, 18h30 · mar 16h10, 21h",
 {
-"2026-12-09":[
-"14h10",
-"20h40"
-],
 "2026-12-10":[
 "18h30",
 "20h50"
@@ -2089,11 +2001,8 @@ null,
 [
 "mel",
 "VF",
-"mer 20h · jeu 13h30, 16h10, 20h · ven 16h10, 18h40, 20h50 · sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"jeu 13h30, 16h10, 20h · ven 16h10, 18h40, 20h50 · sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
 {
-"2026-12-09":[
-"20h"
-],
 "2026-12-10":[
 "13h30",
 "16h10",
@@ -2129,13 +2038,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h10, 16h30, 18h20 · jeu 14h10, 18h30 · ven 14h10, 18h30, 21h · sam 14h10, 16h30, 18h30, 21h · dim 11h10, 14h10, 16h10, 18h30 · lun 14h10, 16h30 · mar 14h10, 16h30, 18h30",
+"jeu 14h10, 18h30 · ven 14h10, 18h30, 21h · sam 14h10, 16h30, 18h30, 21h · dim 11h10, 14h10, 16h10, 18h30 · lun 14h10, 16h30 · mar 14h10, 16h30, 18h30",
 {
-"2026-12-09":[
-"14h10",
-"16h30",
-"18h20"
-],
 "2026-12-10":[
 "14h10",
 "18h30"
@@ -2259,13 +2163,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h20, 16h, 18h30 · jeu 16h, 18h30 · ven 14h, 16h30, 18h30 · sam 14h10, 16h20, 18h45, 21h · dim 11h10, 14h, 16h, 18h · lun 14h10, 18h20 · mar 14h, 16h, 18h30",
+"jeu 16h, 18h30 · ven 14h, 16h30, 18h30 · sam 14h10, 16h20, 18h45, 21h · dim 11h10, 14h, 16h, 18h · lun 14h10, 18h20 · mar 14h, 16h, 18h30",
 {
-"2026-12-09":[
-"14h20",
-"16h",
-"18h30"
-],
 "2026-12-10":[
 "16h",
 "18h30"
@@ -2331,11 +2230,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h30 · sam 16h · dim 11h10, 16h30",
+"sam 16h · dim 11h10, 16h30",
 {
-"2026-12-09":[
-"16h30"
-],
 "2026-12-12":[
 "16h"
 ],
@@ -2381,13 +2277,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h, 16h15, 18h10 · jeu 16h · ven 16h, 18h20 · sam 14h, 16h, 18h30 · dim 11h, 14h, 16h15 · lun 18h10 · mar 18h10",
+"jeu 16h · ven 16h, 18h20 · sam 14h, 16h, 18h30 · dim 11h, 14h, 16h15 · lun 18h10 · mar 18h10",
 {
-"2026-12-09":[
-"14h",
-"16h15",
-"18h10"
-],
 "2026-12-10":[
 "16h"
 ],
@@ -2433,12 +2324,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h, 18h10 · jeu 18h10, 20h30 · ven 14h, 18h20 · sam 16h15, 20h50 · dim 10h50, 14h · lun 18h, 20h30 · mar 18h, 20h40",
+"jeu 18h10, 20h30 · ven 14h, 18h20 · sam 16h15, 20h50 · dim 10h50, 14h · lun 18h, 20h30 · mar 18h, 20h40",
 {
-"2026-12-09":[
-"14h",
-"18h10"
-],
 "2026-12-10":[
 "18h10",
 "20h30"
@@ -2578,7 +2465,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.1,
-4521,
+4538,
 "James Vanderbilt",
 "Russell Crowe, Rami Malek, Richard E. Grant",
 "1945. Il est temps d’instruire le procès du régime nazi à Nuremberg. Le psychiatre américain Douglas Kelley doit évaluer la santé mentale des dignitaires du IIIᵉ Reich. Face au manipulateur Hermann Göring, il se retrouve pris dans un rapport de force. S'ouvre alors un duel avec le mal absolu."
