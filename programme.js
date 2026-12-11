@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du vendredi 11 décembre au mardi 15 décembre 2026",
-"maj":"vendredi 11 décembre 2026 à 13h40",
+"maj":"vendredi 11 décembre 2026 à 22h59",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 15h40 · sam 20h30 · dim 16h · lun 16h · mar 19h30",
+"sam 20h30 · dim 16h · lun 16h · mar 19h30",
 {
-"2026-12-11":[
-"15h40"
-],
 "2026-12-12":[
 "20h30"
 ],
@@ -38,11 +35,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"ven 20h30 · sam 16h · dim 10h30, 18h35 · lun 19h30 · mar 16h",
+"sam 16h · dim 10h30, 18h35 · lun 19h30 · mar 16h",
 {
-"2026-12-11":[
-"20h30"
-],
 "2026-12-12":[
 "16h"
 ],
@@ -61,12 +55,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 15h30, 20h50 · sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
 {
-"2026-12-11":[
-"15h30",
-"20h50"
-],
 "2026-12-12":[
 "15h30",
 "18h",
@@ -185,12 +175,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h45, 19h · lun 13h40 · mar 13h45",
+"lun 13h40 · mar 13h45",
 {
-"2026-12-11":[
-"13h45",
-"19h"
-],
 "2026-12-14":[
 "13h40"
 ],
@@ -254,12 +240,8 @@ null,
 [
 "par",
 "VF",
-"ven 15h50, 18h15 · sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
+"sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
 {
-"2026-12-11":[
-"15h50",
-"18h15"
-],
 "2026-12-12":[
 "13h30",
 "21h"
@@ -336,12 +318,8 @@ null,
 [
 "erm",
 "VO",
-"ven 13h30, 16h10 · sam 13h30, 16h · dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
+"sam 13h30, 16h · dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
 {
-"2026-12-11":[
-"13h30",
-"16h10"
-],
 "2026-12-12":[
 "13h30",
 "16h"
@@ -408,12 +386,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h40, 20h50 · sam 18h30 · dim 18h25 · lun 16h10, 18h · mar 13h30, 18h",
+"sam 18h30 · dim 18h25 · lun 16h10, 18h · mar 13h30, 18h",
 {
-"2026-12-11":[
-"13h40",
-"20h50"
-],
 "2026-12-12":[
 "18h30"
 ],
@@ -478,13 +452,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h30, 16h30, 20h45 · sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
-"2026-12-11":[
-"13h30",
-"16h30",
-"20h45"
-],
 "2026-12-12":[
 "13h30",
 "16h20",
@@ -559,13 +528,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h30, 16h, 18h20 · sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
-"2026-12-11":[
-"13h30",
-"16h",
-"18h20"
-],
 "2026-12-12":[
 "13h30",
 "16h",
@@ -640,11 +604,8 @@ null,
 [
 "erm",
 "VF",
-"ven 16h · sam 20h · dim 13h40 · lun 13h30 · mar 15h50",
+"sam 20h · dim 13h40 · lun 13h30 · mar 15h50",
 {
-"2026-12-11":[
-"16h"
-],
 "2026-12-12":[
 "20h"
 ],
@@ -701,11 +662,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h45 · sam 18h30 · dim 10h50, 18h45 · lun 20h30 · mar 15h50",
+"sam 18h30 · dim 10h50, 18h45 · lun 20h30 · mar 15h50",
 {
-"2026-12-11":[
-"13h45"
-],
 "2026-12-12":[
 "18h30"
 ],
@@ -763,11 +721,8 @@ null,
 [
 "erm",
 "VF",
-"ven 18h30 · dim 18h",
+"dim 18h",
 {
-"2026-12-11":[
-"18h30"
-],
 "2026-12-13":[
 "18h"
 ]
@@ -815,12 +770,8 @@ null,
 [
 "erm",
 "VF",
-"ven 16h, 18h · sam 17h45 · dim 18h · lun 16h, 18h10 · mar 13h30, 16h15",
+"sam 17h45 · dim 18h · lun 16h, 18h10 · mar 13h30, 16h15",
 {
-"2026-12-11":[
-"16h",
-"18h"
-],
 "2026-12-12":[
 "17h45"
 ],
@@ -910,12 +861,8 @@ null,
 [
 "erm",
 "VF",
-"ven 18h20, 20h15 · sam 18h15, 20h15 · dim 16h, 18h · lun 18h · mar 18h20",
+"sam 18h15, 20h15 · dim 16h, 18h · lun 18h · mar 18h20",
 {
-"2026-12-11":[
-"18h20",
-"20h15"
-],
 "2026-12-12":[
 "18h15",
 "20h15"
@@ -985,11 +932,8 @@ null,
 [
 "erm",
 "VF",
-"ven → mar : 18h10",
+"sam → mar : 18h10",
 {
-"2026-12-11":[
-"18h10"
-],
 "2026-12-12":[
 "18h10"
 ],
@@ -1024,12 +968,8 @@ null,
 [
 "erm",
 "VO",
-"ven 15h50, 20h05 · sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
+"sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
 {
-"2026-12-11":[
-"15h50",
-"20h05"
-],
 "2026-12-12":[
 "13h40",
 "20h"
@@ -1066,12 +1006,8 @@ null,
 [
 "erm",
 "VO",
-"ven 13h45, 20h20 · sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
+"sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
 {
-"2026-12-11":[
-"13h45",
-"20h20"
-],
 "2026-12-12":[
 "13h45",
 "20h15"
@@ -1167,11 +1103,8 @@ null,
 [
 "mel",
 "VF",
-"ven 17h50 · sam 21h10 · dim 18h30 · lun 13h40",
+"sam 21h10 · dim 18h30 · lun 13h40",
 {
-"2026-12-11":[
-"17h50"
-],
 "2026-12-12":[
 "21h10"
 ],
@@ -1192,33 +1125,6 @@ null,
 "Guillaume Canet",
 "Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
 "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
-],
-[
-"La La Land",
-"Romance, Comédie, Comédie musicale, Musique, Drame, Musical",
-"2h08",
-"https://images.monnaie-services.com/movie_poster/120/FRV8JNO/UC8UV05C.webp",
-"229490",
-[
-[
-"par",
-"VO",
-"ven 21h",
-{
-"2026-12-11":[
-"21h"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=19566461&cfilm=229490.html",
-"Bande-annonce VF",
-4.2,
-39272,
-"Damien Chazelle",
-"Ryan Gosling, Emma Stone, John Legend",
-"Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspirent…Le destin va réunir ces doux rêveurs, mais leur coup de foudre résistera-t-il aux tentations, aux déceptions, et à la vie trépidante d’Hollywood ?"
 ],
 [
 "La Maison de nos rêves",
@@ -1314,12 +1220,8 @@ null,
 [
 "erm",
 "VF",
-"ven 13h30, 19h40 · sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
+"sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
 {
-"2026-12-11":[
-"13h30",
-"19h40"
-],
 "2026-12-12":[
 "15h40",
 "19h50"
@@ -1418,11 +1320,8 @@ null,
 [
 "erm",
 "VO",
-"ven 16h · sam 15h50 · dim 15h45 · lun 20h · mar 13h45",
+"sam 15h50 · dim 15h45 · lun 20h · mar 13h45",
 {
-"2026-12-11":[
-"16h"
-],
 "2026-12-12":[
 "15h50"
 ],
@@ -1529,11 +1428,8 @@ null,
 [
 "erm",
 "VF",
-"ven 13h30 · sam 13h30 · dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
+"sam 13h30 · dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
 {
-"2026-12-11":[
-"13h30"
-],
 "2026-12-12":[
 "13h30"
 ],
@@ -1570,11 +1466,8 @@ null,
 [
 "erm",
 "VO",
-"ven 20h05 · sam 16h · dim 20h05 · lun 20h05 · mar 20h05",
+"sam 16h · dim 20h05 · lun 20h05 · mar 20h05",
 {
-"2026-12-11":[
-"20h05"
-],
 "2026-12-12":[
 "16h"
 ],
@@ -1653,11 +1546,8 @@ null,
 [
 "erm",
 "VO",
-"ven 13h30 · sam 13h30 · dim 13h30 · lun 13h40",
+"sam 13h30 · dim 13h30 · lun 13h40",
 {
-"2026-12-11":[
-"13h30"
-],
 "2026-12-12":[
 "13h30"
 ],
@@ -1689,11 +1579,8 @@ null,
 [
 "par",
 "VO",
-"ven 20h30 · sam 20h30 · lun 19h20",
+"sam 20h30 · lun 19h20",
 {
-"2026-12-11":[
-"20h30"
-],
 "2026-12-12":[
 "20h30"
 ],
@@ -1705,11 +1592,8 @@ null,
 [
 "mel",
 "VF",
-"ven 20h45 · sam 20h45 · dim 18h15",
+"sam 20h45 · dim 18h15",
 {
-"2026-12-11":[
-"20h45"
-],
 "2026-12-12":[
 "20h45"
 ],
@@ -1746,7 +1630,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
 3.9,
-18,
+19,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 "C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…"
@@ -1761,13 +1645,8 @@ null,
 [
 "par",
 "VF",
-"ven 16h15, 18h20, 20h30 · sam 13h30, 16h, 18h20, 20h30 · dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
+"sam 13h30, 16h, 18h20, 20h30 · dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
 {
-"2026-12-11":[
-"16h15",
-"18h20",
-"20h30"
-],
 "2026-12-12":[
 "13h30",
 "16h",
@@ -1794,13 +1673,8 @@ null,
 [
 "mel",
 "VF",
-"ven 16h10, 18h40, 20h50 · sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
 {
-"2026-12-11":[
-"16h10",
-"18h40",
-"20h50"
-],
 "2026-12-12":[
 "13h30",
 "16h10",
@@ -1876,13 +1750,8 @@ null,
 [
 "par",
 "VF",
-"ven 13h30, 15h50, 18h10 · sam 13h30, 16h, 18h10 · dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
+"sam 13h30, 16h, 18h10 · dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
 {
-"2026-12-11":[
-"13h30",
-"15h50",
-"18h10"
-],
 "2026-12-12":[
 "13h30",
 "16h",
@@ -1908,13 +1777,8 @@ null,
 [
 "mel",
 "VF",
-"ven 13h45, 15h30, 18h15 · sam 13h45, 15h30, 18h15 · dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
+"sam 13h45, 15h30, 18h15 · dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
 {
-"2026-12-11":[
-"13h45",
-"15h30",
-"18h15"
-],
 "2026-12-12":[
 "13h45",
 "15h30",
