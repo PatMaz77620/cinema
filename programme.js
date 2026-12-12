@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 12 décembre au mardi 15 décembre 2026",
-"maj":"samedi 12 décembre 2026 à 13h40",
+"maj":"samedi 12 décembre 2026 à 21h46",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 20h30 · dim 16h · lun 16h · mar 19h30",
+"dim 16h · lun 16h · mar 19h30",
 {
-"2026-12-12":[
-"20h30"
-],
 "2026-12-13":[
 "16h"
 ],
@@ -35,11 +32,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 16h · dim 10h30, 18h35 · lun 19h30 · mar 16h",
+"dim 10h30, 18h35 · lun 19h30 · mar 16h",
 {
-"2026-12-12":[
-"16h"
-],
 "2026-12-13":[
 "10h30",
 "18h35"
@@ -55,11 +49,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 15h30, 18h, 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"sam 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
 {
 "2026-12-12":[
-"15h30",
-"18h",
 "20h50"
 ],
 "2026-12-13":[
@@ -183,11 +175,8 @@ null,
 [
 "mel",
 "VF",
-"sam 13h30 · dim 13h15",
+"dim 13h15",
 {
-"2026-12-12":[
-"13h30"
-],
 "2026-12-13":[
 "13h15"
 ]
@@ -232,10 +221,9 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
+"sam 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
 {
 "2026-12-12":[
-"13h30",
 "21h"
 ],
 "2026-12-13":[
@@ -306,12 +294,8 @@ null,
 [
 "erm",
 "VO",
-"sam 13h30, 16h · dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
+"dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
 {
-"2026-12-12":[
-"13h30",
-"16h"
-],
 "2026-12-13":[
 "16h",
 "19h50"
@@ -371,11 +355,8 @@ null,
 [
 "par",
 "VF",
-"sam 18h30 · dim 18h25 · lun 16h10, 18h · mar 13h30, 18h",
+"dim 18h25 · lun 16h10, 18h · mar 13h30, 18h",
 {
-"2026-12-12":[
-"18h30"
-],
 "2026-12-13":[
 "18h25"
 ],
@@ -433,11 +414,9 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 16h20, 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"sam 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
 "2026-12-12":[
-"13h30",
-"16h20",
 "20h45"
 ],
 "2026-12-13":[
@@ -504,11 +483,9 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 16h, 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"sam 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
 "2026-12-12":[
-"13h30",
-"16h",
 "21h"
 ],
 "2026-12-13":[
@@ -575,11 +552,8 @@ null,
 [
 "erm",
 "VF",
-"sam 20h · dim 13h40 · lun 13h30 · mar 15h50",
+"dim 13h40 · lun 13h30 · mar 15h50",
 {
-"2026-12-12":[
-"20h"
-],
 "2026-12-13":[
 "13h40"
 ],
@@ -630,11 +604,8 @@ null,
 [
 "par",
 "VF",
-"sam 18h30 · dim 10h50, 18h45 · lun 20h30 · mar 15h50",
+"dim 10h50, 18h45 · lun 20h30 · mar 15h50",
 {
-"2026-12-12":[
-"18h30"
-],
 "2026-12-13":[
 "10h50",
 "18h45"
@@ -732,11 +703,8 @@ null,
 [
 "erm",
 "VF",
-"sam 17h45 · dim 18h · lun 16h, 18h10 · mar 13h30, 16h15",
+"dim 18h · lun 16h, 18h10 · mar 13h30, 16h15",
 {
-"2026-12-12":[
-"17h45"
-],
 "2026-12-13":[
 "18h"
 ],
@@ -790,11 +758,8 @@ null,
 [
 "erm",
 "VF",
-"sam 18h10 · lun 13h50",
+"lun 13h50",
 {
-"2026-12-12":[
-"18h10"
-],
 "2026-12-14":[
 "13h50"
 ]
@@ -820,12 +785,8 @@ null,
 [
 "erm",
 "VF",
-"sam 18h15, 20h15 · dim 16h, 18h · lun 18h · mar 18h20",
+"dim 16h, 18h · lun 18h · mar 18h20",
 {
-"2026-12-12":[
-"18h15",
-"20h15"
-],
 "2026-12-13":[
 "16h",
 "18h"
@@ -891,11 +852,8 @@ null,
 [
 "erm",
 "VF",
-"sam → mar : 18h10",
+"dim → mar : 18h10",
 {
-"2026-12-12":[
-"18h10"
-],
 "2026-12-13":[
 "18h10"
 ],
@@ -927,12 +885,8 @@ null,
 [
 "erm",
 "VO",
-"sam 13h40, 20h · dim 15h50, 20h05 · lun 15h50 · mar 20h",
+"dim 15h50, 20h05 · lun 15h50 · mar 20h",
 {
-"2026-12-12":[
-"13h40",
-"20h"
-],
 "2026-12-13":[
 "15h50",
 "20h05"
@@ -965,12 +919,8 @@ null,
 [
 "erm",
 "VO",
-"sam 13h45, 20h15 · dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
+"dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
 {
-"2026-12-12":[
-"13h45",
-"20h15"
-],
 "2026-12-13":[
 "16h",
 "20h15"
@@ -1152,12 +1102,8 @@ null,
 [
 "erm",
 "VF",
-"sam 15h40, 19h50 · dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
+"dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
 {
-"2026-12-12":[
-"15h40",
-"19h50"
-],
 "2026-12-13":[
 "13h30",
 "19h50"
@@ -1252,11 +1198,8 @@ null,
 [
 "erm",
 "VO",
-"sam 15h50 · dim 15h45 · lun 20h · mar 13h45",
+"dim 15h45 · lun 20h · mar 13h45",
 {
-"2026-12-12":[
-"15h50"
-],
 "2026-12-13":[
 "15h45"
 ],
@@ -1354,11 +1297,8 @@ null,
 [
 "erm",
 "VF",
-"sam 13h30 · dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
+"dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
 {
-"2026-12-12":[
-"13h30"
-],
 "2026-12-13":[
 "13h30"
 ],
@@ -1392,11 +1332,8 @@ null,
 [
 "erm",
 "VO",
-"sam 16h · dim 20h05 · lun 20h05 · mar 20h05",
+"dim → mar : 20h05",
 {
-"2026-12-12":[
-"16h"
-],
 "2026-12-13":[
 "20h05"
 ],
@@ -1468,11 +1405,8 @@ null,
 [
 "erm",
 "VO",
-"sam 13h30 · dim 13h30 · lun 13h40",
+"dim 13h30 · lun 13h40",
 {
-"2026-12-12":[
-"13h30"
-],
 "2026-12-13":[
 "13h30"
 ],
@@ -1501,11 +1435,8 @@ null,
 [
 "par",
 "VO",
-"sam 20h30 · lun 19h20",
+"lun 19h20",
 {
-"2026-12-12":[
-"20h30"
-],
 "2026-12-14":[
 "19h20"
 ]
@@ -1564,14 +1495,8 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 16h, 18h20, 20h30 · dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
+"dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
 {
-"2026-12-12":[
-"13h30",
-"16h",
-"18h20",
-"20h30"
-],
 "2026-12-13":[
 "11h",
 "13h50",
@@ -1592,13 +1517,8 @@ null,
 [
 "mel",
 "VF",
-"sam 13h30, 16h10, 18h40 · dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
 {
-"2026-12-12":[
-"13h30",
-"16h10",
-"18h40"
-],
 "2026-12-13":[
 "11h10",
 "13h30",
@@ -1664,13 +1584,8 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 16h, 18h10 · dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
+"dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
 {
-"2026-12-12":[
-"13h30",
-"16h",
-"18h10"
-],
 "2026-12-13":[
 "11h",
 "13h30",
@@ -1691,13 +1606,8 @@ null,
 [
 "mel",
 "VF",
-"sam 13h45, 15h30, 18h15 · dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
+"dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
 {
-"2026-12-12":[
-"13h45",
-"15h30",
-"18h15"
-],
 "2026-12-13":[
 "11h",
 "13h45",
@@ -1761,11 +1671,8 @@ null,
 [
 "erm",
 "VF",
-"sam 16h · dim 13h50",
+"dim 13h50",
 {
-"2026-12-12":[
-"16h"
-],
 "2026-12-13":[
 "13h50"
 ]
@@ -1805,12 +1712,8 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 16h · dim 10h50, 13h30, 16h",
+"dim 10h50, 13h30, 16h",
 {
-"2026-12-12":[
-"13h30",
-"16h"
-],
 "2026-12-13":[
 "10h50",
 "13h30",
@@ -2004,7 +1907,7 @@ null,
 "Les Héros du Louvre",
 "Drame, Histoire",
 "1h45",
-"https://images.monnaie-services.com/movie_poster/120/FRFWUAT/QISX7G6X.webp",
+"https://images.monnaie-services.com/movie_poster/120/FRFWUAT/QN8W9O3Y.webp",
 "323826",
 [
 "erm"
@@ -2255,6 +2158,27 @@ null,
 "Louis Clichy",
 "Gary Clichy, Rod Paradot, Brune Moulin",
 "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
+],
+[
+"Les Chaillées de l'enfer",
+"Documentaire",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRV4ILV/19XHS4DV.webp",
+"1000040273",
+[
+"erm"
+],
+"2027-01-12",
+"20h",
+0,
+"https://www.youtube.com/watch?v=FHo55ymmwHs",
+"Bande-annonce",
+1,
+4.1,
+93,
+"Léo Boudet",
+"",
+"Dans le domaine mythique de la vigneronne Christine Vernay, des femmes et des hommes travaillent au rythme des saisons les pentes escarpées de la Côte-Rôtie et du Condrieu. Ensemble et à la force leurs bras, ils luttent pour préserver ce vignoble d’exception, désormais confronté aux bouleversements climatiques."
 ],
 [
 "Le Faux Soir",
@@ -2683,6 +2607,27 @@ null,
 "Vincent, stéphanois utopiste mais habitué aux galères, se retrouve endetté après une énième tentative de sauver le monde. Pour rembourser, il embarque Gaby, pilier de bar notoire au coup de gueule facile, et Avril, reine des combines qui se serait bien passée d'eux. L'idée est simple : braquer un fourgon blindé, sans armes, sans violence, sans faire de mal à personne. Assurément un bon plan... à condition de savoir s'y prendre."
 ],
 [
+"Sānsūr",
+"Documentaire",
+"1h27",
+"https://images.monnaie-services.com/movie_poster/120/FR7ZAIX/WVYU0JTK.webp",
+"1000052525",
+[
+"erm"
+],
+"2027-01-28",
+"20h",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000052525/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+null,
+null,
+"Mostafa Heravi",
+"",
+"Sānsūr, mot persan pour « censure », suit six femmes iraniennes qui ont refusé de se plier à la censure, écrite ou implicite, et en ont payé le prix du licenciement à l’exil. Une artiste, une enseignante, une journaliste, une sportive, une musicienne, une actrice. Six trajectoires de résistance. À travers leurs histoires, ce documentaire interroge ce que la censure impose aux femmes et à leur individualité en Iran, il raconte aussi comment, peu à peu, elles retrouvent de petites libertés.1. Elle est artiste, exilée et anonyme sur l'île d'Hormuz. Elle crée des masques perses anciens après s'être heurtée à la censure systématique de toutes formes d’art autour du corps féminin lors de ces études.2. Une enseignante de Téhéran, expulsée de l'éducation nationale pour avoir abordé des sujets tabous, la sexualité, le corps, la liberté, avec ses élèves.3. Yasaman Khaleghian, journaliste, qui a fui en Turquie après avoir révélé l'implication du régime dans le crash du vol PS752.4. Soodeh Lashkari, joueuse de cricket de l'équipe nationale, elle a fui l'Iran après avoir refusé de se soumettre à la propagande d'un système sportif privilégiant l'allégeance au régime plutôt que le mérite.5. Kimia Ghorbani, première musicienne de rue à Téhéran, témoigne à visage découvert de ses arrestations, son départ forcé, et utilise sa voix pour dénoncer la répression du régime islamique.6. Golshifteh Farahani, actrice iranienne, a été contrainte à l’exil en 2012, alors que ses rôles dans des films occidentaux et ses apparitions dans des magazines internationaux rendaient la vie dans son pays natal impossible."
+],
+[
 "La Bayadère  (Opéra de Paris)",
 "Opera, Show, Danse",
 "2h20",
@@ -2985,6 +2930,7 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR7Z4VE/5ZMBUYJT.webp",
 "1000033561",
 [
+"erm",
 "par",
 "mel"
 ],
