@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du vendredi 11 décembre au mardi 15 décembre 2026",
-"maj":"vendredi 11 décembre 2026 à 22h59",
+"semaine":"Du samedi 12 décembre au mardi 15 décembre 2026",
+"maj":"samedi 12 décembre 2026 à 06h41",
 "note":"",
 "films":[
 [
@@ -79,13 +79,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h20, 17h30, 20h40 · sam 14h, 16h, 20h40 · dim 10h45, 16h30, 19h30 · lun 14h, 17h, 20h · mar 14h, 18h, 20h30",
+"sam 14h, 16h, 20h40 · dim 10h45, 16h30, 19h30 · lun 14h, 17h, 20h · mar 14h, 18h, 20h30",
 {
-"2026-12-11":[
-"14h20",
-"17h30",
-"20h40"
-],
 "2026-12-12":[
 "14h",
 "16h",
@@ -201,11 +196,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h40 · sam 16h30 · dim 18h30 · lun 18h30 · mar 21h",
+"sam 16h30 · dim 18h30 · lun 18h30 · mar 21h",
 {
-"2026-12-11":[
-"16h40"
-],
 "2026-12-12":[
 "16h30"
 ],
@@ -274,12 +266,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h10, 16h20 · sam 16h20, 21h · dim 14h10, 18h20 · lun 16h20, 20h40 · mar 14h20, 18h30",
+"sam 16h20, 21h · dim 14h10, 18h20 · lun 16h20, 20h40 · mar 14h20, 18h30",
 {
-"2026-12-11":[
-"14h10",
-"16h20"
-],
 "2026-12-12":[
 "16h20",
 "21h"
@@ -350,11 +338,8 @@ null,
 [
 "alt",
 "VO",
-"ven 21h · dim 20h20 · lun 20h40 · mar 18h30",
+"dim 20h20 · lun 20h40 · mar 18h30",
 {
-"2026-12-11":[
-"21h"
-],
 "2026-12-13":[
 "20h20"
 ],
@@ -407,12 +392,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h20, 16h40 · sam 14h, 21h10 · dim 11h10, 14h10 · lun 14h20, 20h50 · mar 14h20, 16h, 18h30",
+"sam 14h, 21h10 · dim 11h10, 14h10 · lun 14h20, 20h50 · mar 14h20, 16h, 18h30",
 {
-"2026-12-11":[
-"14h20",
-"16h40"
-],
 "2026-12-12":[
 "14h",
 "21h10"
@@ -479,13 +460,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h, 16h, 20h50 · sam 14h, 18h20, 20h50 · dim 16h, 18h, 20h10 · lun 14h, 16h, 20h30 · mar 14h, 16h, 20h50",
+"sam 14h, 18h20, 20h50 · dim 16h, 18h, 20h10 · lun 14h, 16h, 20h30 · mar 14h, 16h, 20h50",
 {
-"2026-12-11":[
-"14h",
-"16h",
-"20h50"
-],
 "2026-12-12":[
 "14h",
 "18h20",
@@ -555,13 +531,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h, 16h30, 21h · sam 14h10, 17h, 19h · dim 14h20, 16h20, 20h30 · lun 16h15, 18h30, 20h50 · mar 16h10, 18h40, 21h",
+"sam 14h10, 17h, 19h · dim 14h20, 16h20, 20h30 · lun 16h15, 18h30, 20h50 · mar 16h10, 18h40, 21h",
 {
-"2026-12-11":[
-"14h",
-"16h30",
-"21h"
-],
 "2026-12-12":[
 "14h10",
 "17h",
@@ -623,11 +594,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h20 · sam 14h20 · dim 14h10 · lun 14h10 · mar 16h20",
+"sam 14h20 · dim 14h10 · lun 14h10 · mar 16h20",
 {
-"2026-12-11":[
-"14h20"
-],
 "2026-12-12":[
 "14h20"
 ],
@@ -682,11 +650,8 @@ null,
 [
 "alt",
 "VF",
-"ven 21h10 · sam 19h · dim 16h20 · lun 18h30 · mar 16h30",
+"sam 19h · dim 16h20 · lun 18h30 · mar 16h30",
 {
-"2026-12-11":[
-"21h10"
-],
 "2026-12-12":[
 "19h"
 ],
@@ -731,11 +696,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h10 · sam 17h30 · dim 20h20 · lun 16h15 · mar 17h",
+"sam 17h30 · dim 20h20 · lun 16h15 · mar 17h",
 {
-"2026-12-11":[
-"16h10"
-],
 "2026-12-12":[
 "17h30"
 ],
@@ -791,11 +753,8 @@ null,
 [
 "alt",
 "VF",
-"ven 18h40 · sam 21h · dim 11h, 16h20 · lun 16h20 · mar 14h10",
+"sam 21h · dim 11h, 16h20 · lun 16h20 · mar 14h10",
 {
-"2026-12-11":[
-"18h40"
-],
 "2026-12-12":[
 "21h"
 ],
@@ -1035,33 +994,6 @@ null,
 "Pawel Pawlikowski",
 "Sandra Hüller, Hanns Zischler, August Diehl",
 "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
-],
-[
-"I Play Rocky",
-"Biopic",
-"2h08",
-"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
-"1000002678",
-[
-[
-"alt",
-"VF",
-"ven 20h30",
-{
-"2026-12-11":[
-"20h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
-"Bande-annonce VOSTFR",
-null,
-null,
-"Peter Farrelly",
-"Anthony Ippolito, Matt Dillon, AnnaSophia Robb",
-"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
 ],
 [
 "Irish Travellers",
@@ -1341,7 +1273,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20644237&cfilm=1000012486.html",
 "Bande-annonce VF",
 3.3,
-7,
+11,
 "Geneviève Dulude-De Celles",
 "Galin Stoev, Sofia Stanina, Ekatarina Stanina",
 "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé."
@@ -1356,11 +1288,8 @@ null,
 [
 "alt",
 "VF",
-"ven 18h · dim 10h50 · lun 20h40",
+"dim 10h50 · lun 20h40",
 {
-"2026-12-11":[
-"18h"
-],
 "2026-12-13":[
 "10h50"
 ],
@@ -1374,7 +1303,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=19594626&cfilm=28251.html",
 "Bande-annonce VF",
 4.1,
-31737,
+31744,
 "John G. Avildsen",
 "Sylvester Stallone, Talia Shire, Burt Young",
 "Dans les quartiers populaires de Philadelphie, Rocky Balboa dispute de temps à autre, pour quelques dizaines de dollars, des combats de boxe sous l'appellation de \"l'étalon italien\". Cependant, Mickey, son vieil entraîneur, le laisse tomber. Pendant ce temps, Apollo Creed, le champion du monde de boxe catégorie poids lourd, recherche un nouvel adversaire pour remettre son titre en jeu. Son choix se portera sur Rocky."
@@ -1389,11 +1318,8 @@ null,
 [
 "alt",
 "VF",
-"ven 18h40 · sam 21h10 · dim 14h · lun 18h20 · mar 20h50",
+"sam 21h10 · dim 14h · lun 18h20 · mar 20h50",
 {
-"2026-12-11":[
-"18h40"
-],
 "2026-12-12":[
 "21h10"
 ],
@@ -1486,8 +1412,8 @@ null,
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
 "Bande-annonce VOSTFR",
-3.3,
-7,
+4.1,
+35,
 "Pegah Ahangarani",
 "Pegah Ahangarani, Manijeh Hekmat",
 "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
@@ -1502,12 +1428,8 @@ null,
 [
 "alt",
 "VF",
-"ven 18h40, 21h10 · sam 14h10, 18h30 · dim 18h20, 20h30 · lun 16h20, 18h30 · mar 16h10, 21h",
+"sam 14h10, 18h30 · dim 18h20, 20h30 · lun 16h20, 18h30 · mar 16h10, 21h",
 {
-"2026-12-11":[
-"18h40",
-"21h10"
-],
 "2026-12-12":[
 "14h10",
 "18h30"
@@ -1615,11 +1537,8 @@ null,
 [
 "alt",
 "VF",
-"ven 20h40 · sam 18h15",
+"sam 18h15",
 {
-"2026-12-11":[
-"20h40"
-],
 "2026-12-12":[
 "18h15"
 ]
@@ -1700,13 +1619,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h10, 18h30, 21h · sam 14h10, 16h30, 18h30, 21h · dim 11h10, 14h10, 16h10, 18h30 · lun 14h10, 16h30 · mar 14h10, 16h30, 18h30",
+"sam 14h10, 16h30, 18h30, 21h · dim 11h10, 14h10, 16h10, 18h30 · lun 14h10, 16h30 · mar 14h10, 16h30, 18h30",
 {
-"2026-12-11":[
-"14h10",
-"18h30",
-"21h"
-],
 "2026-12-12":[
 "14h10",
 "16h30",
@@ -1802,13 +1716,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h, 16h30, 18h30 · sam 14h10, 16h20, 18h45, 21h · dim 11h10, 14h, 16h, 18h · lun 14h10, 18h20 · mar 14h, 16h, 18h30",
+"sam 14h10, 16h20, 18h45, 21h · dim 11h10, 14h, 16h, 18h · lun 14h10, 18h20 · mar 14h, 16h, 18h30",
 {
-"2026-12-11":[
-"14h",
-"16h30",
-"18h30"
-],
 "2026-12-12":[
 "14h10",
 "16h20",
@@ -1912,12 +1821,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h, 18h20 · sam 14h, 16h, 18h30 · dim 11h, 14h, 16h15 · lun 18h10 · mar 18h10",
+"sam 14h, 16h, 18h30 · dim 11h, 14h, 16h15 · lun 18h10 · mar 18h10",
 {
-"2026-12-11":[
-"16h",
-"18h20"
-],
 "2026-12-12":[
 "14h",
 "16h",
@@ -1956,12 +1861,8 @@ null,
 [
 "alt",
 "VF",
-"ven 14h, 18h20 · sam 16h15, 20h50 · dim 10h50, 14h · lun 18h, 20h30 · mar 18h, 20h40",
+"sam 16h15, 20h50 · dim 10h50, 14h · lun 18h, 20h30 · mar 18h, 20h40",
 {
-"2026-12-11":[
-"14h",
-"18h20"
-],
 "2026-12-12":[
 "16h15",
 "20h50"
@@ -2122,6 +2023,27 @@ null,
 "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
 ],
 [
+"I Play Rocky",
+"Biopic",
+"2h08",
+"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+"1000002678",
+[
+"alt"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Peter Farrelly",
+"Anthony Ippolito, Matt Dillon, AnnaSophia Robb",
+"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
+],
+[
 "Jumanji : Bienvenue dans notre monde",
 "Aventure, Comédie, Action, Fantastique",
 "2h01",
@@ -2210,7 +2132,7 @@ null,
 [
 "En haut de la pile",
 "Comédie dramatique",
-"",
+"1h41",
 "https://all.web.img.acsta.net/img/2f/b3/2fb330ab0e5d0db7c34337ff630b42a4.jpg",
 "1000028341",
 [
@@ -2308,7 +2230,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.9,
-1836,
+1858,
 "Rodrigo Sorogoyen",
 "Javier Bardem, Victoria Luengo, Raúl Arévalo",
 "Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
@@ -2329,7 +2251,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.6,
-1792,
+1799,
 "Gus Van Sant",
 "Bill Skarsgård, Dacre Montgomery, Colman Domingo",
 "Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
@@ -2350,7 +2272,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-1893,
+1894,
 "Charline Bourgeois-Tacquet",
 "Léa Drucker, Mélanie Thierry, Charles Berling",
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
@@ -2372,7 +2294,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.3,
-2126,
+2201,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
@@ -2414,7 +2336,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-1270,
+1272,
 "Harry Lighton",
 "Harry Melling, Alexander Skarsgård, Douglas Hodge",
 "Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
@@ -2435,7 +2357,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-436,
+437,
 "Laura Samani",
 "Stella Wendick, Giacomo Covi, Pietro Giustolisi",
 "Septembre 2007. Fred, jeune Suédoise de dix-sept ans, emménage à Trieste et commence une année de terminale au lycée technique de la ville. Seule fille de sa classe, elle se retrouve au centre de l'attention, en particulier de celle d'un trio inséparable de garçons. Ensemble, ils expérimentent de nouveaux sentiments, confrontent leurs doutes, et soumettent leur amitié à rude épreuve. Cette année du bac les marquera pour toujours."
@@ -2477,8 +2399,8 @@ null,
 "https://www.youtube.com/watch?v=jTPjA5DqzDc",
 "Bande-annonce",
 0,
-4.0,
-1972,
+4.1,
+1982,
 "Ryūsuke Hamaguchi",
 "Virginie Efira, Tao Okamoto, Kodai Kurosaki",
 "Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
@@ -2563,7 +2485,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-4406,
+4414,
 "Pierre Salvadori",
 "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
 "Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
@@ -2606,7 +2528,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-3591,
+3602,
 "Emmanuel Marre",
 "Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
 "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
@@ -2628,7 +2550,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-1680,
+1687,
 "Andreï Zviaguintsev",
 "Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
 "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
