@@ -943,7 +943,7 @@
 },
 "1000047295": {
 "note": 3.5,
-"nb": 8,
+"nb": 9,
 "de": "Dominique Thiel, Julie Duclos",
 "nationalite": "France",
 "videos": 2,
@@ -1447,5 +1447,37 @@
 "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20640052&cfilm=323826.html",
 "videos": 2,
 "date": "2026-12-11"
+},
+"1000022460": {
+"note": null,
+"nb": null,
+"de": "Clio Barnard",
+"avec": "Anthony Boyle, Joe Cole, Jay Lycurgo",
+"synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface.",
+"nationalite": "Grande-Bretagne",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
+"videos": 2,
+"date": "2026-12-12"
+},
+"1000028361": {
+"note": null,
+"nb": null,
+"de": "Ambroise Sabbagh",
+"synopsis": "Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs.",
+"nationalite": "France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20644136&cfilm=1000028361.html",
+"videos": 2,
+"date": "2026-12-12"
+},
+"319971": {
+"note": null,
+"nb": null,
+"de": "Sébastien Laudenbach",
+"avec": "Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
+"synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
+"nationalite": "France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20645742&cfilm=319971.html",
+"videos": 2,
+"date": "2026-12-12"
 }
 }

@@ -580,5 +580,23 @@
     "cat": 2
    }
   ]
+ },
+ {
+  "date": "2026-12-12 13:40",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « Carmen, l'oiseau rebelle » (Ermitage Fontainebleau) — sortie le mercredi 16 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « Classe Libre » (Ermitage Fontainebleau) — sortie le mercredi 16 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Je vois des immeubles tomber comme la foudre » (Ermitage Fontainebleau) — sortie le mercredi 16 décembre",
+    "cat": 0
+   }
+  ]
  }
 ]

@@ -693,6 +693,33 @@
 "heure": "",
 "evt": 0
 },
+"Carmen, l'oiseau rebelle": {
+"cat": 2,
+"salles": [
+"erm"
+],
+"date": "2026-12-16",
+"heure": "",
+"evt": 0
+},
+"Classe Libre": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-16",
+"heure": "",
+"evt": 0
+},
+"Je vois des immeubles tomber comme la foudre": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-16",
+"heure": "",
+"evt": 0
+},
 "Les Héros du Louvre": {
 "cat": 0,
 "salles": [
@@ -1122,7 +1149,6 @@
 "Les Femmes Savantes (Comédie-Française)": {
 "cat": 0,
 "salles": [
-"erm",
 "par",
 "mel"
 ],

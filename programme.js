@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 12 décembre au mardi 15 décembre 2026",
-"maj":"samedi 12 décembre 2026 à 06h50",
+"maj":"samedi 12 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -1938,6 +1938,69 @@ null,
 "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
 ],
 [
+"Carmen, l'oiseau rebelle",
+"Animation, Aventure, Musique, Drame, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
+"319971",
+[
+"erm"
+],
+"2026-12-16",
+"",
+2,
+"https://www.youtube.com/watch?v=ESeCaB0FtT0",
+"Bande-annonce",
+0,
+null,
+null,
+"Sébastien Laudenbach",
+"Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
+"Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
+],
+[
+"Classe Libre",
+"Documentaire",
+"1h33",
+"https://images.monnaie-services.com/movie_poster/120/FRJORVM/0YGG97N5.webp",
+"1000028361",
+[
+"erm"
+],
+"2026-12-16",
+"",
+0,
+"https://www.youtube.com/watch?v=He4hhKvuTT0",
+"Bande-annonce",
+0,
+null,
+null,
+"Ambroise Sabbagh",
+"Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
+"Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
+],
+[
+"Je vois des immeubles tomber comme la foudre",
+"Drame",
+"1h49",
+"https://images.monnaie-services.com/movie_poster/120/FRIVIW9/VTAR0ZH2.webp",
+"1000022460",
+[
+"erm"
+],
+"2026-12-16",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Clio Barnard",
+"Anthony Boyle, Joe Cole, Jay Lycurgo",
+"Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
+],
+[
 "Les Héros du Louvre",
 "Drame, Histoire",
 "1h45",
@@ -2922,7 +2985,6 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR7Z4VE/5ZMBUYJT.webp",
 "1000033561",
 [
-"erm",
 "par",
 "mel"
 ],
