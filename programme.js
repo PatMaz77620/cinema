@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 13 décembre au mardi 15 décembre 2026",
-"maj":"dimanche 13 décembre 2026 à 06h40",
+"maj":"dimanche 13 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -32,10 +32,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 10h30, 18h35 · lun 19h30 · mar 16h",
+"dim 18h35 · lun 19h30 · mar 16h",
 {
 "2026-12-13":[
-"10h30",
 "18h35"
 ],
 "2026-12-14":[
@@ -49,10 +48,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"dim 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
 {
 "2026-12-13":[
-"10h40",
 "15h10",
 "18h"
 ],
@@ -453,10 +451,9 @@ null,
 [
 "par",
 "VF",
-"dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"dim 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
 "2026-12-13":[
-"11h",
 "13h40",
 "19h20"
 ],
@@ -563,10 +560,9 @@ null,
 [
 "par",
 "VF",
-"dim 10h50, 18h45 · lun 20h30 · mar 15h50",
+"dim 18h45 · lun 20h30 · mar 15h50",
 {
 "2026-12-13":[
-"10h50",
 "18h45"
 ],
 "2026-12-14":[
@@ -1372,10 +1368,9 @@ null,
 [
 "par",
 "VF",
-"dim 11h, 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
+"dim 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
 {
 "2026-12-13":[
-"11h",
 "13h50",
 "16h30"
 ],
@@ -1394,10 +1389,9 @@ null,
 [
 "mel",
 "VF",
-"dim 11h10, 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"dim 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
 {
 "2026-12-13":[
-"11h10",
 "13h30",
 "16h10"
 ],
@@ -1455,10 +1449,9 @@ null,
 [
 "par",
 "VF",
-"dim 11h, 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
+"dim 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
 {
 "2026-12-13":[
-"11h",
 "13h30",
 "16h"
 ],
@@ -1477,10 +1470,9 @@ null,
 [
 "mel",
 "VF",
-"dim 11h, 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
+"dim 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
 {
 "2026-12-13":[
-"11h",
 "13h45",
 "15h30"
 ],
@@ -1621,10 +1613,9 @@ null,
 [
 "par",
 "VF",
-"dim 10h50, 13h30, 16h",
+"dim 13h30, 16h",
 {
 "2026-12-13":[
-"10h50",
 "13h30",
 "16h"
 ]
