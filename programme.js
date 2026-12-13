@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du samedi 12 décembre au mardi 15 décembre 2026",
-"maj":"samedi 12 décembre 2026 à 21h46",
+"semaine":"Du dimanche 13 décembre au mardi 15 décembre 2026",
+"maj":"dimanche 13 décembre 2026 à 05h23",
 "note":"",
 "films":[
 [
@@ -49,11 +49,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 20h50 · dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"dim 10h40, 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
 {
-"2026-12-12":[
-"20h50"
-],
 "2026-12-13":[
 "10h40",
 "15h10",
@@ -71,13 +68,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 16h, 20h40 · dim 10h45, 16h30, 19h30 · lun 14h, 17h, 20h · mar 14h, 18h, 20h30",
+"dim 10h45, 16h30, 19h30 · lun 14h, 17h, 20h · mar 14h, 18h, 20h30",
 {
-"2026-12-12":[
-"14h",
-"16h",
-"20h40"
-],
 "2026-12-13":[
 "10h45",
 "16h30",
@@ -185,11 +177,8 @@ null,
 [
 "alt",
 "VF",
-"sam 16h30 · dim 18h30 · lun 18h30 · mar 21h",
+"dim 18h30 · lun 18h30 · mar 21h",
 {
-"2026-12-12":[
-"16h30"
-],
 "2026-12-13":[
 "18h30"
 ],
@@ -221,11 +210,8 @@ null,
 [
 "par",
 "VF",
-"sam 21h · dim 13h30 · lun 20h15 · mar 15h45, 20h15",
+"dim 13h30 · lun 20h15 · mar 15h45, 20h15",
 {
-"2026-12-12":[
-"21h"
-],
 "2026-12-13":[
 "13h30"
 ],
@@ -254,12 +240,8 @@ null,
 [
 "alt",
 "VF",
-"sam 16h20, 21h · dim 14h10, 18h20 · lun 16h20, 20h40 · mar 14h20, 18h30",
+"dim 14h10, 18h20 · lun 16h20, 20h40 · mar 14h20, 18h30",
 {
-"2026-12-12":[
-"16h20",
-"21h"
-],
 "2026-12-13":[
 "14h10",
 "18h20"
@@ -373,12 +355,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h, 21h10 · dim 11h10, 14h10 · lun 14h20, 20h50 · mar 14h20, 16h, 18h30",
+"dim 11h10, 14h10 · lun 14h20, 20h50 · mar 14h20, 16h, 18h30",
 {
-"2026-12-12":[
-"14h",
-"21h10"
-],
 "2026-12-13":[
 "11h10",
 "14h10"
@@ -414,11 +392,8 @@ null,
 [
 "par",
 "VF",
-"sam 20h45 · dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
-"2026-12-12":[
-"20h45"
-],
 "2026-12-13":[
 "13h30",
 "16h",
@@ -439,13 +414,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h, 18h20, 20h50 · dim 16h, 18h, 20h10 · lun 14h, 16h, 20h30 · mar 14h, 16h, 20h50",
+"dim 16h, 18h, 20h10 · lun 14h, 16h, 20h30 · mar 14h, 16h, 20h50",
 {
-"2026-12-12":[
-"14h",
-"18h20",
-"20h50"
-],
 "2026-12-13":[
 "16h",
 "18h",
@@ -483,11 +453,8 @@ null,
 [
 "par",
 "VF",
-"sam 21h · dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"dim 11h, 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
-"2026-12-12":[
-"21h"
-],
 "2026-12-13":[
 "11h",
 "13h40",
@@ -508,13 +475,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h10, 17h, 19h · dim 14h20, 16h20, 20h30 · lun 16h15, 18h30, 20h50 · mar 16h10, 18h40, 21h",
+"dim 14h20, 16h20, 20h30 · lun 16h15, 18h30, 20h50 · mar 16h10, 18h40, 21h",
 {
-"2026-12-12":[
-"14h10",
-"17h",
-"19h"
-],
 "2026-12-13":[
 "14h20",
 "16h20",
@@ -568,11 +530,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h20 · dim 14h10 · lun 14h10 · mar 16h20",
+"dim 14h10 · lun 14h10 · mar 16h20",
 {
-"2026-12-12":[
-"14h20"
-],
 "2026-12-13":[
 "14h10"
 ],
@@ -621,11 +580,8 @@ null,
 [
 "alt",
 "VF",
-"sam 19h · dim 16h20 · lun 18h30 · mar 16h30",
+"dim 16h20 · lun 18h30 · mar 16h30",
 {
-"2026-12-12":[
-"19h"
-],
 "2026-12-13":[
 "16h20"
 ],
@@ -667,11 +623,8 @@ null,
 [
 "alt",
 "VF",
-"sam 17h30 · dim 20h20 · lun 16h15 · mar 17h",
+"dim 20h20 · lun 16h15 · mar 17h",
 {
-"2026-12-12":[
-"17h30"
-],
 "2026-12-13":[
 "20h20"
 ],
@@ -721,11 +674,8 @@ null,
 [
 "alt",
 "VF",
-"sam 21h · dim 11h, 16h20 · lun 16h20 · mar 14h10",
+"dim 11h, 16h20 · lun 16h20 · mar 14h10",
 {
-"2026-12-12":[
-"21h"
-],
 "2026-12-13":[
 "11h",
 "16h20"
@@ -837,7 +787,7 @@ null,
 "https://fr.vid.web.acsta.net/nmedia/33/26/10/08/10/54/20645138_hd_013.mp4",
 "Bande-annonce",
 4.0,
-478,
+484,
 "Khalil Cherti",
 "Nina Meurisse, Sofian Khammes, Maria de Medeiros",
 "Charlie et Hicham, la trentaine, s’aiment follement mais ne parviennent pas à avoir d’enfant : leur couple est confronté à l’infécondité. Ils entament alors un parcours d’Aide Médicale à la Procréation. Pendant trois ans, entre espoirs et déceptions, ils vont mettre leur amour et leurs corps à l’épreuve, vivre une odyssée qui va les bouleverser…"
@@ -985,11 +935,8 @@ null,
 [
 "mel",
 "VF",
-"sam 21h10 · dim 18h30 · lun 13h40",
+"dim 18h30 · lun 13h40",
 {
-"2026-12-12":[
-"21h10"
-],
 "2026-12-13":[
 "18h30"
 ],
@@ -1018,11 +965,8 @@ null,
 [
 "alt",
 "VF",
-"sam 19h10 · lun 14h20",
+"lun 14h20",
 {
-"2026-12-12":[
-"19h10"
-],
 "2026-12-14":[
 "14h20"
 ]
@@ -1156,7 +1100,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20643088&cfilm=1000043220.html",
 "Bande-annonce VOSTFR",
 3.7,
-195,
+196,
 "Gessica Généus",
 "Gessica Généus, Béonard Monteau, Edouard Baptiste",
 "À Jacmel, en Haïti, la mer, les églises et les esprits façonnent la vie. Marie Madeleine est une femme libre. Elle vit de la prostitution et traverse les nuits sans se soumettre aux règles de ceux qui sauvent les âmes. Sa route croise celle de Joseph, un jeune évangéliste. Une relation se noue entre ces deux êtres que tout oppose. Alors que Joseph vacille dans sa foi, Marie Madeleine l’entraîne vers un monde dans lequel désir et quête de liberté ouvrent un espace où tout peut être réinventé."
@@ -1261,11 +1205,8 @@ null,
 [
 "alt",
 "VF",
-"sam 21h10 · dim 14h · lun 18h20 · mar 20h50",
+"dim 14h · lun 18h20 · mar 20h50",
 {
-"2026-12-12":[
-"21h10"
-],
 "2026-12-13":[
 "14h"
 ],
@@ -1365,12 +1306,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h10, 18h30 · dim 18h20, 20h30 · lun 16h20, 18h30 · mar 16h10, 21h",
+"dim 18h20, 20h30 · lun 16h20, 18h30 · mar 16h10, 21h",
 {
-"2026-12-12":[
-"14h10",
-"18h30"
-],
 "2026-12-13":[
 "18h20",
 "20h30"
@@ -1426,66 +1363,6 @@ null,
 "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
 ],
 [
-"Spider-Man: \"Brand New\" Brand New Day",
-"Science fiction, Action, Aventure",
-"2h37",
-"https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
-"1000055612",
-[
-[
-"par",
-"VO",
-"lun 19h20",
-{
-"2026-12-14":[
-"19h20"
-]
-}
-],
-[
-"mel",
-"VF",
-"sam 20h45 · dim 18h15",
-{
-"2026-12-12":[
-"20h45"
-],
-"2026-12-13":[
-"18h15"
-]
-}
-],
-[
-"mel",
-"VO",
-"lun 19h15",
-{
-"2026-12-14":[
-"19h15"
-]
-}
-],
-[
-"alt",
-"VF",
-"sam 18h15",
-{
-"2026-12-12":[
-"18h15"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
-"Bande-annonce VOSTFR",
-3.9,
-19,
-"Destin Daniel Cretton",
-"Tom Holland, Zendaya, Sadie Sink",
-"C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…"
-],
-[
 "Astérix : Le Royaume de Nubie",
 "Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
 "1h26",
@@ -1539,14 +1416,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h10, 16h30, 18h30, 21h · dim 11h10, 14h10, 16h10, 18h30 · lun 14h10, 16h30 · mar 14h10, 16h30, 18h30",
+"dim 11h10, 14h10, 16h10, 18h30 · lun 14h10, 16h30 · mar 14h10, 16h30, 18h30",
 {
-"2026-12-12":[
-"14h10",
-"16h30",
-"18h30",
-"21h"
-],
 "2026-12-13":[
 "11h10",
 "14h10",
@@ -1626,14 +1497,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h10, 16h20, 18h45, 21h · dim 11h10, 14h, 16h, 18h · lun 14h10, 18h20 · mar 14h, 16h, 18h30",
+"dim 11h10, 14h, 16h, 18h · lun 14h10, 18h20 · mar 14h, 16h, 18h30",
 {
-"2026-12-12":[
-"14h10",
-"16h20",
-"18h45",
-"21h"
-],
 "2026-12-13":[
 "11h10",
 "14h",
@@ -1662,6 +1527,53 @@ null,
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
 ],
 [
+"Spider-Man: \"Brand New\" Brand New Day",
+"Science fiction, Action, Aventure",
+"2h37",
+"https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
+"1000055612",
+[
+[
+"par",
+"VO",
+"lun 19h20",
+{
+"2026-12-14":[
+"19h20"
+]
+}
+],
+[
+"mel",
+"VF",
+"dim 18h15",
+{
+"2026-12-13":[
+"18h15"
+]
+}
+],
+[
+"mel",
+"VO",
+"lun 19h15",
+{
+"2026-12-14":[
+"19h15"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
+"Bande-annonce VOSTFR",
+3.9,
+19,
+"Destin Daniel Cretton",
+"Tom Holland, Zendaya, Sadie Sink",
+"C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…"
+],
+[
 "Le Noël d'Ernest et Célestine",
 "Animation",
 "1h11",
@@ -1681,11 +1593,8 @@ null,
 [
 "alt",
 "VF",
-"sam 16h · dim 11h10, 16h30",
+"dim 11h10, 16h30",
 {
-"2026-12-12":[
-"16h"
-],
 "2026-12-13":[
 "11h10",
 "16h30"
@@ -1724,13 +1633,8 @@ null,
 [
 "alt",
 "VF",
-"sam 14h, 16h, 18h30 · dim 11h, 14h, 16h15 · lun 18h10 · mar 18h10",
+"dim 11h, 14h, 16h15 · lun 18h10 · mar 18h10",
 {
-"2026-12-12":[
-"14h",
-"16h",
-"18h30"
-],
 "2026-12-13":[
 "11h",
 "14h",
@@ -1764,12 +1668,8 @@ null,
 [
 "alt",
 "VF",
-"sam 16h15, 20h50 · dim 10h50, 14h · lun 18h, 20h30 · mar 18h, 20h40",
+"dim 10h50, 14h · lun 18h, 20h30 · mar 18h, 20h40",
 {
-"2026-12-12":[
-"16h15",
-"20h50"
-],
 "2026-12-13":[
 "10h50",
 "14h"
@@ -1961,7 +1861,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.1,
-4538,
+4556,
 "James Vanderbilt",
 "Russell Crowe, Rami Malek, Richard E. Grant",
 "1945. Il est temps d’instruire le procès du régime nazi à Nuremberg. Le psychiatre américain Douglas Kelley doit évaluer la santé mentale des dignitaires du IIIᵉ Reich. Face au manipulateur Hermann Göring, il se retrouve pris dans un rapport de force. S'ouvre alors un duel avec le mal absolu."
