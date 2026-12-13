@@ -993,7 +993,7 @@
 },
 "1000055612": {
 "note": 3.9,
-"nb": 19,
+"nb": 20,
 "de": "Destin Daniel Cretton",
 "avec": "Tom Holland, Zendaya, Sadie Sink",
 "nationalite": "U.S.A.",
@@ -1343,8 +1343,8 @@
 "date": "2026-12-13"
 },
 "1000046257": {
-"note": null,
-"nb": null,
+"note": 3.1,
+"nb": 1,
 "de": "Isabelle Julien",
 "avec": "Sae Eun Park, Paul Marque, Pablo Legasa",
 "nationalite": "France",
@@ -1498,5 +1498,16 @@
 "nationalite": "Pays-Bas",
 "videos": 2,
 "date": "2026-12-12"
+},
+"309190": {
+"note": null,
+"nb": null,
+"de": "Bruno Santamaría Razo",
+"avec": "Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
+"synopsis": "Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.",
+"nationalite": "Mexique, Brésil, Danemark",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
+"videos": 2,
+"date": "2026-12-13"
 }
 }

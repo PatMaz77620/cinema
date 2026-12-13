@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 13 décembre au mardi 15 décembre 2026",
-"maj":"dimanche 13 décembre 2026 à 13h40",
+"maj":"dimanche 13 décembre 2026 à 20h57",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 16h · lun 16h · mar 19h30",
+"lun 16h · mar 19h30",
 {
-"2026-12-13":[
-"16h"
-],
 "2026-12-14":[
 "16h"
 ],
@@ -32,11 +29,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 18h35 · lun 19h30 · mar 16h",
+"lun 19h30 · mar 16h",
 {
-"2026-12-13":[
-"18h35"
-],
 "2026-12-14":[
 "19h30"
 ],
@@ -48,12 +42,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 15h10, 18h · lun 16h15, 19h20 · mar 16h30",
+"lun 16h15, 19h20 · mar 16h30",
 {
-"2026-12-13":[
-"15h10",
-"18h"
-],
 "2026-12-14":[
 "16h15",
 "19h20"
@@ -143,62 +133,6 @@ null,
 "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
 ],
 [
-"Il faut brûler maman",
-"Comédie",
-"1h21",
-"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-"1000039483",
-[
-[
-"par",
-"VF",
-"lun 13h40 · mar 13h45",
-{
-"2026-12-14":[
-"13h40"
-],
-"2026-12-15":[
-"13h45"
-]
-}
-],
-[
-"mel",
-"VF",
-"dim 13h15",
-{
-"2026-12-13":[
-"13h15"
-]
-}
-],
-[
-"alt",
-"VF",
-"dim 18h30 · lun 18h30 · mar 21h",
-{
-"2026-12-13":[
-"18h30"
-],
-"2026-12-14":[
-"18h30"
-],
-"2026-12-15":[
-"21h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=9eGfc13W2TQ",
-"Bande-annonce",
-3.0,
-2316,
-"Albert Dupontel",
-"Louise Coldefy, Julia Piaton, Artus",
-"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
-],
-[
 "Mon beau-père, ma belle-fille et moi",
 "Comédie",
 "1h45",
@@ -208,11 +142,8 @@ null,
 [
 "par",
 "VF",
-"dim 13h30 · lun 20h15 · mar 15h45, 20h15",
+"lun 20h15 · mar 15h45, 20h15",
 {
-"2026-12-13":[
-"13h30"
-],
 "2026-12-14":[
 "20h15"
 ],
@@ -225,11 +156,8 @@ null,
 [
 "par",
 "VO",
-"dim 18h30 · lun 13h40",
+"lun 13h40",
 {
-"2026-12-13":[
-"18h30"
-],
 "2026-12-14":[
 "13h40"
 ]
@@ -274,12 +202,8 @@ null,
 [
 "erm",
 "VO",
-"dim 16h, 19h50 · lun 19h50 · mar 16h, 19h50",
+"lun 19h50 · mar 16h, 19h50",
 {
-"2026-12-13":[
-"16h",
-"19h50"
-],
 "2026-12-14":[
 "19h50"
 ],
@@ -335,11 +259,8 @@ null,
 [
 "par",
 "VF",
-"dim 18h25 · lun 16h10, 18h · mar 13h30, 18h",
+"lun 16h10, 18h · mar 13h30, 18h",
 {
-"2026-12-13":[
-"18h25"
-],
 "2026-12-14":[
 "16h10",
 "18h"
@@ -390,13 +311,8 @@ null,
 [
 "par",
 "VF",
-"dim 13h30, 16h, 19h · lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
-"2026-12-13":[
-"13h30",
-"16h",
-"19h"
-],
 "2026-12-14":[
 "13h30",
 "16h30",
@@ -451,12 +367,8 @@ null,
 [
 "par",
 "VF",
-"dim 13h40, 19h20 · lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
-"2026-12-13":[
-"13h40",
-"19h20"
-],
 "2026-12-14":[
 "13h50",
 "15h45",
@@ -511,11 +423,8 @@ null,
 [
 "erm",
 "VF",
-"dim 13h40 · lun 13h30 · mar 15h50",
+"lun 13h30 · mar 15h50",
 {
-"2026-12-13":[
-"13h40"
-],
 "2026-12-14":[
 "13h30"
 ],
@@ -551,6 +460,52 @@ null,
 "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
 ],
 [
+"Il faut brûler maman",
+"Comédie",
+"1h21",
+"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
+"1000039483",
+[
+[
+"par",
+"VF",
+"lun 13h40 · mar 13h45",
+{
+"2026-12-14":[
+"13h40"
+],
+"2026-12-15":[
+"13h45"
+]
+}
+],
+[
+"alt",
+"VF",
+"dim 18h30 · lun 18h30 · mar 21h",
+{
+"2026-12-13":[
+"18h30"
+],
+"2026-12-14":[
+"18h30"
+],
+"2026-12-15":[
+"21h"
+]
+}
+]
+],
+0,
+"https://www.youtube.com/watch?v=9eGfc13W2TQ",
+"Bande-annonce",
+3.0,
+2316,
+"Albert Dupontel",
+"Louise Coldefy, Julia Piaton, Artus",
+"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
+],
+[
 "Jupiter",
 "Thriller",
 "1h27",
@@ -560,11 +515,8 @@ null,
 [
 "par",
 "VF",
-"dim 18h45 · lun 20h30 · mar 15h50",
+"lun 20h30 · mar 15h50",
 {
-"2026-12-13":[
-"18h45"
-],
 "2026-12-14":[
 "20h30"
 ],
@@ -600,49 +552,6 @@ null,
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
-"Mon fils président",
-"Comédie, Documentaire",
-"1h19",
-"https://images.monnaie-services.com/movie_poster/120/FRE7S67/ZBLKCEBN.webp",
-"1000044336",
-[
-[
-"erm",
-"VF",
-"dim 18h",
-{
-"2026-12-13":[
-"18h"
-]
-}
-],
-[
-"alt",
-"VF",
-"dim 20h20 · lun 16h15 · mar 17h",
-{
-"2026-12-13":[
-"20h20"
-],
-"2026-12-14":[
-"16h15"
-],
-"2026-12-15":[
-"17h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=PJ6wDr3XMLc",
-"Bande-annonce",
-3.7,
-208,
-"Mathias Mlekuz",
-"Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
-"Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
-],
-[
 "Un bon petit soldat",
 "Drame",
 "1h42",
@@ -652,11 +561,8 @@ null,
 [
 "erm",
 "VF",
-"dim 18h · lun 16h, 18h10 · mar 13h30, 16h15",
+"lun 16h, 18h10 · mar 13h30, 16h15",
 {
-"2026-12-13":[
-"18h"
-],
 "2026-12-14":[
 "16h",
 "18h10"
@@ -731,12 +637,8 @@ null,
 [
 "erm",
 "VF",
-"dim 16h, 18h · lun 18h · mar 18h20",
+"lun 18h · mar 18h20",
 {
-"2026-12-13":[
-"16h",
-"18h"
-],
 "2026-12-14":[
 "18h"
 ],
@@ -798,11 +700,8 @@ null,
 [
 "erm",
 "VF",
-"dim → mar : 18h10",
+"lun → mar : 18h10",
 {
-"2026-12-13":[
-"18h10"
-],
 "2026-12-14":[
 "18h10"
 ],
@@ -831,10 +730,9 @@ null,
 [
 "erm",
 "VO",
-"dim 15h50, 20h05 · lun 15h50 · mar 20h",
+"dim 20h05 · lun 15h50 · mar 20h",
 {
 "2026-12-13":[
-"15h50",
 "20h05"
 ],
 "2026-12-14":[
@@ -865,10 +763,9 @@ null,
 [
 "erm",
 "VO",
-"dim 16h, 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
+"dim 20h15 · lun 16h, 20h15 · mar 16h15, 20h15",
 {
 "2026-12-13":[
-"16h",
 "20h15"
 ],
 "2026-12-14":[
@@ -931,11 +828,8 @@ null,
 [
 "mel",
 "VF",
-"dim 18h30 · lun 13h40",
+"lun 13h40",
 {
-"2026-12-13":[
-"18h30"
-],
 "2026-12-14":[
 "13h40"
 ]
@@ -1006,33 +900,6 @@ null,
 "L'inspecteur Clouseau est une véritable catastrophe ambulante. Il est depuis des années à la poursuite d'un insaisissable cambrioleur de grand style, surnommé « le Fantôme ». Chargé de la protection du diamant « la Panthère rose », possédé par la princesse Dahla, il se rend avec sa femme dans la station de ski italienne de Cortina où se trouve déjà la princesse, objet de toutes les attentions de sir Charles Lytton, un mondain britannique, et de son neveu George."
 ],
 [
-"Le lac des cygnes (Opéra de Paris)",
-"Danse, Show, Musique, Fantastique, Romance",
-"2h20",
-"https://images.monnaie-services.com/movie_poster/120/FRR28IQ/QAJUONIA.webp",
-"1000046257",
-[
-[
-"par",
-"VF",
-"dim 16h",
-{
-"2026-12-13":[
-"16h"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/videos/fichefilm-1000046257/toutes/",
-"Bandes-annonces (Allociné)",
-null,
-null,
-"Isabelle Julien",
-"Sae Eun Park, Paul Marque, Pablo Legasa",
-"Le prince Siegfried est sommé par ses parents de choisir une épouse, mais au bord d'un lac il rencontre une mystérieuse femme-cygne, Odette, ensorcelée par le sorcier Rothbart. Seul un serment sincère peut la sauver. Captivé, il lui jure un amour éternel, jusqu'à sa rencontre avec Odile, le cygne noir..."
-],
-[
 "Mariage au goût d'orange",
 "Drame, Comédie",
 "1h55",
@@ -1042,12 +909,8 @@ null,
 [
 "erm",
 "VF",
-"dim 13h30, 19h50 · lun 16h15, 19h50 · mar 13h30, 19h50",
+"lun 16h15, 19h50 · mar 13h30, 19h50",
 {
-"2026-12-13":[
-"13h30",
-"19h50"
-],
 "2026-12-14":[
 "16h15",
 "19h50"
@@ -1102,6 +965,39 @@ null,
 "À Jacmel, en Haïti, la mer, les églises et les esprits façonnent la vie. Marie Madeleine est une femme libre. Elle vit de la prostitution et traverse les nuits sans se soumettre aux règles de ceux qui sauvent les âmes. Sa route croise celle de Joseph, un jeune évangéliste. Une relation se noue entre ces deux êtres que tout oppose. Alors que Joseph vacille dans sa foi, Marie Madeleine l’entraîne vers un monde dans lequel désir et quête de liberté ouvrent un espace où tout peut être réinventé."
 ],
 [
+"Mon fils président",
+"Comédie, Documentaire",
+"1h19",
+"https://images.monnaie-services.com/movie_poster/120/FRE7S67/ZBLKCEBN.webp",
+"1000044336",
+[
+[
+"alt",
+"VF",
+"dim 20h20 · lun 16h15 · mar 17h",
+{
+"2026-12-13":[
+"20h20"
+],
+"2026-12-14":[
+"16h15"
+],
+"2026-12-15":[
+"17h"
+]
+}
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/22/10/05/20645892_hd_013.mp4",
+"Bande-annonce",
+3.7,
+208,
+"Mathias Mlekuz",
+"Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz",
+"Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent."
+],
+[
 "Moulin",
 "Drame historique",
 "2h14",
@@ -1138,11 +1034,8 @@ null,
 [
 "erm",
 "VO",
-"dim 15h45 · lun 20h · mar 13h45",
+"lun 20h · mar 13h45",
 {
-"2026-12-13":[
-"15h45"
-],
 "2026-12-14":[
 "20h"
 ],
@@ -1234,11 +1127,8 @@ null,
 [
 "erm",
 "VF",
-"dim 13h30 · lun 13h30, 16h15 · mar 13h40, 17h",
+"lun 13h30, 16h15 · mar 13h40, 17h",
 {
-"2026-12-13":[
-"13h30"
-],
 "2026-12-14":[
 "13h30",
 "16h15"
@@ -1338,11 +1228,8 @@ null,
 [
 "erm",
 "VO",
-"dim 13h30 · lun 13h40",
+"lun 13h40",
 {
-"2026-12-13":[
-"13h30"
-],
 "2026-12-14":[
 "13h40"
 ]
@@ -1368,12 +1255,8 @@ null,
 [
 "par",
 "VF",
-"dim 13h50, 16h30 · lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
+"lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
 {
-"2026-12-13":[
-"13h50",
-"16h30"
-],
 "2026-12-14":[
 "13h40",
 "15h50",
@@ -1389,12 +1272,8 @@ null,
 [
 "mel",
 "VF",
-"dim 13h30, 16h10 · lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
 {
-"2026-12-13":[
-"13h30",
-"16h10"
-],
 "2026-12-14":[
 "13h45",
 "16h40",
@@ -1449,12 +1328,8 @@ null,
 [
 "par",
 "VF",
-"dim 13h30, 16h · lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
+"lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
 {
-"2026-12-13":[
-"13h30",
-"16h"
-],
 "2026-12-14":[
 "13h30",
 "15h50",
@@ -1470,12 +1345,8 @@ null,
 [
 "mel",
 "VF",
-"dim 13h45, 15h30 · lun 13h50, 16h30 · mar 16h30, 19h40",
+"lun 13h50, 16h30 · mar 16h30, 19h40",
 {
-"2026-12-13":[
-"13h45",
-"15h30"
-],
 "2026-12-14":[
 "13h50",
 "16h30"
@@ -1537,16 +1408,6 @@ null,
 ],
 [
 "mel",
-"VF",
-"dim 18h15",
-{
-"2026-12-13":[
-"18h15"
-]
-}
-],
-[
-"mel",
 "VO",
 "lun 19h15",
 {
@@ -1560,7 +1421,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
 "Bande-annonce VOSTFR",
 3.9,
-19,
+20,
 "Destin Daniel Cretton",
 "Tom Holland, Zendaya, Sadie Sink",
 "C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…"
@@ -1572,16 +1433,6 @@ null,
 "https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
 "1000041096",
 [
-[
-"erm",
-"VF",
-"dim 13h50",
-{
-"2026-12-13":[
-"13h50"
-]
-}
-],
 [
 "alt",
 "VF",
@@ -1595,7 +1446,7 @@ null,
 ]
 ],
 2,
-"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/06/12/23/20641879_hd_013.mp4",
 "Bande-annonce",
 3.2,
 16,
@@ -1610,17 +1461,6 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
 "204864",
 [
-[
-"par",
-"VF",
-"dim 13h30, 16h",
-{
-"2026-12-13":[
-"13h30",
-"16h"
-]
-}
-],
 [
 "alt",
 "VF",
@@ -1856,6 +1696,27 @@ null,
 "James Vanderbilt",
 "Russell Crowe, Rami Malek, Richard E. Grant",
 "1945. Il est temps d’instruire le procès du régime nazi à Nuremberg. Le psychiatre américain Douglas Kelley doit évaluer la santé mentale des dignitaires du IIIᵉ Reich. Face au manipulateur Hermann Göring, il se retrouve pris dans un rapport de force. S'ouvre alors un duel avec le mal absolu."
+],
+[
+"Six mois dans la maison rose et bleue",
+"Drame",
+"1h44",
+"https://images.monnaie-services.com/movie_poster/120/FRSJ81N/GMS962W0.webp",
+"309190",
+[
+"erm"
+],
+"2026-12-16",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Bruno Santamaría Razo",
+"Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
+"Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
 ],
 [
 "Angry Birds - La grande envolée",
