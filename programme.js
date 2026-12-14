@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 14 décembre au mardi 15 décembre 2026",
-"maj":"lundi 14 décembre 2026 à 06h39",
+"maj":"lundi 14 décembre 2026 à 13h39",
 "note":"",
 "films":[
 [
@@ -1786,7 +1786,7 @@ null,
 [
 "Le Faux Soir",
 "Comédie, Historique",
-"2h12",
+"2h15",
 "https://all.web.img.acsta.net/img/a5/a4/a5a4d6dc634565dcbd1bebcd51108405.jpg",
 "1000024109",
 [
