@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-DIM.
-13
 LUN.
 14
 MAR.
@@ -52,10 +50,9 @@ Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
 Aujourd’hui
 ?
+14:00
 16:00
-PRESQUE COMPLET
-18:00
-20:10
+20:30
 Le Chat chapeauté
 •
 1h 47min
@@ -66,9 +63,7 @@ Réalisation :Alessandro Carloni, Erica Rivinoja
 Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
 Aujourd’hui
 ?
-11:00
-14:00
-16:15
+18:10
 Wildwood : La Prophétie de la forêt
 •
 2h 12min
@@ -79,8 +74,8 @@ Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
 Aujourd’hui
 ?
-10:50
-14:00
+18:00
+20:30
 Astérix - Le Royaume de Nubie
 •
 1h 26min
@@ -95,10 +90,8 @@ mardi 22 décembre 2026 à 16:00
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-11:10
 14:10
-16:10
-18:30
+16:30
 Claude
 •
 1h 30min
@@ -113,9 +106,9 @@ jeudi 17 décembre 2026 à 14:00
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-14:20
-16:20
-20:30
+16:15
+18:30
+20:50
 Mon fils président
 •
 1h 19min
@@ -125,7 +118,7 @@ Réalisation :Mathias Mlekuz
 Casting :Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz
 Aujourd’hui
 ?
-20:20
+16:15
 Violent Night 2
 Interdit -12 ans
 •
@@ -136,8 +129,8 @@ Réalisation :Tommy Wirkola
 Casting :David Harbour, Kristen Bell, Jared Harris
 Aujourd’hui
 ?
-18:20
-20:30
+16:20
+18:30
 Billie, à la croisée des mondes
 •
 1h 46min
@@ -147,10 +140,8 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
-11:10
-14:00
-16:00
-18:00
+14:10
+18:20
 Demain je tombe amoureux
 •
 1h 47min
@@ -161,17 +152,6 @@ Casting :Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni
 Aujourd’hui
 ?
 14:10
-Le Noël d'Ernest et Célestine
-•
-1h 11min
-•
-Animation, Famille, Aventure, Comédie
-NOUVEAU
-Réalisation :Aurélie Raphaël
-Aujourd’hui
-?
-11:10
-16:30
 Mon beau-père, ma belle-fille et moi
 •
 1h 46min
@@ -181,8 +161,8 @@ Réalisation :John Hamburg
 Casting :Robert De Niro, Ben Stiller, Ariana Grande
 Aujourd’hui
 ?
-14:10
-18:20
+16:20
+20:40
 Paper Tiger
 Tous publics avec avertissement
 •
@@ -194,7 +174,9 @@ Réalisation :James Gray
 Casting :Adam Driver, Scarlett Johansson, Miles Teller
 Aujourd’hui
 ?
-20:20
+14:00
+?
+20:40
 Un bon petit soldat
 •
 1h 42min
@@ -205,7 +187,6 @@ Réalisation :Stéphane Brizé
 Casting :Alba Rohrwacher, Vincent Lindon, Sharif Andoura
 Aujourd’hui
 ?
-11:00
 16:20
 Camembert
 •
@@ -216,8 +197,8 @@ Réalisation :Matthieu Rumani, Nicolas Slomka
 Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
 Aujourd’hui
 ?
-11:10
-14:10
+14:20
+20:50
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -228,9 +209,9 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-10:45
-16:30
-19:30
+14:00
+17:00
+20:00
 Jupiter
 •
 1h 27min
@@ -240,7 +221,7 @@ Réalisation :Alexandre Smia
 Casting :Denis Ménochet, André Dussollier, Reda Kateb
 Aujourd’hui
 ?
-16:20
+18:30
 Ce qui nous mène à toi
 •
 1h 35min
@@ -251,7 +232,7 @@ Réalisation :Khalil Cherti
 Casting :Nina Meurisse, Sofian Khammes, Maria de Medeiros
 Aujourd’hui
 ?
-20:20
+16:10
 Il faut brûler Maman
 •
 1h 21min
@@ -273,19 +254,22 @@ Réalisation :Ti West
 Casting :Johnny Depp, Rupert Grint, Daisy Ridley
 Aujourd’hui
 ?
-14:00
-Moulin
-Tous publics avec avertissement
+18:20
+Irish Travellers
 •
-2h 14min
+1h 36min
 •
-Drame, Historique
-Certaines scènes de torture sont susceptibles de heurter la sensibilité des plus jeunes spectateurs.
-Réalisation :László Nemes
-Casting :Gilles Lellouche, Lars Eidinger, Louise Bourgoin
+Documentaire
+NOUVEAU
+Réalisation :Alexander Murphy
+Casting :Pa O’Reilly, Lisa O'Reilly, Sean O’Reilly
+Programmation hebdomadaire de "Les Cramés de la Bobine"
+Les Cramés de la bobine
+Découvrez la sélection de l’association des spectateurs de l'AlTiCiné
+EN SAVOIR PLUS
 Aujourd’hui
 ?
-18:30
+20:30
 Marie Madeleine
 •
 1h 44min
@@ -300,7 +284,17 @@ Découvrez la sélection de l’association des spectateurs de l'AlTiCiné
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-18:00
+14:00
+La Maison de nos rêves
+•
+1h 30min
+•
+Comédie
+Réalisation :Claude Zidi Jr.
+Casting :Kev Adams, Chantal Ladesou, Camille Aguilar
+Aujourd’hui
+?
+14:20
 Rocky
 •
 1h 59min
@@ -311,23 +305,7 @@ Réalisation :John G. Avildsen
 Casting :Sylvester Stallone, Talia Shire, Burt Young
 Aujourd’hui
 ?
-10:50
-La Panthère Rose
-•
-1h 55min
-•
-Comédie, Policier
-NOUVEAU
-Réalisation :Blake Edwards
-Casting :Peter Sellers, David Niven, Robert Wagner
-Ciné-Culte • films de patrimoine < LA PANTHÈRE ROSE
-Film de patrimoine
-détail de la saison 2026 • 2027
-dimanche 13 décembre 2026 à 20:30
-EN SAVOIR PLUS
-Aujourd’hui
-?
-20:30
+20:40
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
