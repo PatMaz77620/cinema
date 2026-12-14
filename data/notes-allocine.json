@@ -1343,8 +1343,8 @@
 "date": "2026-12-13"
 },
 "1000046257": {
-"note": 3.1,
-"nb": 2,
+"note": 3.2,
+"nb": 3,
 "de": "Isabelle Julien",
 "avec": "Sae Eun Park, Paul Marque, Pablo Legasa",
 "nationalite": "France",
@@ -1509,5 +1509,16 @@
 "ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
 "videos": 2,
 "date": "2026-12-13"
+},
+"275256": {
+"note": null,
+"nb": null,
+"de": "Reza Memari, Steven Majaury, Pavel Hrubos",
+"avec": "Arthur Dubois, Arthur Dubois, Alessandro Bevilacqua",
+"synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se lance dans une aventure extraordinaire à la recherche du chant qui pourra sauver les océans.",
+"nationalite": "Allemagne, République tchèque, Canada",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20644762&cfilm=275256.html",
+"videos": 2,
+"date": "2026-12-14"
 }
 }

@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 14 décembre au mardi 15 décembre 2026",
-"maj":"lundi 14 décembre 2026 à 13h39",
+"maj":"lundi 14 décembre 2026 à 16h39",
 "note":"",
 "films":[
 [
@@ -128,62 +128,6 @@ null,
 "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
 ],
 [
-"Mon beau-père, ma belle-fille et moi",
-"Comédie",
-"1h45",
-"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-"1000016814",
-[
-[
-"par",
-"VF",
-"lun 20h15 · mar 15h45, 20h15",
-{
-"2026-12-14":[
-"20h15"
-],
-"2026-12-15":[
-"15h45",
-"20h15"
-]
-}
-],
-[
-"par",
-"VO",
-"lun 13h40",
-{
-"2026-12-14":[
-"13h40"
-]
-}
-],
-[
-"alt",
-"VF",
-"lun 16h20, 20h40 · mar 14h20, 18h30",
-{
-"2026-12-14":[
-"16h20",
-"20h40"
-],
-"2026-12-15":[
-"14h20",
-"18h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
-"Bande-annonce VOSTFR",
-3.0,
-609,
-"John Hamburg",
-"Robert De Niro, Ben Stiller, Ariana Grande",
-"Un nouveau film de la franchise Mon beau-père et moi."
-],
-[
 "Paper Tiger",
 "Drame, thriller",
 "1h55",
@@ -295,10 +239,9 @@ null,
 [
 "par",
 "VF",
-"lun 13h30, 16h30, 19h45 · mar 13h30, 16h30, 19h30",
+"lun 16h30, 19h45 · mar 13h30, 16h30, 19h30",
 {
 "2026-12-14":[
-"13h30",
 "16h30",
 "19h45"
 ],
@@ -346,10 +289,9 @@ null,
 [
 "par",
 "VF",
-"lun 13h50, 15h45, 20h10 · mar 13h50, 15h50, 20h20",
+"lun 15h45, 20h10 · mar 13h50, 15h50, 20h20",
 {
 "2026-12-14":[
-"13h50",
 "15h45",
 "20h10"
 ],
@@ -397,11 +339,8 @@ null,
 [
 "erm",
 "VF",
-"lun 13h30 · mar 15h50",
+"mar 15h50",
 {
-"2026-12-14":[
-"13h30"
-],
 "2026-12-15":[
 "15h50"
 ]
@@ -440,11 +379,8 @@ null,
 [
 "par",
 "VF",
-"lun 13h40 · mar 13h45",
+"mar 13h45",
 {
-"2026-12-14":[
-"13h40"
-],
 "2026-12-15":[
 "13h45"
 ]
@@ -517,6 +453,52 @@ null,
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
+"Mon beau-père, ma belle-fille et moi",
+"Comédie",
+"1h45",
+"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+"1000016814",
+[
+[
+"par",
+"VF",
+"lun 20h15 · mar 15h45, 20h15",
+{
+"2026-12-14":[
+"20h15"
+],
+"2026-12-15":[
+"15h45",
+"20h15"
+]
+}
+],
+[
+"alt",
+"VF",
+"lun 16h20, 20h40 · mar 14h20, 18h30",
+{
+"2026-12-14":[
+"16h20",
+"20h40"
+],
+"2026-12-15":[
+"14h20",
+"18h30"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR",
+3.0,
+609,
+"John Hamburg",
+"Robert De Niro, Ben Stiller, Ariana Grande",
+"Un nouveau film de la franchise Mon beau-père et moi."
+],
+[
 "Un bon petit soldat",
 "Drame",
 "1h42",
@@ -560,33 +542,6 @@ null,
 "Stéphane Brizé",
 "Alba Rohrwacher, Vincent Lindon, Sharif Andoura",
 "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
-],
-[
-"27 ans et demi",
-"Drame, Téléfilm",
-"1h25",
-"https://images.monnaie-services.com/movie_poster/120/FR6PHUO/Q7F1C4DV.webp",
-"327394",
-[
-[
-"erm",
-"VF",
-"lun 13h50",
-{
-"2026-12-14":[
-"13h50"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=H0WykKT2YSM",
-"Bande-annonce",
-3.3,
-133,
-"Léonor Serraille",
-"Andranic Manet, Pascal Rénéric, Ryad Ferrad",
-"Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue… et au passage, un peu du sel de la vie. À 27 ans, Ari commence à douter : et si ce n’était pas lui, mais plutôt le monde qui ne tournait pas rond ?"
 ],
 [
 "Barca Zou",
@@ -769,33 +724,6 @@ null,
 "Alexander Murphy",
 "Lisa O'Reilly",
 "Le long d'une route oubliée, la famille O'Reilly vit dans une vieille caravane échouée au milieu des champs. Pa, Lisa et leurs dix enfants traversent les saisons dans ce fragile château de tôle, héritiers d'un mode de vie en sursis. Menacés d'expulsion, leur équilibre de fortune vacille mais ils résistent, fidèles à leurs traditions. Les enfants rient, les chiens aboient, la caravane tient encore, mais pour combien de temps ?"
-],
-[
-"Karma",
-"Thriller (−12 ans)",
-"2h29",
-"https://fr.web.img3.acsta.net/c_160_213/img/94/0a/940afff3ed3b09677bf94e2bc7c3009b.jpg",
-"1000018384",
-[
-[
-"mel",
-"VF",
-"lun 13h40",
-{
-"2026-12-14":[
-"13h40"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=Zd6ylgh9qk4",
-"Bande-annonce",
-4.1,
-3839,
-"Guillaume Canet",
-"Marion Cotillard, Denis Ménochet, Leonardo Sbaraglia",
-"Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans la communauté où elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police."
 ],
 [
 "La Maison de nos rêves",
@@ -1013,10 +941,9 @@ null,
 [
 "erm",
 "VF",
-"lun 13h30, 16h15 · mar 13h40, 17h",
+"lun 16h15 · mar 13h40, 17h",
 {
 "2026-12-14":[
-"13h30",
 "16h15"
 ],
 "2026-12-15":[
@@ -1098,33 +1025,6 @@ null,
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
-"Wild Horse Nine",
-"Thriller",
-"1h58",
-"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-"298024",
-[
-[
-"erm",
-"VO",
-"lun 13h40",
-{
-"2026-12-14":[
-"13h40"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
-"Bande-annonce VOSTFR",
-4.1,
-2840,
-"Martin McDonagh",
-"Sam Rockwell, John Malkovich, Steve Buscemi",
-"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
-],
-[
 "Astérix : Le Royaume de Nubie",
 "Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
 "1h26",
@@ -1134,10 +1034,9 @@ null,
 [
 "par",
 "VF",
-"lun 13h40, 15h50, 18h · mar 13h50, 18h10, 20h30",
+"lun 15h50, 18h · mar 13h50, 18h10, 20h30",
 {
 "2026-12-14":[
-"13h40",
 "15h50",
 "18h"
 ],
@@ -1151,10 +1050,9 @@ null,
 [
 "mel",
 "VF",
-"lun 13h45, 16h40, 20h · mar 13h40, 16h10, 20h",
+"lun 16h40, 20h · mar 13h40, 16h10, 20h",
 {
 "2026-12-14":[
-"13h45",
 "16h40",
 "20h"
 ],
@@ -1201,10 +1099,9 @@ null,
 [
 "par",
 "VF",
-"lun 13h30, 15h50, 18h10 · mar 13h30, 16h10, 18h",
+"lun 15h50, 18h10 · mar 13h30, 16h10, 18h",
 {
 "2026-12-14":[
-"13h30",
 "15h50",
 "18h10"
 ],
@@ -1218,10 +1115,9 @@ null,
 [
 "mel",
 "VF",
-"lun 13h50, 16h30 · mar 16h30, 19h40",
+"lun 16h30 · mar 16h30, 19h40",
 {
 "2026-12-14":[
-"13h50",
 "16h30"
 ],
 "2026-12-15":[
@@ -1465,13 +1361,34 @@ null,
 "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
 ],
 [
+"La Bola Negra",
+"Drame, Guerre",
+"2h35",
+"https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
+"1000024810",
+[
+"erm"
+],
+"2026-12-16",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Javier Calvo, Javier Ambrossi",
+"Guitarricadelafuente, Miguel Bernardeau, Carlos González",
+"Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
+],
+[
 "Le Noël d'Ernest et Célestine",
 "Animation, Familial, Aventure, Comédie",
 "1h11",
 "https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
 "1000041096",
 [
-"mel"
+"erm"
 ],
 "2026-12-16",
 "",
@@ -1486,34 +1403,14 @@ null,
 "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
 ],
 [
-"Les Héros du Louvre",
-"Drame, Histoire",
-"1h45",
-"https://images.monnaie-services.com/movie_poster/120/FRFWUAT/QN8W9O3Y.webp",
-"323826",
-[
-"erm"
-],
-"2026-12-16",
-"",
-0,
-"https://www.youtube.com/watch?v=3sTcYaWlmQ8",
-"Bande-annonce",
-0,
-3.2,
-618,
-"Élie Chouraqui",
-"Kad Merad, Marie Gillain, Julia de Nunez",
-"Paris 1939. Amoureux des arts, Babi Maklouf Benhamou exerce le plus beau métier du monde : il est gardien de nuit au musée du Louvre. Mais alors que la Seconde Guerre mondiale éclate et que l’invasion allemande est imminente, Jacques Jaujard, le conservateur du musée, organise le sauvetage secret des œuvres d’art afin qu’elles ne tombent pas aux mains des nazis. Il confie alors à Babi l’un des camions chargés de transporter les chefs-d'œuvre hors de Paris. Babi accepte, à une condition : que toute sa famille l’accompagne… C’est le début d’une aventure familiale épique et dangereuse à travers la France occupée, qui va lier à jamais le destin des trésors du Louvre à celui de la famille de Babi Maklouf…"
-],
-[
 "Little Miss Sunshine",
 "Comédie, Drame, Chronique, Social, satirique",
 "1h42",
 "https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
 "109815",
 [
-"par"
+"par",
+"mel"
 ],
 "2026-12-16",
 "",
@@ -1570,6 +1467,27 @@ null,
 "Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
 ],
 [
+"Wild Horse Nine",
+"Thriller, Comédie, Drame, Crime, Policier",
+"1h58",
+"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
+"298024",
+[
+"erm"
+],
+"2026-12-17",
+"16h15 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
+"Bande-annonce VOSTFR",
+1,
+4.1,
+2840,
+"Martin McDonagh",
+"Sam Rockwell, John Malkovich, Steve Buscemi",
+"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
+],
+[
 "Angry Birds - La grande envolée",
 "Animation, Familial, Aventure, Comédie, Action",
 "1h36",
@@ -1579,7 +1497,7 @@ null,
 "par",
 "alt"
 ],
-"2026-12-23",
+"2026-12-20",
 "",
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20640010&cfilm=1000004507.html",
