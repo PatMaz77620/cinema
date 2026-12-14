@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 14 décembre au mardi 15 décembre 2026",
-"maj":"lundi 14 décembre 2026 à 18h39",
+"maj":"lundi 14 décembre 2026 à 21h39",
 "note":"",
 "films":[
 [
@@ -26,11 +26,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 19h30 · mar 16h",
+"mar 16h",
 {
-"2026-12-14":[
-"19h30"
-],
 "2026-12-15":[
 "16h"
 ]
@@ -39,11 +36,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 19h20 · mar 16h30",
+"mar 16h30",
 {
-"2026-12-14":[
-"19h20"
-],
 "2026-12-15":[
 "16h30"
 ]
@@ -133,11 +127,8 @@ null,
 [
 "erm",
 "VO",
-"lun 19h50 · mar 16h, 19h50",
+"mar 16h, 19h50",
 {
-"2026-12-14":[
-"19h50"
-],
 "2026-12-15":[
 "16h",
 "19h50"
@@ -187,11 +178,8 @@ null,
 [
 "par",
 "VF",
-"lun 18h · mar 13h30, 18h",
+"mar 13h30, 18h",
 {
-"2026-12-14":[
-"18h"
-],
 "2026-12-15":[
 "13h30",
 "18h"
@@ -234,11 +222,8 @@ null,
 [
 "par",
 "VF",
-"lun 19h45 · mar 13h30, 16h30, 19h30",
+"mar 13h30, 16h30, 19h30",
 {
-"2026-12-14":[
-"19h45"
-],
 "2026-12-15":[
 "13h30",
 "16h30",
@@ -283,11 +268,8 @@ null,
 [
 "par",
 "VF",
-"lun 20h10 · mar 13h50, 15h50, 20h20",
+"mar 13h50, 15h50, 20h20",
 {
-"2026-12-14":[
-"20h10"
-],
 "2026-12-15":[
 "13h50",
 "15h50",
@@ -412,11 +394,8 @@ null,
 [
 "par",
 "VF",
-"lun 20h30 · mar 15h50",
+"mar 15h50",
 {
-"2026-12-14":[
-"20h30"
-],
 "2026-12-15":[
 "15h50"
 ]
@@ -455,11 +434,8 @@ null,
 [
 "par",
 "VF",
-"lun 20h15 · mar 15h45, 20h15",
+"mar 15h45, 20h15",
 {
-"2026-12-14":[
-"20h15"
-],
 "2026-12-15":[
 "15h45",
 "20h15"
@@ -501,11 +477,8 @@ null,
 [
 "erm",
 "VF",
-"lun 18h10 · mar 13h30, 16h15",
+"mar 13h30, 16h15",
 {
-"2026-12-14":[
-"18h10"
-],
 "2026-12-15":[
 "13h30",
 "16h15"
@@ -545,11 +518,8 @@ null,
 [
 "erm",
 "VF",
-"lun 18h · mar 18h20",
+"mar 18h20",
 {
-"2026-12-14":[
-"18h"
-],
 "2026-12-15":[
 "18h20"
 ]
@@ -605,11 +575,8 @@ null,
 [
 "erm",
 "VF",
-"lun → mar : 18h10",
+"mar 18h10",
 {
-"2026-12-14":[
-"18h10"
-],
 "2026-12-15":[
 "18h10"
 ]
@@ -662,11 +629,8 @@ null,
 [
 "erm",
 "VO",
-"lun 20h15 · mar 16h15, 20h15",
+"mar 16h15, 20h15",
 {
-"2026-12-14":[
-"20h15"
-],
 "2026-12-15":[
 "16h15",
 "20h15"
@@ -750,11 +714,8 @@ null,
 [
 "erm",
 "VF",
-"lun 19h50 · mar 13h30, 19h50",
+"mar 13h30, 19h50",
 {
-"2026-12-14":[
-"19h50"
-],
 "2026-12-15":[
 "13h30",
 "19h50"
@@ -841,11 +802,8 @@ null,
 [
 "erm",
 "VO",
-"lun 20h · mar 13h45",
+"mar 13h45",
 {
-"2026-12-14":[
-"20h"
-],
 "2026-12-15":[
 "13h45"
 ]
@@ -956,11 +914,8 @@ null,
 [
 "erm",
 "VO",
-"lun → mar : 20h05",
+"mar 20h05",
 {
-"2026-12-14":[
-"20h05"
-],
 "2026-12-15":[
 "20h05"
 ]
@@ -1018,11 +973,8 @@ null,
 [
 "par",
 "VF",
-"lun 18h · mar 13h50, 18h10, 20h30",
+"mar 13h50, 18h10, 20h30",
 {
-"2026-12-14":[
-"18h"
-],
 "2026-12-15":[
 "13h50",
 "18h10",
@@ -1033,11 +985,8 @@ null,
 [
 "mel",
 "VF",
-"lun 20h · mar 13h40, 16h10, 20h",
+"mar 13h40, 16h10, 20h",
 {
-"2026-12-14":[
-"20h"
-],
 "2026-12-15":[
 "13h40",
 "16h10",
@@ -1081,11 +1030,8 @@ null,
 [
 "par",
 "VF",
-"lun 18h10 · mar 13h30, 16h10, 18h",
+"mar 13h30, 16h10, 18h",
 {
-"2026-12-14":[
-"18h10"
-],
 "2026-12-15":[
 "13h30",
 "16h10",
@@ -1129,43 +1075,6 @@ null,
 "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
 "Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Spider-Man: \"Brand New\" Brand New Day",
-"Science fiction, Action, Aventure",
-"2h37",
-"https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
-"1000055612",
-[
-[
-"par",
-"VO",
-"lun 19h20",
-{
-"2026-12-14":[
-"19h20"
-]
-}
-],
-[
-"mel",
-"VO",
-"lun 19h15",
-{
-"2026-12-14":[
-"19h15"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20635351&cfilm=1000055612.html",
-"Bande-annonce VOSTFR",
-3.9,
-20,
-"Destin Daniel Cretton",
-"Tom Holland, Zendaya, Sadie Sink",
-"C'est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d'avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu'il n'est peut-être pas en mesure de contrôler. Et pourtant, c'est cette mutation qui pourrait être sa seule chance de s'opposer à un adversaire terrifiant, capable d'agir sans jamais être repéré et prêt à s'attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l'a pas oublié…"
 ],
 [
 "Le chat chapeauté",
