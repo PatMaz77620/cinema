@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du lundi 14 décembre au mardi 15 décembre 2026",
-"maj":"lundi 14 décembre 2026 à 23h40",
+"semaine":"Du mardi 15 décembre au mardi 15 décembre 2026",
+"maj":"mardi 15 décembre 2026 à 06h41",
 "note":"",
 "films":[
 [
@@ -46,13 +46,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h, 17h, 20h · mar 14h, 18h, 20h30",
+"mar 14h, 18h, 20h30",
 {
-"2026-12-14":[
-"14h",
-"17h",
-"20h"
-],
 "2026-12-15":[
 "14h",
 "18h",
@@ -118,57 +113,6 @@ null,
 "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
 ],
 [
-"Paper Tiger",
-"Drame, thriller",
-"1h55",
-"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-"1000014559",
-[
-[
-"erm",
-"VO",
-"mar 16h, 19h50",
-{
-"2026-12-15":[
-"16h",
-"19h50"
-]
-}
-],
-[
-"alt",
-"VF",
-"lun 14h",
-{
-"2026-12-14":[
-"14h"
-]
-}
-],
-[
-"alt",
-"VO",
-"lun 20h40 · mar 18h30",
-{
-"2026-12-14":[
-"20h40"
-],
-"2026-12-15":[
-"18h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
-"Bande-annonce VOSTFR",
-3.9,
-2144,
-"James Gray",
-"Adam Driver, Scarlett Johansson, Miles Teller",
-"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-],
-[
 "Camembert",
 "Comédie",
 "1h31",
@@ -189,12 +133,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h20, 20h50 · mar 14h20, 16h, 18h30",
+"mar 14h20, 16h, 18h30",
 {
-"2026-12-14":[
-"14h20",
-"20h50"
-],
 "2026-12-15":[
 "14h20",
 "16h",
@@ -234,13 +174,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h, 16h, 20h30 · mar 14h, 16h, 20h50",
+"mar 14h, 16h, 20h50",
 {
-"2026-12-14":[
-"14h",
-"16h",
-"20h30"
-],
 "2026-12-15":[
 "14h",
 "16h",
@@ -280,13 +215,8 @@ null,
 [
 "alt",
 "VF",
-"lun 16h15, 18h30, 20h50 · mar 16h10, 18h40, 21h",
+"mar 16h10, 18h40, 21h",
 {
-"2026-12-14":[
-"16h15",
-"18h30",
-"20h50"
-],
 "2026-12-15":[
 "16h10",
 "18h40",
@@ -324,11 +254,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h10 · mar 16h20",
+"mar 16h20",
 {
-"2026-12-14":[
-"14h10"
-],
 "2026-12-15":[
 "16h20"
 ]
@@ -364,11 +291,8 @@ null,
 [
 "alt",
 "VF",
-"lun 18h30 · mar 21h",
+"mar 21h",
 {
-"2026-12-14":[
-"18h30"
-],
 "2026-12-15":[
 "21h"
 ]
@@ -404,11 +328,8 @@ null,
 [
 "alt",
 "VF",
-"lun 18h30 · mar 16h30",
+"mar 16h30",
 {
-"2026-12-14":[
-"18h30"
-],
 "2026-12-15":[
 "16h30"
 ]
@@ -445,12 +366,8 @@ null,
 [
 "alt",
 "VF",
-"lun 16h20, 20h40 · mar 14h20, 18h30",
+"mar 14h20, 18h30",
 {
-"2026-12-14":[
-"16h20",
-"20h40"
-],
 "2026-12-15":[
 "14h20",
 "18h30"
@@ -466,6 +383,44 @@ null,
 "John Hamburg",
 "Robert De Niro, Ben Stiller, Ariana Grande",
 "Un nouveau film de la franchise Mon beau-père et moi."
+],
+[
+"Paper Tiger",
+"Drame, thriller",
+"1h55",
+"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+"1000014559",
+[
+[
+"erm",
+"VO",
+"mar 16h, 19h50",
+{
+"2026-12-15":[
+"16h",
+"19h50"
+]
+}
+],
+[
+"alt",
+"VO",
+"mar 18h30",
+{
+"2026-12-15":[
+"18h30"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
+"Bande-annonce VOSTFR",
+3.9,
+2144,
+"James Gray",
+"Adam Driver, Scarlett Johansson, Miles Teller",
+"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
 ],
 [
 "Un bon petit soldat",
@@ -488,11 +443,8 @@ null,
 [
 "alt",
 "VF",
-"lun 16h20 · mar 14h10",
+"mar 14h10",
 {
-"2026-12-14":[
-"16h20"
-],
 "2026-12-15":[
 "14h10"
 ]
@@ -545,11 +497,8 @@ null,
 [
 "alt",
 "VF",
-"lun 16h10 · mar 14h10",
+"mar 14h10",
 {
-"2026-12-14":[
-"16h10"
-],
 "2026-12-15":[
 "14h10"
 ]
@@ -657,11 +606,8 @@ null,
 [
 "alt",
 "VO",
-"lun 20h30 · mar 14h",
+"mar 14h",
 {
-"2026-12-14":[
-"20h30"
-],
 "2026-12-15":[
 "14h"
 ]
@@ -676,33 +622,6 @@ null,
 "Alexander Murphy",
 "Lisa O'Reilly",
 "Le long d'une route oubliée, la famille O'Reilly vit dans une vieille caravane échouée au milieu des champs. Pa, Lisa et leurs dix enfants traversent les saisons dans ce fragile château de tôle, héritiers d'un mode de vie en sursis. Menacés d'expulsion, leur équilibre de fortune vacille mais ils résistent, fidèles à leurs traditions. Les enfants rient, les chiens aboient, la caravane tient encore, mais pour combien de temps ?"
-],
-[
-"La Maison de nos rêves",
-"Comédie",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg",
-"1000031247",
-[
-[
-"alt",
-"VF",
-"lun 14h20",
-{
-"2026-12-14":[
-"14h20"
-]
-}
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
-"Bande-annonce",
-2.6,
-690,
-"Claude Zidi Jr.",
-"Kev Adams, Chantal Ladesou, Camille Aguilar",
-"Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
 ],
 [
 "Mariage au goût d'orange",
@@ -742,11 +661,8 @@ null,
 [
 "alt",
 "VO",
-"lun 14h · mar 20h30",
+"mar 20h30",
 {
-"2026-12-14":[
-"14h"
-],
 "2026-12-15":[
 "20h30"
 ]
@@ -772,11 +688,8 @@ null,
 [
 "alt",
 "VF",
-"lun 16h15 · mar 17h",
+"mar 17h",
 {
-"2026-12-14":[
-"16h15"
-],
 "2026-12-15":[
 "17h"
 ]
@@ -814,37 +727,10 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20644237&cfilm=1000012486.html",
 "Bande-annonce VF",
 3.3,
-11,
+17,
 "Geneviève Dulude-De Celles",
 "Galin Stoev, Sofia Stanina, Ekatarina Stanina",
 "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé."
-],
-[
-"Rocky",
-"Drame",
-"1h59",
-"https://all.web.img.acsta.net/img/0c/23/0c234267401d128600aae7acfbddbada.jpg",
-"28251",
-[
-[
-"alt",
-"VF",
-"lun 20h40",
-{
-"2026-12-14":[
-"20h40"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=19594626&cfilm=28251.html",
-"Bande-annonce VF",
-4.1,
-31744,
-"John G. Avildsen",
-"Sylvester Stallone, Talia Shire, Burt Young",
-"Dans les quartiers populaires de Philadelphie, Rocky Balboa dispute de temps à autre, pour quelques dizaines de dollars, des combats de boxe sous l'appellation de \"l'étalon italien\". Cependant, Mickey, son vieil entraîneur, le laisse tomber. Pendant ce temps, Apollo Creed, le champion du monde de boxe catégorie poids lourd, recherche un nouvel adversaire pour remettre son titre en jeu. Son choix se portera sur Rocky."
 ],
 [
 "Scrooge",
@@ -856,11 +742,8 @@ null,
 [
 "alt",
 "VF",
-"lun 18h20 · mar 20h50",
+"mar 20h50",
 {
-"2026-12-14":[
-"18h20"
-],
 "2026-12-15":[
 "20h50"
 ]
@@ -926,7 +809,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
 "Bande-annonce VOSTFR",
 4.1,
-35,
+80,
 "Pegah Ahangarani",
 "Pegah Ahangarani, Manijeh Hekmat",
 "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
@@ -941,12 +824,8 @@ null,
 [
 "alt",
 "VF",
-"lun 16h20, 18h30 · mar 16h10, 21h",
+"mar 16h10, 21h",
 {
-"2026-12-14":[
-"16h20",
-"18h30"
-],
 "2026-12-15":[
 "16h10",
 "21h"
@@ -997,12 +876,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h10, 16h30 · mar 14h10, 16h30, 18h30",
+"mar 14h10, 16h30, 18h30",
 {
-"2026-12-14":[
-"14h10",
-"16h30"
-],
 "2026-12-15":[
 "14h10",
 "16h30",
@@ -1053,12 +928,8 @@ null,
 [
 "alt",
 "VF",
-"lun 14h10, 18h20 · mar 14h, 16h, 18h30",
+"mar 14h, 16h, 18h30",
 {
-"2026-12-14":[
-"14h10",
-"18h20"
-],
 "2026-12-15":[
 "14h",
 "16h",
@@ -1086,11 +957,8 @@ null,
 [
 "alt",
 "VF",
-"lun → mar : 18h10",
+"mar 18h10",
 {
-"2026-12-14":[
-"18h10"
-],
 "2026-12-15":[
 "18h10"
 ]
@@ -1116,12 +984,8 @@ null,
 [
 "alt",
 "VF",
-"lun 18h, 20h30 · mar 18h, 20h40",
+"mar 18h, 20h40",
 {
-"2026-12-14":[
-"18h",
-"20h30"
-],
 "2026-12-15":[
 "18h",
 "20h40"
@@ -1583,7 +1447,7 @@ null,
 "Bande-annonce",
 1,
 4.1,
-93,
+94,
 "Léo Boudet",
 "",
 "Dans le domaine mythique de la vigneronne Christine Vernay, des femmes et des hommes travaillent au rythme des saisons les pentes escarpées de la Côte-Rôtie et du Condrieu. Ensemble et à la force leurs bras, ils luttent pour préserver ce vignoble d’exception, désormais confronté aux bouleversements climatiques."
@@ -1625,7 +1489,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.9,
-1858,
+1878,
 "Rodrigo Sorogoyen",
 "Javier Bardem, Victoria Luengo, Raúl Arévalo",
 "Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
@@ -1646,7 +1510,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.6,
-1799,
+1806,
 "Gus Van Sant",
 "Bill Skarsgård, Dacre Montgomery, Colman Domingo",
 "Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
@@ -1667,7 +1531,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-1894,
+1898,
 "Charline Bourgeois-Tacquet",
 "Léa Drucker, Mélanie Thierry, Charles Berling",
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
@@ -1689,7 +1553,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.3,
-2201,
+2282,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
@@ -1731,7 +1595,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-1272,
+1275,
 "Harry Lighton",
 "Harry Melling, Alexander Skarsgård, Douglas Hodge",
 "Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
@@ -1752,7 +1616,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-437,
+439,
 "Laura Samani",
 "Stella Wendick, Giacomo Covi, Pietro Giustolisi",
 "Septembre 2007. Fred, jeune Suédoise de dix-sept ans, emménage à Trieste et commence une année de terminale au lycée technique de la ville. Seule fille de sa classe, elle se retrouve au centre de l'attention, en particulier de celle d'un trio inséparable de garçons. Ensemble, ils expérimentent de nouveaux sentiments, confrontent leurs doutes, et soumettent leur amitié à rude épreuve. Cette année du bac les marquera pour toujours."
@@ -1795,7 +1659,7 @@ null,
 "Bande-annonce",
 0,
 4.1,
-1982,
+1994,
 "Ryūsuke Hamaguchi",
 "Virginie Efira, Tao Okamoto, Kodai Kurosaki",
 "Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
@@ -1858,7 +1722,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-766,
+767,
 "Carla Simón",
 "Llúcia Garcia, Mitch, Tristán Ulloa",
 "Afin d’obtenir un document d’état civil pour ses études supérieures, Marina, adoptée depuis l’enfance, doit renouer avec une partie de sa véritable famille. Guidée par le journal intime de sa mère qui ne l’a jamais quittée, elle se rend sur la côte atlantique et rencontre tout un pan de sa famille paternelle qu’elle ne connait pas. L’arrivée de Marina va faire ressurgir le passé. En ravivant le souvenir de ses parents, elle va découvrir les secrets de cette famille, les non-dits et les hontes…"
@@ -1880,7 +1744,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-4414,
+4429,
 "Pierre Salvadori",
 "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
 "Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
@@ -1923,7 +1787,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-3602,
+3621,
 "Emmanuel Marre",
 "Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
 "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
@@ -1945,7 +1809,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-1687,
+1698,
 "Andreï Zviaguintsev",
 "Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
 "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
