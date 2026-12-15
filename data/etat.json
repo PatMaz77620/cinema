@@ -840,6 +840,15 @@
 "heure": "",
 "evt": 0
 },
+"Dragons 2": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-05-19",
+"heure": "",
+"evt": 0
+},
 "Les Femmes Savantes (Comédie-Française)": {
 "cat": 0,
 "salles": [
@@ -859,15 +868,6 @@
 "date": "2027-06-05",
 "heure": "17h55",
 "evt": 1
-},
-"Dragons 2": {
-"cat": 0,
-"salles": [
-"alt"
-],
-"date": "2027-06-09",
-"heure": "",
-"evt": 0
 },
 "Spider-Man: Beyond The Spider-Verse": {
 "cat": 2,

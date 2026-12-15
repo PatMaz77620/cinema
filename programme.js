@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 15 décembre au mardi 15 décembre 2026",
-"maj":"mardi 15 décembre 2026 à 11h02",
+"maj":"mardi 15 décembre 2026 à 12h59",
 "note":"",
 "films":[
 [
@@ -2196,6 +2196,27 @@ null,
 "Adaptation du jeu vidéo La Légende de Zelda."
 ],
 [
+"Dragons 2",
+"Aventure, Fantastique",
+"",
+"https://all.web.img.acsta.net/img/92/21/9221e66166a4425a31bef107bbc072da.jpg",
+"1000022350",
+[
+"alt"
+],
+"2027-05-19",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20648323&cfilm=1000022350.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Dean DeBlois",
+"Gerard Butler, Mason Thames, Cate Blanchett",
+"Deux ans après avoir pacifié Vikings et dragons, Harold (Mason Thames), Krokmou, Astrid (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à préparer Harold à sa succession, même si le jeune homme n’est pas encore tout à fait convaincu par ce projet. Préférant de loin parcourir le vaste monde en compagnie de Krokmou pour essayer de résoudre les conflits entre humains et dragons au-delà des rives de Beurk, il va y faire une découverte qui bouleversera sa vie."
+],
+[
 "Les Femmes Savantes (Comédie-Française)",
 "Theatre, Comédie",
 "",
@@ -2238,27 +2259,6 @@ null,
 "François Girard",
 "Elīna Garanča, Piotr Beczala, Peter Mattei",
 "Au royaume du Graal, le roi Amfortas est affaibli par une blessure mystérieuse infligée par le sorcier Klingsor plongeant toute la communauté des chevaliers dans un profond déclin spirituel. Parsifal, jeune chevalier innocent et pur, se lance dans une quête pour retrouver la lance sacrée, guérir Amfortas et restaurer l'ordre sacré du Graal."
-],
-[
-"Dragons 2",
-"Aventure, Fantastique",
-"",
-"https://all.web.img.acsta.net/img/92/21/9221e66166a4425a31bef107bbc072da.jpg",
-"1000022350",
-[
-"alt"
-],
-"2027-06-09",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20648323&cfilm=1000022350.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Dean DeBlois",
-"Gerard Butler, Mason Thames, Cate Blanchett",
-"Deux ans après avoir pacifié Vikings et dragons, Harold (Mason Thames), Krokmou, Astrid (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à préparer Harold à sa succession, même si le jeune homme n’est pas encore tout à fait convaincu par ce projet. Préférant de loin parcourir le vaste monde en compagnie de Krokmou pour essayer de résoudre les conflits entre humains et dragons au-delà des rives de Beurk, il va y faire une découverte qui bouleversera sa vie."
 ],
 [
 "Spider-Man: Beyond The Spider-Verse",
