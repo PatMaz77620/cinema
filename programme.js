@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 16 décembre au mardi 22 décembre 2026",
-"maj":"mercredi 16 décembre 2026 à 06h55",
+"maj":"mercredi 16 décembre 2026 à 07h53",
 "note":"",
 "films":[
 [
@@ -1624,7 +1624,7 @@ null,
 "Avengers : Doomsday",
 "Action, Aventure, Science-Fiction",
 "2h30",
-"https://images.monnaie-services.com/movie_poster/120/FRLJKKR/1WQ5MN5C.webp",
+"https://all.web.img.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
 "269068",
 [
 [
@@ -2224,7 +2224,7 @@ null,
 "Angry Birds - La grande envolée",
 "Animation, Familial, Aventure, Comédie, Action",
 "1h36",
-"https://images.monnaie-services.com/movie_poster/120/FRBRB61/DRCE5W6X.webp",
+"https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
 "1000004507",
 [
 [

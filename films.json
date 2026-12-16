@@ -739,7 +739,7 @@
   "allocine": "1000022460",
   "cat": 0,
   "sortie": "20261216",
-  "auto": true
+  "etranger": true
  },
  "Carmen, l'oiseau rebelle": {
   "genre": "Animation, Aventure, Musique, Drame, Familial",
@@ -748,7 +748,7 @@
   "allocine": "319971",
   "cat": 2,
   "sortie": "20261216",
-  "auto": true
+  "etranger": false
  },
  "Classe Libre": {
   "genre": "Documentaire",
@@ -757,7 +757,7 @@
   "allocine": "1000028361",
   "cat": 0,
   "sortie": "20261216",
-  "auto": true
+  "etranger": false
  },
  "Six mois dans la maison rose et bleue": {
   "genre": "Drame",
@@ -766,25 +766,25 @@
   "allocine": "309190",
   "cat": 0,
   "sortie": "20261216",
-  "auto": true
+  "etranger": true
  },
  "Avengers : Doomsday": {
   "genre": "Action, Aventure, Science-Fiction",
   "duree": "2h30",
-  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRLJKKR/1WQ5MN5C.webp",
+  "affiche": "https://all.web.img.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
   "allocine": "269068",
   "cat": 2,
   "sortie": "20261216",
-  "auto": true
+  "etranger": true
  },
  "Angry Birds - La grande envolée": {
   "genre": "Animation, Familial, Aventure, Comédie, Action",
   "duree": "1h36",
-  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRBRB61/DRCE5W6X.webp",
+  "affiche": "https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
   "allocine": "1000004507",
   "cat": 2,
   "sortie": "20261223",
-  "auto": true
+  "etranger": true
  },
  "Léo, le chant des océans": {
   "genre": "Animation, Famille",
@@ -793,6 +793,6 @@
   "allocine": "275256",
   "cat": 2,
   "sortie": "20261216",
-  "auto": true
+  "etranger": true
  }
 }
