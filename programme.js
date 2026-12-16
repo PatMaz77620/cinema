@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 16 décembre au mardi 22 décembre 2026",
-"maj":"mercredi 16 décembre 2026 à 07h53",
+"maj":"mercredi 16 décembre 2026 à 13h39",
 "note":"",
 "films":[
 [
@@ -2460,7 +2460,6 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
 "109815",
 [
-"par",
 "mel"
 ],
 "2026-12-23",
@@ -2742,8 +2741,8 @@ null,
 "2027-01-21",
 "20h",
 2,
-"https://www.allocine.fr/videos/fichefilm-1000041526/toutes/",
-"Bandes-annonces (Allociné)",
+"https://www.youtube.com/watch?v=XOZWs-A9ykE",
+"Bande-annonce",
 1,
 null,
 null,
