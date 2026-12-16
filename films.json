@@ -731,5 +731,68 @@
   "cat": 0,
   "sortie": "20261021",
   "etranger": true
+ },
+ "Je vois des immeubles tomber comme la foudre": {
+  "genre": "Drame",
+  "duree": "1h49",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRIVIW9/VTAR0ZH2.webp",
+  "allocine": "1000022460",
+  "cat": 0,
+  "sortie": "20261216",
+  "auto": true
+ },
+ "Carmen, l'oiseau rebelle": {
+  "genre": "Animation, Aventure, Musique, Drame, Familial",
+  "duree": "1h30",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
+  "allocine": "319971",
+  "cat": 2,
+  "sortie": "20261216",
+  "auto": true
+ },
+ "Classe Libre": {
+  "genre": "Documentaire",
+  "duree": "1h33",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRJORVM/0YGG97N5.webp",
+  "allocine": "1000028361",
+  "cat": 0,
+  "sortie": "20261216",
+  "auto": true
+ },
+ "Six mois dans la maison rose et bleue": {
+  "genre": "Drame",
+  "duree": "1h44",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRSJ81N/GMS962W0.webp",
+  "allocine": "309190",
+  "cat": 0,
+  "sortie": "20261216",
+  "auto": true
+ },
+ "Avengers : Doomsday": {
+  "genre": "Action, Aventure, Science-Fiction",
+  "duree": "2h30",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRLJKKR/1WQ5MN5C.webp",
+  "allocine": "269068",
+  "cat": 2,
+  "sortie": "20261216",
+  "auto": true
+ },
+ "Angry Birds - La grande envolée": {
+  "genre": "Animation, Familial, Aventure, Comédie, Action",
+  "duree": "1h36",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRBRB61/DRCE5W6X.webp",
+  "allocine": "1000004507",
+  "cat": 2,
+  "sortie": "20261223",
+  "auto": true
+ },
+ "Léo, le chant des océans": {
+  "genre": "Animation, Famille",
+  "duree": "1h31",
+  "affiche": "https://all.web.img.acsta.net/img/97/66/97666bf650063193c0d28528d50df967.jpg",
+  "allocine": "275256",
+  "cat": 2,
+  "sortie": "20261216",
+  "auto": true
  }
 }

@@ -66,6 +66,150 @@ LUN.
 11
 MAR.
 12
+MER.
+13
+JEU.
+14
+VEN.
+15
+SAM.
+16
+DIM.
+17
+LUN.
+18
+MAR.
+19
+MER.
+20
+JEU.
+21
+VEN.
+22
+SAM.
+23
+DIM.
+24
+LUN.
+25
+MAR.
+26
+MER.
+27
+JEU.
+28
+VEN.
+29
+SAM.
+30
+DIM.
+31
+LUN.
+1
+MAR.
+2
+MER.
+3
+JEU.
+4
+VEN.
+5
+SAM.
+6
+DIM.
+7
+LUN.
+8
+MAR.
+9
+MER.
+10
+JEU.
+11
+VEN.
+12
+SAM.
+13
+DIM.
+14
+LUN.
+15
+MAR.
+16
+MER.
+17
+JEU.
+18
+VEN.
+19
+SAM.
+20
+DIM.
+21
+LUN.
+22
+MAR.
+23
+MER.
+24
+JEU.
+25
+VEN.
+26
+SAM.
+27
+DIM.
+28
+LUN.
+1
+MAR.
+2
+MER.
+3
+JEU.
+4
+VEN.
+5
+SAM.
+6
+DIM.
+7
+LUN.
+8
+MAR.
+9
+MER.
+10
+JEU.
+11
+VEN.
+12
+SAM.
+13
+DIM.
+14
+LUN.
+15
+MAR.
+16
+MER.
+17
+JEU.
+18
+VEN.
+19
+SAM.
+20
+DIM.
+21
+LUN.
+22
+MAR.
+23
+MER.
+24
+JEU.
+25
 Dune : Troisième partie
 2h 31min
 •
@@ -74,12 +218,7 @@ AVANT-PREMIÈRE
 NOUVEAU
 Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
-Avant-première : DUNE Troisième partie
-Avant-première
-Venez découvrir l'ultime épisode de la saga en avant-première !
-mardi 15 décembre 2026 à 20:30
-EN SAVOIR PLUS
-Aujourd’hui
+Mardi 15 décembre
 ?
 20:30
 Changer l'eau des fleurs
@@ -90,7 +229,7 @@ Drame
 NOUVEAU
 Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:00
 16:00
@@ -103,7 +242,7 @@ Animation, Aventure, Comédie
 NOUVEAU
 Réalisation :Alessandro Carloni, Erica Rivinoja
 Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
-Aujourd’hui
+Mardi 15 décembre
 ?
 18:10
 Wildwood : La Prophétie de la forêt
@@ -114,7 +253,7 @@ Animation, Aventure, Fantastique, Famille
 NOUVEAU
 Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
-Aujourd’hui
+Mardi 15 décembre
 ?
 18:00
 20:40
@@ -130,7 +269,7 @@ Jeune public
 Avant le film : un quizz pour le jeune public
 mardi 22 décembre 2026 à 16:00
 EN SAVOIR PLUS
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:10
 16:30
@@ -147,7 +286,7 @@ Ciné-sénior
 Séance suivie d'un temps convivial à partager.
 jeudi 17 décembre 2026 à 14:00
 EN SAVOIR PLUS
-Aujourd’hui
+Mardi 15 décembre
 ?
 16:10
 18:40
@@ -159,7 +298,7 @@ Mon fils président
 Comédie
 Réalisation :Mathias Mlekuz
 Casting :Mathias Mlekuz, Philippe Rebbot, Manolo Mlekuz
-Aujourd’hui
+Mardi 15 décembre
 ?
 17:00
 Violent Night 2
@@ -170,7 +309,7 @@ Interdit -12 ans
 Action, Comédie
 Réalisation :Tommy Wirkola
 Casting :David Harbour, Kristen Bell, Jared Harris
-Aujourd’hui
+Mardi 15 décembre
 ?
 16:10
 21:00
@@ -181,7 +320,7 @@ Billie, à la croisée des mondes
 Animation, Famille, Fantastique, Aventure, Comédie
 Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:00
 16:00
@@ -193,7 +332,7 @@ Demain je tombe amoureux
 Comédie
 Réalisation :Martin Provost
 Casting :Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni
-Aujourd’hui
+Mardi 15 décembre
 ?
 16:20
 Mon beau-père, ma belle-fille et moi
@@ -203,7 +342,7 @@ Mon beau-père, ma belle-fille et moi
 Comédie
 Réalisation :John Hamburg
 Casting :Robert De Niro, Ben Stiller, Ariana Grande
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:20
 18:30
@@ -216,7 +355,7 @@ Thriller, Policier, Drame
 En raison d'un climat général angoissant et d'une séquence de meurtres, ce film peut heurter un public sensible.
 Réalisation :James Gray
 Casting :Adam Driver, Scarlett Johansson, Miles Teller
-Aujourd’hui
+Mardi 15 décembre
 ?
 18:30
 Un bon petit soldat
@@ -227,7 +366,7 @@ Drame
 NOUVEAU
 Réalisation :Stéphane Brizé
 Casting :Alba Rohrwacher, Vincent Lindon, Sharif Andoura
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:10
 Camembert
@@ -237,7 +376,7 @@ Camembert
 Comédie
 Réalisation :Matthieu Rumani, Nicolas Slomka
 Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:20
 16:00
@@ -250,7 +389,7 @@ Interdit -12 ans
 Action, Aventure, Drame, Science fiction
 Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:00
 18:00
@@ -262,7 +401,7 @@ Jupiter
 Thriller, Drame
 Réalisation :Alexandre Smia
 Casting :Denis Ménochet, André Dussollier, Reda Kateb
-Aujourd’hui
+Mardi 15 décembre
 ?
 16:30
 Ce qui nous mène à toi
@@ -273,7 +412,7 @@ Drame
 NOUVEAU
 Réalisation :Khalil Cherti
 Casting :Nina Meurisse, Sofian Khammes, Maria de Medeiros
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:10
 Il faut brûler Maman
@@ -283,7 +422,7 @@ Il faut brûler Maman
 Comédie
 Réalisation :Albert Dupontel
 Casting :Louise Coldefy, Julia Piaton, Artus
-Aujourd’hui
+Mardi 15 décembre
 ?
 21:00
 Scrooge
@@ -295,7 +434,7 @@ Fantastique, Drame, Aventure
 Ce film de divertissement comporte de nombreuses scènes qui empruntent au registre horrifique et sont susceptibles d'effrayer et impressionner le très jeune public ou des enfants sensibles.
 Réalisation :Ti West
 Casting :Johnny Depp, Rupert Grint, Daisy Ridley
-Aujourd’hui
+Mardi 15 décembre
 ?
 20:50
 Irish Travellers
@@ -310,7 +449,7 @@ Programmation hebdomadaire de "Les Cramés de la Bobine"
 Les Cramés de la bobine
 Découvrez la sélection de l’association des spectateurs de l'AlTiCiné
 EN SAVOIR PLUS
-Aujourd’hui
+Mardi 15 décembre
 ?
 14:00
 Marie Madeleine
@@ -325,7 +464,7 @@ Programmation hebdomadaire de "Les Cramés de la Bobine"
 Les Cramés de la bobine
 Découvrez la sélection de l’association des spectateurs de l'AlTiCiné
 EN SAVOIR PLUS
-Aujourd’hui
+Mardi 15 décembre
 ?
 20:30
 Conditions générales d'utilisation
