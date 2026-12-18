@@ -808,5 +808,23 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-18 18:42",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « The Baltimorons - Noël à Baltimore » (Ermitage Fontainebleau) — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Une famille de Singapour » (Ermitage Fontainebleau) — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« Les Femmes Savantes (Comédie-Française) » sera aussi projeté à l'Ermitage Fontainebleau — sortie le dimanche 23 mai",
+    "cat": 0
+   }
+  ]
  }
 ]

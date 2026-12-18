@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du vendredi 18 décembre au mardi 22 décembre 2026",
-"maj":"vendredi 18 décembre 2026 à 13h41",
+"maj":"vendredi 18 décembre 2026 à 18h42",
 "note":"",
 "films":[
 [
@@ -16,12 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 13h20, 16h30 · sam 10h30, 13h45, 20h50 · dim 10h20, 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
+"sam 10h30, 13h45, 20h50 · dim 10h20, 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
 {
-"2026-12-18":[
-"13h20",
-"16h30"
-],
 "2026-12-19":[
 "10h30",
 "13h45",
@@ -71,10 +67,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 16h15, 19h45 · sam 13h15, 16h30, 19h50 · dim 13h15, 16h30, 19h50 · lun 13h15, 16h30, 19h50 · mar 13h15, 16h30, 19h50",
+"ven 19h45 · sam 13h15, 16h30, 19h50 · dim 13h15, 16h30, 19h50 · lun 13h15, 16h30, 19h50 · mar 13h15, 16h30, 19h50",
 {
 "2026-12-18":[
-"16h15",
 "19h45"
 ],
 "2026-12-19":[
@@ -96,16 +91,6 @@ window.PROGRAMME = {
 "13h15",
 "16h30",
 "19h50"
-]
-}
-],
-[
-"mel",
-"VO",
-"ven 13h",
-{
-"2026-12-18":[
-"13h"
 ]
 }
 ],
@@ -261,10 +246,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 13h30, 19h10 · sam 13h30, 19h10 · dim 16h, 19h10 · lun 13h30, 19h10 · mar 16h, 19h10",
+"ven 19h10 · sam 13h30, 19h10 · dim 16h, 19h10 · lun 13h30, 19h10 · mar 16h, 19h10",
 {
 "2026-12-18":[
-"13h30",
 "19h10"
 ],
 "2026-12-19":[
@@ -340,68 +324,6 @@ window.PROGRAMME = {
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
 ],
 [
-"Mon beau-père, ma belle-fille et moi",
-"Comédie",
-"1h45",
-"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-"1000016814",
-[
-[
-"par",
-"VF",
-"ven 16h10 · sam 13h20",
-{
-"2026-12-18":[
-"16h10"
-],
-"2026-12-19":[
-"13h20"
-]
-}
-],
-[
-"par",
-"VO",
-"ven 13h40",
-{
-"2026-12-18":[
-"13h40"
-]
-}
-],
-[
-"alt",
-"VF",
-"ven 18h30 · sam 14h10 · dim 18h20 · lun 21h · mar 16h10",
-{
-"2026-12-18":[
-"18h30"
-],
-"2026-12-19":[
-"14h10"
-],
-"2026-12-20":[
-"18h20"
-],
-"2026-12-21":[
-"21h"
-],
-"2026-12-22":[
-"16h10"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
-"Bande-annonce VOSTFR",
-3.0,
-649,
-"John Hamburg",
-"Robert De Niro, Ben Stiller, Ariana Grande",
-"Un nouveau film de la franchise Mon beau-père et moi."
-],
-[
 "Camembert",
 "Comédie",
 "1h31",
@@ -473,11 +395,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 13h30, 16h30, 20h50 · sam 13h30, 15h50, 21h · dim 13h30, 15h30, 21h · lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
+"ven 20h50 · sam 13h30, 15h50, 21h · dim 13h30, 15h30, 21h · lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
 {
 "2026-12-18":[
-"13h30",
-"16h30",
 "20h50"
 ],
 "2026-12-19":[
@@ -554,10 +474,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 13h30, 18h20 · sam 21h15 · mar 18h40",
+"ven 18h20 · sam 21h15 · mar 18h40",
 {
 "2026-12-18":[
-"13h30",
 "18h20"
 ],
 "2026-12-19":[
@@ -667,11 +586,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"ven 15h50 · dim 20h · mar 20h",
+"dim 20h · mar 20h",
 {
-"2026-12-18":[
-"15h50"
-],
 "2026-12-20":[
 "20h"
 ],
@@ -711,47 +627,53 @@ window.PROGRAMME = {
 "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
 ],
 [
-"Jupiter",
-"Thriller",
-"1h27",
-"https://fr.web.img5.acsta.net/c_310_420/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
-"1000022995",
+"Mon beau-père, ma belle-fille et moi",
+"Comédie",
+"1h45",
+"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+"1000016814",
 [
 [
 "par",
 "VF",
-"ven 13h40",
+"sam 13h20",
 {
-"2026-12-18":[
-"13h40"
+"2026-12-19":[
+"13h20"
 ]
 }
 ],
 [
 "alt",
 "VF",
-"ven 14h · dim 20h40 · mar 11h",
+"ven 18h30 · sam 14h10 · dim 18h20 · lun 21h · mar 16h10",
 {
 "2026-12-18":[
-"14h"
+"18h30"
+],
+"2026-12-19":[
+"14h10"
 ],
 "2026-12-20":[
-"20h40"
+"18h20"
+],
+"2026-12-21":[
+"21h"
 ],
 "2026-12-22":[
-"11h"
+"16h10"
 ]
 }
 ]
 ],
 0,
-"https://www.youtube.com/watch?v=HGFGaIfIM0g",
-"Bande-annonce",
-3.7,
-2786,
-"Alexandre Smia",
-"Denis Ménochet, André Dussollier, Reda Kateb",
-"Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR",
+3.0,
+649,
+"John Hamburg",
+"Robert De Niro, Ben Stiller, Ariana Grande",
+"Un nouveau film de la franchise Mon beau-père et moi."
 ],
 [
 "Paper Tiger",
@@ -763,11 +685,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 13h40 · sam 17h50 · dim 13h45 · lun 17h50 · mar 13h45",
+"sam 17h50 · dim 13h45 · lun 17h50 · mar 13h45",
 {
-"2026-12-18":[
-"13h40"
-],
 "2026-12-19":[
 "17h50"
 ],
@@ -914,10 +833,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 16h30, 20h20 · sam 16h50, 20h20 · dim 16h20, 18h15 · lun 16h50, 20h20 · mar 16h20, 18h15",
+"ven 20h20 · sam 16h50, 20h20 · dim 16h20, 18h15 · lun 16h50, 20h20 · mar 16h20, 18h15",
 {
 "2026-12-18":[
-"16h30",
 "20h20"
 ],
 "2026-12-19":[
@@ -988,10 +906,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 13h30, 19h55 · sam 13h30, 19h55 · dim 16h10, 19h55 · lun 13h30, 16h · mar 16h10, 19h55",
+"ven 19h55 · sam 13h30, 19h55 · dim 16h10, 19h55 · lun 13h30, 16h · mar 16h10, 19h55",
 {
 "2026-12-18":[
-"13h30",
 "19h55"
 ],
 "2026-12-19":[
@@ -1021,6 +938,39 @@ window.PROGRAMME = {
 "Clio Barnard",
 "Anthony Boyle, Joe Cole, Jay Lycurgo",
 "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
+],
+[
+"Jupiter",
+"Thriller",
+"1h27",
+"https://fr.web.img5.acsta.net/c_310_420/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
+"1000022995",
+[
+[
+"alt",
+"VF",
+"ven 14h · dim 20h40 · mar 11h",
+{
+"2026-12-18":[
+"14h"
+],
+"2026-12-20":[
+"20h40"
+],
+"2026-12-22":[
+"11h"
+]
+}
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/02/11/03/20643133_hd_013.mp4",
+"Bande-annonce",
+3.7,
+2786,
+"Alexandre Smia",
+"Denis Ménochet, André Dussollier, Reda Kateb",
+"Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
 "La Maison de nos rêves",
@@ -1062,10 +1012,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"ven 13h40, 19h50 · sam 13h40, 19h50 · dim 13h30, 19h50 · lun 13h40, 19h50 · mar 13h30, 19h50",
+"ven 19h50 · sam 13h40, 19h50 · dim 13h30, 19h50 · lun 13h40, 19h50 · mar 13h30, 19h50",
 {
 "2026-12-18":[
-"13h40",
 "19h50"
 ],
 "2026-12-19":[
@@ -1199,11 +1148,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 16h40 · dim 13h45 · lun 20h",
+"dim 13h45 · lun 20h",
 {
-"2026-12-18":[
-"16h40"
-],
 "2026-12-20":[
 "13h45"
 ],
@@ -1298,11 +1244,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 16h20 · lun 18h",
+"lun 18h",
 {
-"2026-12-18":[
-"16h20"
-],
 "2026-12-21":[
 "18h"
 ]
@@ -1358,33 +1301,6 @@ window.PROGRAMME = {
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
-"Wild Horse Nine",
-"Thriller",
-"1h58",
-"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-"298024",
-[
-[
-"erm",
-"VO",
-"ven 16h20",
-{
-"2026-12-18":[
-"16h20"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
-"Bande-annonce VOSTFR",
-4.1,
-2891,
-"Martin McDonagh",
-"Sam Rockwell, John Malkovich, Steve Buscemi",
-"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
-],
-[
 "Avengers : Doomsday",
 "Action, Aventure, Science-Fiction",
 "2h30",
@@ -1394,10 +1310,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 13h, 20h20 · sam 10h20, 16h40, 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
+"ven 20h20 · sam 10h20, 16h40, 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
 {
 "2026-12-18":[
-"13h",
 "20h20"
 ],
 "2026-12-19":[
@@ -1429,10 +1344,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"ven 16h40, 20h · sam 13h, 20h45 · dim 20h15 · lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
+"ven 20h · sam 13h, 20h45 · dim 20h15 · lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
 {
 "2026-12-18":[
-"16h40",
 "20h"
 ],
 "2026-12-19":[
@@ -1456,11 +1370,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 13h15, 16h30, 20h · sam 13h30, 16h45, 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
+"ven 20h · sam 13h30, 16h45, 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
 {
 "2026-12-18":[
-"13h15",
-"16h30",
 "20h"
 ],
 "2026-12-19":[
@@ -1540,10 +1452,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 16h10, 18h45, 20h50 · sam 10h45, 13h40, 16h, 18h50 · dim 10h50, 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
+"ven 18h45, 20h50 · sam 10h45, 13h40, 16h, 18h50 · dim 10h50, 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
 {
 "2026-12-18":[
-"16h10",
 "18h45",
 "20h50"
 ],
@@ -1576,10 +1487,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 15h45, 20h30 · sam 15h50, 18h · dim 13h40, 18h15 · lun 16h, 20h30 · mar 13h30, 18h15",
+"ven 20h30 · sam 15h50, 18h · dim 13h40, 18h15 · lun 16h, 20h30 · mar 13h30, 18h15",
 {
 "2026-12-18":[
-"15h45",
 "20h30"
 ],
 "2026-12-19":[
@@ -1652,10 +1562,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 15h40, 18h10 · sam 10h40, 16h30, 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
+"ven 18h10 · sam 10h40, 16h30, 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
 {
 "2026-12-18":[
-"15h40",
 "18h10"
 ],
 "2026-12-19":[
@@ -2152,6 +2061,69 @@ null,
 "Jonathan Dayton, Valerie Faris",
 "Abigail Breslin, Greg Kinnear, Paul Dano",
 "L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
+],
+[
+"The Baltimorons - Noël à Baltimore",
+"Comédie, Drame, Romance",
+"1h40",
+"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
+"1000023667",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Jay Duplass",
+"Michael Strassner, Liz Larsen, Olivia Luccardi",
+"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
+],
+[
+"Une famille de Singapour",
+"Drame, Comédie",
+"2h38",
+"https://images.monnaie-services.com/movie_poster/120/FR126EL/LJ9JGW6X.webp",
+"294374",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-294374/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Anthony Chen",
+"Yann Yann Yeo, Koh Jia Ler, Andi Lim",
+"Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
+],
+[
+"Wild Horse Nine",
+"Thriller, Comédie, Drame, Crime, Policier",
+"1h58",
+"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
+"298024",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
+"Bande-annonce VOSTFR",
+0,
+4.1,
+2891,
+"Martin McDonagh",
+"Sam Rockwell, John Malkovich, Steve Buscemi",
+"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
 ],
 [
 "À la poursuite de l'Affreunard",
@@ -3265,6 +3237,7 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR7Z4VE/5ZMBUYJT.webp",
 "1000033561",
 [
+"erm",
 "par",
 "mel"
 ],
