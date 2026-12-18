@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-JEU.
-17
 VEN.
 18
 SAM.
@@ -361,7 +359,8 @@ Aujourd’hui
 ?
 14:10
 18:00
-20:30
+?
+21:00
 Dune : Troisième partie
 2h 31min
 •
@@ -371,10 +370,11 @@ Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
 Aujourd’hui
 ?
-14:00
-20:45
+16:00
+18:00
+21:10
 ?
-17:45
+14:20
 La Bola Negra
 Tous publics avec avertissement
 •
@@ -388,7 +388,8 @@ Casting :Guitarricadelafuente, Miguel Bernardeau, Carlos González
 Aujourd’hui
 ?
 14:20
-17:30
+?
+20:30
 Changer l'eau des fleurs
 •
 2h 18min
@@ -398,9 +399,9 @@ Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
 Aujourd’hui
 ?
-16:00
-18:10
-20:50
+15:50
+18:30
+21:10
 Wildwood : La Prophétie de la forêt
 •
 2h 12min
@@ -410,7 +411,7 @@ Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
 Aujourd’hui
 ?
-18:10
+20:45
 Astérix - Le Royaume de Nubie
 •
 1h 26min
@@ -425,9 +426,8 @@ mardi 22 décembre 2026 à 16:00
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-14:00
-16:15
-18:40
+18:45
+20:50
 Claude
 •
 1h 30min
@@ -438,7 +438,7 @@ Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
 Aujourd’hui
 ?
 14:00
-16:00
+16:20
 Du fioul dans les artères
 Tous publics avec avertissement
 •
@@ -451,8 +451,8 @@ Réalisation :Pierre Le Gall
 Casting :Alexis Manenti, Julian Swiezewski, Armindo Alves
 Aujourd’hui
 ?
-16:10
-20:50
+14:00
+18:30
 Violent Night 2
 Interdit -12 ans
 •
@@ -463,7 +463,7 @@ Réalisation :Tommy Wirkola
 Casting :David Harbour, Kristen Bell, Jared Harris
 Aujourd’hui
 ?
-20:50
+21:10
 Billie, à la croisée des mondes
 •
 1h 46min
@@ -473,7 +473,7 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
-18:30
+18:20
 Demain je tombe amoureux
 •
 1h 47min
@@ -483,7 +483,7 @@ Réalisation :Martin Provost
 Casting :Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni
 Aujourd’hui
 ?
-14:20
+16:00
 Le Noël d'Ernest et Célestine
 •
 1h 11min
@@ -492,7 +492,7 @@ Animation, Famille, Aventure, Comédie
 Réalisation :Aurélie Raphaël
 Aujourd’hui
 ?
-16:30
+17:00
 Mon beau-père, ma belle-fille et moi
 •
 1h 46min
@@ -502,7 +502,7 @@ Réalisation :John Hamburg
 Casting :Robert De Niro, Ben Stiller, Ariana Grande
 Aujourd’hui
 ?
-14:00
+18:30
 Paper Tiger
 Tous publics avec avertissement
 •
@@ -514,7 +514,7 @@ Réalisation :James Gray
 Casting :Adam Driver, Scarlett Johansson, Miles Teller
 Aujourd’hui
 ?
-20:40
+14:00
 Un bon petit soldat
 •
 1h 42min
@@ -524,7 +524,7 @@ Réalisation :Stéphane Brizé
 Casting :Alba Rohrwacher, Vincent Lindon, Sharif Andoura
 Aujourd’hui
 ?
-16:40
+14:00
 Camembert
 •
 1h 31min
@@ -534,8 +534,7 @@ Réalisation :Matthieu Rumani, Nicolas Slomka
 Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
 Aujourd’hui
 ?
-14:10
-18:10
+16:00
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -546,7 +545,8 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-20:10
+18:00
+20:45
 Jupiter
 •
 1h 27min
@@ -556,8 +556,7 @@ Réalisation :Alexandre Smia
 Casting :Denis Ménochet, André Dussollier, Reda Kateb
 Aujourd’hui
 ?
-14:20
-20:50
+14:00
 Il faut brûler Maman
 •
 1h 21min
@@ -567,7 +566,7 @@ Réalisation :Albert Dupontel
 Casting :Louise Coldefy, Julia Piaton, Artus
 Aujourd’hui
 ?
-20:40
+18:20
 Moulin
 Tous publics avec avertissement
 •
@@ -579,7 +578,7 @@ Réalisation :László Nemes
 Casting :Gilles Lellouche, Lars Eidinger, Louise Bourgoin
 Aujourd’hui
 ?
-18:10
+14:10
 La Maison de nos rêves
 •
 1h 30min
@@ -589,10 +588,9 @@ Réalisation :Claude Zidi Jr.
 Casting :Kev Adams, Chantal Ladesou, Camille Aguilar
 Aujourd’hui
 ?
-16:10
+21:00
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
 Charte Cookies
-Préférences cookies
 © 2026 AlTiCiné Montargis
