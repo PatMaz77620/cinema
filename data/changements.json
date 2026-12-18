@@ -750,5 +750,63 @@
     "cat": 2
    }
   ]
+ },
+ {
+  "date": "2026-12-18 13:41",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « Dernier coup de chapeau pour Capelito » (AlTiCiné Montargis) — sortie le mercredi 23 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « Le Monde à l'envers » (AlTiCiné Montargis) — sortie le mercredi 23 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « À la poursuite de l'Affreunard » (AlTiCiné Montargis) — sortie le mercredi 23 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « You Can See Everything » (AlTiCiné Montargis) — sortie le mercredi 30 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Gilles United » (AlTiCiné Montargis) — sortie le mercredi 13 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Lord of War 2 » (AlTiCiné Montargis) — sortie le mercredi 13 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « 7h40 ce matin-là » (AlTiCiné Montargis) — sortie le mercredi 20 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « La Troisième nuit » (AlTiCiné Montargis) — sortie le mercredi 20 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "« La fille du Far-West (Metropolitan Opera) » sera aussi projeté à l'AlTiCiné Montargis — séance unique le samedi 23 janvier à 18h55",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Winnie et ses amis » (AlTiCiné Montargis) — sortie le mercredi 3 mars",
+    "cat": 2
+   },
+   {
+    "texte": "« Silent Night (Metropolitan Opera) » sera aussi projeté à l'AlTiCiné Montargis — séance unique le samedi 20 mars à 17h55",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Étienne Daho - Le concert au cinéma » (AlTiCiné Montargis) — sortie le jeudi 25 mars",
+    "cat": 0
+   },
+   {
+    "texte": "« Manon (Metropolitan Opera) » sera aussi projeté à l'AlTiCiné Montargis — séance unique le samedi 3 avril à 17h55",
+    "cat": 0
+   }
+  ]
  }
 ]

@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du vendredi 18 décembre au mardi 22 décembre 2026",
-"maj":"vendredi 18 décembre 2026 à 12h20",
+"maj":"vendredi 18 décembre 2026 à 13h41",
 "note":"",
 "films":[
 [
@@ -2048,6 +2048,27 @@ null,
 "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
 ],
 [
+"Dernier coup de chapeau pour Capelito",
+"Animation",
+"0h40",
+"https://all.web.img.acsta.net/img/5b/92/5b922ce2d8e2a1dab18f3fceb6d537d2.jpg",
+"1000051654",
+[
+"alt"
+],
+"2026-12-23",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20643293&cfilm=1000051654.html",
+"Bande-annonce VF",
+0,
+3.2,
+5,
+"Rodolfo Pastor",
+"",
+""
+],
+[
 "I Play Rocky",
 "Biopic",
 "2h08",
@@ -2091,6 +2112,27 @@ null,
 "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
 ],
 [
+"Le Monde à l'envers",
+"Animation, Famille",
+"0h45",
+"https://all.web.img.acsta.net/img/69/54/695460e78e996175a81de234a0603f87.jpg",
+"1000045582",
+[
+"alt"
+],
+"2026-12-23",
+"",
+2,
+"https://www.allocine.fr/videos/fichefilm-1000045582/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+2.9,
+10,
+"Arnaud Demuynck, Noé Garcia, Erwann Hette",
+"",
+"Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
+],
+[
 "Little Miss Sunshine",
 "Comédie, Drame, Chronique, Social, satirique",
 "1h42",
@@ -2110,6 +2152,27 @@ null,
 "Jonathan Dayton, Valerie Faris",
 "Abigail Breslin, Greg Kinnear, Paul Dano",
 "L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
+],
+[
+"À la poursuite de l'Affreunard",
+"Animation, Famille",
+"0h44",
+"https://fr.web.img4.acsta.net/c_160_213/img/35/4b/354bc7d7ff4fe73b99cf45ba32ac48a7.jpg",
+"1000046705",
+[
+"alt"
+],
+"2026-12-23",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/23/15/13/20645972_hd_013.mp4",
+"Bande-annonce",
+0,
+3.0,
+8,
+"Benjamin Botella, Zoltan Horvath",
+"",
+"Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête…- La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis.- À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!"
 ],
 [
 "Avis de tempête",
@@ -2153,6 +2216,27 @@ null,
 "Olivier Ducray",
 "Yvan Attal, Charlotte Gainsbourg, Pierre Deladonchamps",
 "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise.  À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…"
+],
+[
+"You Can See Everything",
+"Documentaire",
+"2h54",
+"https://all.web.img.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
+"1000051707",
+[
+"alt"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20644253&cfilm=1000051707.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Nathan Fielder, Lance Oppenheim",
+"Nathan Fielder, Lance Oppenheim, Amanda Seyfried",
+"Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement."
 ],
 [
 "Les Jours d'après",
@@ -2261,6 +2345,27 @@ null,
 "Dans le domaine mythique de la vigneronne Christine Vernay, des femmes et des hommes travaillent au rythme des saisons les pentes escarpées de la Côte-Rôtie et du Condrieu. Ensemble et à la force leurs bras, ils luttent pour préserver ce vignoble d’exception, désormais confronté aux bouleversements climatiques."
 ],
 [
+"Gilles United",
+"Comédie",
+"1h33",
+"https://all.web.img.acsta.net/img/cc/53/cc53a200dd805194706e1129b675cf4f.jpg",
+"1000033616",
+[
+"alt"
+],
+"2027-01-13",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/23/11/22/20647406_hd_013.mp4",
+"Bande-annonce",
+0,
+null,
+null,
+"Grégoire Ludig",
+"Grégoire Ludig, Nina Meurisse, Benjamin Tranié",
+"Gilles Le Diben, 41 ans, supervise des démarrages en côte sur les routes de Bretagne. Jusqu’au jour où sa femme Marie, directrice de l'auto-école pour laquelle il travaille sans passion est contrainte de le licencier, et finit par le quitter. Mais Gilles ne va pas se laisser abattre. Pour regagner l'amour de celle qu’il aime et briller à ses yeux à nouveau, il décide de tout reprendre à zéro, et devenir ce grand joueur de football pro qu'il a toujours rêvé d'être."
+],
+[
 "Le Faux Soir",
 "Comédie, Historique",
 "2h15",
@@ -2280,6 +2385,27 @@ null,
 "Michaël R. Roskam",
 "Arieh Worthalter, François Damiens, Mélanie Thierry",
 "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d’articles ridiculisant l’occupant. Ceci est la folle aventure et l’histoire vraie du faux numéro d’un vrai journal…"
+],
+[
+"Lord of War 2",
+"Thriller, Action",
+"1h46",
+"https://all.web.img.acsta.net/img/ec/8b/ec8b1a74e51ee92605cbfec8170a69f8.jpg",
+"316022",
+[
+"alt"
+],
+"2027-01-13",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20648306&cfilm=316022.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Andrew Niccol",
+"Nicolas Cage, Bill Skarsgård, Laura Harrier",
+"Le trafiquant d'armes, Yuri Orlov, découvre qu'il a un fils, Anton. Ce dernier est en train de constituer une armée de mercenaires pour combattre les conflits au Moyen-Orient."
 ],
 [
 "L'Etre Aimé",
@@ -2345,6 +2471,27 @@ null,
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
 ],
 [
+"7h40 ce matin-là",
+"Comédie dramatique",
+"1h55",
+"https://all.web.img.acsta.net/img/66/8d/668d34d35e406a3393b7ef12cab8343b.jpg",
+"1000034048",
+[
+"alt"
+],
+"2027-01-20",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/12/07/11/07/20648002_hd_013.mp4",
+"Bande-annonce",
+0,
+null,
+null,
+"Nicole Garcia",
+"Marion Cotillard, Théodore Pellerin, Artus",
+"Automne 2011. Un matin, une femme arrive en lisière d’une ville de la Drôme. Un centre commercial, un garage, une cafétéria où elle se fait engager comme serveuse. Alice a passé vingt ans au Québec, c’est ce qu’elle dit. Dans un garage voisin, elle se lie avec un jeune mécano de vingt-cinq ans, Milo. Sans rien dire d’elle, elle se rapproche de lui, observe sa vie et ses liens troubles avec la jeunesse dorée d’un proche manoir. Milo est en quête de quelque chose, Alice aussi…"
+],
+[
 "Club Kid",
 "Drame, Comédie",
 "2h02",
@@ -2365,6 +2512,27 @@ null,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
+],
+[
+"La Troisième nuit",
+"Drame, Historique",
+"1h40",
+"https://all.web.img.acsta.net/img/4c/a7/4ca72f39697a5357e9ee861ea9b31ede.jpg",
+"1000031060",
+[
+"alt"
+],
+"2027-01-20",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/23/15/04/20647416_hd_013.mp4",
+"Bande-annonce",
+0,
+null,
+null,
+"Daniel Auteuil",
+"Antoine Reinartz, Daniel Auteuil, Luàna Bajrami",
+"Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive de Juifs étrangers. Gilbert Lesage, jeune fonctionnaire au Service Social des Étrangers, est chargé d’organiser une commission de criblage pour statuer sur le sort des Juifs arrêtés, tandis que l’abbé Alexandre Glasberg, humanitaire engagé, manœuvre pour les sauver. Pris entre la bureaucratie de Vichy et les réseaux d’entraide, ils vont devoir s’allier pour défier la machine d’État et risquer l’impensable pour arracher des vies au destin funeste qui leur est promis."
 ],
 [
 "Blaise",
@@ -2500,7 +2668,8 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FRLW8KR/D3NV6CQF.webp",
 "1000043023",
 [
-"par"
+"par",
+"alt"
 ],
 "2027-01-23",
 "18h55",
@@ -2834,6 +3003,27 @@ null,
 "Venise, ses canaux, ses superstitions. Après avoir arpenté pendant des années les rues de la Cité des Doges, Nero, un chat noir au passé bien rempli, commence à se demander s’il a vraiment mené les bonnes vies. Endetté comme jamais auprès de Rocco - le parrain de la pègre locale - il se retrouve dans une situation tellement délicate qu’il n’a plus d’autre choix que de nouer une amitié aussi improbable qu’essentielle qui pourrait enfin lui révéler sa véritable raison d’être… A moins que Venise n’ait le dernier mot !"
 ],
 [
+"Winnie et ses amis",
+"Animation, Famille",
+"0h42",
+"https://all.web.img.acsta.net/img/af/07/af071ce2044b616d24ba7eafc2f48e03.jpg",
+"123695",
+[
+"alt"
+],
+"2027-03-03",
+"",
+2,
+"https://www.allocine.fr/videos/fichefilm-123695/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Fyodor Khitruk",
+"Evgeniy Leonov, Iya Savvina, Vladimir Osenev",
+""
+],
+[
 "Le Cid (Comédie-Française)",
 "Drame, Theatre",
 "2h20",
@@ -2884,7 +3074,8 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FRF6IJ8/2NF1AJTK.webp",
 "1000043024",
 [
-"par"
+"par",
+"alt"
 ],
 "2027-03-20",
 "17h55",
@@ -2920,6 +3111,27 @@ null,
 "Un nouveau film du MonsterVerse."
 ],
 [
+"Étienne Daho - Le concert au cinéma",
+"Concert",
+"1h40",
+"https://all.web.img.acsta.net/img/9e/37/9e375c6bb33238dbd44d868ba569e6e3.png",
+"1000056613",
+[
+"alt"
+],
+"2027-03-25",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000056613/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"David Ctiborsky",
+"",
+""
+],
+[
 "Sonic 4 le film",
 "Action, Aventure, Animation",
 "",
@@ -2947,7 +3159,8 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FRD60SZ/HL5BNW0D.webp",
 "1000043025",
 [
-"par"
+"par",
+"alt"
 ],
 "2027-04-03",
 "17h55",
@@ -3052,7 +3265,6 @@ null,
 "https://images.monnaie-services.com/movie_poster/120/FR7Z4VE/5ZMBUYJT.webp",
 "1000033561",
 [
-"erm",
 "par",
 "mel"
 ],

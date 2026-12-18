@@ -762,6 +762,15 @@
 "heure": "",
 "evt": 0
 },
+"Dernier coup de chapeau pour Capelito": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2026-12-23",
+"heure": "",
+"evt": 0
+},
 "I Play Rocky": {
 "cat": 0,
 "salles": [
@@ -781,10 +790,28 @@
 "heure": "",
 "evt": 0
 },
+"Le Monde à l'envers": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2026-12-23",
+"heure": "",
+"evt": 0
+},
 "Little Miss Sunshine": {
 "cat": 0,
 "salles": [
 "mel"
+],
+"date": "2026-12-23",
+"heure": "",
+"evt": 0
+},
+"À la poursuite de l'Affreunard": {
+"cat": 2,
+"salles": [
+"alt"
 ],
 "date": "2026-12-23",
 "heure": "",
@@ -801,6 +828,15 @@
 "evt": 0
 },
 "L’Homme qui s’envola": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
+"You Can See Everything": {
 "cat": 0,
 "salles": [
 "alt"
@@ -855,7 +891,25 @@
 "heure": "20h",
 "evt": 1
 },
+"Gilles United": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-01-13",
+"heure": "",
+"evt": 0
+},
 "Le Faux Soir": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-01-13",
+"heure": "",
+"evt": 0
+},
+"Lord of War 2": {
 "cat": 0,
 "salles": [
 "alt"
@@ -891,11 +945,29 @@
 "heure": "21h (+ 1 autre séance)",
 "evt": 1
 },
+"7h40 ce matin-là": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-01-20",
+"heure": "",
+"evt": 0
+},
 "Club Kid": {
 "cat": 0,
 "salles": [
 "par",
 "mel"
+],
+"date": "2027-01-20",
+"heure": "",
+"evt": 0
+},
+"La Troisième nuit": {
+"cat": 0,
+"salles": [
+"alt"
 ],
 "date": "2027-01-20",
 "heure": "",
@@ -959,7 +1031,8 @@
 "La fille du Far-West (Metropolitan Opera)": {
 "cat": 0,
 "salles": [
-"par"
+"par",
+"alt"
 ],
 "date": "2027-01-23",
 "heure": "18h55",
@@ -1104,6 +1177,15 @@
 "heure": "",
 "evt": 0
 },
+"Winnie et ses amis": {
+"cat": 2,
+"salles": [
+"alt"
+],
+"date": "2027-03-03",
+"heure": "",
+"evt": 0
+},
 "Le Cid (Comédie-Française)": {
 "cat": 0,
 "salles": [
@@ -1127,7 +1209,8 @@
 "Silent Night (Metropolitan Opera)": {
 "cat": 0,
 "salles": [
-"par"
+"par",
+"alt"
 ],
 "date": "2027-03-20",
 "heure": "17h55",
@@ -1139,6 +1222,15 @@
 "alt"
 ],
 "date": "2027-03-24",
+"heure": "",
+"evt": 0
+},
+"Étienne Daho - Le concert au cinéma": {
+"cat": 0,
+"salles": [
+"alt"
+],
+"date": "2027-03-25",
 "heure": "",
 "evt": 0
 },
@@ -1154,7 +1246,8 @@
 "Manon (Metropolitan Opera)": {
 "cat": 0,
 "salles": [
-"par"
+"par",
+"alt"
 ],
 "date": "2027-04-03",
 "heure": "17h55",
@@ -1199,7 +1292,6 @@
 "Les Femmes Savantes (Comédie-Française)": {
 "cat": 0,
 "salles": [
-"erm",
 "par",
 "mel"
 ],
