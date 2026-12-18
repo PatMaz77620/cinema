@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du vendredi 18 décembre au mardi 22 décembre 2026",
-"maj":"vendredi 18 décembre 2026 à 06h41",
+"maj":"vendredi 18 décembre 2026 à 12h20",
 "note":"",
 "films":[
 [
@@ -2197,25 +2197,25 @@ null,
 "Arthur et Maxime rêvent d’être parents, quitte à devenir hors la loi. Leurs proches décident de s’en mêler, chacun avec ses convictions et ses idées.... Le problème, c'est qu'elles ne sont pas toutes bonnes !"
 ],
 [
-"Werwulf : La Bête Maudite",
-"Épouvante-horreur, Historique",
-"2h01",
-"https://all.web.img.acsta.net/img/ce/26/ce26d4103b6ce3af22abfca7d36bb8f5.jpg",
-"1000018715",
+"Tabloïd",
+"Drame",
+"1h56",
+"https://all.web.img.acsta.net/img/aa/4f/aa4ff4f0a90d9754e51561d96c74ae6b.jpg",
+"1000029498",
 [
 "alt"
 ],
 "2027-01-06",
 "",
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20647363&cfilm=1000018715.html",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20643159&cfilm=1000029498.html",
 "Bande-annonce VOSTFR",
 0,
 null,
 null,
-"Robert Eggers",
-"Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
-"Le film raconte l’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village."
+"Danny Boyle",
+"Guy Pearce, Jack O'Connell, Claire Foy",
+"Londres, 1969. Le magnat Rupert Murdoch rachète un tabloïd en perte de vitesse et recrute le jeune rédacteur en chef Larry Lamb pour en faire le quotidien le plus lu du pays.​ Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l’information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère…​"
 ],
 [
 "Le Corset",
@@ -2690,7 +2690,7 @@ null,
 "Beaux Seigneurs",
 "Drame, Comédie, Crime",
 "1h32",
-"https://images.monnaie-services.com/movie_poster/120/FRJ92C5/EGQEYJTK.webp",
+"https://images.monnaie-services.com/movie_poster/120/FRJ92C5/411XQ613.webp",
 "300592",
 [
 "par"
@@ -2782,7 +2782,7 @@ null,
 "2027-02-10",
 "",
 0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/07/22/11/03/20641086_hd_013.mp4",
+"https://fr.vid.web.acsta.net/nmedia/33/26/12/17/15/01/20648715_hd_013.mp4",
 "Bande-annonce",
 0,
 null,
