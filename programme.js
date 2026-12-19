@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du vendredi 18 décembre au mardi 22 décembre 2026",
-"maj":"vendredi 18 décembre 2026 à 18h42",
+"semaine":"Du samedi 19 décembre au mardi 22 décembre 2026",
+"maj":"samedi 19 décembre 2026 à 06h40",
 "note":"",
 "films":[
 [
@@ -43,11 +43,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"ven 20h40 · sam 15h45 · dim 20h50 · lun 10h30, 20h50 · mar 15h45, 20h50",
+"sam 15h45 · dim 20h50 · lun 10h30, 20h50 · mar 15h45, 20h50",
 {
-"2026-12-18":[
-"20h40"
-],
 "2026-12-19":[
 "15h45"
 ],
@@ -67,11 +64,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 19h45 · sam 13h15, 16h30, 19h50 · dim 13h15, 16h30, 19h50 · lun 13h15, 16h30, 19h50 · mar 13h15, 16h30, 19h50",
+"sam → mar : 13h15, 16h30, 19h50",
 {
-"2026-12-18":[
-"19h45"
-],
 "2026-12-19":[
 "13h15",
 "16h30",
@@ -97,13 +91,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 16h, 18h, 21h10 · sam 14h, 18h30, 21h10 · dim 11h, 14h10, 17h30 · lun 14h30, 18h, 21h · mar 10h50, 14h30, 18h, 21h",
+"sam 14h, 18h30, 21h10 · dim 11h, 14h10, 17h30 · lun 14h30, 18h, 21h · mar 10h50, 14h30, 18h, 21h",
 {
-"2026-12-18":[
-"16h",
-"18h",
-"21h10"
-],
 "2026-12-19":[
 "14h",
 "18h30",
@@ -130,11 +119,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"ven 14h20 · dim 20h40",
+"dim 20h40",
 {
-"2026-12-18":[
-"14h20"
-],
 "2026-12-20":[
 "20h40"
 ]
@@ -173,11 +159,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"ven 20h40 · dim 19h45 · mar 20h35",
+"dim 19h45 · mar 20h35",
 {
-"2026-12-18":[
-"20h40"
-],
 "2026-12-20":[
 "19h45"
 ],
@@ -199,12 +182,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h, 20h45 · sam 13h50, 18h15, 20h45 · dim 10h50, 16h20, 20h20 · lun 18h, 20h40 · mar 10h45, 16h, 20h30",
+"sam 13h50, 18h15, 20h45 · dim 10h50, 16h20, 20h20 · lun 18h, 20h40 · mar 10h45, 16h, 20h30",
 {
-"2026-12-18":[
-"18h",
-"20h45"
-],
 "2026-12-19":[
 "13h50",
 "18h15",
@@ -246,11 +225,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 19h10 · sam 13h30, 19h10 · dim 16h, 19h10 · lun 13h30, 19h10 · mar 16h, 19h10",
+"sam 13h30, 19h10 · dim 16h, 19h10 · lun 13h30, 19h10 · mar 16h, 19h10",
 {
-"2026-12-18":[
-"19h10"
-],
 "2026-12-19":[
 "13h30",
 "19h10"
@@ -272,11 +248,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h20 · sam 17h30 · dim 16h30 · lun 20h30 · mar 14h10",
+"sam 17h30 · dim 16h30 · lun 20h30 · mar 14h10",
 {
-"2026-12-18":[
-"14h20"
-],
 "2026-12-19":[
 "17h30"
 ],
@@ -294,11 +267,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"ven 20h30 · sam 20h30 · dim 20h · lun 16h30 · mar 20h30",
+"sam 20h30 · dim 20h · lun 16h30 · mar 20h30",
 {
-"2026-12-18":[
-"20h30"
-],
 "2026-12-19":[
 "20h30"
 ],
@@ -356,11 +326,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 16h · sam 21h20 · dim 20h · lun 14h · mar 14h",
+"sam 21h20 · dim 20h · lun 14h · mar 14h",
 {
-"2026-12-18":[
-"16h"
-],
 "2026-12-19":[
 "21h20"
 ],
@@ -395,11 +362,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 20h50 · sam 13h30, 15h50, 21h · dim 13h30, 15h30, 21h · lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
+"sam 13h30, 15h50, 21h · dim 13h30, 15h30, 21h · lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
 {
-"2026-12-18":[
-"20h50"
-],
 "2026-12-19":[
 "13h30",
 "15h50",
@@ -425,13 +389,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 15h50, 18h30, 21h10 · sam 16h, 18h30, 21h20 · dim 15h, 18h, 20h40 · lun 14h, 18h20, 20h50 · mar 14h, 18h20, 20h50",
+"sam 16h, 18h30, 21h20 · dim 15h, 18h, 20h40 · lun 14h, 18h20, 20h50 · mar 14h, 18h20, 20h50",
 {
-"2026-12-18":[
-"15h50",
-"18h30",
-"21h10"
-],
 "2026-12-19":[
 "16h",
 "18h30",
@@ -474,11 +433,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 18h20 · sam 21h15 · mar 18h40",
+"sam 21h15 · mar 18h40",
 {
-"2026-12-18":[
-"18h20"
-],
 "2026-12-19":[
 "21h15"
 ],
@@ -490,12 +446,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h, 16h20 · sam 14h, 16h45 · dim 14h10, 18h20 · lun 21h · mar 11h10, 16h40, 19h",
+"sam 14h, 16h45 · dim 14h10, 18h20 · lun 21h · mar 11h10, 16h40, 19h",
 {
-"2026-12-18":[
-"14h",
-"16h20"
-],
 "2026-12-19":[
 "14h",
 "16h45"
@@ -534,11 +486,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"ven 20h · sam 13h45 · dim 20h · lun 13h45 · mar 20h",
+"sam 13h45 · dim 20h · lun 13h45 · mar 20h",
 {
-"2026-12-18":[
-"20h"
-],
 "2026-12-19":[
 "13h45"
 ],
@@ -556,11 +505,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 16h · mar 11h",
+"mar 11h",
 {
-"2026-12-18":[
-"16h"
-],
 "2026-12-22":[
 "11h"
 ]
@@ -599,12 +545,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h, 18h30 · dim 16h15 · lun 18h50 · mar 20h50",
+"dim 16h15 · lun 18h50 · mar 20h50",
 {
-"2026-12-18":[
-"14h",
-"18h30"
-],
 "2026-12-20":[
 "16h15"
 ],
@@ -646,11 +588,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h30 · sam 14h10 · dim 18h20 · lun 21h · mar 16h10",
+"sam 14h10 · dim 18h20 · lun 21h · mar 16h10",
 {
-"2026-12-18":[
-"18h30"
-],
 "2026-12-19":[
 "14h10"
 ],
@@ -704,11 +643,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"ven 14h · mar 18h10",
+"mar 18h10",
 {
-"2026-12-18":[
-"14h"
-],
 "2026-12-22":[
 "18h10"
 ]
@@ -794,11 +730,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 17h50 · sam 20h05 · dim 18h · lun 20h05 · mar 17h50",
+"sam 20h05 · dim 18h · lun 20h05 · mar 17h50",
 {
-"2026-12-18":[
-"17h50"
-],
 "2026-12-19":[
 "20h05"
 ],
@@ -833,11 +766,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 20h20 · sam 16h50, 20h20 · dim 16h20, 18h15 · lun 16h50, 20h20 · mar 16h20, 18h15",
+"sam 16h50, 20h20 · dim 16h20, 18h15 · lun 16h50, 20h20 · mar 16h20, 18h15",
 {
-"2026-12-18":[
-"20h20"
-],
 "2026-12-19":[
 "16h50",
 "20h20"
@@ -876,11 +806,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h20 · mar 11h10",
+"mar 11h10",
 {
-"2026-12-18":[
-"18h20"
-],
 "2026-12-22":[
 "11h10"
 ]
@@ -906,11 +833,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"ven 19h55 · sam 13h30, 19h55 · dim 16h10, 19h55 · lun 13h30, 16h · mar 16h10, 19h55",
+"sam 13h30, 19h55 · dim 16h10, 19h55 · lun 13h30, 16h · mar 16h10, 19h55",
 {
-"2026-12-18":[
-"19h55"
-],
 "2026-12-19":[
 "13h30",
 "19h55"
@@ -949,11 +873,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h · dim 20h40 · mar 11h",
+"dim 20h40 · mar 11h",
 {
-"2026-12-18":[
-"14h"
-],
 "2026-12-20":[
 "20h40"
 ],
@@ -982,11 +903,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 21h · mar 21h",
+"mar 21h",
 {
-"2026-12-18":[
-"21h"
-],
 "2026-12-22":[
 "21h"
 ]
@@ -1012,11 +930,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"ven 19h50 · sam 13h40, 19h50 · dim 13h30, 19h50 · lun 13h40, 19h50 · mar 13h30, 19h50",
+"sam 13h40, 19h50 · dim 13h30, 19h50 · lun 13h40, 19h50 · mar 13h30, 19h50",
 {
-"2026-12-18":[
-"19h50"
-],
 "2026-12-19":[
 "13h40",
 "19h50"
@@ -1055,11 +970,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h10 · dim 20h40",
+"dim 20h40",
 {
-"2026-12-18":[
-"14h10"
-],
 "2026-12-20":[
 "20h40"
 ]
@@ -1163,7 +1075,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
 "Bande-annonce VOSTFR",
 3.2,
-8,
+21,
 "Bruno Santamaría Razo",
 "Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
 "Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
@@ -1178,11 +1090,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h · dim 11h · mar 18h30",
+"dim 11h · mar 18h30",
 {
-"2026-12-18":[
-"14h"
-],
 "2026-12-20":[
 "11h"
 ],
@@ -1271,11 +1180,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 21h10 · sam 21h20 · dim 20h30 · lun 21h · mar 18h30",
+"sam 21h20 · dim 20h30 · lun 21h · mar 18h30",
 {
-"2026-12-18":[
-"21h10"
-],
 "2026-12-19":[
 "21h20"
 ],
@@ -1310,11 +1216,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 20h20 · sam 10h20, 16h40, 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
+"sam 10h20, 16h40, 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
 {
-"2026-12-18":[
-"20h20"
-],
 "2026-12-19":[
 "10h20",
 "16h40",
@@ -1344,11 +1247,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"ven 20h · sam 13h, 20h45 · dim 20h15 · lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
+"sam 13h, 20h45 · dim 20h15 · lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
 {
-"2026-12-18":[
-"20h"
-],
 "2026-12-19":[
 "13h",
 "20h45"
@@ -1370,11 +1270,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 20h · sam 13h30, 16h45, 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
+"sam → mar : 13h30, 16h45, 20h10",
 {
-"2026-12-18":[
-"20h"
-],
 "2026-12-19":[
 "13h30",
 "16h45",
@@ -1400,13 +1297,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 14h10, 18h, 21h · sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h, 20h30 · lun 14h20, 16h, 17h50, 20h45 · mar 14h20, 17h50, 20h45",
+"sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h, 20h30 · lun 14h20, 16h, 17h50, 20h45 · mar 14h20, 17h50, 20h45",
 {
-"2026-12-18":[
-"14h10",
-"18h",
-"21h"
-],
 "2026-12-19":[
 "14h20",
 "16h",
@@ -1452,12 +1344,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 18h45, 20h50 · sam 10h45, 13h40, 16h, 18h50 · dim 10h50, 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
+"sam 10h45, 13h40, 16h, 18h50 · dim 10h50, 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
 {
-"2026-12-18":[
-"18h45",
-"20h50"
-],
 "2026-12-19":[
 "10h45",
 "13h40",
@@ -1487,11 +1375,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 20h30 · sam 15h50, 18h · dim 13h40, 18h15 · lun 16h, 20h30 · mar 13h30, 18h15",
+"sam 15h50, 18h · dim 13h40, 18h15 · lun 16h, 20h30 · mar 13h30, 18h15",
 {
-"2026-12-18":[
-"20h30"
-],
 "2026-12-19":[
 "15h50",
 "18h"
@@ -1513,12 +1398,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h45, 20h50 · sam 14h, 16h40, 19h, 21h10 · dim 11h15, 14h, 16h · lun 14h, 16h30, 18h50 · mar 11h10, 14h, 16h",
+"sam 14h, 16h40, 19h, 21h10 · dim 11h15, 14h, 16h · lun 14h, 16h30, 18h50 · mar 11h10, 14h, 16h",
 {
-"2026-12-18":[
-"18h45",
-"20h50"
-],
 "2026-12-19":[
 "14h",
 "16h40",
@@ -1562,11 +1443,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 18h10 · sam 10h40, 16h30, 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
+"sam 10h40, 16h30, 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
 {
-"2026-12-18":[
-"18h10"
-],
 "2026-12-19":[
 "10h40",
 "16h30",
@@ -1594,11 +1472,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"ven 18h · sam 13h30 · dim 15h50, 20h30 · lun 13h30, 18h10 · mar 15h50, 20h30",
+"sam 13h30 · dim 15h50, 20h30 · lun 13h30, 18h10 · mar 15h50, 20h30",
 {
-"2026-12-18":[
-"18h"
-],
 "2026-12-19":[
 "13h30"
 ],
@@ -1619,11 +1494,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h20 · sam 14h, 16h10, 18h40 · dim 11h10, 14h, 16h10 · lun 14h10, 16h, 18h30 · mar 11h, 14h, 16h10",
+"sam 14h, 16h10, 18h40 · dim 11h10, 14h, 16h10 · lun 14h10, 16h, 18h30 · mar 11h, 14h, 16h10",
 {
-"2026-12-18":[
-"18h20"
-],
 "2026-12-19":[
 "14h",
 "16h10",
@@ -1685,11 +1557,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 17h · sam 16h · dim 15h · lun 15h · mar 16h30",
+"sam 16h · dim 15h · lun 15h · mar 16h30",
 {
-"2026-12-18":[
-"17h"
-],
 "2026-12-19":[
 "16h"
 ],
@@ -1817,11 +1686,8 @@ null,
 [
 "erm",
 "VF",
-"ven 18h30 · sam 13h40, 15h45 · dim 13h50, 16h10 · lun 13h40, 15h45 · mar 14h, 16h10",
+"sam 13h40, 15h45 · dim 13h50, 16h10 · lun 13h40, 15h45 · mar 14h, 16h10",
 {
-"2026-12-18":[
-"18h30"
-],
 "2026-12-19":[
 "13h40",
 "15h45"
@@ -1900,11 +1766,8 @@ null,
 [
 "alt",
 "VF",
-"ven 20h45 · sam 18h30, 21h10 · dim 10h50, 18h10 · lun 18h20, 21h · mar 17h30, 20h30",
+"sam 18h30, 21h10 · dim 10h50, 18h10 · lun 18h20, 21h · mar 17h30, 20h30",
 {
-"2026-12-18":[
-"20h45"
-],
 "2026-12-19":[
 "18h30",
 "21h10"
@@ -2801,7 +2664,7 @@ null,
 "Bande-annonce",
 1,
 4.8,
-254,
+255,
 "Baptiste Deturche, Corentin Esmieu",
 "Françoise Cadol",
 "Un voyage au cœur des montagnes des Hautes-Alpes, là où le sauvage foisonne et les hivers sont rigoureux, le loup est revenu depuis plusieurs dizaines d’années.Souvent perçus comme des prédateurs menaçants, l’espèce se révèle ici dans son intimité : joueuse, protectrice, vulnérable.Des scènes de vies rares et inédites rythment ce documentaire.Accompagnées d’une musique qui nous transporte, ces images respectueuses et sensibles racontent l’histoire vraie de cette louve et de sa famille.Une plongée immersive dans leur monde secret, un hommage à leur résilience et à leur place fragile dans un écosystème qu’ils partagent avec nous."

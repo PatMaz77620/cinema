@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-VEN.
-18
 SAM.
 19
 DIM.
@@ -349,6 +347,7 @@ VEN.
 SAM.
 5
 Avengers: Doomsday
+•
 2h 31min
 •
 Aventure, Action
@@ -357,11 +356,13 @@ Réalisation :Joe Russo, Anthony Russo
 Casting :Robert Downey Jr., Chris Evans, Chris Hemsworth
 Aujourd’hui
 ?
-14:10
+16:00
 18:00
-?
 21:00
+?
+14:20
 Dune : Troisième partie
+•
 2h 31min
 •
 Science fiction, Aventure, Action
@@ -370,11 +371,9 @@ Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
 Aujourd’hui
 ?
-16:00
-18:00
+14:00
+18:30
 21:10
-?
-14:20
 La Bola Negra
 Tous publics avec avertissement
 •
@@ -387,9 +386,21 @@ Réalisation :Javier Calvo, Javier Ambrossi
 Casting :Guitarricadelafuente, Miguel Bernardeau, Carlos González
 Aujourd’hui
 ?
-14:20
+17:30
 ?
 20:30
+Léo, le chant des océans
+•
+1h 31min
+•
+Animation, Famille
+NOUVEAU
+Réalisation :Reza Memari
+Casting :Flemming Stein, Philipp Reinheimer, Arthur Dubois
+Aujourd’hui
+?
+14:10
+16:30
 Changer l'eau des fleurs
 •
 2h 18min
@@ -399,9 +410,20 @@ Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
 Aujourd’hui
 ?
-15:50
+16:00
 18:30
-21:10
+21:20
+Le Chat chapeauté
+•
+1h 47min
+•
+Animation, Aventure, Comédie
+Réalisation :Alessandro Carloni, Erica Rivinoja
+Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
+Aujourd’hui
+?
+14:10
+16:30
 Wildwood : La Prophétie de la forêt
 •
 2h 12min
@@ -411,7 +433,8 @@ Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
 Aujourd’hui
 ?
-20:45
+18:30
+21:10
 Astérix - Le Royaume de Nubie
 •
 1h 26min
@@ -426,8 +449,10 @@ mardi 22 décembre 2026 à 16:00
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-18:45
-20:50
+14:00
+16:40
+19:00
+21:10
 Claude
 •
 1h 30min
@@ -438,21 +463,7 @@ Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
 Aujourd’hui
 ?
 14:00
-16:20
-Du fioul dans les artères
-Tous publics avec avertissement
-•
-1h 31min
-•
-Drame, Romance
-NOUVEAU
-Certaines scènes à caractère sexuel peuvent troubler un jeune public.
-Réalisation :Pierre Le Gall
-Casting :Alexis Manenti, Julian Swiezewski, Armindo Alves
-Aujourd’hui
-?
-14:00
-18:30
+16:45
 Violent Night 2
 Interdit -12 ans
 •
@@ -463,7 +474,7 @@ Réalisation :Tommy Wirkola
 Casting :David Harbour, Kristen Bell, Jared Harris
 Aujourd’hui
 ?
-21:10
+21:20
 Billie, à la croisée des mondes
 •
 1h 46min
@@ -473,17 +484,9 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
-18:20
-Demain je tombe amoureux
-•
-1h 47min
-•
-Comédie
-Réalisation :Martin Provost
-Casting :Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni
-Aujourd’hui
-?
-16:00
+14:00
+16:10
+18:40
 Le Noël d'Ernest et Célestine
 •
 1h 11min
@@ -492,7 +495,7 @@ Animation, Famille, Aventure, Comédie
 Réalisation :Aurélie Raphaël
 Aujourd’hui
 ?
-17:00
+16:00
 Mon beau-père, ma belle-fille et moi
 •
 1h 46min
@@ -502,29 +505,7 @@ Réalisation :John Hamburg
 Casting :Robert De Niro, Ben Stiller, Ariana Grande
 Aujourd’hui
 ?
-18:30
-Paper Tiger
-Tous publics avec avertissement
-•
-1h 54min
-•
-Thriller, Policier, Drame
-En raison d'un climat général angoissant et d'une séquence de meurtres, ce film peut heurter un public sensible.
-Réalisation :James Gray
-Casting :Adam Driver, Scarlett Johansson, Miles Teller
-Aujourd’hui
-?
-14:00
-Un bon petit soldat
-•
-1h 42min
-•
-Drame
-Réalisation :Stéphane Brizé
-Casting :Alba Rohrwacher, Vincent Lindon, Sharif Andoura
-Aujourd’hui
-?
-14:00
+14:10
 Camembert
 •
 1h 31min
@@ -534,7 +515,7 @@ Réalisation :Matthieu Rumani, Nicolas Slomka
 Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
 Aujourd’hui
 ?
-16:00
+21:20
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -545,53 +526,23 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-18:00
+13:50
+18:15
 20:45
-Jupiter
-•
-1h 27min
-•
-Thriller, Drame
-Réalisation :Alexandre Smia
-Casting :Denis Ménochet, André Dussollier, Reda Kateb
-Aujourd’hui
-?
-14:00
-Il faut brûler Maman
-•
-1h 21min
-•
-Comédie
-Réalisation :Albert Dupontel
-Casting :Louise Coldefy, Julia Piaton, Artus
-Aujourd’hui
-?
-18:20
-Moulin
+Scrooge
 Tous publics avec avertissement
 •
-2h 14min
+1h 56min
 •
-Drame, Historique
-Certaines scènes de torture sont susceptibles de heurter la sensibilité des plus jeunes spectateurs.
-Réalisation :László Nemes
-Casting :Gilles Lellouche, Lars Eidinger, Louise Bourgoin
+Fantastique, Drame, Aventure
+Ce film de divertissement comporte de nombreuses scènes qui empruntent au registre horrifique et sont susceptibles d'effrayer et impressionner le très jeune public ou des enfants sensibles.
+Réalisation :Ti West
+Casting :Johnny Depp, Rupert Grint, Daisy Ridley
 Aujourd’hui
 ?
-14:10
-La Maison de nos rêves
-•
-1h 30min
-•
-Comédie
-Réalisation :Claude Zidi Jr.
-Casting :Kev Adams, Chantal Ladesou, Camille Aguilar
-Aujourd’hui
-?
-21:00
+19:00
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
 Charte Cookies
-Préférences cookies
 © 2026 AlTiCiné Montargis
