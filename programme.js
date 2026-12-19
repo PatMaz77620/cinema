@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 19 décembre au mardi 22 décembre 2026",
-"maj":"samedi 19 décembre 2026 à 06h40",
+"maj":"samedi 19 décembre 2026 à 11h48",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h30, 13h45, 20h50 · dim 10h20, 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
+"sam 13h45, 20h50 · dim 10h20, 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
 {
 "2026-12-19":[
-"10h30",
 "13h45",
 "20h50"
 ],
@@ -303,10 +302,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h40, 18h50 · dim 10h40, 13h20 · lun 10h40, 18h40 · mar 10h40, 18h50",
+"sam 18h50 · dim 10h40, 13h20 · lun 10h40, 18h40 · mar 10h40, 18h50",
 {
 "2026-12-19":[
-"10h40",
 "18h50"
 ],
 "2026-12-20":[
@@ -1216,10 +1214,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h20, 16h40, 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
+"sam 16h40, 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
 {
 "2026-12-19":[
-"10h20",
 "16h40",
 "17h",
 "20h20"
@@ -1443,10 +1440,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h40, 16h30, 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
+"sam 16h30, 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
 {
 "2026-12-19":[
-"10h40",
 "16h30",
 "18h50"
 ],
@@ -1593,10 +1589,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h40, 13h30, 18h05 · dim 13h30, 18h05 · lun 10h40, 13h30, 18h05 · mar 10h40, 13h30, 18h05",
+"sam 13h30, 18h05 · dim 13h30, 18h05 · lun 10h40, 13h30, 18h05 · mar 10h40, 13h30, 18h05",
 {
 "2026-12-19":[
-"10h40",
 "13h30",
 "18h05"
 ],
