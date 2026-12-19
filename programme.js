@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 19 décembre au mardi 22 décembre 2026",
-"maj":"samedi 19 décembre 2026 à 13h40",
+"maj":"samedi 19 décembre 2026 à 17h59",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h45, 20h50 · dim 10h20, 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
+"sam 20h50 · dim 10h20, 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
 {
 "2026-12-19":[
-"13h45",
 "20h50"
 ],
 "2026-12-20":[
@@ -42,11 +41,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 15h45 · dim 20h50 · lun 10h30, 20h50 · mar 15h45, 20h50",
+"dim 20h50 · lun 10h30, 20h50 · mar 15h45, 20h50",
 {
-"2026-12-19":[
-"15h45"
-],
 "2026-12-20":[
 "20h50"
 ],
@@ -63,11 +59,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam → mar : 13h15, 16h30, 19h50",
+"sam 19h50 · dim 13h15, 16h30, 19h50 · lun 13h15, 16h30, 19h50 · mar 13h15, 16h30, 19h50",
 {
 "2026-12-19":[
-"13h15",
-"16h30",
 "19h50"
 ],
 "2026-12-20":[
@@ -224,10 +218,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 13h30, 19h10 · dim 16h, 19h10 · lun 13h30, 19h10 · mar 16h, 19h10",
+"sam 19h10 · dim 16h, 19h10 · lun 13h30, 19h10 · mar 16h, 19h10",
 {
 "2026-12-19":[
-"13h30",
 "19h10"
 ],
 "2026-12-20":[
@@ -360,11 +353,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h30, 15h50, 21h · dim 13h30, 15h30, 21h · lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
+"sam 21h · dim 13h30, 15h30, 21h · lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
 {
 "2026-12-19":[
-"13h30",
-"15h50",
 "21h"
 ],
 "2026-12-20":[
@@ -484,11 +475,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 13h45 · dim 20h · lun 13h45 · mar 20h",
+"dim 20h · lun 13h45 · mar 20h",
 {
-"2026-12-19":[
-"13h45"
-],
 "2026-12-20":[
 "20h"
 ],
@@ -565,52 +553,6 @@ window.PROGRAMME = {
 "Pierre Le Gall",
 "Alexis Manenti, Julian Swiezewski, Armindo Alves",
 "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
-],
-[
-"Mon beau-père, ma belle-fille et moi",
-"Comédie",
-"1h45",
-"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-"1000016814",
-[
-[
-"par",
-"VF",
-"sam 13h20",
-{
-"2026-12-19":[
-"13h20"
-]
-}
-],
-[
-"alt",
-"VF",
-"sam 14h10 · dim 18h20 · lun 21h · mar 16h10",
-{
-"2026-12-19":[
-"14h10"
-],
-"2026-12-20":[
-"18h20"
-],
-"2026-12-21":[
-"21h"
-],
-"2026-12-22":[
-"16h10"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
-"Bande-annonce VOSTFR",
-3.0,
-649,
-"John Hamburg",
-"Robert De Niro, Ben Stiller, Ariana Grande",
-"Un nouveau film de la franchise Mon beau-père et moi."
 ],
 [
 "Paper Tiger",
@@ -695,11 +637,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 15h55 · dim 16h · mar 15h45",
+"dim 16h · mar 15h45",
 {
-"2026-12-19":[
-"15h55"
-],
 "2026-12-20":[
 "16h"
 ],
@@ -764,10 +703,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 16h50, 20h20 · dim 16h20, 18h15 · lun 16h50, 20h20 · mar 16h20, 18h15",
+"sam 20h20 · dim 16h20, 18h15 · lun 16h50, 20h20 · mar 16h20, 18h15",
 {
 "2026-12-19":[
-"16h50",
 "20h20"
 ],
 "2026-12-20":[
@@ -831,10 +769,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 13h30, 19h55 · dim 16h10, 19h55 · lun 13h30, 16h · mar 16h10, 19h55",
+"sam 19h55 · dim 16h10, 19h55 · lun 13h30, 16h · mar 16h10, 19h55",
 {
 "2026-12-19":[
-"13h30",
 "19h55"
 ],
 "2026-12-20":[
@@ -928,10 +865,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 13h40, 19h50 · dim 13h30, 19h50 · lun 13h40, 19h50 · mar 13h30, 19h50",
+"sam 19h50 · dim 13h30, 19h50 · lun 13h40, 19h50 · mar 13h30, 19h50",
 {
 "2026-12-19":[
-"13h40",
 "19h50"
 ],
 "2026-12-20":[
@@ -957,6 +893,42 @@ window.PROGRAMME = {
 "Christophe Honoré",
 "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
 "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
+],
+[
+"Mon beau-père, ma belle-fille et moi",
+"Comédie",
+"1h45",
+"https://fr.web.img6.acsta.net/c_310_420/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+"1000016814",
+[
+[
+"alt",
+"VF",
+"sam 14h10 · dim 18h20 · lun 21h · mar 16h10",
+{
+"2026-12-19":[
+"14h10"
+],
+"2026-12-20":[
+"18h20"
+],
+"2026-12-21":[
+"21h"
+],
+"2026-12-22":[
+"16h10"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
+"Bande-annonce VOSTFR",
+3.0,
+649,
+"John Hamburg",
+"Robert De Niro, Ben Stiller, Ariana Grande",
+"Un nouveau film de la franchise Mon beau-père et moi."
 ],
 [
 "Moulin",
@@ -1118,11 +1090,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 16h15 · lun 16h15 · mar 13h40",
+"lun 16h15 · mar 13h40",
 {
-"2026-12-19":[
-"16h15"
-],
 "2026-12-21":[
 "16h15"
 ],
@@ -1214,10 +1183,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 16h40, 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
+"sam 17h, 20h20 · dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
 {
 "2026-12-19":[
-"16h40",
 "17h",
 "20h20"
 ],
@@ -1244,10 +1212,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 13h, 20h45 · dim 20h15 · lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
+"sam 20h45 · dim 20h15 · lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
 {
 "2026-12-19":[
-"13h",
 "20h45"
 ],
 "2026-12-20":[
@@ -1267,11 +1234,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam → mar : 13h30, 16h45, 20h10",
+"sam 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
 {
 "2026-12-19":[
-"13h30",
-"16h45",
 "20h10"
 ],
 "2026-12-20":[
@@ -1341,11 +1306,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h40, 16h, 18h50 · dim 10h50, 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
+"sam 18h50 · dim 10h50, 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
 {
 "2026-12-19":[
-"13h40",
-"16h",
 "18h50"
 ],
 "2026-12-20":[
@@ -1371,10 +1334,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 15h50, 18h · dim 13h40, 18h15 · lun 16h, 20h30 · mar 13h30, 18h15",
+"sam 18h · dim 13h40, 18h15 · lun 16h, 20h30 · mar 13h30, 18h15",
 {
 "2026-12-19":[
-"15h50",
 "18h"
 ],
 "2026-12-20":[
@@ -1439,10 +1401,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 16h30, 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
+"sam 18h50 · dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
 {
 "2026-12-19":[
-"16h30",
 "18h50"
 ],
 "2026-12-20":[
@@ -1467,11 +1428,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 13h30 · dim 15h50, 20h30 · lun 13h30, 18h10 · mar 15h50, 20h30",
+"dim 15h50, 20h30 · lun 13h30, 18h10 · mar 15h50, 20h30",
 {
-"2026-12-19":[
-"13h30"
-],
 "2026-12-20":[
 "15h50",
 "20h30"
@@ -1533,11 +1491,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 16h10 · dim 13h50 · lun 16h10 · mar 13h50",
+"dim 13h50 · lun 16h10 · mar 13h50",
 {
-"2026-12-19":[
-"16h10"
-],
 "2026-12-20":[
 "13h50"
 ],
@@ -1588,10 +1543,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h30, 18h05 · dim 13h30, 18h05 · lun 10h40, 13h30, 18h05 · mar 10h40, 13h30, 18h05",
+"sam 18h05 · dim 13h30, 18h05 · lun 10h40, 13h30, 18h05 · mar 10h40, 13h30, 18h05",
 {
 "2026-12-19":[
-"13h30",
 "18h05"
 ],
 "2026-12-20":[
@@ -1680,12 +1634,8 @@ null,
 [
 "erm",
 "VF",
-"sam 13h40, 15h45 · dim 13h50, 16h10 · lun 13h40, 15h45 · mar 14h, 16h10",
+"dim 13h50, 16h10 · lun 13h40, 15h45 · mar 14h, 16h10",
 {
-"2026-12-19":[
-"13h40",
-"15h45"
-],
 "2026-12-20":[
 "13h50",
 "16h10"
