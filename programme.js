@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 20 décembre au mardi 22 décembre 2026",
-"maj":"dimanche 20 décembre 2026 à 06h44",
+"maj":"dimanche 20 décembre 2026 à 11h52",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h20, 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
+"dim 13h45, 15h45 · lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
 {
 "2026-12-20":[
-"10h20",
 "13h45",
 "15h45"
 ],
@@ -257,10 +256,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h40, 13h20 · lun 10h40, 18h40 · mar 10h40, 18h50",
+"dim 13h20 · lun 10h40, 18h40 · mar 10h40, 18h50",
 {
 "2026-12-20":[
-"10h40",
 "13h20"
 ],
 "2026-12-21":[
@@ -1046,10 +1044,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h40, 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
+"dim 13h, 16h40, 17h, 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
 {
 "2026-12-20":[
-"10h40",
 "13h",
 "16h40",
 "17h",
@@ -1153,10 +1150,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h50, 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
+"dim 16h, 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
 {
 "2026-12-20":[
-"10h50",
 "16h",
 "18h55",
 "20h35"
@@ -1236,10 +1232,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h40, 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
+"dim 13h30, 16h45, 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
 {
 "2026-12-20":[
-"10h40",
 "13h30",
 "16h45",
 "18h40"
@@ -1415,33 +1410,6 @@ window.PROGRAMME = {
 "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
 ],
 [
-"Angry Birds - La grande envolée",
-"Animation, Familial, Aventure, Comédie, Action",
-"1h36",
-"https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
-"1000004507",
-[
-[
-"par",
-"VF",
-"dim 10h40",
-{
-"2026-12-20":[
-"10h40"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20640010&cfilm=1000004507.html",
-"Bande-annonce VF",
-null,
-null,
-"John Rice",
-"Jason Sudeikis, Josh Gad, Rachel Bloom",
-"En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
-],
-[
 "Carmen, l'oiseau rebelle",
 "Animation, Aventure, Musique, Drame, Familial",
 "1h30",
@@ -1551,6 +1519,27 @@ null,
 ]
 ],
 "prochainement":[
+[
+"Angry Birds - La grande envolée",
+"Animation, Famille, Comédie, Aventure",
+"1h36",
+"https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
+"1000004507",
+[
+"alt"
+],
+"2026-12-23",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20640010&cfilm=1000004507.html",
+"Bande-annonce VF",
+0,
+null,
+null,
+"John Rice",
+"Jason Sudeikis, Josh Gad, Rachel Bloom",
+"En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
+],
 [
 "Behemoth!",
 "Drame, Musique, Concert",
