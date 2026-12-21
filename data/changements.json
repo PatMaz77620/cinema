@@ -856,5 +856,31 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-21 13:40",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Le Procès » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "« Roma Elastica » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 2
+   },
+   {
+    "texte": "« The Baltimorons - Noël à Baltimore » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "« The Education Of Jane Cumming » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "« Une famille de Singapour » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   }
+  ]
  }
 ]
