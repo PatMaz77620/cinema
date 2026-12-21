@@ -882,5 +882,43 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-21 16:40",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Angry Birds - La grande envolée » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "« I Play Rocky » sera aussi projeté au CinéParadis Fontainebleau — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« Jumanji : Bienvenue dans notre monde » sera aussi projeté au Méliès Nemours — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le Procès » (Ermitage Fontainebleau) — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Roma Elastica » (Ermitage Fontainebleau) — sortie le mercredi 23 décembre",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « The Baltimorons - Noël à Baltimore » (Ermitage Fontainebleau) — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « The Education Of Jane Cumming » (Ermitage Fontainebleau) — sortie le mercredi 23 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Une famille de Singapour » (Ermitage Fontainebleau) — sortie le mercredi 23 décembre",
+    "cat": 0
+   }
+  ]
  }
 ]

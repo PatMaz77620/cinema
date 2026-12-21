@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 21 décembre au mardi 22 décembre 2026",
-"maj":"lundi 21 décembre 2026 à 14h00",
+"maj":"lundi 21 décembre 2026 à 16h40",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 14h, 15h45, 20h50 · mar 10h30, 13h45, 20h50",
+"lun 15h45, 20h50 · mar 10h30, 13h45, 20h50",
 {
 "2026-12-21":[
-"14h",
 "15h45",
 "20h50"
 ],
@@ -47,10 +46,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun → mar : 13h15, 16h30, 19h50",
+"lun 16h30, 19h50 · mar 13h15, 16h30, 19h50",
 {
 "2026-12-21":[
-"13h15",
 "16h30",
 "19h50"
 ],
@@ -152,10 +150,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 13h30, 19h10 · mar 16h, 19h10",
+"lun 19h10 · mar 16h, 19h10",
 {
 "2026-12-21":[
-"13h30",
 "19h10"
 ],
 "2026-12-22":[
@@ -254,10 +251,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
+"lun 15h40, 21h · mar 13h30, 15h40, 21h",
 {
 "2026-12-21":[
-"13h20",
 "15h40",
 "21h"
 ],
@@ -347,11 +343,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 13h45 · mar 20h",
+"mar 20h",
 {
-"2026-12-21":[
-"13h45"
-],
 "2026-12-22":[
 "20h"
 ]
@@ -583,10 +576,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 13h30, 16h · mar 16h10, 19h55",
+"lun 16h · mar 16h10, 19h55",
 {
 "2026-12-21":[
-"13h30",
 "16h"
 ],
 "2026-12-22":[
@@ -669,10 +661,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 13h40, 19h50 · mar 13h30, 19h50",
+"lun 19h50 · mar 13h30, 19h50",
 {
 "2026-12-21":[
-"13h40",
 "19h50"
 ],
 "2026-12-22":[
@@ -919,10 +910,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
+"lun 20h45 · mar 16h40, 17h20, 20h45",
 {
 "2026-12-21":[
-"13h",
 "20h45"
 ],
 "2026-12-22":[
@@ -935,10 +925,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun → mar : 13h30, 16h45, 20h10",
+"lun 16h45, 20h10 · mar 13h30, 16h45, 20h10",
 {
 "2026-12-21":[
-"13h30",
 "16h45",
 "20h10"
 ],
@@ -987,10 +976,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
+"lun 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
 {
 "2026-12-21":[
-"13h40",
 "16h",
 "18h50"
 ],
@@ -1054,10 +1042,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
+"lun 16h15, 18h35 · mar 10h40, 13h15, 16h30",
 {
 "2026-12-21":[
-"13h15",
 "16h15",
 "18h35"
 ],
@@ -1071,10 +1058,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 13h30, 18h10 · mar 15h50, 20h30",
+"lun 18h10 · mar 15h50, 20h30",
 {
 "2026-12-21":[
-"13h30",
 "18h10"
 ],
 "2026-12-22":[
@@ -1163,10 +1149,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h30, 18h05 · mar 10h40, 13h30, 18h05",
+"lun 18h05 · mar 10h40, 13h30, 18h05",
 {
 "2026-12-21":[
-"13h30",
 "18h05"
 ],
 "2026-12-22":[
@@ -1211,10 +1196,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 13h40, 15h45 · mar 14h, 16h10",
+"lun 15h45 · mar 14h, 16h10",
 {
 "2026-12-21":[
-"13h40",
 "15h45"
 ],
 "2026-12-22":[
@@ -1301,11 +1285,12 @@ window.PROGRAMME = {
 "prochainement":[
 [
 "Angry Birds - La grande envolée",
-"Animation, Famille, Comédie, Aventure",
+"Animation, Familial, Aventure, Comédie, Science-Fiction, Action",
 "1h36",
 "https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
 "1000004507",
 [
+"par",
 "alt"
 ],
 "2026-12-23",
@@ -1364,11 +1349,12 @@ null,
 ],
 [
 "I Play Rocky",
-"Biopic",
+"Drame, Biopic, Histoire",
 "2h08",
 "https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
 "1000002678",
 [
+"par",
 "alt"
 ],
 "2026-12-23",
@@ -1391,6 +1377,7 @@ null,
 "274111",
 [
 "par",
+"mel",
 "alt"
 ],
 "2026-12-23",
@@ -1425,6 +1412,111 @@ null,
 "Arnaud Demuynck, Noé Garcia, Erwann Hette",
 "",
 "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
+],
+[
+"Le Procès",
+"Drame",
+"2h07",
+"https://images.monnaie-services.com/movie_poster/120/FRF00CW/SL40BBN5.webp",
+"324671",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Kai Stänicke",
+"Paul Boche, Emilia Schüle, Julika Jenkins",
+"Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
+],
+[
+"Roma Elastica",
+"Drame, Comédie, Horreur, Thriller",
+"1h47",
+"https://images.monnaie-services.com/movie_poster/120/FR8114F/WVWF92W0.webp",
+"1000017272",
+[
+"erm"
+],
+"2026-12-23",
+"",
+2,
+"https://www.youtube.com/watch?v=PD4v3SBZbSQ",
+"Bande-annonce",
+0,
+null,
+null,
+"Bertrand Mandico",
+"Marion Cotillard, Noémie Merlant, Martina La Manna",
+"1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
+],
+[
+"The Baltimorons - Noël à Baltimore",
+"Comédie, Drame, Romance",
+"1h40",
+"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
+"1000023667",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Jay Duplass",
+"Michael Strassner, Liz Larsen, Olivia Luccardi",
+"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
+],
+[
+"The Education Of Jane Cumming",
+"Drame, Histoire, Romance",
+"1h54",
+"https://images.monnaie-services.com/movie_poster/120/FRV80WP/ABT8O2W0.webp",
+"1000039482",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Sophie Heldman",
+"Flora Nicholson, Clare Dunne, Mia Tharia",
+"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
+],
+[
+"Une famille de Singapour",
+"Drame, Comédie",
+"2h38",
+"https://images.monnaie-services.com/movie_poster/120/FR126EL/LJ9JGW6X.webp",
+"294374",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-294374/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Anthony Chen",
+"Yann Yann Yeo, Koh Jia Ler, Andi Lim",
+"Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
 ],
 [
 "À la poursuite de l'Affreunard",
