@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 21 décembre au mardi 22 décembre 2026",
-"maj":"lundi 21 décembre 2026 à 18h40",
+"maj":"lundi 21 décembre 2026 à 21h45",
 "note":"",
 "films":[
 [
@@ -45,11 +45,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 19h50 · mar 13h15, 16h30, 19h50",
+"mar 13h15, 16h30, 19h50",
 {
-"2026-12-21":[
-"19h50"
-],
 "2026-12-22":[
 "13h15",
 "16h30",
@@ -86,59 +83,6 @@ window.PROGRAMME = {
 "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
 ],
 [
-"Hunger Games : Lever de soleil sur la moisson",
-"Action, SF (−12 ans)",
-"2h38",
-"https://fr.web.img6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
-"1000004528",
-[
-[
-"par",
-"VF",
-"lun 20h30",
-{
-"2026-12-21":[
-"20h30"
-]
-}
-],
-[
-"par",
-"VO",
-"mar 20h35",
-{
-"2026-12-22":[
-"20h35"
-]
-}
-],
-[
-"alt",
-"VF",
-"lun 18h, 20h40 · mar 10h45, 16h, 20h30",
-{
-"2026-12-21":[
-"18h",
-"20h40"
-],
-"2026-12-22":[
-"10h45",
-"16h",
-"20h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
-"Bande-annonce VOSTFR",
-3.8,
-3367,
-"Francis Lawrence",
-"Joseph Zada, Whitney Peak, Mckenna Grace",
-"Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
-],
-[
 "La Bola Negra",
 "Drame, Guerre",
 "2h35",
@@ -148,11 +92,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 19h10 · mar 16h, 19h10",
+"mar 16h, 19h10",
 {
-"2026-12-21":[
-"19h10"
-],
 "2026-12-22":[
 "16h",
 "19h10"
@@ -205,11 +146,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h40 · mar 10h40, 18h50",
+"mar 10h40, 18h50",
 {
-"2026-12-21":[
-"18h40"
-],
 "2026-12-22":[
 "10h40",
 "18h50"
@@ -408,6 +346,49 @@ window.PROGRAMME = {
 "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
 ],
 [
+"Hunger Games : Lever de soleil sur la moisson",
+"Action, SF (−12 ans)",
+"2h38",
+"https://fr.web.img6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
+"1000004528",
+[
+[
+"par",
+"VO",
+"mar 20h35",
+{
+"2026-12-22":[
+"20h35"
+]
+}
+],
+[
+"alt",
+"VF",
+"lun 18h, 20h40 · mar 10h45, 16h, 20h30",
+{
+"2026-12-21":[
+"18h",
+"20h40"
+],
+"2026-12-22":[
+"10h45",
+"16h",
+"20h30"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
+"Bande-annonce VOSTFR",
+3.8,
+3367,
+"Francis Lawrence",
+"Joseph Zada, Whitney Peak, Mckenna Grace",
+"Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
+],
+[
 "Paper Tiger",
 "Drame, thriller",
 "1h55",
@@ -417,11 +398,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 17h50 · mar 13h45",
+"mar 13h45",
 {
-"2026-12-21":[
-"17h50"
-],
 "2026-12-22":[
 "13h45"
 ]
@@ -484,11 +462,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 20h05 · mar 17h50",
+"mar 17h50",
 {
-"2026-12-21":[
-"20h05"
-],
 "2026-12-22":[
 "17h50"
 ]
@@ -514,11 +489,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 20h20 · mar 16h20, 18h15",
+"mar 16h20, 18h15",
 {
-"2026-12-21":[
-"20h20"
-],
 "2026-12-22":[
 "16h20",
 "18h15"
@@ -654,11 +626,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 19h50 · mar 13h30, 19h50",
+"mar 13h30, 19h50",
 {
-"2026-12-21":[
-"19h50"
-],
 "2026-12-22":[
 "13h30",
 "19h50"
@@ -736,33 +705,6 @@ window.PROGRAMME = {
 "Pour changer son futur, Scrooge va revivre son passé."
 ],
 [
-"Six mois dans la maison rose et bleue",
-"Drame",
-"1h44",
-"https://images.monnaie-services.com/movie_poster/120/FRSJ81N/GMS962W0.webp",
-"309190",
-[
-[
-"erm",
-"VO",
-"lun 20h",
-{
-"2026-12-21":[
-"20h"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
-"Bande-annonce VOSTFR",
-3.2,
-21,
-"Bruno Santamaría Razo",
-"Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
-"Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
-],
-[
 "Un bon petit soldat",
 "Drame",
 "1h42",
@@ -817,33 +759,6 @@ window.PROGRAMME = {
 "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
 ],
 [
-"Viendra la révolution",
-"Documentaire",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRKDW6T/O8SYE48Z.webp",
-"1000043825",
-[
-[
-"erm",
-"VO",
-"lun 18h",
-{
-"2026-12-21":[
-"18h"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
-"Bande-annonce VOSTFR",
-4.1,
-119,
-"Pegah Ahangarani",
-"Pegah Ahangarani, Manijeh Hekmat",
-"À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
-],
-[
 "Violent Night 2",
 "Action, Comédie",
 "1h50",
@@ -883,11 +798,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 20h20 · mar 10h40, 13h, 20h20",
+"mar 10h40, 13h, 20h20",
 {
-"2026-12-21":[
-"20h20"
-],
 "2026-12-22":[
 "10h40",
 "13h",
@@ -913,11 +825,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 20h10 · mar 13h30, 16h45, 20h10",
+"mar 13h30, 16h45, 20h10",
 {
-"2026-12-21":[
-"20h10"
-],
 "2026-12-22":[
 "13h30",
 "16h45",
@@ -963,11 +872,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h50 · mar 10h45, 13h40, 16h, 18h45",
+"mar 10h45, 13h40, 16h, 18h45",
 {
-"2026-12-21":[
-"18h50"
-],
 "2026-12-22":[
 "10h45",
 "13h40",
@@ -979,11 +885,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 20h30 · mar 13h30, 18h15",
+"mar 13h30, 18h15",
 {
-"2026-12-21":[
-"20h30"
-],
 "2026-12-22":[
 "13h30",
 "18h15"
@@ -1027,11 +930,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h35 · mar 10h40, 13h15, 16h30",
+"mar 10h40, 13h15, 16h30",
 {
-"2026-12-21":[
-"18h35"
-],
 "2026-12-22":[
 "10h40",
 "13h15",
@@ -1042,11 +942,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 18h10 · mar 15h50, 20h30",
+"mar 15h50, 20h30",
 {
-"2026-12-21":[
-"18h10"
-],
 "2026-12-22":[
 "15h50",
 "20h30"
@@ -1130,11 +1027,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h05 · mar 10h40, 13h30, 18h05",
+"mar 10h40, 13h30, 18h05",
 {
-"2026-12-21":[
-"18h05"
-],
 "2026-12-22":[
 "10h40",
 "13h30",
@@ -1432,6 +1326,27 @@ null,
 "Bertrand Mandico",
 "Marion Cotillard, Noémie Merlant, Martina La Manna",
 "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
+],
+[
+"Six mois dans la maison rose et bleue",
+"Drame",
+"1h44",
+"https://images.monnaie-services.com/movie_poster/120/FRSJ81N/GMS962W0.webp",
+"309190",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
+"Bande-annonce VOSTFR",
+0,
+3.2,
+21,
+"Bruno Santamaría Razo",
+"Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
+"Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
 ],
 [
 "The Baltimorons - Noël à Baltimore",
@@ -1939,6 +1854,27 @@ null,
 "Laura Samani",
 "Stella Wendick, Giacomo Covi, Pietro Giustolisi",
 "Septembre 2007. Fred, jeune Suédoise de dix-sept ans, emménage à Trieste et commence une année de terminale au lycée technique de la ville. Seule fille de sa classe, elle se retrouve au centre de l'attention, en particulier de celle d'un trio inséparable de garçons. Ensemble, ils expérimentent de nouveaux sentiments, confrontent leurs doutes, et soumettent leur amitié à rude épreuve. Cette année du bac les marquera pour toujours."
+],
+[
+"Viendra la révolution",
+"Documentaire",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRKDW6T/O8SYE48Z.webp",
+"1000043825",
+[
+"erm"
+],
+"2027-01-21",
+"15h50 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
+"Bande-annonce VOSTFR",
+1,
+4.1,
+119,
+"Pegah Ahangarani",
+"Pegah Ahangarani, Manijeh Hekmat",
+"À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
 ],
 [
 "Josephine",
