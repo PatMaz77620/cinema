@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du dimanche 20 décembre au mardi 22 décembre 2026",
-"maj":"dimanche 20 décembre 2026 à 18h18",
+"semaine":"Du lundi 21 décembre au mardi 22 décembre 2026",
+"maj":"lundi 21 décembre 2026 à 06h41",
 "note":"",
 "films":[
 [
@@ -33,11 +33,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 20h50 · lun 10h30, 20h50 · mar 15h45, 20h50",
+"lun 10h30, 20h50 · mar 15h45, 20h50",
 {
-"2026-12-20":[
-"20h50"
-],
 "2026-12-21":[
 "10h30",
 "20h50"
@@ -51,11 +48,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 19h50 · lun 13h15, 16h30, 19h50 · mar 13h15, 16h30, 19h50",
+"lun → mar : 13h15, 16h30, 19h50",
 {
-"2026-12-20":[
-"19h50"
-],
 "2026-12-21":[
 "13h15",
 "16h30",
@@ -71,13 +65,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h, 14h10, 17h30 · lun 14h30, 18h, 21h · mar 10h50, 14h30, 18h, 21h",
+"lun 14h30, 18h, 21h · mar 10h50, 14h30, 18h, 21h",
 {
-"2026-12-20":[
-"11h",
-"14h10",
-"17h30"
-],
 "2026-12-21":[
 "14h30",
 "18h",
@@ -88,16 +77,6 @@ window.PROGRAMME = {
 "14h30",
 "18h",
 "21h"
-]
-}
-],
-[
-"alt",
-"VO",
-"dim 20h40",
-{
-"2026-12-20":[
-"20h40"
 ]
 }
 ]
@@ -131,11 +110,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 19h45 · mar 20h35",
+"mar 20h35",
 {
-"2026-12-20":[
-"19h45"
-],
 "2026-12-22":[
 "20h35"
 ]
@@ -144,13 +120,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h50, 16h20, 20h20 · lun 18h, 20h40 · mar 10h45, 16h, 20h30",
+"lun 18h, 20h40 · mar 10h45, 16h, 20h30",
 {
-"2026-12-20":[
-"10h50",
-"16h20",
-"20h20"
-],
 "2026-12-21":[
 "18h",
 "20h40"
@@ -182,12 +153,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 16h, 19h10 · lun 13h30, 19h10 · mar 16h, 19h10",
+"lun 13h30, 19h10 · mar 16h, 19h10",
 {
-"2026-12-20":[
-"16h",
-"19h10"
-],
 "2026-12-21":[
 "13h30",
 "19h10"
@@ -201,11 +168,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h30 · lun 20h30 · mar 14h10",
+"lun 20h30 · mar 14h10",
 {
-"2026-12-20":[
-"16h30"
-],
 "2026-12-21":[
 "20h30"
 ],
@@ -217,11 +181,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"dim 20h · lun 16h30 · mar 20h30",
+"lun 16h30 · mar 20h30",
 {
-"2026-12-20":[
-"20h"
-],
 "2026-12-21":[
 "16h30"
 ],
@@ -265,11 +226,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h · lun 14h · mar 14h",
+"lun → mar : 14h",
 {
-"2026-12-20":[
-"20h"
-],
 "2026-12-21":[
 "14h"
 ],
@@ -298,11 +256,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 21h · lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
+"lun 13h20, 15h40, 21h · mar 13h30, 15h40, 21h",
 {
-"2026-12-20":[
-"21h"
-],
 "2026-12-21":[
 "13h20",
 "15h40",
@@ -318,13 +273,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 15h, 18h, 20h40 · lun 14h, 18h20, 20h50 · mar 14h, 18h20, 20h50",
+"lun → mar : 14h, 18h20, 20h50",
 {
-"2026-12-20":[
-"15h",
-"18h",
-"20h40"
-],
 "2026-12-21":[
 "14h",
 "18h20",
@@ -367,12 +317,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h10, 18h20 · lun 21h · mar 11h10, 16h40, 19h",
+"lun 21h · mar 11h10, 16h40, 19h",
 {
-"2026-12-20":[
-"14h10",
-"18h20"
-],
 "2026-12-21":[
 "21h"
 ],
@@ -403,11 +349,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 20h · lun 13h45 · mar 20h",
+"lun 13h45 · mar 20h",
 {
-"2026-12-20":[
-"20h"
-],
 "2026-12-21":[
 "13h45"
 ],
@@ -446,11 +389,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 20h · mar 20h",
+"mar 20h",
 {
-"2026-12-20":[
-"20h"
-],
 "2026-12-22":[
 "20h"
 ]
@@ -459,11 +399,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h15 · lun 18h50 · mar 20h50",
+"lun 18h50 · mar 20h50",
 {
-"2026-12-20":[
-"16h15"
-],
 "2026-12-21":[
 "18h50"
 ],
@@ -492,11 +429,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 13h45 · lun 17h50 · mar 13h45",
+"lun 17h50 · mar 13h45",
 {
-"2026-12-20":[
-"13h45"
-],
 "2026-12-21":[
 "17h50"
 ],
@@ -535,11 +469,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 16h · mar 15h45",
+"mar 15h45",
 {
-"2026-12-20":[
-"16h"
-],
 "2026-12-22":[
 "15h45"
 ]
@@ -549,8 +480,8 @@ window.PROGRAMME = {
 1,
 "https://www.youtube.com/watch?v=He4hhKvuTT0",
 "Bande-annonce",
-3.3,
-16,
+3.5,
+22,
 "Ambroise Sabbagh",
 "Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
 "Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
@@ -565,11 +496,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 18h · lun 20h05 · mar 17h50",
+"lun 20h05 · mar 17h50",
 {
-"2026-12-20":[
-"18h"
-],
 "2026-12-21":[
 "20h05"
 ],
@@ -598,12 +526,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 16h20, 18h15 · lun 16h50, 20h20 · mar 16h20, 18h15",
+"lun 16h50, 20h20 · mar 16h20, 18h15",
 {
-"2026-12-20":[
-"16h20",
-"18h15"
-],
 "2026-12-21":[
 "16h50",
 "20h20"
@@ -661,12 +585,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 16h10, 19h55 · lun 13h30, 16h · mar 16h10, 19h55",
+"lun 13h30, 16h · mar 16h10, 19h55",
 {
-"2026-12-20":[
-"16h10",
-"19h55"
-],
 "2026-12-21":[
 "13h30",
 "16h"
@@ -682,7 +602,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
 "Bande-annonce VOSTFR",
 3.7,
-86,
+181,
 "Clio Barnard",
 "Anthony Boyle, Joe Cole, Jay Lycurgo",
 "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
@@ -697,11 +617,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h40 · mar 11h",
+"mar 11h",
 {
-"2026-12-20":[
-"20h40"
-],
 "2026-12-22":[
 "11h"
 ]
@@ -754,12 +671,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 13h30, 19h50 · lun 13h40, 19h50 · mar 13h30, 19h50",
+"lun 13h40, 19h50 · mar 13h30, 19h50",
 {
-"2026-12-20":[
-"13h30",
-"19h50"
-],
 "2026-12-21":[
 "13h40",
 "19h50"
@@ -790,11 +703,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 18h20 · lun 21h · mar 16h10",
+"lun 21h · mar 16h10",
 {
-"2026-12-20":[
-"18h20"
-],
 "2026-12-21":[
 "21h"
 ],
@@ -814,33 +724,6 @@ window.PROGRAMME = {
 "Un nouveau film de la franchise Mon beau-père et moi."
 ],
 [
-"Moulin",
-"Drame historique",
-"2h14",
-"https://fr.web.img6.acsta.net/c_160_213/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
-"1000020311",
-[
-[
-"alt",
-"VF",
-"dim 20h40",
-{
-"2026-12-20":[
-"20h40"
-]
-}
-]
-],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/09/30/10/05/20644676_hd_013.mp4",
-"Bande-annonce",
-3.6,
-2992,
-"László Nemes",
-"Gilles Lellouche, Lars Eidinger, Louise Bourgoin",
-"Juin 1943, Jean Moulin, chef de la Résistance, est arrêté alors qu'il tente de réunifier les forces de l’Armée Secrète. Interrogé par Klaus Barbie, le chef de la Gestapo de Lyon, Moulin est entraîné dans une confrontation implacable. Son ultime combat face à la manipulation et la brutalité commence.  Le destin de la France libre en dépend."
-],
-[
 "Scrooge",
 "Conte fantastique",
 "1h45",
@@ -850,11 +733,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h · lun 16h30 · mar 20h50",
+"lun 16h30 · mar 20h50",
 {
-"2026-12-20":[
-"16h"
-],
 "2026-12-21":[
 "16h30"
 ],
@@ -883,11 +763,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 13h45 · lun 20h",
+"lun 20h",
 {
-"2026-12-20":[
-"13h45"
-],
 "2026-12-21":[
 "20h"
 ]
@@ -913,11 +790,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h · mar 18h30",
+"mar 18h30",
 {
-"2026-12-20":[
-"11h"
-],
 "2026-12-22":[
 "18h30"
 ]
@@ -985,7 +859,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
 "Bande-annonce VOSTFR",
 4.1,
-92,
+119,
 "Pegah Ahangarani",
 "Pegah Ahangarani, Manijeh Hekmat",
 "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
@@ -1000,11 +874,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h30 · lun 21h · mar 18h30",
+"lun 21h · mar 18h30",
 {
-"2026-12-20":[
-"20h30"
-],
 "2026-12-21":[
 "21h"
 ],
@@ -1033,11 +904,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 20h45 · lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
+"lun 10h20, 16h40, 17h20, 20h20 · mar 10h40, 13h, 20h20",
 {
-"2026-12-20":[
-"20h45"
-],
 "2026-12-21":[
 "10h20",
 "16h40",
@@ -1054,11 +922,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 20h15 · lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
+"lun 13h, 20h45 · mar 16h40, 17h20, 20h45",
 {
-"2026-12-20":[
-"20h15"
-],
 "2026-12-21":[
 "13h",
 "20h45"
@@ -1073,11 +938,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
+"lun → mar : 13h30, 16h45, 20h10",
 {
-"2026-12-20":[
-"20h10"
-],
 "2026-12-21":[
 "13h30",
 "16h45",
@@ -1093,14 +955,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h45, 14h20, 17h, 20h30 · lun 14h20, 16h, 17h50, 20h45 · mar 14h20, 17h50, 20h45",
+"lun 14h20, 16h, 17h50, 20h45 · mar 14h20, 17h50, 20h45",
 {
-"2026-12-20":[
-"10h45",
-"14h20",
-"17h",
-"20h30"
-],
 "2026-12-21":[
 "14h20",
 "16h",
@@ -1134,12 +990,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 18h55, 20h35 · lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
+"lun 10h45, 13h40, 16h, 18h50 · mar 10h45, 13h40, 16h, 18h45",
 {
-"2026-12-20":[
-"18h55",
-"20h35"
-],
 "2026-12-21":[
 "10h45",
 "13h40",
@@ -1157,11 +1009,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 18h15 · lun 16h, 20h30 · mar 13h30, 18h15",
+"lun 16h, 20h30 · mar 13h30, 18h15",
 {
-"2026-12-20":[
-"18h15"
-],
 "2026-12-21":[
 "16h",
 "20h30"
@@ -1175,13 +1024,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h15, 14h, 16h · lun 14h, 16h30, 18h50 · mar 11h10, 14h, 16h",
+"lun 14h, 16h30, 18h50 · mar 11h10, 14h, 16h",
 {
-"2026-12-20":[
-"11h15",
-"14h",
-"16h"
-],
 "2026-12-21":[
 "14h",
 "16h30",
@@ -1214,11 +1058,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 18h40 · lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
+"lun 10h40, 13h15, 16h15, 18h35 · mar 10h40, 13h15, 16h30",
 {
-"2026-12-20":[
-"18h40"
-],
 "2026-12-21":[
 "10h40",
 "13h15",
@@ -1235,11 +1076,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 20h30 · lun 13h30, 18h10 · mar 15h50, 20h30",
+"lun 13h30, 18h10 · mar 15h50, 20h30",
 {
-"2026-12-20":[
-"20h30"
-],
 "2026-12-21":[
 "13h30",
 "18h10"
@@ -1253,13 +1091,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h10, 14h, 16h10 · lun 14h10, 16h, 18h30 · mar 11h, 14h, 16h10",
+"lun 14h10, 16h, 18h30 · mar 11h, 14h, 16h10",
 {
-"2026-12-20":[
-"11h10",
-"14h",
-"16h10"
-],
 "2026-12-21":[
 "14h10",
 "16h",
@@ -1292,11 +1125,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 13h50 · lun 16h10 · mar 13h50",
+"lun 16h10 · mar 13h50",
 {
-"2026-12-20":[
-"13h50"
-],
 "2026-12-21":[
 "16h10"
 ],
@@ -1308,11 +1138,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 15h · lun 15h · mar 16h30",
+"lun 15h · mar 16h30",
 {
-"2026-12-20":[
-"15h"
-],
 "2026-12-21":[
 "15h"
 ],
@@ -1341,11 +1168,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 18h05 · lun 10h40, 13h30, 18h05 · mar 10h40, 13h30, 18h05",
+"lun → mar : 10h40, 13h30, 18h05",
 {
-"2026-12-20":[
-"18h05"
-],
 "2026-12-21":[
 "10h40",
 "13h30",
@@ -1361,12 +1185,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h10, 14h · lun 14h, 16h · mar 10h50, 14h10",
+"lun 14h, 16h · mar 10h50, 14h10",
 {
-"2026-12-20":[
-"11h10",
-"14h"
-],
 "2026-12-21":[
 "14h",
 "16h"
@@ -1397,12 +1217,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 13h50, 16h10 · lun 13h40, 15h45 · mar 14h, 16h10",
+"lun 13h40, 15h45 · mar 14h, 16h10",
 {
-"2026-12-20":[
-"13h50",
-"16h10"
-],
 "2026-12-21":[
 "13h40",
 "15h45"
@@ -1417,8 +1233,8 @@ window.PROGRAMME = {
 2,
 "https://www.youtube.com/watch?v=ESeCaB0FtT0",
 "Bande-annonce",
-3.8,
-37,
+3.7,
+80,
 "Sébastien Laudenbach",
 "Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
 "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
@@ -1433,12 +1249,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h15, 14h · lun 14h, 16h20 · mar 14h10, 18h20",
+"lun 14h, 16h20 · mar 14h10, 18h20",
 {
-"2026-12-20":[
-"11h15",
-"14h"
-],
 "2026-12-21":[
 "14h",
 "16h20"
@@ -1469,12 +1281,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h50, 18h10 · lun 18h20, 21h · mar 17h30, 20h30",
+"lun 18h20, 21h · mar 17h30, 20h30",
 {
-"2026-12-20":[
-"10h50",
-"18h10"
-],
 "2026-12-21":[
 "18h20",
 "21h"
@@ -1625,46 +1433,46 @@ null,
 "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
 ],
 [
-"Little Miss Sunshine",
-"Comédie, Drame, Chronique, Social, satirique",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRRISSE/33VMINIA.webp",
-"109815",
-[
-"mel"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/videos/fichefilm-109815/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-4.1,
-54382,
-"Jonathan Dayton, Valerie Faris",
-"Abigail Breslin, Greg Kinnear, Paul Dano",
-"L'histoire des Hoover. Le père, Richard, tente désespérément de vendre son \"Parcours vers le succès en 9 étapes\". La mère, Sheryl, tente de dissimuler les travers de son frère, spécialiste suicidaire de Proust fraîchement sorti de l'hôpital après avoir été congédié par son amant.Les enfants Hoover ne sont pas non plus dépourvus de rêves improbables : la fille de 7 ans, Olive, se rêve en reine de beauté, tandis que son frère Dwayne a fait voeu de silence jusqu'à son entrée à l'Air Force Academy.Quand Olive décroche une invitation à concourir pour le titre très sélectif de Little Miss Sunshine en Californie, toute la famille décide de faire corps derrière elle. Les voilà donc entassés dans leur break Volkswagen rouillé : ils mettent le cap vers l'Ouest et entament un voyage tragi-comique de trois jours qui les mettra aux prises avec des événements inattendus..."
-],
-[
-"Nina Roza",
+"Le Procès",
 "Drame",
-"1h43",
-"https://images.monnaie-services.com/movie_poster/120/FRH4ATG/XH62GZPI.webp",
-"1000012486",
+"2h07",
+"https://images.monnaie-services.com/movie_poster/120/FRF00CW/SL40BBN5.webp",
+"324671",
 [
 "erm"
 ],
 "2026-12-23",
 "",
 0,
-"https://www.allocine.fr/video/player_gen_cmedia=20644237&cfilm=1000012486.html",
-"Bande-annonce VF",
+"https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
+"Bande-annonce VOSTFR",
 0,
-3.4,
-17,
-"Geneviève Dulude-De Celles",
-"Galin Stoev, Sofia Stanina, Ekatarina Stanina",
-"La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois dans son pays d’origine, près de 30 ans après l’avoir quitté, et affronter les fantômes de son passé."
+null,
+null,
+"Kai Stänicke",
+"Paul Boche, Emilia Schüle, Julika Jenkins",
+"Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
+],
+[
+"Roma Elastica",
+"Drame, Comédie, Horreur, Thriller",
+"1h47",
+"https://images.monnaie-services.com/movie_poster/120/FR8114F/WVWF92W0.webp",
+"1000017272",
+[
+"erm"
+],
+"2026-12-23",
+"",
+2,
+"https://www.youtube.com/watch?v=PD4v3SBZbSQ",
+"Bande-annonce",
+0,
+null,
+null,
+"Bertrand Mandico",
+"Marion Cotillard, Noémie Merlant, Martina La Manna",
+"1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
 ],
 [
 "The Baltimorons - Noël à Baltimore",
@@ -1688,6 +1496,27 @@ null,
 "Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
 ],
 [
+"The Education Of Jane Cumming",
+"Drame, Histoire, Romance",
+"1h54",
+"https://images.monnaie-services.com/movie_poster/120/FRV80WP/ABT8O2W0.webp",
+"1000039482",
+[
+"erm"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Sophie Heldman",
+"Flora Nicholson, Clare Dunne, Mia Tharia",
+"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
+],
+[
 "Une famille de Singapour",
 "Drame, Comédie",
 "2h38",
@@ -1707,27 +1536,6 @@ null,
 "Anthony Chen",
 "Yann Yann Yeo, Koh Jia Ler, Andi Lim",
 "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
-],
-[
-"Wild Horse Nine",
-"Thriller, Comédie, Drame, Crime, Policier",
-"1h58",
-"https://fr.web.img6.acsta.net/c_160_213/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-"298024",
-[
-"erm"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646053&cfilm=298024.html",
-"Bande-annonce VOSTFR",
-0,
-4.1,
-2928,
-"Martin McDonagh",
-"Sam Rockwell, John Malkovich, Steve Buscemi",
-"Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…"
 ],
 [
 "À la poursuite de l'Affreunard",
@@ -1999,7 +1807,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.9,
-1893,
+1917,
 "Rodrigo Sorogoyen",
 "Javier Bardem, Victoria Luengo, Raúl Arévalo",
 "Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
@@ -2020,7 +1828,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.6,
-1812,
+1817,
 "Gus Van Sant",
 "Bill Skarsgård, Dacre Montgomery, Colman Domingo",
 "Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
@@ -2041,7 +1849,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-1898,
+1900,
 "Charline Bourgeois-Tacquet",
 "Léa Drucker, Mélanie Thierry, Charles Berling",
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
@@ -2084,7 +1892,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.3,
-2341,
+2384,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
@@ -2147,7 +1955,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-1276,
+1282,
 "Harry Lighton",
 "Harry Melling, Alexander Skarsgård, Douglas Hodge",
 "Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
@@ -2211,7 +2019,7 @@ null,
 "Bande-annonce",
 0,
 4.1,
-2003,
+2019,
 "Ryūsuke Hamaguchi",
 "Virginie Efira, Tao Okamoto, Kodai Kurosaki",
 "Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
@@ -2297,7 +2105,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-4434,
+4448,
 "Pierre Salvadori",
 "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
 "Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
@@ -2340,7 +2148,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-3634,
+3641,
 "Emmanuel Marre",
 "Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
 "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
@@ -2362,7 +2170,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-1701,
+1705,
 "Andreï Zviaguintsev",
 "Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
 "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
@@ -2422,8 +2230,8 @@ null,
 "2027-01-25",
 "20h",
 0,
-"https://www.allocine.fr/videos/fichefilm-1000032383/toutes/",
-"Bandes-annonces (Allociné)",
+"https://www.allocine.fr/video/player_gen_cmedia=20648766&cfilm=1000032383.html",
+"Bande-annonce VOSTFR",
 1,
 null,
 null,

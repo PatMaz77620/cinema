@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-DIM.
-20
 LUN.
 21
 MAR.
@@ -354,11 +352,10 @@ Réalisation :Joe Russo, Anthony Russo
 Casting :Robert Downey Jr., Chris Evans, Chris Hemsworth
 Aujourd’hui
 ?
-10:45
-17:00
-20:30
-?
 14:20
+16:00
+17:50
+20:45
 Dune : Troisième partie
 •
 2h 31min
@@ -369,11 +366,9 @@ Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
 Aujourd’hui
 ?
-11:00
-14:10
-17:30
-?
-20:40
+14:30
+18:00
+21:00
 La Bola Negra
 Tous publics avec avertissement
 •
@@ -386,9 +381,9 @@ Réalisation :Javier Calvo, Javier Ambrossi
 Casting :Guitarricadelafuente, Miguel Bernardeau, Carlos González
 Aujourd’hui
 ?
-16:30
+20:30
 ?
-20:00
+16:30
 Léo, le chant des océans
 •
 1h 31min
@@ -399,8 +394,8 @@ Réalisation :Reza Memari
 Casting :Flemming Stein, Philipp Reinheimer, Arthur Dubois
 Aujourd’hui
 ?
-11:15
 14:00
+16:20
 Changer l'eau des fleurs
 •
 2h 18min
@@ -410,10 +405,9 @@ Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
 Aujourd’hui
 ?
-15:00
-PRESQUE COMPLET
-18:00
-20:40
+14:00
+18:20
+20:50
 Le Chat chapeauté
 •
 1h 47min
@@ -423,8 +417,8 @@ Réalisation :Alessandro Carloni, Erica Rivinoja
 Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
 Aujourd’hui
 ?
-11:10
 14:00
+16:00
 Wildwood : La Prophétie de la forêt
 •
 2h 12min
@@ -434,8 +428,8 @@ Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
 Aujourd’hui
 ?
-10:50
-18:10
+18:20
+21:00
 Astérix - Le Royaume de Nubie
 •
 1h 26min
@@ -450,9 +444,9 @@ mardi 22 décembre 2026 à 16:00
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-11:15
 14:00
-16:00
+16:30
+18:50
 Claude
 •
 1h 30min
@@ -462,8 +456,7 @@ Réalisation :Clément Michel
 Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
 Aujourd’hui
 ?
-14:10
-18:20
+21:00
 Du fioul dans les artères
 Tous publics avec avertissement
 •
@@ -476,7 +469,7 @@ Réalisation :Pierre Le Gall
 Casting :Alexis Manenti, Julian Swiezewski, Armindo Alves
 Aujourd’hui
 ?
-16:15
+18:50
 Violent Night 2
 Interdit -12 ans
 •
@@ -487,7 +480,7 @@ Réalisation :Tommy Wirkola
 Casting :David Harbour, Kristen Bell, Jared Harris
 Aujourd’hui
 ?
-20:30
+21:00
 Billie, à la croisée des mondes
 •
 1h 46min
@@ -497,9 +490,9 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
-11:10
-14:00
-16:10
+14:10
+16:00
+18:30
 Le Noël d'Ernest et Célestine
 •
 1h 11min
@@ -518,17 +511,7 @@ Réalisation :John Hamburg
 Casting :Robert De Niro, Ben Stiller, Ariana Grande
 Aujourd’hui
 ?
-18:20
-Un bon petit soldat
-•
-1h 42min
-•
-Drame
-Réalisation :Stéphane Brizé
-Casting :Alba Rohrwacher, Vincent Lindon, Sharif Andoura
-Aujourd’hui
-?
-11:00
+21:00
 Camembert
 •
 1h 31min
@@ -538,7 +521,7 @@ Réalisation :Matthieu Rumani, Nicolas Slomka
 Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
 Aujourd’hui
 ?
-20:00
+14:00
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -549,18 +532,7 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-10:50
-16:20
-20:20
-Jupiter
-•
-1h 27min
-•
-Thriller, Drame
-Réalisation :Alexandre Smia
-Casting :Denis Ménochet, André Dussollier, Reda Kateb
-Aujourd’hui
-?
+18:00
 20:40
 Scrooge
 Tous publics avec avertissement
@@ -573,19 +545,7 @@ Réalisation :Ti West
 Casting :Johnny Depp, Rupert Grint, Daisy Ridley
 Aujourd’hui
 ?
-16:00
-Moulin
-Tous publics avec avertissement
-•
-2h 14min
-•
-Drame, Historique
-Certaines scènes de torture sont susceptibles de heurter la sensibilité des plus jeunes spectateurs.
-Réalisation :László Nemes
-Casting :Gilles Lellouche, Lars Eidinger, Louise Bourgoin
-Aujourd’hui
-?
-20:40
+16:30
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
