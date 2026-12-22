@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du lundi 21 décembre au mardi 22 décembre 2026",
-"maj":"lundi 21 décembre 2026 à 23h35",
+"semaine":"Du mardi 22 décembre au mardi 22 décembre 2026",
+"maj":"mardi 22 décembre 2026 à 06h40",
 "note":"",
 "films":[
 [
@@ -51,13 +51,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h30, 18h, 21h · mar 10h50, 14h30, 18h, 21h",
+"mar 10h50, 14h30, 18h, 21h",
 {
-"2026-12-21":[
-"14h30",
-"18h",
-"21h"
-],
 "2026-12-22":[
 "10h50",
 "14h30",
@@ -97,11 +92,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 20h30 · mar 14h10",
+"mar 14h10",
 {
-"2026-12-21":[
-"20h30"
-],
 "2026-12-22":[
 "14h10"
 ]
@@ -110,11 +102,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"lun 16h30 · mar 20h30",
+"mar 20h30",
 {
-"2026-12-21":[
-"16h30"
-],
 "2026-12-22":[
 "20h30"
 ]
@@ -151,11 +140,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun → mar : 14h",
+"mar 14h",
 {
-"2026-12-21":[
-"14h"
-],
 "2026-12-22":[
 "14h"
 ]
@@ -193,13 +179,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun → mar : 14h, 18h20, 20h50",
+"mar 14h, 18h20, 20h50",
 {
-"2026-12-21":[
-"14h",
-"18h20",
-"20h50"
-],
 "2026-12-22":[
 "14h",
 "18h20",
@@ -237,11 +218,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 21h · mar 11h10, 16h40, 19h",
+"mar 11h10, 16h40, 19h",
 {
-"2026-12-21":[
-"21h"
-],
 "2026-12-22":[
 "11h10",
 "16h40",
@@ -316,11 +294,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 18h50 · mar 20h50",
+"mar 20h50",
 {
-"2026-12-21":[
-"18h50"
-],
 "2026-12-22":[
 "20h50"
 ]
@@ -356,12 +331,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 18h, 20h40 · mar 10h45, 16h, 20h30",
+"mar 10h45, 16h, 20h30",
 {
-"2026-12-21":[
-"18h",
-"20h40"
-],
 "2026-12-22":[
 "10h45",
 "16h",
@@ -645,11 +616,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 21h · mar 16h10",
+"mar 16h10",
 {
-"2026-12-21":[
-"21h"
-],
 "2026-12-22":[
 "16h10"
 ]
@@ -675,11 +643,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 16h30 · mar 20h50",
+"mar 20h50",
 {
-"2026-12-21":[
-"16h30"
-],
 "2026-12-22":[
 "20h50"
 ]
@@ -759,11 +724,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 21h · mar 18h30",
+"mar 18h30",
 {
-"2026-12-21":[
-"21h"
-],
 "2026-12-22":[
 "18h30"
 ]
@@ -825,14 +787,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h20, 16h, 17h50, 20h45 · mar 14h20, 17h50, 20h45",
+"mar 14h20, 17h50, 20h45",
 {
-"2026-12-21":[
-"14h20",
-"16h",
-"17h50",
-"20h45"
-],
 "2026-12-22":[
 "14h20",
 "17h50",
@@ -884,13 +840,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h, 16h30, 18h50 · mar 11h10, 14h, 16h",
+"mar 11h10, 14h, 16h",
 {
-"2026-12-21":[
-"14h",
-"16h30",
-"18h50"
-],
 "2026-12-22":[
 "11h10",
 "14h",
@@ -941,13 +892,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h10, 16h, 18h30 · mar 11h, 14h, 16h10",
+"mar 11h, 14h, 16h10",
 {
-"2026-12-21":[
-"14h10",
-"16h",
-"18h30"
-],
 "2026-12-22":[
 "11h",
 "14h",
@@ -985,11 +931,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 15h · mar 16h30",
+"mar 16h30",
 {
-"2026-12-21":[
-"15h"
-],
 "2026-12-22":[
 "16h30"
 ]
@@ -1027,12 +970,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h, 16h · mar 10h50, 14h10",
+"mar 10h50, 14h10",
 {
-"2026-12-21":[
-"14h",
-"16h"
-],
 "2026-12-22":[
 "10h50",
 "14h10"
@@ -1087,12 +1026,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 14h, 16h20 · mar 14h10, 18h20",
+"mar 14h10, 18h20",
 {
-"2026-12-21":[
-"14h",
-"16h20"
-],
 "2026-12-22":[
 "14h10",
 "18h20"
@@ -1119,12 +1054,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"lun 18h20, 21h · mar 17h30, 20h30",
+"mar 17h30, 20h30",
 {
-"2026-12-21":[
-"18h20",
-"21h"
-],
 "2026-12-22":[
 "17h30",
 "20h30"
@@ -1330,8 +1261,8 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
 "Bande-annonce VOSTFR",
 0,
-3.2,
-21,
+3.3,
+44,
 "Bruno Santamaría Razo",
 "Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
 "Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
@@ -2096,7 +2027,7 @@ null,
 "Bande-annonce",
 1,
 4.8,
-255,
+258,
 "Baptiste Deturche, Corentin Esmieu",
 "Françoise Cadol",
 "Un voyage au cœur des montagnes des Hautes-Alpes, là où le sauvage foisonne et les hivers sont rigoureux, le loup est revenu depuis plusieurs dizaines d’années.Souvent perçus comme des prédateurs menaçants, l’espèce se révèle ici dans son intimité : joueuse, protectrice, vulnérable.Des scènes de vies rares et inédites rythment ce documentaire.Accompagnées d’une musique qui nous transporte, ces images respectueuses et sensibles racontent l’histoire vraie de cette louve et de sa famille.Une plongée immersive dans leur monde secret, un hommage à leur résilience et à leur place fragile dans un écosystème qu’ils partagent avec nous."
