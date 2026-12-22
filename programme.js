@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 22 décembre au mardi 22 décembre 2026",
-"maj":"mardi 22 décembre 2026 à 13h43",
+"maj":"mardi 22 décembre 2026 à 20h16",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h45, 20h50",
+"mar 20h50",
 {
 "2026-12-22":[
-"13h45",
 "20h50"
 ]
 }
@@ -27,10 +26,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mar 15h45, 20h50",
+"mar 20h50",
 {
 "2026-12-22":[
-"15h45",
 "20h50"
 ]
 }
@@ -38,11 +36,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 13h15, 16h30, 19h50",
+"mar 19h50",
 {
 "2026-12-22":[
-"13h15",
-"16h30",
 "19h50"
 ]
 }
@@ -71,91 +67,6 @@ window.PROGRAMME = {
 "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
 ],
 [
-"La Bola Negra",
-"Drame, Guerre",
-"2h35",
-"https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
-"1000024810",
-[
-[
-"erm",
-"VO",
-"mar 16h, 19h10",
-{
-"2026-12-22":[
-"16h",
-"19h10"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 14h10",
-{
-"2026-12-22":[
-"14h10"
-]
-}
-],
-[
-"alt",
-"VO",
-"mar 20h30",
-{
-"2026-12-22":[
-"20h30"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
-"Bande-annonce VOSTFR",
-4.3,
-717,
-"Javier Calvo, Javier Ambrossi",
-"Guitarricadelafuente, Miguel Bernardeau, Carlos González",
-"Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
-],
-[
-"Camembert",
-"Comédie",
-"1h31",
-"https://fr.web.img5.acsta.net/c_310_420/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-"316136",
-[
-[
-"par",
-"VF",
-"mar 18h50",
-{
-"2026-12-22":[
-"18h50"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 14h",
-{
-"2026-12-22":[
-"14h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=DYZ2khfWJVI",
-"Bande-annonce",
-3.7,
-2010,
-"Matthieu Rumani, Nicolas Slomka",
-"Kristin Scott Thomas, Alex Lutz, Pascale Arbillot",
-"Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
-],
-[
 "Changer l'eau des fleurs",
 "Drame",
 "2h18",
@@ -165,11 +76,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h30, 15h40, 21h",
+"mar 21h",
 {
 "2026-12-22":[
-"13h30",
-"15h40",
 "21h"
 ]
 }
@@ -195,45 +104,6 @@ window.PROGRAMME = {
 "Jean-Pierre Jeunet",
 "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
 "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
-],
-[
-"Claude",
-"Comédie, Familial",
-"1h30",
-"https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
-"1000038378",
-[
-[
-"par",
-"VF",
-"mar 18h40",
-{
-"2026-12-22":[
-"18h40"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 11h10, 16h40, 19h",
-{
-"2026-12-22":[
-"11h10",
-"16h40",
-"19h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=aZPlw_ywJec",
-"Bande-annonce",
-3.0,
-490,
-"Clément Michel",
-"André Dussollier, Valérie Donzelli, Kyan Khojandi",
-"Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
 ],
 [
 "Demain je tombe amoureux",
@@ -349,123 +219,97 @@ window.PROGRAMME = {
 "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
 ],
 [
-"Paper Tiger",
-"Drame, thriller",
-"1h55",
-"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-"1000014559",
+"La Bola Negra",
+"Drame, Guerre",
+"2h35",
+"https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
+"1000024810",
 [
 [
-"erm",
-"VO",
-"mar 13h45",
+"alt",
+"VF",
+"mar 14h10",
 {
 "2026-12-22":[
-"13h45"
+"14h10"
 ]
 }
 ],
 [
 "alt",
 "VO",
-"mar 18h10",
+"mar 20h30",
 {
 "2026-12-22":[
-"18h10"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
-"Bande-annonce VOSTFR",
-3.9,
-2478,
-"James Gray",
-"Adam Driver, Scarlett Johansson, Miles Teller",
-"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-],
-[
-"Classe Libre",
-"Documentaire",
-"1h33",
-"https://images.monnaie-services.com/movie_poster/120/FRJORVM/0YGG97N5.webp",
-"1000028361",
-[
-[
-"erm",
-"VF",
-"mar 15h45",
-{
-"2026-12-22":[
-"15h45"
+"20h30"
 ]
 }
 ]
 ],
 1,
-"https://www.youtube.com/watch?v=He4hhKvuTT0",
+"https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
+"Bande-annonce VOSTFR",
+4.3,
+717,
+"Javier Calvo, Javier Ambrossi",
+"Guitarricadelafuente, Miguel Bernardeau, Carlos González",
+"Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
+],
+[
+"Camembert",
+"Comédie",
+"1h31",
+"https://fr.web.img5.acsta.net/c_310_420/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
+"316136",
+[
+[
+"alt",
+"VF",
+"mar 14h",
+{
+"2026-12-22":[
+"14h"
+]
+}
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/09/24/14/01/20644362_hd_013.mp4",
 "Bande-annonce",
-3.5,
-22,
-"Ambroise Sabbagh",
-"Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
-"Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
-],
-[
-"Everybody Digs Bill Evans",
-"Drame, Musique, Biopic, Concert",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
-"1000014226",
-[
-[
-"erm",
-"VO",
-"mar 17h50",
-{
-"2026-12-22":[
-"17h50"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
-"Bande-annonce VOSTFR",
-3.5,
-97,
-"Grant Gee",
-"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
-"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
-],
-[
-"Fatherland",
-"Drame, Histoire",
-"1h22",
-"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
-"1000031164",
-[
-[
-"erm",
-"VO",
-"mar 16h20, 18h15",
-{
-"2026-12-22":[
-"16h20",
-"18h15"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
-"Bande-annonce VOSTFR",
 3.7,
-911,
-"Pawel Pawlikowski",
-"Sandra Hüller, Hanns Zischler, August Diehl",
-"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
+2010,
+"Matthieu Rumani, Nicolas Slomka",
+"Kristin Scott Thomas, Alex Lutz, Pascale Arbillot",
+"Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
+],
+[
+"Claude",
+"Comédie, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRYZEOA/OOO25ILS.webp",
+"1000038378",
+[
+[
+"alt",
+"VF",
+"mar 11h10, 16h40, 19h",
+{
+"2026-12-22":[
+"11h10",
+"16h40",
+"19h"
+]
+}
+]
+],
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/30/15/31/20646280_hd_013.mp4",
+"Bande-annonce",
+3.0,
+490,
+"Clément Michel",
+"André Dussollier, Valérie Donzelli, Kyan Khojandi",
+"Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
 ],
 [
 "Il faut brûler maman",
@@ -504,10 +348,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 16h10, 19h55",
+"mar 19h55",
 {
 "2026-12-22":[
-"16h10",
 "19h55"
 ]
 }
@@ -586,10 +429,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 13h30, 19h50",
+"mar 19h50",
 {
 "2026-12-22":[
-"13h30",
 "19h50"
 ]
 }
@@ -630,6 +472,33 @@ window.PROGRAMME = {
 "John Hamburg",
 "Robert De Niro, Ben Stiller, Ariana Grande",
 "Un nouveau film de la franchise Mon beau-père et moi."
+],
+[
+"Paper Tiger",
+"Drame, thriller",
+"1h55",
+"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+"1000014559",
+[
+[
+"alt",
+"VO",
+"mar 18h10",
+{
+"2026-12-22":[
+"18h10"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
+"Bande-annonce VOSTFR",
+3.9,
+2478,
+"James Gray",
+"Adam Driver, Scarlett Johansson, Miles Teller",
+"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
 ],
 [
 "Scrooge",
@@ -686,33 +555,6 @@ window.PROGRAMME = {
 "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
 ],
 [
-"Un peu avant minuit",
-"Drame",
-"1h47",
-"https://images.monnaie-services.com/movie_poster/120/FRHVBEV/KOSUET99.webp",
-"1000031015",
-[
-[
-"erm",
-"VF",
-"mar 13h40",
-{
-"2026-12-22":[
-"13h40"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=SmTFQexauwI",
-"Bande-annonce",
-3.2,
-393,
-"Nicolas Pariser",
-"Melvil Poupaud, Chiara Mastroianni, Golshifteh Farahani",
-"Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?"
-],
-[
 "Violent Night 2",
 "Action, Comédie",
 "1h50",
@@ -749,10 +591,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h, 20h20",
+"mar 20h20",
 {
 "2026-12-22":[
-"13h",
 "20h20"
 ]
 }
@@ -760,11 +601,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mar 16h40, 17h20, 20h45",
+"mar 20h45",
 {
 "2026-12-22":[
-"16h40",
-"17h20",
 "20h45"
 ]
 }
@@ -772,11 +611,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 13h30, 16h45, 20h10",
+"mar 20h10",
 {
 "2026-12-22":[
-"13h30",
-"16h45",
 "20h10"
 ]
 }
@@ -804,58 +641,6 @@ window.PROGRAMME = {
 "Avengers : Doomsday constitue un crossover d’une ampleur inégalée pour Marvel Studios. Il réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film déploie une envergure spectaculaire tout en proposant une histoire centrée sur les personnages, à la fois profondément personnelle, drôle et chargée d’émotion."
 ],
 [
-"Astérix : Le Royaume de Nubie",
-"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
-"1h26",
-"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
-"313265",
-[
-[
-"par",
-"VF",
-"mar 13h40, 16h, 18h45",
-{
-"2026-12-22":[
-"13h40",
-"16h",
-"18h45"
-]
-}
-],
-[
-"mel",
-"VF",
-"mar 13h30, 18h15",
-{
-"2026-12-22":[
-"13h30",
-"18h15"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 11h10, 14h, 16h",
-{
-"2026-12-22":[
-"11h10",
-"14h",
-"16h"
-]
-}
-]
-],
-2,
-"https://www.youtube.com/watch?v=OoObyOm2rfI",
-"Bande-annonce",
-3.7,
-987,
-"Alexandre Heboyan",
-"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
-"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
-],
-[
 "Billie, à la croisée des mondes",
 "Animation",
 "1h43",
@@ -863,23 +648,11 @@ window.PROGRAMME = {
 "312529",
 [
 [
-"par",
-"VF",
-"mar 13h15, 16h30",
-{
-"2026-12-22":[
-"13h15",
-"16h30"
-]
-}
-],
-[
 "mel",
 "VF",
-"mar 15h50, 20h30",
+"mar 20h30",
 {
 "2026-12-22":[
-"15h50",
 "20h30"
 ]
 }
@@ -907,22 +680,41 @@ window.PROGRAMME = {
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
 ],
 [
+"Astérix : Le Royaume de Nubie",
+"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
+"1h26",
+"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
+"313265",
+[
+[
+"alt",
+"VF",
+"mar 11h10, 14h, 16h",
+{
+"2026-12-22":[
+"11h10",
+"14h",
+"16h"
+]
+}
+]
+],
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/06/16/11/02/20639418_hd_013.mp4",
+"Bande-annonce",
+3.7,
+987,
+"Alexandre Heboyan",
+"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
+"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
+],
+[
 "Le Noël d'Ernest et Célestine",
 "Animation",
 "1h11",
 "https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
 "1000041096",
 [
-[
-"erm",
-"VF",
-"mar 13h50",
-{
-"2026-12-22":[
-"13h50"
-]
-}
-],
 [
 "alt",
 "VF",
@@ -935,7 +727,7 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/06/12/23/20641879_hd_013.mp4",
 "Bande-annonce",
 3.1,
 24,
@@ -950,17 +742,6 @@ window.PROGRAMME = {
 "https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
 "204864",
 [
-[
-"par",
-"VF",
-"mar 13h30, 18h05",
-{
-"2026-12-22":[
-"13h30",
-"18h05"
-]
-}
-],
 [
 "alt",
 "VF",
@@ -981,34 +762,6 @@ window.PROGRAMME = {
 "Alessandro Carloni, Erica Rivinoja",
 "Ahmed Sylla, Bill Hader, Xochitl Gomez",
 "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
-],
-[
-"Carmen, l'oiseau rebelle",
-"Animation, Aventure, Musique, Drame, Familial",
-"1h30",
-"https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
-"319971",
-[
-[
-"erm",
-"VF",
-"mar 14h, 16h10",
-{
-"2026-12-22":[
-"14h",
-"16h10"
-]
-}
-]
-],
-2,
-"https://www.youtube.com/watch?v=ESeCaB0FtT0",
-"Bande-annonce",
-3.7,
-80,
-"Sébastien Laudenbach",
-"Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
-"Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
 ],
 [
 "Léo, le chant des océans",
@@ -1069,6 +822,27 @@ window.PROGRAMME = {
 ],
 "prochainement":[
 [
+"Everybody Digs Bill Evans",
+"Drame, Musique, Biopic, Biographie, Concert",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
+"1000014226",
+[
+"erm"
+],
+"2026-12-23",
+"17h45 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
+"Bande-annonce VOSTFR",
+1,
+3.5,
+97,
+"Grant Gee",
+"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
+"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
+],
+[
 "Angry Birds - La grande envolée",
 "Animation, Familial, Aventure, Comédie, Science-Fiction, Action",
 "1h36",
@@ -1112,6 +886,27 @@ null,
 "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
 ],
 [
+"Carmen, l'oiseau rebelle",
+"Animation, Aventure, Musique, Drame, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
+"319971",
+[
+"erm"
+],
+"2026-12-23",
+"",
+2,
+"https://www.youtube.com/watch?v=ESeCaB0FtT0",
+"Bande-annonce",
+0,
+3.7,
+80,
+"Sébastien Laudenbach",
+"Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
+"Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
+],
+[
 "Dernier coup de chapeau pour Capelito",
 "Animation",
 "0h40",
@@ -1131,6 +926,49 @@ null,
 "Rodolfo Pastor",
 "",
 ""
+],
+[
+"Fatherland",
+"Drame, Histoire",
+"1h22",
+"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
+"1000031164",
+[
+"erm",
+"mel"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
+"Bande-annonce VOSTFR",
+0,
+3.7,
+911,
+"Pawel Pawlikowski",
+"Sandra Hüller, Hanns Zischler, August Diehl",
+"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
+],
+[
+"Fatherland",
+"Drame, Musique, Psychologie",
+"1h22",
+"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
+"2556",
+[
+"mel"
+],
+"2026-12-23",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
+"Bande-annonce VOSTFR",
+0,
+3.3,
+33,
+"Ken Loach",
+"Gerulf Pannach, Fabienne Babe, Cristine Rose",
+"Klauss Dritteman, jeune chanteur de RDA, est invite a quitter son pays parce que les chansons qu'il ecrit ne plaisent pas aux autorites. Avant de partir, sa mere lui confie la cle d'un coffre-fort de banque, en Allemagne de l'Ouest ou son pere, qui avait subit le meme sort pour des raisons differentes, a depose des papiers personnels. Au grand dam de la presse occidentale, Klauss est aussi critique envers son pays qu'envers l'Occident. Habite par l'obsession de son pere, il part a sa recherche aide par une jeune journaliste, qui le recherche egalement."
 ],
 [
 "I Play Rocky",
@@ -1344,6 +1182,27 @@ null,
 "Benjamin Botella, Zoltan Horvath",
 "",
 "Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête…- La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis.- À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!"
+],
+[
+"Classe Libre",
+"Documentaire",
+"1h33",
+"https://images.monnaie-services.com/movie_poster/120/FRJORVM/0YGG97N5.webp",
+"1000028361",
+[
+"erm"
+],
+"2026-12-26",
+"17h50",
+0,
+"https://www.youtube.com/watch?v=He4hhKvuTT0",
+"Bande-annonce",
+1,
+3.5,
+22,
+"Ambroise Sabbagh",
+"Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
+"Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
 ],
 [
 "Avis de tempête",
@@ -2412,7 +2271,7 @@ null,
 "The Legend Of Zelda",
 "Aventure, Action, Fantastique, Comédie",
 "",
-"https://all.web.img.acsta.net/img/1f/fd/1ffd8f994bc8057a07d0f9516d38c2fb.jpg",
+"https://all.web.img.acsta.net/img/d4/15/d4158cc46691cec1995e9fbe84088802.jpg",
 "223110",
 [
 "alt"

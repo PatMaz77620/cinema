@@ -8,8 +8,8 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-Avengers
-Doomsday
+Jumanji
+Bienvenue dans notre monde
 Réserver ma place
 NOS ÉVÉNEMENTS
 FILMS AU CINÉMA À NEMOURS
@@ -17,7 +17,6 @@ A L'affiche Cette Semaine
 Prochainement
 Dune : Troisième partie
 Avengers : Doomsday
-Astérix : Le Royaume de Nubie
 Billie, à la croisée des mondes
 À L'AFFICHE AUJOURD'HUI
 Billie, à la croisée des mondes
