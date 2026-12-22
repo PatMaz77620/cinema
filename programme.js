@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 22 décembre au mardi 22 décembre 2026",
-"maj":"mardi 22 décembre 2026 à 06h40",
+"maj":"mardi 22 décembre 2026 à 13h39",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h30, 13h45, 20h50",
+"mar 13h45, 20h50",
 {
 "2026-12-22":[
-"10h30",
 "13h45",
 "20h50"
 ]
@@ -129,10 +128,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h40, 18h50",
+"mar 18h50",
 {
 "2026-12-22":[
-"10h40",
 "18h50"
 ]
 }
@@ -751,10 +749,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h40, 13h, 20h20",
+"mar 13h, 20h20",
 {
 "2026-12-22":[
-"10h40",
 "13h",
 "20h20"
 ]
@@ -816,10 +813,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h45, 13h40, 16h, 18h45",
+"mar 13h40, 16h, 18h45",
 {
 "2026-12-22":[
-"10h45",
 "13h40",
 "16h",
 "18h45"
@@ -869,10 +865,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h40, 13h15, 16h30",
+"mar 13h15, 16h30",
 {
 "2026-12-22":[
-"10h40",
 "13h15",
 "16h30"
 ]
@@ -958,10 +953,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h40, 13h30, 18h05",
+"mar 13h30, 18h05",
 {
 "2026-12-22":[
-"10h40",
 "13h30",
 "18h05"
 ]
