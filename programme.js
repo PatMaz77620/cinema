@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du mardi 22 décembre au mardi 22 décembre 2026",
-"maj":"mardi 22 décembre 2026 à 20h16",
+"semaine":"Du mercredi 23 décembre au mardi 29 décembre 2026",
+"maj":"mercredi 23 décembre 2026 à 06h44",
 "note":"",
 "films":[
 [
@@ -16,29 +16,123 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 20h50",
+"mer 10h20, 13h50 · jeu 10h20 · ven 13h50 · sam 10h20, 13h50 · dim 10h20, 13h50 · lun 10h20, 13h50 · mar 10h20, 13h50",
 {
-"2026-12-22":[
-"20h50"
+"2026-12-23":[
+"10h20",
+"13h50"
+],
+"2026-12-24":[
+"10h20"
+],
+"2026-12-25":[
+"13h50"
+],
+"2026-12-26":[
+"10h20",
+"13h50"
+],
+"2026-12-27":[
+"10h20",
+"13h50"
+],
+"2026-12-28":[
+"10h20",
+"13h50"
+],
+"2026-12-29":[
+"10h20",
+"13h50"
 ]
 }
 ],
 [
 "par",
 "VO",
-"mar 20h50",
+"mer 17h10, 20h40 · jeu 13h50, 17h10 · ven 17h10 · sam 17h10, 20h40 · dim 17h10, 20h40 · lun 17h10, 20h40 · mar 17h10, 20h40",
 {
-"2026-12-22":[
-"20h50"
+"2026-12-23":[
+"17h10",
+"20h40"
+],
+"2026-12-24":[
+"13h50",
+"17h10"
+],
+"2026-12-25":[
+"17h10"
+],
+"2026-12-26":[
+"17h10",
+"20h40"
+],
+"2026-12-27":[
+"17h10",
+"20h40"
+],
+"2026-12-28":[
+"17h10",
+"20h40"
+],
+"2026-12-29":[
+"17h10",
+"20h40"
 ]
 }
 ],
 [
 "mel",
 "VF",
-"mar 19h50",
+"mer → mar : 13h15, 16h30",
 {
-"2026-12-22":[
+"2026-12-23":[
+"13h15",
+"16h30"
+],
+"2026-12-24":[
+"13h15",
+"16h30"
+],
+"2026-12-25":[
+"13h15",
+"16h30"
+],
+"2026-12-26":[
+"13h15",
+"16h30"
+],
+"2026-12-27":[
+"13h15",
+"16h30"
+],
+"2026-12-28":[
+"13h15",
+"16h30"
+],
+"2026-12-29":[
+"13h15",
+"16h30"
+]
+}
+],
+[
+"mel",
+"VO",
+"mer 19h50 · sam 19h50 · dim 19h50 · lun 19h50 · mar 19h50",
+{
+"2026-12-23":[
+"19h50"
+],
+"2026-12-26":[
+"19h50"
+],
+"2026-12-27":[
+"19h50"
+],
+"2026-12-28":[
+"19h50"
+],
+"2026-12-29":[
 "19h50"
 ]
 }
@@ -46,25 +140,360 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 10h50, 14h30, 18h, 21h",
+"mer 14h30, 18h · jeu 10h50, 14h20 · ven 16h, 18h30, 20h50 · sam 15h, 18h, 20h45 · dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
 {
-"2026-12-22":[
+"2026-12-23":[
+"14h30",
+"18h"
+],
+"2026-12-24":[
+"10h50",
+"14h20"
+],
+"2026-12-25":[
+"16h",
+"18h30",
+"20h50"
+],
+"2026-12-26":[
+"15h",
+"18h",
+"20h45"
+],
+"2026-12-27":[
+"14h30",
+"18h"
+],
+"2026-12-28":[
+"15h",
+"18h",
+"20h45"
+],
+"2026-12-29":[
 "10h50",
 "14h30",
+"20h45"
+]
+}
+],
+[
+"alt",
+"VO",
+"mer 20h50 · jeu 17h20 · dim 20h10 · mar 17h45",
+{
+"2026-12-23":[
+"20h50"
+],
+"2026-12-24":[
+"17h20"
+],
+"2026-12-27":[
+"20h10"
+],
+"2026-12-29":[
+"17h45"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646154&cfilm=324508.html",
+"Bande-annonce VOSTFR",
+4.1,
+3382,
+"Denis Villeneuve",
+"Timothée Chalamet, Zendaya, Jason Momoa",
+"Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
+],
+[
+"I Play Rocky",
+"Biopic",
+"2h08",
+"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+"1000002678",
+[
+[
+"par",
+"VF",
+"mer 13h30 · jeu 10h20 · ven 15h50 · sam 13h30 · dim 10h30 · mar 10h35",
+{
+"2026-12-23":[
+"13h30"
+],
+"2026-12-24":[
+"10h20"
+],
+"2026-12-25":[
+"15h50"
+],
+"2026-12-26":[
+"13h30"
+],
+"2026-12-27":[
+"10h30"
+],
+"2026-12-29":[
+"10h35"
+]
+}
+],
+[
+"par",
+"VO",
+"mer 10h30, 18h30, 21h15 · jeu 13h, 18h · ven 18h · sam 10h30, 18h30, 21h20 · dim 15h50, 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
+{
+"2026-12-23":[
+"10h30",
+"18h30",
+"21h15"
+],
+"2026-12-24":[
+"13h",
+"18h"
+],
+"2026-12-25":[
+"18h"
+],
+"2026-12-26":[
+"10h30",
+"18h30",
+"21h20"
+],
+"2026-12-27":[
+"15h50",
+"18h30",
+"21h15"
+],
+"2026-12-28":[
+"10h40",
+"13h30",
+"18h30",
+"21h15"
+],
+"2026-12-29":[
+"15h50",
+"18h30",
+"21h15"
+]
+}
+],
+[
+"alt",
+"VF",
+"mer 14h, 21h · jeu 14h10, 17h30 · ven 18h, 21h10 · sam 14h, 21h10 · dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
+{
+"2026-12-23":[
+"14h",
+"21h"
+],
+"2026-12-24":[
+"14h10",
+"17h30"
+],
+"2026-12-25":[
 "18h",
+"21h10"
+],
+"2026-12-26":[
+"14h",
+"21h10"
+],
+"2026-12-27":[
+"16h",
+"18h",
+"20h30"
+],
+"2026-12-28":[
+"14h",
+"18h20"
+],
+"2026-12-29":[
+"10h50",
+"18h10",
+"20h50"
+]
+}
+],
+[
+"alt",
+"VO",
+"mer 18h · sam 18h30 · lun 21h",
+{
+"2026-12-23":[
+"18h"
+],
+"2026-12-26":[
+"18h30"
+],
+"2026-12-28":[
 "21h"
 ]
 }
 ]
 ],
 1,
-"https://www.allocine.fr/video/player_gen_cmedia=20646154&cfilm=324508.html",
+"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
 "Bande-annonce VOSTFR",
-4.2,
-1919,
-"Denis Villeneuve",
-"Timothée Chalamet, Zendaya, Jason Momoa",
-"Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
+4.3,
+117,
+"Peter Farrelly",
+"Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
+"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
+],
+[
+"Jumanji : Bienvenue dans notre monde",
+"Aventure, Comédie, Action, Fantastique",
+"2h01",
+"https://images.monnaie-services.com/movie_poster/120/FRDHPGQ/NIQA0M2W.webp",
+"274111",
+[
+[
+"par",
+"VF",
+"mer 10h45, 13h30, 16h · jeu 10h20, 13h40, 16h30 · ven 13h40, 16h30 · sam 10h45, 13h30, 16h, 21h05 · dim 10h40, 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
+{
+"2026-12-23":[
+"10h45",
+"13h30",
+"16h"
+],
+"2026-12-24":[
+"10h20",
+"13h40",
+"16h30"
+],
+"2026-12-25":[
+"13h40",
+"16h30"
+],
+"2026-12-26":[
+"10h45",
+"13h30",
+"16h",
+"21h05"
+],
+"2026-12-27":[
+"10h40",
+"13h30",
+"16h",
+"21h20"
+],
+"2026-12-28":[
+"10h40",
+"13h30",
+"16h"
+],
+"2026-12-29":[
+"10h40",
+"13h30",
+"16h",
+"21h20"
+]
+}
+],
+[
+"par",
+"VO",
+"mer 21h20 · lun 21h20",
+{
+"2026-12-23":[
+"21h20"
+],
+"2026-12-28":[
+"21h20"
+]
+}
+],
+[
+"mel",
+"VF",
+"mer 15h25, 18h, 20h40 · jeu 10h40, 15h45 · ven 10h30, 15h45 · sam 15h25, 18h, 20h40 · dim 15h25, 18h, 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
+{
+"2026-12-23":[
+"15h25",
+"18h",
+"20h40"
+],
+"2026-12-24":[
+"10h40",
+"15h45"
+],
+"2026-12-25":[
+"10h30",
+"15h45"
+],
+"2026-12-26":[
+"15h25",
+"18h",
+"20h40"
+],
+"2026-12-27":[
+"15h25",
+"18h",
+"20h40"
+],
+"2026-12-28":[
+"15h25",
+"18h",
+"20h40"
+],
+"2026-12-29":[
+"15h25",
+"18h",
+"20h40"
+]
+}
+],
+[
+"alt",
+"VF",
+"mer 14h, 18h30, 21h · jeu 11h, 14h10 · ven 16h, 21h10 · sam 14h, 18h10, 21h10 · dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
+{
+"2026-12-23":[
+"14h",
+"18h30",
+"21h"
+],
+"2026-12-24":[
+"11h",
+"14h10"
+],
+"2026-12-25":[
+"16h",
+"21h10"
+],
+"2026-12-26":[
+"14h",
+"18h10",
+"21h10"
+],
+"2026-12-27":[
+"11h",
+"14h30",
+"17h10",
+"20h30"
+],
+"2026-12-28":[
+"14h",
+"18h30",
+"21h"
+],
+"2026-12-29":[
+"16h",
+"18h30",
+"21h"
+]
+}
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20641503&cfilm=274111.html",
+"Bande-annonce VOSTFR",
+3.8,
+67,
+"Jake Kasdan",
+"Dwayne Johnson, Jack Black, Karen Gillan",
+"Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
 ],
 [
 "Changer l'eau des fleurs",
@@ -74,23 +503,98 @@ window.PROGRAMME = {
 "1000018371",
 [
 [
+"erm",
+"VF",
+"jeu 13h40 · ven 16h45 · sam 13h40 · lun 13h40 · mar 13h40",
+{
+"2026-12-24":[
+"13h40"
+],
+"2026-12-25":[
+"16h45"
+],
+"2026-12-26":[
+"13h40"
+],
+"2026-12-28":[
+"13h40"
+],
+"2026-12-29":[
+"13h40"
+]
+}
+],
+[
 "par",
 "VF",
-"mar 21h",
+"mer 15h50, 21h10 · jeu 15h35, 17h50 · ven 13h, 17h50 · sam 15h50, 21h10 · dim 13h20, 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
 {
-"2026-12-22":[
-"21h"
+"2026-12-23":[
+"15h50",
+"21h10"
+],
+"2026-12-24":[
+"15h35",
+"17h50"
+],
+"2026-12-25":[
+"13h",
+"17h50"
+],
+"2026-12-26":[
+"15h50",
+"21h10"
+],
+"2026-12-27":[
+"13h20",
+"21h10"
+],
+"2026-12-28":[
+"15h50",
+"21h10"
+],
+"2026-12-29":[
+"13h20",
+"21h10"
 ]
 }
 ],
 [
 "alt",
 "VF",
-"mar 14h, 18h20, 20h50",
+"mer 14h, 18h10, 20h50 · jeu 14h20, 17h10 · ven 18h20, 21h10 · sam 14h, 18h, 20h50 · dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
 {
-"2026-12-22":[
+"2026-12-23":[
 "14h",
+"18h10",
+"20h50"
+],
+"2026-12-24":[
+"14h20",
+"17h10"
+],
+"2026-12-25":[
 "18h20",
+"21h10"
+],
+"2026-12-26":[
+"14h",
+"18h",
+"20h50"
+],
+"2026-12-27":[
+"11h",
+"15h",
+"17h20"
+],
+"2026-12-28":[
+"14h",
+"18h10",
+"20h50"
+],
+"2026-12-29":[
+"15h",
+"18h",
 "20h50"
 ]
 }
@@ -100,123 +604,10 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=lHrrReEcTAM",
 "Bande-annonce",
 4.1,
-2627,
+3188,
 "Jean-Pierre Jeunet",
 "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
 "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
-],
-[
-"Demain je tombe amoureux",
-"Comédie",
-"1h54",
-"https://fr.web.img6.acsta.net/c_160_213/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
-"1000004190",
-[
-[
-"erm",
-"VF",
-"mar 20h",
-{
-"2026-12-22":[
-"20h"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 11h",
-{
-"2026-12-22":[
-"11h"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=1Si4fKiHbXU",
-"Bande-annonce",
-3.3,
-419,
-"Martin Provost",
-"Fabrice Luchini, Emmanuelle Devos, Chiara Mastroianni",
-"Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer."
-],
-[
-"Du fioul dans les artères",
-"Drame, Romance",
-"1h31",
-"https://images.monnaie-services.com/movie_poster/120/FR5SE5O/AC40CBN5.webp",
-"302095",
-[
-[
-"erm",
-"VF",
-"mar 20h",
-{
-"2026-12-22":[
-"20h"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 20h50",
-{
-"2026-12-22":[
-"20h50"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=hpV8k89BZNk",
-"Bande-annonce",
-4.1,
-989,
-"Pierre Le Gall",
-"Alexis Manenti, Julian Swiezewski, Armindo Alves",
-"Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
-],
-[
-"Hunger Games : Lever de soleil sur la moisson",
-"Action, SF (−12 ans)",
-"2h38",
-"https://fr.web.img6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
-"1000004528",
-[
-[
-"par",
-"VO",
-"mar 20h35",
-{
-"2026-12-22":[
-"20h35"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 10h45, 16h, 20h30",
-{
-"2026-12-22":[
-"10h45",
-"16h",
-"20h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
-"Bande-annonce VOSTFR",
-3.8,
-3367,
-"Francis Lawrence",
-"Joseph Zada, Whitney Peak, Mckenna Grace",
-"Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
 ],
 [
 "La Bola Negra",
@@ -226,31 +617,102 @@ window.PROGRAMME = {
 "1000024810",
 [
 [
+"erm",
+"VO",
+"mer → mar : 13h30, 19h10",
+{
+"2026-12-23":[
+"13h30",
+"19h10"
+],
+"2026-12-24":[
+"13h30",
+"19h10"
+],
+"2026-12-25":[
+"13h30",
+"19h10"
+],
+"2026-12-26":[
+"13h30",
+"19h10"
+],
+"2026-12-27":[
+"13h30",
+"19h10"
+],
+"2026-12-28":[
+"13h30",
+"19h10"
+],
+"2026-12-29":[
+"13h30",
+"19h10"
+]
+}
+],
+[
 "alt",
 "VF",
-"mar 14h10",
+"mer 20h30 · jeu 14h · ven 17h30 · sam 20h30 · dim 10h45 · lun 17h10 · mar 15h",
 {
-"2026-12-22":[
-"14h10"
+"2026-12-23":[
+"20h30"
+],
+"2026-12-24":[
+"14h"
+],
+"2026-12-25":[
+"17h30"
+],
+"2026-12-26":[
+"20h30"
+],
+"2026-12-27":[
+"10h45"
+],
+"2026-12-28":[
+"17h10"
+],
+"2026-12-29":[
+"15h"
 ]
 }
 ],
 [
 "alt",
 "VO",
-"mar 20h30",
+"mer 14h30 · jeu 17h · ven 20h30 · sam 17h20 · dim 20h · lun 14h · mar 20h30",
 {
-"2026-12-22":[
+"2026-12-23":[
+"14h30"
+],
+"2026-12-24":[
+"17h"
+],
+"2026-12-25":[
+"20h30"
+],
+"2026-12-26":[
+"17h20"
+],
+"2026-12-27":[
+"20h"
+],
+"2026-12-28":[
+"14h"
+],
+"2026-12-29":[
 "20h30"
 ]
 }
 ]
 ],
-1,
+0,
 "https://www.allocine.fr/video/player_gen_cmedia=20640854&cfilm=1000024810.html",
 "Bande-annonce VOSTFR",
 4.3,
-717,
+1233,
 "Javier Calvo, Javier Ambrossi",
 "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
@@ -265,10 +727,16 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 14h",
+"jeu 17h · dim 18h30 · mar 20h40",
 {
-"2026-12-22":[
-"14h"
+"2026-12-24":[
+"17h"
+],
+"2026-12-27":[
+"18h30"
+],
+"2026-12-29":[
+"20h40"
 ]
 }
 ]
@@ -277,10 +745,37 @@ window.PROGRAMME = {
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/24/14/01/20644362_hd_013.mp4",
 "Bande-annonce",
 3.7,
-2010,
+2066,
 "Matthieu Rumani, Nicolas Slomka",
 "Kristin Scott Thomas, Alex Lutz, Pascale Arbillot",
 "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
+],
+[
+"Classe Libre",
+"Documentaire",
+"1h33",
+"https://images.monnaie-services.com/movie_poster/120/FRJORVM/0YGG97N5.webp",
+"1000028361",
+[
+[
+"erm",
+"VF",
+"sam 17h50",
+{
+"2026-12-26":[
+"17h50"
+]
+}
+]
+],
+0,
+"https://www.youtube.com/watch?v=He4hhKvuTT0",
+"Bande-annonce",
+3.5,
+22,
+"Ambroise Sabbagh",
+"Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
+"Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
 ],
 [
 "Claude",
@@ -292,12 +787,28 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 11h10, 16h40, 19h",
+"mer 20h50 · jeu 17h45 · ven 21h10 · sam 21h · dim 14h · lun 20h50 · mar 21h",
 {
-"2026-12-22":[
-"11h10",
-"16h40",
-"19h"
+"2026-12-23":[
+"20h50"
+],
+"2026-12-24":[
+"17h45"
+],
+"2026-12-25":[
+"21h10"
+],
+"2026-12-26":[
+"21h"
+],
+"2026-12-27":[
+"14h"
+],
+"2026-12-28":[
+"20h50"
+],
+"2026-12-29":[
+"21h"
 ]
 }
 ]
@@ -306,37 +817,167 @@ window.PROGRAMME = {
 "https://fr.vid.web.acsta.net/nmedia/33/26/10/30/15/31/20646280_hd_013.mp4",
 "Bande-annonce",
 3.0,
-490,
+516,
 "Clément Michel",
 "André Dussollier, Valérie Donzelli, Kyan Khojandi",
 "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer."
 ],
 [
-"Il faut brûler maman",
-"Comédie",
-"1h21",
-"https://fr.web.img5.acsta.net/c_310_420/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-"1000039483",
+"Du fioul dans les artères",
+"Drame, Romance",
+"1h31",
+"https://images.monnaie-services.com/movie_poster/120/FR5SE5O/AC40CBN5.webp",
+"302095",
 [
 [
 "alt",
 "VF",
-"mar 11h10",
+"mer 16h · jeu 17h45 · mar 18h30",
 {
-"2026-12-22":[
-"11h10"
+"2026-12-23":[
+"16h"
+],
+"2026-12-24":[
+"17h45"
+],
+"2026-12-29":[
+"18h30"
 ]
 }
 ]
 ],
 0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/10/08/12/02/20645145_hd_013.mp4",
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/15/09/38/20645488_hd_013.mp4",
 "Bande-annonce",
-3.0,
-2421,
-"Albert Dupontel",
-"Louise Coldefy, Julia Piaton, Artus",
-"Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?"
+4.1,
+1051,
+"Pierre Le Gall",
+"Alexis Manenti, Julian Swiezewski, Armindo Alves",
+"Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
+],
+[
+"Everybody Digs Bill Evans",
+"Drame, Musique, Biopic, Concert",
+"1h42",
+"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
+"1000014226",
+[
+[
+"erm",
+"VO",
+"mer 17h45 · ven 17h45",
+{
+"2026-12-23":[
+"17h45"
+],
+"2026-12-25":[
+"17h45"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
+"Bande-annonce VOSTFR",
+3.5,
+114,
+"Grant Gee",
+"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
+"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
+],
+[
+"Fatherland",
+"Drame, Histoire",
+"1h22",
+"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
+"1000031164",
+[
+[
+"erm",
+"VO",
+"mer → mar : 18h10",
+{
+"2026-12-23":[
+"18h10"
+],
+"2026-12-24":[
+"18h10"
+],
+"2026-12-25":[
+"18h10"
+],
+"2026-12-26":[
+"18h10"
+],
+"2026-12-27":[
+"18h10"
+],
+"2026-12-28":[
+"18h10"
+],
+"2026-12-29":[
+"18h10"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
+"Bande-annonce VOSTFR",
+3.7,
+982,
+"Pawel Pawlikowski",
+"Sandra Hüller, Hanns Zischler, August Diehl",
+"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
+],
+[
+"Hunger Games : Lever de soleil sur la moisson",
+"Action, SF (−12 ans)",
+"2h38",
+"https://fr.web.img6.acsta.net/c_160_213/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
+"1000004528",
+[
+[
+"alt",
+"VF",
+"mer 18h, 20h40 · jeu 16h30 · ven 20h40 · sam 20h45 · dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
+{
+"2026-12-23":[
+"18h",
+"20h40"
+],
+"2026-12-24":[
+"16h30"
+],
+"2026-12-25":[
+"20h40"
+],
+"2026-12-26":[
+"20h45"
+],
+"2026-12-27":[
+"10h45",
+"18h30"
+],
+"2026-12-28":[
+"16h40",
+"20h"
+],
+"2026-12-29":[
+"15h",
+"20h30"
+]
+}
+]
+],
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20630112&cfilm=1000004528.html",
+"Bande-annonce VOSTFR",
+3.8,
+3534,
+"Francis Lawrence",
+"Joseph Zada, Whitney Peak, Mckenna Grace",
+"Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
 ],
 [
 "Je vois des immeubles tomber comme la foudre",
@@ -348,15 +989,33 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 19h55",
+"mer 16h15 · jeu 16h40 · ven 16h15 · sam 13h45 · dim 13h45 · lun 16h40 · mar 16h40",
 {
-"2026-12-22":[
-"19h55"
+"2026-12-23":[
+"16h15"
+],
+"2026-12-24":[
+"16h40"
+],
+"2026-12-25":[
+"16h15"
+],
+"2026-12-26":[
+"13h45"
+],
+"2026-12-27":[
+"13h45"
+],
+"2026-12-28":[
+"16h40"
+],
+"2026-12-29":[
+"16h40"
 ]
 }
 ]
 ],
-1,
+0,
 "https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
 "Bande-annonce VOSTFR",
 3.7,
@@ -375,10 +1034,13 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 11h",
+"dim 20h30 · mar 11h10",
 {
-"2026-12-22":[
-"11h"
+"2026-12-27":[
+"20h30"
+],
+"2026-12-29":[
+"11h10"
 ]
 }
 ]
@@ -387,37 +1049,59 @@ window.PROGRAMME = {
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/02/11/03/20643133_hd_013.mp4",
 "Bande-annonce",
 3.7,
-2866,
+2943,
 "Alexandre Smia",
 "Denis Ménochet, André Dussollier, Reda Kateb",
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
-"La Maison de nos rêves",
-"Comédie",
-"1h30",
-"https://fr.web.img6.acsta.net/c_310_420/img/7f/e6/7fe6fefcab6e4951dac81cebd7c5e202.jpg",
-"1000031247",
+"Le Procès",
+"Drame",
+"2h07",
+"https://images.monnaie-services.com/movie_poster/120/FRF00CW/SL40BBN5.webp",
+"324671",
 [
 [
-"alt",
-"VF",
-"mar 21h",
+"erm",
+"VO",
+"mer 13h30, 19h40 · jeu 13h30 · ven 13h30, 19h40 · sam 16h10, 19h40 · dim 16h10, 19h40 · lun 13h30 · mar 13h30",
 {
-"2026-12-22":[
-"21h"
+"2026-12-23":[
+"13h30",
+"19h40"
+],
+"2026-12-24":[
+"13h30"
+],
+"2026-12-25":[
+"13h30",
+"19h40"
+],
+"2026-12-26":[
+"16h10",
+"19h40"
+],
+"2026-12-27":[
+"16h10",
+"19h40"
+],
+"2026-12-28":[
+"13h30"
+],
+"2026-12-29":[
+"13h30"
 ]
 }
 ]
 ],
-0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/26/17/49/20642796_hd_013.mp4",
-"Bande-annonce",
-2.6,
-693,
-"Claude Zidi Jr.",
-"Kev Adams, Chantal Ladesou, Camille Aguilar",
-"Un jeune couple pense avoir enfin trouvé la solution miracle pour devenir propriétaire : Un Viager, une maison sublime au bord du lac, une dame mourante, bref, le plan parfait. Mais une fois le contrat signé la dame va beaucoup mieux et va transformer leur rêve immobilier en véritable cauchemar."
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
+"Bande-annonce VOSTFR",
+null,
+null,
+"Kai Stänicke",
+"Paul Boche, Emilia Schüle, Julika Jenkins",
+"Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
 ],
 [
 "Mariage au goût d'orange",
@@ -429,10 +1113,30 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"mar 19h50",
+"mer 16h40 · jeu 16h40 · ven 13h30, 19h50 · sam 16h30 · dim 13h30 · lun 16h40, 19h45 · mar 16h40",
 {
-"2026-12-22":[
+"2026-12-23":[
+"16h40"
+],
+"2026-12-24":[
+"16h40"
+],
+"2026-12-25":[
+"13h30",
 "19h50"
+],
+"2026-12-26":[
+"16h30"
+],
+"2026-12-27":[
+"13h30"
+],
+"2026-12-28":[
+"16h40",
+"19h45"
+],
+"2026-12-29":[
+"16h40"
 ]
 }
 ]
@@ -441,7 +1145,7 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=ilO1tr-yuKM",
 "Bande-annonce",
 3.2,
-879,
+1052,
 "Christophe Honoré",
 "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
 "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
@@ -456,10 +1160,16 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 16h10",
+"dim 18h20 · lun 20h50 · mar 14h",
 {
-"2026-12-22":[
-"16h10"
+"2026-12-27":[
+"18h20"
+],
+"2026-12-28":[
+"20h50"
+],
+"2026-12-29":[
+"14h"
 ]
 }
 ]
@@ -468,7 +1178,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20636774&cfilm=1000016814.html",
 "Bande-annonce VOSTFR",
 3.0,
-671,
+704,
 "John Hamburg",
 "Robert De Niro, Ben Stiller, Ariana Grande",
 "Un nouveau film de la franchise Mon beau-père et moi."
@@ -481,12 +1191,18 @@ window.PROGRAMME = {
 "1000014559",
 [
 [
-"alt",
+"erm",
 "VO",
-"mar 18h10",
+"jeu 19h50 · lun 19h50 · mar 19h50",
 {
-"2026-12-22":[
-"18h10"
+"2026-12-24":[
+"19h50"
+],
+"2026-12-28":[
+"19h50"
+],
+"2026-12-29":[
+"19h50"
 ]
 }
 ]
@@ -495,37 +1211,104 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
 "Bande-annonce VOSTFR",
 3.9,
-2478,
+2700,
 "James Gray",
 "Adam Driver, Scarlett Johansson, Miles Teller",
 "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
 ],
 [
-"Scrooge",
-"Conte fantastique",
-"1h45",
-"https://fr.web.img5.acsta.net/c_160_213/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-"1000034007",
+"The Baltimorons - Noël à Baltimore",
+"Comédie, Drame, Romance",
+"1h40",
+"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
+"1000023667",
 [
 [
-"alt",
-"VF",
-"mar 20h50",
+"erm",
+"VO",
+"mer 16h40 · jeu 16h20 · ven 16h40 · sam 16h40 · dim 16h40 · lun 16h20 · mar 16h20",
 {
-"2026-12-22":[
-"20h50"
+"2026-12-23":[
+"16h40"
+],
+"2026-12-24":[
+"16h20"
+],
+"2026-12-25":[
+"16h40"
+],
+"2026-12-26":[
+"16h40"
+],
+"2026-12-27":[
+"16h40"
+],
+"2026-12-28":[
+"16h20"
+],
+"2026-12-29":[
+"16h20"
 ]
 }
 ]
 ],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20641231&cfilm=1000034007.html",
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
 "Bande-annonce VOSTFR",
-3.8,
-1408,
-"Ti West",
-"Johnny Depp, Rupert Grint, Daisy Ridley",
-"Pour changer son futur, Scrooge va revivre son passé."
+null,
+null,
+"Jay Duplass",
+"Michael Strassner, Liz Larsen, Olivia Luccardi",
+"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
+],
+[
+"The Education Of Jane Cumming",
+"Drame, Histoire, Romance",
+"1h54",
+"https://images.monnaie-services.com/movie_poster/120/FRV80WP/ABT8O2W0.webp",
+"1000039482",
+[
+[
+"erm",
+"VO",
+"mer 13h30, 19h50 · jeu 19h45 · ven 19h50 · sam 15h15, 19h50 · dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
+{
+"2026-12-23":[
+"13h30",
+"19h50"
+],
+"2026-12-24":[
+"19h45"
+],
+"2026-12-25":[
+"19h50"
+],
+"2026-12-26":[
+"15h15",
+"19h50"
+],
+"2026-12-27":[
+"16h",
+"19h50"
+],
+"2026-12-28":[
+"13h50"
+],
+"2026-12-29":[
+"13h50",
+"19h50"
+]
+}
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
+"Bande-annonce VOSTFR",
+null,
+null,
+"Sophie Heldman",
+"Flora Nicholson, Clare Dunne, Mia Tharia",
+"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
 ],
 [
 "Un bon petit soldat",
@@ -537,10 +1320,16 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 18h30",
+"mer 18h10 · dim 17h30 · mar 18h10",
 {
-"2026-12-22":[
-"18h30"
+"2026-12-23":[
+"18h10"
+],
+"2026-12-27":[
+"17h30"
+],
+"2026-12-29":[
+"18h10"
 ]
 }
 ]
@@ -549,10 +1338,59 @@ window.PROGRAMME = {
 "https://fr.vid.web.acsta.net/nmedia/33/26/09/07/12/02/20643365_hd_013.mp4",
 "Bande-annonce",
 4.0,
-1441,
+1523,
 "Stéphane Brizé",
 "Alba Rohrwacher, Vincent Lindon, Sharif Andoura",
 "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
+],
+[
+"Une famille de Singapour",
+"Drame, Comédie",
+"2h38",
+"https://images.monnaie-services.com/movie_poster/120/FR126EL/LJ9JGW6X.webp",
+"294374",
+[
+[
+"erm",
+"VO",
+"mer 13h30, 19h10 · jeu 13h30, 19h10 · ven 13h30 · sam 19h10 · dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
+{
+"2026-12-23":[
+"13h30",
+"19h10"
+],
+"2026-12-24":[
+"13h30",
+"19h10"
+],
+"2026-12-25":[
+"13h30"
+],
+"2026-12-26":[
+"19h10"
+],
+"2026-12-27":[
+"16h",
+"19h10"
+],
+"2026-12-28":[
+"19h10"
+],
+"2026-12-29":[
+"16h20",
+"19h10"
+]
+}
+]
+],
+1,
+"https://www.allocine.fr/videos/fichefilm-294374/toutes/",
+"Bandes-annonces (Allociné)",
+null,
+null,
+"Anthony Chen",
+"Yann Yann Yeo, Koh Jia Ler, Andi Lim",
+"Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
 ],
 [
 "Violent Night 2",
@@ -564,10 +1402,16 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 18h30",
+"ven 21h · sam 21h10 · dim 20h30",
 {
-"2026-12-22":[
-"18h30"
+"2026-12-25":[
+"21h"
+],
+"2026-12-26":[
+"21h10"
+],
+"2026-12-27":[
+"20h30"
 ]
 }
 ]
@@ -575,8 +1419,8 @@ window.PROGRAMME = {
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20641795&cfilm=312651.html",
 "Bande-annonce VOSTFR",
-3.3,
-214,
+3.2,
+224,
 "Tommy Wirkola",
 "David Harbour, Kristen Bell, Jared Harris",
 "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
@@ -591,41 +1435,161 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 20h20",
+"mer 10h30, 13h20, 16h45, 20h30 · jeu 10h30, 13h20, 16h45 · ven 13h30, 16h50 · sam 10h30, 13h20, 16h45, 20h30 · dim 10h30, 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
 {
-"2026-12-22":[
-"20h20"
+"2026-12-23":[
+"10h30",
+"13h20",
+"16h45",
+"20h30"
+],
+"2026-12-24":[
+"10h30",
+"13h20",
+"16h45"
+],
+"2026-12-25":[
+"13h30",
+"16h50"
+],
+"2026-12-26":[
+"10h30",
+"13h20",
+"16h45",
+"20h30"
+],
+"2026-12-27":[
+"10h30",
+"13h20",
+"16h45",
+"20h30"
+],
+"2026-12-28":[
+"10h30",
+"13h20",
+"16h45",
+"20h30"
+],
+"2026-12-29":[
+"10h30",
+"13h20",
+"16h45",
+"20h30"
 ]
 }
 ],
 [
 "par",
 "VO",
-"mar 20h45",
+"mer 20h50 · sam 20h50 · dim 20h50 · lun 20h50 · mar 20h50",
 {
-"2026-12-22":[
-"20h45"
+"2026-12-23":[
+"20h50"
+],
+"2026-12-26":[
+"20h50"
+],
+"2026-12-27":[
+"20h50"
+],
+"2026-12-28":[
+"20h50"
+],
+"2026-12-29":[
+"20h50"
 ]
 }
 ],
 [
 "mel",
 "VF",
-"mar 20h10",
+"mer 13h30, 16h45, 20h10 · jeu 13h30, 16h45 · ven 16h45 · sam 13h30, 16h45, 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
 {
-"2026-12-22":[
+"2026-12-23":[
+"13h30",
+"16h45",
 "20h10"
+],
+"2026-12-24":[
+"13h30",
+"16h45"
+],
+"2026-12-25":[
+"16h45"
+],
+"2026-12-26":[
+"13h30",
+"16h45",
+"20h10"
+],
+"2026-12-27":[
+"13h30",
+"16h45",
+"20h10"
+],
+"2026-12-28":[
+"13h30",
+"16h45",
+"20h10"
+],
+"2026-12-29":[
+"13h30",
+"16h45",
+"20h10"
+]
+}
+],
+[
+"mel",
+"VO",
+"ven 13h30",
+{
+"2026-12-25":[
+"13h30"
 ]
 }
 ],
 [
 "alt",
 "VF",
-"mar 14h20, 17h50, 20h45",
+"mer 14h20, 17h30, 20h45 · jeu 10h45, 14h30, 17h · ven 15h50, 18h10, 21h · sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
 {
-"2026-12-22":[
+"2026-12-23":[
 "14h20",
-"17h50",
+"17h30",
+"20h45"
+],
+"2026-12-24":[
+"10h45",
+"14h30",
+"17h"
+],
+"2026-12-25":[
+"15h50",
+"18h10",
+"21h"
+],
+"2026-12-26":[
+"14h20",
+"16h",
+"18h",
+"21h"
+],
+"2026-12-27":[
+"10h45",
+"14h20",
+"17h30",
+"20h"
+],
+"2026-12-28":[
+"14h20",
+"17h30",
+"20h30"
+],
+"2026-12-29":[
+"10h45",
+"14h20",
+"17h30",
 "20h45"
 ]
 }
@@ -635,10 +1599,135 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20640973&cfilm=269068.html",
 "Bande-annonce VOSTFR",
 3.1,
-2644,
+4038,
 "Joe Russo, Anthony Russo",
 "Robert Downey Jr., Chris Evans, Chris Hemsworth",
 "Avengers : Doomsday constitue un crossover d’une ampleur inégalée pour Marvel Studios. Il réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film déploie une envergure spectaculaire tout en proposant une histoire centrée sur les personnages, à la fois profondément personnelle, drôle et chargée d’émotion."
+],
+[
+"Astérix : Le Royaume de Nubie",
+"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
+"1h26",
+"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
+"313265",
+[
+[
+"par",
+"VF",
+"mer 10h45, 16h20, 18h45 · jeu 15h50 · ven 15h55, 18h40 · sam 16h20, 18h45 · dim 16h20, 18h45 · lun 16h20, 18h45 · mar 16h20, 18h45",
+{
+"2026-12-23":[
+"10h45",
+"16h20",
+"18h45"
+],
+"2026-12-24":[
+"15h50"
+],
+"2026-12-25":[
+"15h55",
+"18h40"
+],
+"2026-12-26":[
+"16h20",
+"18h45"
+],
+"2026-12-27":[
+"16h20",
+"18h45"
+],
+"2026-12-28":[
+"16h20",
+"18h45"
+],
+"2026-12-29":[
+"16h20",
+"18h45"
+]
+}
+],
+[
+"mel",
+"VF",
+"mer 11h, 13h20 · jeu 11h, 13h30 · ven 11h, 13h30 · sam 11h, 13h20 · dim 11h, 13h20 · lun 11h, 13h20 · mar 11h, 13h20",
+{
+"2026-12-23":[
+"11h",
+"13h20"
+],
+"2026-12-24":[
+"11h",
+"13h30"
+],
+"2026-12-25":[
+"11h",
+"13h30"
+],
+"2026-12-26":[
+"11h",
+"13h20"
+],
+"2026-12-27":[
+"11h",
+"13h20"
+],
+"2026-12-28":[
+"11h",
+"13h20"
+],
+"2026-12-29":[
+"11h",
+"13h20"
+]
+}
+],
+[
+"alt",
+"VF",
+"mer 14h10, 16h30 · jeu 11h10, 16h · ven 16h, 19h · sam 14h, 16h40, 19h · dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
+{
+"2026-12-23":[
+"14h10",
+"16h30"
+],
+"2026-12-24":[
+"11h10",
+"16h"
+],
+"2026-12-25":[
+"16h",
+"19h"
+],
+"2026-12-26":[
+"14h",
+"16h40",
+"19h"
+],
+"2026-12-27":[
+"11h10",
+"14h30",
+"16h30"
+],
+"2026-12-28":[
+"14h30",
+"16h30"
+],
+"2026-12-29":[
+"11h10",
+"14h",
+"16h20"
+]
+}
+]
+],
+2,
+"https://www.youtube.com/watch?v=OoObyOm2rfI",
+"Bande-annonce",
+3.6,
+1143,
+"Alexandre Heboyan",
+"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
+"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
 ],
 [
 "Billie, à la croisée des mondes",
@@ -648,22 +1737,96 @@ window.PROGRAMME = {
 "312529",
 [
 [
+"par",
+"VF",
+"mer 10h40, 13h30 · jeu 13h10 · ven 13h10 · sam 13h30, 18h40 · dim 13h30, 18h40 · lun 13h30, 18h40 · mar 13h30, 18h40",
+{
+"2026-12-23":[
+"10h40",
+"13h30"
+],
+"2026-12-24":[
+"13h10"
+],
+"2026-12-25":[
+"13h10"
+],
+"2026-12-26":[
+"13h30",
+"18h40"
+],
+"2026-12-27":[
+"13h30",
+"18h40"
+],
+"2026-12-28":[
+"13h30",
+"18h40"
+],
+"2026-12-29":[
+"13h30",
+"18h40"
+]
+}
+],
+[
 "mel",
 "VF",
-"mar 20h30",
+"mer 10h45 · jeu 11h · ven 10h45 · sam 10h45 · dim 10h45 · lun 10h45 · mar 10h45",
 {
-"2026-12-22":[
-"20h30"
+"2026-12-23":[
+"10h45"
+],
+"2026-12-24":[
+"11h"
+],
+"2026-12-25":[
+"10h45"
+],
+"2026-12-26":[
+"10h45"
+],
+"2026-12-27":[
+"10h45"
+],
+"2026-12-28":[
+"10h45"
+],
+"2026-12-29":[
+"10h45"
 ]
 }
 ],
 [
 "alt",
 "VF",
-"mar 11h, 14h, 16h10",
+"mer 14h, 18h20 · jeu 11h, 14h10 · ven 16h10, 18h30 · sam 14h10, 16h20 · dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
 {
-"2026-12-22":[
+"2026-12-23":[
+"14h",
+"18h20"
+],
+"2026-12-24":[
 "11h",
+"14h10"
+],
+"2026-12-25":[
+"16h10",
+"18h30"
+],
+"2026-12-26":[
+"14h10",
+"16h20"
+],
+"2026-12-27":[
+"14h",
+"16h10"
+],
+"2026-12-28":[
+"16h20",
+"18h30"
+],
+"2026-12-29":[
 "14h",
 "16h10"
 ]
@@ -674,66 +1837,10 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20645344&cfilm=312529.html",
 "Bande-annonce VF",
 3.6,
-745,
+848,
 "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
 "Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Astérix : Le Royaume de Nubie",
-"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
-"1h26",
-"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
-"313265",
-[
-[
-"alt",
-"VF",
-"mar 11h10, 14h, 16h",
-{
-"2026-12-22":[
-"11h10",
-"14h",
-"16h"
-]
-}
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/06/16/11/02/20639418_hd_013.mp4",
-"Bande-annonce",
-3.7,
-987,
-"Alexandre Heboyan",
-"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
-"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
-],
-[
-"Le Noël d'Ernest et Célestine",
-"Animation",
-"1h11",
-"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
-"1000041096",
-[
-[
-"alt",
-"VF",
-"mar 16h30",
-{
-"2026-12-22":[
-"16h30"
-]
-}
-]
-],
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/08/06/12/23/20641879_hd_013.mp4",
-"Bande-annonce",
-3.1,
-24,
-"Aurélie Raphaël",
-"",
-"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
 ],
 [
 "Le chat chapeauté",
@@ -743,13 +1850,77 @@ window.PROGRAMME = {
 "204864",
 [
 [
+"par",
+"VF",
+"mer 18h40 · jeu 10h30 · sam 10h40 · dim 10h40 · lun 10h40 · mar 10h40",
+{
+"2026-12-23":[
+"18h40"
+],
+"2026-12-24":[
+"10h30"
+],
+"2026-12-26":[
+"10h40"
+],
+"2026-12-27":[
+"10h40"
+],
+"2026-12-28":[
+"10h40"
+],
+"2026-12-29":[
+"10h40"
+]
+}
+],
+[
+"mel",
+"VF",
+"mer 11h · sam 11h · dim 11h · lun 11h · mar 11h",
+{
+"2026-12-23":[
+"11h"
+],
+"2026-12-26":[
+"11h"
+],
+"2026-12-27":[
+"11h"
+],
+"2026-12-28":[
+"11h"
+],
+"2026-12-29":[
+"11h"
+]
+}
+],
+[
 "alt",
 "VF",
-"mar 10h50, 14h10",
+"mer 16h · jeu 14h · ven 16h10 · sam 18h30 · dim 11h · lun 14h · mar 11h",
 {
-"2026-12-22":[
-"10h50",
-"14h10"
+"2026-12-23":[
+"16h"
+],
+"2026-12-24":[
+"14h"
+],
+"2026-12-25":[
+"16h10"
+],
+"2026-12-26":[
+"18h30"
+],
+"2026-12-27":[
+"11h"
+],
+"2026-12-28":[
+"14h"
+],
+"2026-12-29":[
+"11h"
 ]
 }
 ]
@@ -757,11 +1928,259 @@ window.PROGRAMME = {
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20622885&cfilm=204864.html",
 "Bande-annonce VOSTFR",
-3.3,
-58,
+3.0,
+81,
 "Alessandro Carloni, Erica Rivinoja",
 "Ahmed Sylla, Bill Hader, Xochitl Gomez",
 "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
+],
+[
+"Angry Birds - La grande envolée",
+"Animation, Familial, Aventure, Comédie, Action",
+"1h36",
+"https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
+"1000004507",
+[
+[
+"par",
+"VF",
+"mer 13h40, 16h15, 18h50 · jeu 10h40, 13h15, 15h30, 18h35 · ven 13h30, 15h30 · sam 10h50, 13h40, 16h15, 18h50 · dim 10h50, 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+{
+"2026-12-23":[
+"13h40",
+"16h15",
+"18h50"
+],
+"2026-12-24":[
+"10h40",
+"13h15",
+"15h30",
+"18h35"
+],
+"2026-12-25":[
+"13h30",
+"15h30"
+],
+"2026-12-26":[
+"10h50",
+"13h40",
+"16h15",
+"18h50"
+],
+"2026-12-27":[
+"10h50",
+"13h40",
+"16h15",
+"18h45"
+],
+"2026-12-28":[
+"10h50",
+"13h40",
+"16h15",
+"18h50"
+],
+"2026-12-29":[
+"10h50",
+"13h40",
+"16h15",
+"18h50"
+]
+}
+],
+[
+"alt",
+"VF",
+"mer 14h, 16h, 18h30 · jeu 11h, 14h · ven 16h, 18h45 · sam 14h, 16h, 18h30 · dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
+{
+"2026-12-23":[
+"14h",
+"16h",
+"18h30"
+],
+"2026-12-24":[
+"11h",
+"14h"
+],
+"2026-12-25":[
+"16h",
+"18h45"
+],
+"2026-12-26":[
+"14h",
+"16h",
+"18h30"
+],
+"2026-12-27":[
+"11h10",
+"14h",
+"16h"
+],
+"2026-12-28":[
+"14h10",
+"16h10",
+"18h30"
+],
+"2026-12-29":[
+"11h",
+"14h",
+"18h30"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20640010&cfilm=1000004507.html",
+"Bande-annonce VF",
+3.1,
+2,
+"John Rice",
+"Jason Sudeikis, Josh Gad, Rachel Bloom",
+"En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
+],
+[
+"Le Noël d'Ernest et Célestine",
+"Animation",
+"1h11",
+"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+"1000041096",
+[
+[
+"erm",
+"VF",
+"mer 16h · jeu 16h40 · ven 16h · sam 13h30 · dim 13h45 · lun 16h30 · mar 14h",
+{
+"2026-12-23":[
+"16h"
+],
+"2026-12-24":[
+"16h40"
+],
+"2026-12-25":[
+"16h"
+],
+"2026-12-26":[
+"13h30"
+],
+"2026-12-27":[
+"13h45"
+],
+"2026-12-28":[
+"16h30"
+],
+"2026-12-29":[
+"14h"
+]
+}
+],
+[
+"alt",
+"VF",
+"mer 16h40 · jeu 11h10 · ven 16h · sam 16h30 · lun 16h40 · mar 11h10",
+{
+"2026-12-23":[
+"16h40"
+],
+"2026-12-24":[
+"11h10"
+],
+"2026-12-25":[
+"16h"
+],
+"2026-12-26":[
+"16h30"
+],
+"2026-12-28":[
+"16h40"
+],
+"2026-12-29":[
+"11h10"
+]
+}
+]
+],
+2,
+"https://www.youtube.com/watch?v=HuHGcT1eE_o",
+"Bande-annonce",
+3.0,
+31,
+"Aurélie Raphaël",
+"",
+"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
+],
+[
+"Carmen, l'oiseau rebelle",
+"Animation, Aventure, Musique, Drame, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
+"319971",
+[
+[
+"erm",
+"VF",
+"mer 16h · jeu 16h · ven 16h · sam 13h45 · dim 13h45 · lun 16h · mar 16h",
+{
+"2026-12-23":[
+"16h"
+],
+"2026-12-24":[
+"16h"
+],
+"2026-12-25":[
+"16h"
+],
+"2026-12-26":[
+"13h45"
+],
+"2026-12-27":[
+"13h45"
+],
+"2026-12-28":[
+"16h"
+],
+"2026-12-29":[
+"16h"
+]
+}
+]
+],
+2,
+"https://www.youtube.com/watch?v=ESeCaB0FtT0",
+"Bande-annonce",
+3.7,
+80,
+"Sébastien Laudenbach",
+"Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
+"Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
+],
+[
+"Gruffalo, de père en fils",
+"Animation",
+"0h53",
+"https://fr.web.img2.acsta.net/c_160_213/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+"1000052290",
+[
+[
+"alt",
+"VF",
+"jeu 16h30 · mar 10h30",
+{
+"2026-12-24":[
+"16h30"
+],
+"2026-12-29":[
+"10h30"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20644082&cfilm=1000052290.html",
+"Bande-annonce VF",
+3.2,
+4,
+"Jakob Schuh, Max Lang, Johannes Weiland",
+"Zabou Breitman",
+"Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
 ],
 [
 "Léo, le chant des océans",
@@ -773,11 +2192,28 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 14h10, 18h20",
+"mer 16h30 · jeu 11h10 · ven 16h20 · sam 16h30 · dim 11h10 · lun 16h30 · mar 16h30",
 {
-"2026-12-22":[
-"14h10",
-"18h20"
+"2026-12-23":[
+"16h30"
+],
+"2026-12-24":[
+"11h10"
+],
+"2026-12-25":[
+"16h20"
+],
+"2026-12-26":[
+"16h30"
+],
+"2026-12-27":[
+"11h10"
+],
+"2026-12-28":[
+"16h30"
+],
+"2026-12-29":[
+"16h30"
 ]
 }
 ]
@@ -785,11 +2221,62 @@ window.PROGRAMME = {
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20644762&cfilm=275256.html",
 "Bande-annonce VF",
-2.8,
-8,
+2.7,
+11,
 "Reza Memari, Steven Majaury, Pavel Hrubos",
 "Arthur Dubois, Arthur Dubois, Alessandro Bevilacqua",
 "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se lance dans une aventure extraordinaire à la recherche du chant qui pourra sauver les océans."
+],
+[
+"Roma Elastica",
+"Drame, Comédie, Horreur, Thriller",
+"1h47",
+"https://images.monnaie-services.com/movie_poster/120/FR8114F/WVWF92W0.webp",
+"1000017272",
+[
+[
+"erm",
+"VF",
+"mer 13h40, 20h · jeu 13h40, 20h · ven 13h40, 20h · sam 15h50, 20h · dim 15h50, 20h · lun 13h40, 20h · mar 20h",
+{
+"2026-12-23":[
+"13h40",
+"20h"
+],
+"2026-12-24":[
+"13h40",
+"20h"
+],
+"2026-12-25":[
+"13h40",
+"20h"
+],
+"2026-12-26":[
+"15h50",
+"20h"
+],
+"2026-12-27":[
+"15h50",
+"20h"
+],
+"2026-12-28":[
+"13h40",
+"20h"
+],
+"2026-12-29":[
+"20h"
+]
+}
+]
+],
+2,
+"https://www.youtube.com/watch?v=PD4v3SBZbSQ",
+"Bande-annonce",
+null,
+null,
+"Bertrand Mandico",
+"Marion Cotillard, Noémie Merlant, Martina La Manna",
+"1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
 ],
 [
 "Wildwood la prophétie de la forêt",
@@ -801,11 +2288,28 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mar 17h30, 20h30",
+"mer 20h30 · jeu 10h50 · ven 18h30 · sam 14h20 · dim 14h30 · lun 20h20 · mar 18h20",
 {
-"2026-12-22":[
-"17h30",
+"2026-12-23":[
 "20h30"
+],
+"2026-12-24":[
+"10h50"
+],
+"2026-12-25":[
+"18h30"
+],
+"2026-12-26":[
+"14h20"
+],
+"2026-12-27":[
+"14h30"
+],
+"2026-12-28":[
+"20h20"
+],
+"2026-12-29":[
+"18h20"
 ]
 }
 ]
@@ -814,396 +2318,13 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20637939&cfilm=296439.html",
 "Bande-annonce VOSTFR",
 4.4,
-669,
+825,
 "Travis Knight",
 "Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali",
 "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix."
 ]
 ],
 "prochainement":[
-[
-"Everybody Digs Bill Evans",
-"Drame, Musique, Biopic, Biographie, Concert",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
-"1000014226",
-[
-"erm"
-],
-"2026-12-23",
-"17h45 (+ 1 autre séance)",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
-"Bande-annonce VOSTFR",
-1,
-3.5,
-97,
-"Grant Gee",
-"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
-"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
-],
-[
-"Angry Birds - La grande envolée",
-"Animation, Familial, Aventure, Comédie, Science-Fiction, Action",
-"1h36",
-"https://all.web.img.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
-"1000004507",
-[
-"par",
-"alt"
-],
-"2026-12-23",
-"",
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20640010&cfilm=1000004507.html",
-"Bande-annonce VF",
-0,
-null,
-null,
-"John Rice",
-"Jason Sudeikis, Josh Gad, Rachel Bloom",
-"En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
-],
-[
-"Behemoth!",
-"Drame, Musique, Concert",
-"2h07",
-"https://images.monnaie-services.com/movie_poster/120/FRKPUTE/WP3V413Y.webp",
-"1000021740",
-[
-"par"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646372&cfilm=1000021740.html",
-"Bande-annonce VOSTFR",
-0,
-3.3,
-328,
-"Tony Gilroy",
-"Pedro Pascal, Will Arnett, Eva Victor",
-"Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
-],
-[
-"Carmen, l'oiseau rebelle",
-"Animation, Aventure, Musique, Drame, Familial",
-"1h30",
-"https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
-"319971",
-[
-"erm"
-],
-"2026-12-23",
-"",
-2,
-"https://www.youtube.com/watch?v=ESeCaB0FtT0",
-"Bande-annonce",
-0,
-3.7,
-80,
-"Sébastien Laudenbach",
-"Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
-"Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
-],
-[
-"Dernier coup de chapeau pour Capelito",
-"Animation",
-"0h40",
-"https://all.web.img.acsta.net/img/5b/92/5b922ce2d8e2a1dab18f3fceb6d537d2.jpg",
-"1000051654",
-[
-"alt"
-],
-"2026-12-23",
-"",
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20643293&cfilm=1000051654.html",
-"Bande-annonce VF",
-0,
-3.2,
-5,
-"Rodolfo Pastor",
-"",
-""
-],
-[
-"Fatherland",
-"Drame, Histoire",
-"1h22",
-"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
-"1000031164",
-[
-"erm",
-"mel"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
-"Bande-annonce VOSTFR",
-0,
-3.7,
-911,
-"Pawel Pawlikowski",
-"Sandra Hüller, Hanns Zischler, August Diehl",
-"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
-],
-[
-"Fatherland",
-"Drame, Musique, Psychologie",
-"1h22",
-"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
-"2556",
-[
-"mel"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
-"Bande-annonce VOSTFR",
-0,
-3.3,
-33,
-"Ken Loach",
-"Gerulf Pannach, Fabienne Babe, Cristine Rose",
-"Klauss Dritteman, jeune chanteur de RDA, est invite a quitter son pays parce que les chansons qu'il ecrit ne plaisent pas aux autorites. Avant de partir, sa mere lui confie la cle d'un coffre-fort de banque, en Allemagne de l'Ouest ou son pere, qui avait subit le meme sort pour des raisons differentes, a depose des papiers personnels. Au grand dam de la presse occidentale, Klauss est aussi critique envers son pays qu'envers l'Occident. Habite par l'obsession de son pere, il part a sa recherche aide par une jeune journaliste, qui le recherche egalement."
-],
-[
-"I Play Rocky",
-"Drame, Biopic, Histoire",
-"2h08",
-"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
-"1000002678",
-[
-"par",
-"alt"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Peter Farrelly",
-"Anthony Ippolito, Matt Dillon, AnnaSophia Robb",
-"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
-],
-[
-"Jumanji : Bienvenue dans notre monde",
-"Aventure, Comédie, Action, Fantastique",
-"2h01",
-"https://images.monnaie-services.com/movie_poster/120/FRDHPGQ/NIQA0M2W.webp",
-"274111",
-[
-"par",
-"mel",
-"alt"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20641503&cfilm=274111.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Jake Kasdan",
-"Dwayne Johnson, Jack Black, Karen Gillan",
-"Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
-],
-[
-"Le Monde à l'envers",
-"Animation, Famille",
-"0h45",
-"https://all.web.img.acsta.net/img/69/54/695460e78e996175a81de234a0603f87.jpg",
-"1000045582",
-[
-"alt"
-],
-"2026-12-23",
-"",
-2,
-"https://www.allocine.fr/videos/fichefilm-1000045582/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-2.9,
-10,
-"Arnaud Demuynck, Noé Garcia, Erwann Hette",
-"",
-"Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
-],
-[
-"Le Procès",
-"Drame",
-"2h07",
-"https://images.monnaie-services.com/movie_poster/120/FRF00CW/SL40BBN5.webp",
-"324671",
-[
-"erm"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Kai Stänicke",
-"Paul Boche, Emilia Schüle, Julika Jenkins",
-"Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
-],
-[
-"Roma Elastica",
-"Drame, Comédie, Horreur, Thriller",
-"1h47",
-"https://images.monnaie-services.com/movie_poster/120/FR8114F/WVWF92W0.webp",
-"1000017272",
-[
-"erm"
-],
-"2026-12-23",
-"",
-2,
-"https://www.youtube.com/watch?v=PD4v3SBZbSQ",
-"Bande-annonce",
-0,
-null,
-null,
-"Bertrand Mandico",
-"Marion Cotillard, Noémie Merlant, Martina La Manna",
-"1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
-],
-[
-"Six mois dans la maison rose et bleue",
-"Drame",
-"1h44",
-"https://images.monnaie-services.com/movie_poster/120/FRSJ81N/GMS962W0.webp",
-"309190",
-[
-"erm"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
-"Bande-annonce VOSTFR",
-0,
-3.3,
-44,
-"Bruno Santamaría Razo",
-"Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
-"Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
-],
-[
-"The Baltimorons - Noël à Baltimore",
-"Comédie, Drame, Romance",
-"1h40",
-"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
-"1000023667",
-[
-"erm"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Jay Duplass",
-"Michael Strassner, Liz Larsen, Olivia Luccardi",
-"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
-],
-[
-"The Education Of Jane Cumming",
-"Drame, Histoire, Romance",
-"1h54",
-"https://images.monnaie-services.com/movie_poster/120/FRV80WP/ABT8O2W0.webp",
-"1000039482",
-[
-"erm"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Sophie Heldman",
-"Flora Nicholson, Clare Dunne, Mia Tharia",
-"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
-],
-[
-"Une famille de Singapour",
-"Drame, Comédie",
-"2h38",
-"https://images.monnaie-services.com/movie_poster/120/FR126EL/LJ9JGW6X.webp",
-"294374",
-[
-"erm"
-],
-"2026-12-23",
-"",
-0,
-"https://www.allocine.fr/videos/fichefilm-294374/toutes/",
-"Bandes-annonces (Allociné)",
-0,
-null,
-null,
-"Anthony Chen",
-"Yann Yann Yeo, Koh Jia Ler, Andi Lim",
-"Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
-],
-[
-"À la poursuite de l'Affreunard",
-"Animation, Famille",
-"0h44",
-"https://fr.web.img4.acsta.net/c_160_213/img/35/4b/354bc7d7ff4fe73b99cf45ba32ac48a7.jpg",
-"1000046705",
-[
-"alt"
-],
-"2026-12-23",
-"",
-2,
-"https://fr.vid.web.acsta.net/nmedia/33/26/10/23/15/13/20645972_hd_013.mp4",
-"Bande-annonce",
-0,
-3.0,
-8,
-"Benjamin Botella, Zoltan Horvath",
-"",
-"Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête…- La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis.- À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!"
-],
-[
-"Classe Libre",
-"Documentaire",
-"1h33",
-"https://images.monnaie-services.com/movie_poster/120/FRJORVM/0YGG97N5.webp",
-"1000028361",
-[
-"erm"
-],
-"2026-12-26",
-"17h50",
-0,
-"https://www.youtube.com/watch?v=He4hhKvuTT0",
-"Bande-annonce",
-1,
-3.5,
-22,
-"Ambroise Sabbagh",
-"Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
-"Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
-],
 [
 "Avis de tempête",
 "Comédie, Histoire",
@@ -1227,6 +2348,69 @@ null,
 "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s’annonce mouvementée."
 ],
 [
+"Behemoth!",
+"Drame, Musique, Concert",
+"2h07",
+"https://images.monnaie-services.com/movie_poster/120/FRKPUTE/WP3V413Y.webp",
+"1000021740",
+[
+"par"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646372&cfilm=1000021740.html",
+"Bande-annonce VOSTFR",
+0,
+3.3,
+346,
+"Tony Gilroy",
+"Pedro Pascal, Will Arnett, Eva Victor",
+"Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
+],
+[
+"Dernier coup de chapeau pour Capelito",
+"Animation",
+"0h40",
+"https://all.web.img.acsta.net/img/5b/92/5b922ce2d8e2a1dab18f3fceb6d537d2.jpg",
+"1000051654",
+[
+"alt"
+],
+"2026-12-30",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20643293&cfilm=1000051654.html",
+"Bande-annonce VF",
+0,
+3.2,
+5,
+"Rodolfo Pastor",
+"",
+""
+],
+[
+"Le Monde à l'envers",
+"Animation, Famille",
+"0h45",
+"https://all.web.img.acsta.net/img/69/54/695460e78e996175a81de234a0603f87.jpg",
+"1000045582",
+[
+"alt"
+],
+"2026-12-30",
+"",
+2,
+"https://www.allocine.fr/videos/fichefilm-1000045582/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+2.9,
+10,
+"Arnaud Demuynck, Noé Garcia, Erwann Hette",
+"",
+"Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
+],
+[
 "L’Homme qui s’envola",
 "Thriller",
 "1h37",
@@ -1248,6 +2432,27 @@ null,
 "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise.  À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…"
 ],
 [
+"Six mois dans la maison rose et bleue",
+"Drame",
+"1h44",
+"https://images.monnaie-services.com/movie_poster/120/FRSJ81N/GMS962W0.webp",
+"309190",
+[
+"erm"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
+"Bande-annonce VOSTFR",
+0,
+3.3,
+44,
+"Bruno Santamaría Razo",
+"Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
+"Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
+],
+[
 "You Can See Everything",
 "Documentaire",
 "2h54",
@@ -1267,6 +2472,27 @@ null,
 "Nathan Fielder, Lance Oppenheim",
 "Nathan Fielder, Lance Oppenheim, Amanda Seyfried",
 "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement."
+],
+[
+"À la poursuite de l'Affreunard",
+"Animation, Famille",
+"0h44",
+"https://fr.web.img4.acsta.net/c_160_213/img/35/4b/354bc7d7ff4fe73b99cf45ba32ac48a7.jpg",
+"1000046705",
+[
+"alt"
+],
+"2026-12-30",
+"",
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/10/23/15/13/20645972_hd_013.mp4",
+"Bande-annonce",
+0,
+3.1,
+9,
+"Benjamin Botella, Zoltan Horvath",
+"",
+"Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête…- La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis.- À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!"
 ],
 [
 "Les Jours d'après",
@@ -1348,7 +2574,7 @@ null,
 "Bande-annonce",
 0,
 4.4,
-2259,
+2281,
 "Louis Clichy",
 "Gary Clichy, Rod Paradot, Brune Moulin",
 "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
@@ -1707,7 +2933,7 @@ null,
 "Bande-annonce",
 1,
 4.0,
-2600,
+2635,
 "Marine Atlan",
 "Antonia Buresi, Colas Quignard, Suzanne Gerin",
 "Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement."
@@ -2027,7 +3253,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-71,
+72,
 "Luigi Comencini",
 "Claudia Cardinale, George Chakiris, Marc Michel",
 "En Toscane, à la fin de la Deuxième Guerre mondiale, Mara rencontre Bube, un ancien résistant. Ils tombent amoureux mais Bube est obligé de fuir le pays car il est accusé d’un assassinat politique. Mara reste en Italie à l’attendre, mais elle rencontre Stefano qui lui demande de l’épouser. Elle est sur le point d’accepter, résignée de revoir un jour Bube, quand elle reçoit subitement de ses nouvelles."
@@ -2241,7 +3467,7 @@ null,
 "Bandes-annonces (Allociné)",
 1,
 4.1,
-948,
+949,
 "Ettore Scola",
 "Nino Manfredi, Vittorio Gassman, Stefania Sandrelli",
 "En 1945, trois amis qui ont pris part à la Résistance italienne célèbrent la chute du fascisme et la fin de la guerre. La République remplace la monarchie et tous trois poursuivent leur chemin séparément, libre de toute propagande fascisante..."
@@ -2279,8 +3505,8 @@ null,
 "2027-04-28",
 "",
 0,
-"https://www.allocine.fr/videos/fichefilm-223110/toutes/",
-"Bandes-annonces (Allociné)",
+"https://www.allocine.fr/video/player_gen_cmedia=20648889&cfilm=223110.html",
+"Bande-annonce VOSTFR",
 0,
 null,
 null,

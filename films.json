@@ -794,5 +794,59 @@
   "cat": 2,
   "sortie": "20261216",
   "etranger": true
+ },
+ "Une famille de Singapour": {
+  "genre": "Drame, Comédie",
+  "duree": "2h38",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR126EL/LJ9JGW6X.webp",
+  "allocine": "294374",
+  "cat": 0,
+  "sortie": "20261223",
+  "auto": true
+ },
+ "Le Procès": {
+  "genre": "Drame",
+  "duree": "2h07",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRF00CW/SL40BBN5.webp",
+  "allocine": "324671",
+  "cat": 0,
+  "sortie": "20261223",
+  "auto": true
+ },
+ "The Education Of Jane Cumming": {
+  "genre": "Drame, Histoire, Romance",
+  "duree": "1h54",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRV80WP/ABT8O2W0.webp",
+  "allocine": "1000039482",
+  "cat": 0,
+  "sortie": "20261223",
+  "auto": true
+ },
+ "Roma Elastica": {
+  "genre": "Drame, Comédie, Horreur, Thriller",
+  "duree": "1h47",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR8114F/WVWF92W0.webp",
+  "allocine": "1000017272",
+  "cat": 2,
+  "sortie": "20261223",
+  "auto": true
+ },
+ "The Baltimorons - Noël à Baltimore": {
+  "genre": "Comédie, Drame, Romance",
+  "duree": "1h40",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
+  "allocine": "1000023667",
+  "cat": 0,
+  "sortie": "20261223",
+  "auto": true
+ },
+ "Jumanji : Bienvenue dans notre monde": {
+  "genre": "Aventure, Comédie, Action, Fantastique",
+  "duree": "2h01",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRDHPGQ/NIQA0M2W.webp",
+  "allocine": "274111",
+  "cat": 0,
+  "sortie": "20261223",
+  "auto": true
  }
 }

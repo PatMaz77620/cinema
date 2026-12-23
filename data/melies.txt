@@ -8,15 +8,15 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-Jumanji
-Bienvenue dans notre monde
-Réserver ma place
 NOS ÉVÉNEMENTS
 FILMS AU CINÉMA À NEMOURS
 A L'affiche Cette Semaine
 Prochainement
+Jumanji : Bienvenue dans notre monde
 Dune : Troisième partie
 Avengers : Doomsday
+Le chat chapeauté
+Astérix : Le Royaume de Nubie
 Billie, à la croisée des mondes
 À L'AFFICHE AUJOURD'HUI
 Billie, à la croisée des mondes
@@ -54,3 +54,4 @@ Gérer mes cookies
 Copyright ©2026
 Monnaie Services
 - Tous droits réservés.
+Poursuivre sur le site

@@ -920,5 +920,83 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-23 06:44",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Sort cette semaine : « I Play Rocky » (CinéParadis Fontainebleau, AlTiCiné Montargis)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « Jumanji : Bienvenue dans notre monde » (CinéParadis Fontainebleau, Méliès Nemours, AlTiCiné Montargis)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « Classe Libre » (Ermitage Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Everybody Digs Bill Evans » (Ermitage Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Fatherland » (Ermitage Fontainebleau)",
+    "cat": 0
+   },
+   {
+    "texte": "Sort cette semaine : « Le Procès » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « The Baltimorons - Noël à Baltimore » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « The Education Of Jane Cumming » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « Une famille de Singapour » (Ermitage Fontainebleau)",
+    "cat": 1
+   },
+   {
+    "texte": "Sort cette semaine : « Angry Birds - La grande envolée » (CinéParadis Fontainebleau, AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Sort cette semaine : « Carmen, l'oiseau rebelle » (Ermitage Fontainebleau)",
+    "cat": 2
+   },
+   {
+    "texte": "Nouveau à l'affiche : « Gruffalo, de père en fils » (AlTiCiné Montargis)",
+    "cat": 2
+   },
+   {
+    "texte": "Sort cette semaine : « Roma Elastica » (Ermitage Fontainebleau)",
+    "cat": 2
+   },
+   {
+    "texte": "« Behemoth! » (CinéParadis Fontainebleau) : nouvelle date — sortie le mercredi 30 décembre (au lieu du mercredi 23 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« Dernier coup de chapeau pour Capelito » (AlTiCiné Montargis) : nouvelle date — sortie le mercredi 30 décembre (au lieu du mercredi 23 décembre)",
+    "cat": 2
+   },
+   {
+    "texte": "« Le Monde à l'envers » (AlTiCiné Montargis) : nouvelle date — sortie le mercredi 30 décembre (au lieu du mercredi 23 décembre)",
+    "cat": 2
+   },
+   {
+    "texte": "« Six mois dans la maison rose et bleue » (Ermitage Fontainebleau) : nouvelle date — sortie le mercredi 30 décembre (au lieu du mercredi 23 décembre)",
+    "cat": 0
+   },
+   {
+    "texte": "« À la poursuite de l'Affreunard » (AlTiCiné Montargis) : nouvelle date — sortie le mercredi 30 décembre (au lieu du mercredi 23 décembre)",
+    "cat": 2
+   }
+  ]
  }
 ]
