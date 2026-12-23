@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 23 décembre au mardi 29 décembre 2026",
-"maj":"mercredi 23 décembre 2026 à 06h44",
+"maj":"mercredi 23 décembre 2026 à 07h53",
 "note":"",
 "films":[
 [
@@ -344,7 +344,7 @@ window.PROGRAMME = {
 "Jumanji : Bienvenue dans notre monde",
 "Aventure, Comédie, Action, Fantastique",
 "2h01",
-"https://images.monnaie-services.com/movie_poster/120/FRDHPGQ/NIQA0M2W.webp",
+"https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
 "274111",
 [
 [

@@ -802,7 +802,7 @@
   "allocine": "294374",
   "cat": 0,
   "sortie": "20261223",
-  "auto": true
+  "etranger": true
  },
  "Le Procès": {
   "genre": "Drame",
@@ -811,7 +811,7 @@
   "allocine": "324671",
   "cat": 0,
   "sortie": "20261223",
-  "auto": true
+  "etranger": true
  },
  "The Education Of Jane Cumming": {
   "genre": "Drame, Histoire, Romance",
@@ -820,7 +820,7 @@
   "allocine": "1000039482",
   "cat": 0,
   "sortie": "20261223",
-  "auto": true
+  "etranger": true
  },
  "Roma Elastica": {
   "genre": "Drame, Comédie, Horreur, Thriller",
@@ -829,7 +829,7 @@
   "allocine": "1000017272",
   "cat": 2,
   "sortie": "20261223",
-  "auto": true
+  "etranger": false
  },
  "The Baltimorons - Noël à Baltimore": {
   "genre": "Comédie, Drame, Romance",
@@ -838,15 +838,15 @@
   "allocine": "1000023667",
   "cat": 0,
   "sortie": "20261223",
-  "auto": true
+  "etranger": true
  },
  "Jumanji : Bienvenue dans notre monde": {
   "genre": "Aventure, Comédie, Action, Fantastique",
   "duree": "2h01",
-  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRDHPGQ/NIQA0M2W.webp",
+  "affiche": "https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
   "allocine": "274111",
   "cat": 0,
   "sortie": "20261223",
-  "auto": true
+  "etranger": true
  }
 }
