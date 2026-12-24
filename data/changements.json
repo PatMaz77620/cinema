@@ -998,5 +998,27 @@
     "cat": 2
    }
   ]
+ },
+ {
+  "date": "2026-12-24 13:29",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « Les Filles d'Abraham » (Ermitage Fontainebleau) — sortie le mercredi 30 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « The last pickpocket in New York » (Ermitage Fontainebleau) — sortie le mercredi 30 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« You Can See Everything » sera aussi projeté à l'Ermitage Fontainebleau — sortie le mercredi 30 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "« Six mois dans la maison rose et bleue » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 0
+   }
+  ]
  }
 ]

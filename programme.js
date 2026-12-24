@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du jeudi 24 décembre au mardi 29 décembre 2026",
-"maj":"jeudi 24 décembre 2026 à 06h42",
+"maj":"jeudi 24 décembre 2026 à 13h29",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 10h20 · ven 13h50 · sam 10h20, 13h50 · dim 10h20, 13h50 · lun 10h20, 13h50 · mar 10h20, 13h50",
+"ven 13h50 · sam 10h20, 13h50 · dim 10h20, 13h50 · lun 10h20, 13h50 · mar 10h20, 13h50",
 {
-"2026-12-24":[
-"10h20"
-],
 "2026-12-25":[
 "13h50"
 ],
@@ -193,11 +190,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 10h20 · ven 15h50 · sam 13h30 · dim 10h30 · mar 10h35",
+"ven 15h50 · sam 13h30 · dim 10h30 · mar 10h35",
 {
-"2026-12-24":[
-"10h20"
-],
 "2026-12-25":[
 "15h50"
 ],
@@ -313,10 +307,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 10h20, 13h40, 16h30 · ven 13h40, 16h30 · sam 10h45, 13h30, 16h, 21h05 · dim 10h40, 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
+"jeu 13h40, 16h30 · ven 13h40, 16h30 · sam 10h45, 13h30, 16h, 21h05 · dim 10h40, 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
 {
 "2026-12-24":[
-"10h20",
 "13h40",
 "16h30"
 ],
@@ -362,10 +355,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 10h40, 15h45 · ven 10h30, 15h45 · sam 15h25, 18h, 20h40 · dim 15h25, 18h, 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
+"jeu 15h45 · ven 10h30, 15h45 · sam 15h25, 18h, 20h40 · dim 15h25, 18h, 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
 {
 "2026-12-24":[
-"10h40",
 "15h45"
 ],
 "2026-12-25":[
@@ -1321,10 +1313,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 10h30, 13h20, 16h45 · ven 13h30, 16h50 · sam 10h30, 13h20, 16h45, 20h30 · dim 10h30, 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"jeu 13h20, 16h45 · ven 13h30, 16h50 · sam 10h30, 13h20, 16h45, 20h30 · dim 10h30, 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
 {
 "2026-12-24":[
-"10h30",
 "13h20",
 "16h45"
 ],
@@ -1511,10 +1502,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 11h, 13h30 · ven 11h, 13h30 · sam 11h, 13h20 · dim 11h, 13h20 · lun 11h, 13h20 · mar 11h, 13h20",
+"jeu 13h30 · ven 11h, 13h30 · sam 11h, 13h20 · dim 11h, 13h20 · lun 11h, 13h20 · mar 11h, 13h20",
 {
 "2026-12-24":[
-"11h",
 "13h30"
 ],
 "2026-12-25":[
@@ -1622,11 +1612,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 11h · ven 10h45 · sam 10h45 · dim 10h45 · lun 10h45 · mar 10h45",
+"ven → mar : 10h45",
 {
-"2026-12-24":[
-"11h"
-],
 "2026-12-25":[
 "10h45"
 ],
@@ -1695,11 +1682,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 10h30 · sam 10h40 · dim 10h40 · lun 10h40 · mar 10h40",
+"sam → mar : 10h40",
 {
-"2026-12-24":[
-"10h30"
-],
 "2026-12-26":[
 "10h40"
 ],
@@ -1778,10 +1762,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"jeu 10h40, 13h15, 15h30, 18h35 · ven 13h30, 15h30 · sam 10h50, 13h40, 16h15, 18h50 · dim 10h50, 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"jeu 13h15, 15h30, 18h35 · ven 13h30, 15h30 · sam 10h50, 13h40, 16h15, 18h50 · dim 10h50, 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
 {
 "2026-12-24":[
-"10h40",
 "13h15",
 "15h30",
 "18h35"
@@ -2216,6 +2199,27 @@ null,
 "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
 ],
 [
+"Les Filles d'Abraham",
+"Drame",
+"1h33",
+"https://images.monnaie-services.com/movie_poster/120/FREH3SU/1WJ8D7U1.webp",
+"1000048761",
+[
+"erm"
+],
+"2026-12-30",
+"",
+0,
+"https://www.youtube.com/watch?v=1ZQv9n80owo",
+"Bande-annonce",
+0,
+null,
+null,
+"Hanaël El Yousfi",
+"Melissa Guers, Ava Baya, Gabrielle Cohen",
+"Après plusieurs années de rupture, Myriam, jeune femme de culture musulmane qui grandit à Marseille, renoue durant les vacances d’été avec Eva, issue d’une famille juive. Ensemble, elles vivent leur jeunesse hors des cadres imposés. Mais cet été d’insouciance se fissure lorsqu’un drame bouleverse l’équilibre de leur cercle social et familial, et bientôt, leurs propres destins."
+],
+[
 "L’Homme qui s’envola",
 "Thriller",
 "1h37",
@@ -2237,33 +2241,34 @@ null,
 "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise.  À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…"
 ],
 [
-"Six mois dans la maison rose et bleue",
-"Drame",
-"1h44",
-"https://images.monnaie-services.com/movie_poster/120/FRSJ81N/GMS962W0.webp",
-"309190",
+"The last pickpocket in New York",
+"Thriller, Drame, Policier, Crime",
+"1h28",
+"https://images.monnaie-services.com/movie_poster/120/FR5ZIQ2/AOL8PUG6.webp",
+"1000022811",
 [
 "erm"
 ],
 "2026-12-30",
 "",
 0,
-"https://www.allocine.fr/video/player_gen_cmedia=20644452&cfilm=309190.html",
+"https://www.allocine.fr/video/player_gen_cmedia=20641911&cfilm=1000022811.html",
 "Bande-annonce VOSTFR",
 0,
-3.3,
-44,
-"Bruno Santamaría Razo",
-"Jade Reyes, Sofía Espinosa, Gabino Rodriguez",
-"Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade, mais tout le monde continue à chanter et danser pour conjurer le sort, comme dans une chanson de salsa. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance."
+null,
+null,
+"Noah Segan",
+"John Turturro, Steve Buscemi, Giancarlo Esposito",
+"Harry est le dernier pickpocket de New York. Alors que l'argent liquide se fait rare, il continue d'exercer son art en toute discrétion. Un jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…"
 ],
 [
 "You Can See Everything",
 "Documentaire",
-"2h54",
-"https://all.web.img.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
+"2h55",
+"https://images.monnaie-services.com/movie_poster/120/FRLIETX/NSQEW2W0.webp",
 "1000051707",
 [
+"erm",
 "alt"
 ],
 "2026-12-30",
