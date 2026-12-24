@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du mercredi 23 décembre au mardi 29 décembre 2026",
-"maj":"mercredi 23 décembre 2026 à 19h59",
+"semaine":"Du jeudi 24 décembre au mardi 29 décembre 2026",
+"maj":"jeudi 24 décembre 2026 à 06h42",
 "note":"",
 "films":[
 [
@@ -45,11 +45,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mer 20h40 · jeu 13h50, 17h10 · ven 17h10 · sam 17h10, 20h40 · dim 17h10, 20h40 · lun 17h10, 20h40 · mar 17h10, 20h40",
+"jeu 13h50, 17h10 · ven 17h10 · sam 17h10, 20h40 · dim 17h10, 20h40 · lun 17h10, 20h40 · mar 17h10, 20h40",
 {
-"2026-12-23":[
-"20h40"
-],
 "2026-12-24":[
 "13h50",
 "17h10"
@@ -109,11 +106,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VO",
-"mer 19h50 · sam 19h50 · dim 19h50 · lun 19h50 · mar 19h50",
+"sam → mar : 19h50",
 {
-"2026-12-23":[
-"19h50"
-],
 "2026-12-26":[
 "19h50"
 ],
@@ -131,12 +125,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h30, 18h · jeu 10h50, 14h20 · ven 16h, 18h30, 20h50 · sam 15h, 18h, 20h45 · dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
+"jeu 10h50, 14h20 · ven 16h, 18h30, 20h50 · sam 15h, 18h, 20h45 · dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
 {
-"2026-12-23":[
-"14h30",
-"18h"
-],
 "2026-12-24":[
 "10h50",
 "14h20"
@@ -170,11 +160,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"mer 20h50 · jeu 17h20 · dim 20h10 · mar 17h45",
+"jeu 17h20 · dim 20h10 · mar 17h45",
 {
-"2026-12-23":[
-"20h50"
-],
 "2026-12-24":[
 "17h20"
 ],
@@ -228,11 +215,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mer 21h15 · jeu 13h, 18h · ven 18h · sam 10h30, 18h30, 21h20 · dim 15h50, 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
+"jeu 13h, 18h · ven 18h · sam 10h30, 18h30, 21h20 · dim 15h50, 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
 {
-"2026-12-23":[
-"21h15"
-],
 "2026-12-24":[
 "13h",
 "18h"
@@ -266,12 +250,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h, 21h · jeu 14h10, 17h30 · ven 18h, 21h10 · sam 14h, 21h10 · dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
+"jeu 14h10, 17h30 · ven 18h, 21h10 · sam 14h, 21h10 · dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
 {
-"2026-12-23":[
-"14h",
-"21h"
-],
 "2026-12-24":[
 "14h10",
 "17h30"
@@ -303,11 +283,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"mer 18h · sam 18h30 · lun 21h",
+"sam 18h30 · lun 21h",
 {
-"2026-12-23":[
-"18h"
-],
 "2026-12-26":[
 "18h30"
 ],
@@ -375,11 +352,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mer 21h20 · lun 21h20",
+"lun 21h20",
 {
-"2026-12-23":[
-"21h20"
-],
 "2026-12-28":[
 "21h20"
 ]
@@ -388,11 +362,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mer 20h40 · jeu 10h40, 15h45 · ven 10h30, 15h45 · sam 15h25, 18h, 20h40 · dim 15h25, 18h, 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
+"jeu 10h40, 15h45 · ven 10h30, 15h45 · sam 15h25, 18h, 20h40 · dim 15h25, 18h, 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
 {
-"2026-12-23":[
-"20h40"
-],
 "2026-12-24":[
 "10h40",
 "15h45"
@@ -426,13 +397,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h, 18h30, 21h · jeu 11h, 14h10 · ven 16h, 21h10 · sam 14h, 18h10, 21h10 · dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
+"jeu 11h, 14h10 · ven 16h, 21h10 · sam 14h, 18h10, 21h10 · dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
 {
-"2026-12-23":[
-"14h",
-"18h30",
-"21h"
-],
 "2026-12-24":[
 "11h",
 "14h10"
@@ -506,11 +472,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 21h10 · jeu 15h35, 17h50 · ven 13h, 17h50 · sam 15h50, 21h10 · dim 13h20, 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
+"jeu 15h35, 17h50 · ven 13h, 17h50 · sam 15h50, 21h10 · dim 13h20, 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
 {
-"2026-12-23":[
-"21h10"
-],
 "2026-12-24":[
 "15h35",
 "17h50"
@@ -540,13 +503,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 14h, 18h10, 20h50 · jeu 14h20, 17h10 · ven 18h20, 21h10 · sam 14h, 18h, 20h50 · dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
+"jeu 14h20, 17h10 · ven 18h20, 21h10 · sam 14h, 18h, 20h50 · dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
 {
-"2026-12-23":[
-"14h",
-"18h10",
-"20h50"
-],
 "2026-12-24":[
 "14h20",
 "17h10"
@@ -597,11 +555,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mer 19h10 · jeu 13h30, 19h10 · ven 13h30, 19h10 · sam 13h30, 19h10 · dim 13h30, 19h10 · lun 13h30, 19h10 · mar 13h30, 19h10",
+"jeu → mar : 13h30, 19h10",
 {
-"2026-12-23":[
-"19h10"
-],
 "2026-12-24":[
 "13h30",
 "19h10"
@@ -631,11 +586,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 20h30 · jeu 14h · ven 17h30 · sam 20h30 · dim 10h45 · lun 17h10 · mar 15h",
+"jeu 14h · ven 17h30 · sam 20h30 · dim 10h45 · lun 17h10 · mar 15h",
 {
-"2026-12-23":[
-"20h30"
-],
 "2026-12-24":[
 "14h"
 ],
@@ -659,11 +611,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"mer 14h30 · jeu 17h · ven 20h30 · sam 17h20 · dim 20h · lun 14h · mar 20h30",
+"jeu 17h · ven 20h30 · sam 17h20 · dim 20h · lun 14h · mar 20h30",
 {
-"2026-12-23":[
-"14h30"
-],
 "2026-12-24":[
 "17h"
 ],
@@ -749,7 +698,7 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=He4hhKvuTT0",
 "Bande-annonce",
 3.5,
-22,
+24,
 "Ambroise Sabbagh",
 "Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
 "Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
@@ -764,11 +713,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 20h50 · jeu 17h45 · ven 21h10 · sam 21h · dim 14h · lun 20h50 · mar 21h",
+"jeu 17h45 · ven 21h10 · sam 21h · dim 14h · lun 20h50 · mar 21h",
 {
-"2026-12-23":[
-"20h50"
-],
 "2026-12-24":[
 "17h45"
 ],
@@ -809,11 +755,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 16h · jeu 17h45 · mar 18h30",
+"jeu 17h45 · mar 18h30",
 {
-"2026-12-23":[
-"16h"
-],
 "2026-12-24":[
 "17h45"
 ],
@@ -911,12 +854,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"mer 18h, 20h40 · jeu 16h30 · ven 20h40 · sam 20h45 · dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
+"jeu 16h30 · ven 20h40 · sam 20h45 · dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
 {
-"2026-12-23":[
-"18h",
-"20h40"
-],
 "2026-12-24":[
 "16h30"
 ],
@@ -986,8 +925,8 @@ window.PROGRAMME = {
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
 "Bande-annonce VOSTFR",
-3.7,
-181,
+3.8,
+277,
 "Clio Barnard",
 "Anthony Boyle, Joe Cole, Jay Lycurgo",
 "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
@@ -1032,11 +971,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mer 19h40 · jeu 13h30 · ven 13h30, 19h40 · sam 16h10, 19h40 · dim 16h10, 19h40 · lun 13h30 · mar 13h30",
+"jeu 13h30 · ven 13h30, 19h40 · sam 16h10, 19h40 · dim 16h10, 19h40 · lun 13h30 · mar 13h30",
 {
-"2026-12-23":[
-"19h40"
-],
 "2026-12-24":[
 "13h30"
 ],
@@ -1064,8 +1000,8 @@ window.PROGRAMME = {
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
 "Bande-annonce VOSTFR",
-null,
-null,
+3.7,
+19,
 "Kai Stänicke",
 "Paul Boche, Emilia Schüle, Julika Jenkins",
 "Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
@@ -1216,8 +1152,8 @@ null,
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
 "Bande-annonce VOSTFR",
-null,
-null,
+3.3,
+9,
 "Jay Duplass",
 "Michael Strassner, Liz Larsen, Olivia Luccardi",
 "Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
@@ -1232,11 +1168,8 @@ null,
 [
 "erm",
 "VO",
-"mer 19h50 · jeu 19h45 · ven 19h50 · sam 15h15, 19h50 · dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
+"jeu 19h45 · ven 19h50 · sam 15h15, 19h50 · dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
 {
-"2026-12-23":[
-"19h50"
-],
 "2026-12-24":[
 "19h45"
 ],
@@ -1264,8 +1197,8 @@ null,
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
 "Bande-annonce VOSTFR",
-null,
-null,
+3.2,
+13,
 "Sophie Heldman",
 "Flora Nicholson, Clare Dunne, Mia Tharia",
 "Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
@@ -1280,11 +1213,8 @@ null,
 [
 "alt",
 "VF",
-"mer 18h10 · dim 17h30 · mar 18h10",
+"dim 17h30 · mar 18h10",
 {
-"2026-12-23":[
-"18h10"
-],
 "2026-12-27":[
 "17h30"
 ],
@@ -1313,11 +1243,8 @@ null,
 [
 "erm",
 "VO",
-"mer 19h10 · jeu 13h30, 19h10 · ven 13h30 · sam 19h10 · dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
+"jeu 13h30, 19h10 · ven 13h30 · sam 19h10 · dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
 {
-"2026-12-23":[
-"19h10"
-],
 "2026-12-24":[
 "13h30",
 "19h10"
@@ -1345,8 +1272,8 @@ null,
 1,
 "https://www.allocine.fr/videos/fichefilm-294374/toutes/",
 "Bandes-annonces (Allociné)",
-null,
-null,
+3.3,
+7,
 "Anthony Chen",
 "Yann Yann Yeo, Koh Jia Ler, Andi Lim",
 "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
@@ -1394,11 +1321,8 @@ null,
 [
 "par",
 "VF",
-"mer 20h30 · jeu 10h30, 13h20, 16h45 · ven 13h30, 16h50 · sam 10h30, 13h20, 16h45, 20h30 · dim 10h30, 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"jeu 10h30, 13h20, 16h45 · ven 13h30, 16h50 · sam 10h30, 13h20, 16h45, 20h30 · dim 10h30, 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
 {
-"2026-12-23":[
-"20h30"
-],
 "2026-12-24":[
 "10h30",
 "13h20",
@@ -1437,11 +1361,8 @@ null,
 [
 "par",
 "VO",
-"mer 20h50 · sam 20h50 · dim 20h50 · lun 20h50 · mar 20h50",
+"sam → mar : 20h50",
 {
-"2026-12-23":[
-"20h50"
-],
 "2026-12-26":[
 "20h50"
 ],
@@ -1459,11 +1380,8 @@ null,
 [
 "mel",
 "VF",
-"mer 20h10 · jeu 13h30, 16h45 · ven 16h45 · sam 13h30, 16h45, 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
+"jeu 13h30, 16h45 · ven 16h45 · sam 13h30, 16h45, 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
 {
-"2026-12-23":[
-"20h10"
-],
 "2026-12-24":[
 "13h30",
 "16h45"
@@ -1506,13 +1424,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h20, 17h30, 20h45 · jeu 10h45, 14h30, 17h · ven 15h50, 18h10, 21h · sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
+"jeu 10h45, 14h30, 17h · ven 15h50, 18h10, 21h · sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
 {
-"2026-12-23":[
-"14h20",
-"17h30",
-"20h45"
-],
 "2026-12-24":[
 "10h45",
 "14h30",
@@ -1629,12 +1542,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h10, 16h30 · jeu 11h10, 16h · ven 16h, 19h · sam 14h, 16h40, 19h · dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
+"jeu 11h10, 16h · ven 16h, 19h · sam 14h, 16h40, 19h · dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
 {
-"2026-12-23":[
-"14h10",
-"16h30"
-],
 "2026-12-24":[
 "11h10",
 "16h"
@@ -1738,12 +1647,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h, 18h20 · jeu 11h, 14h10 · ven 16h10, 18h30 · sam 14h10, 16h20 · dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
+"jeu 11h, 14h10 · ven 16h10, 18h30 · sam 14h10, 16h20 · dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
 {
-"2026-12-23":[
-"14h",
-"18h20"
-],
 "2026-12-24":[
 "11h",
 "14h10"
@@ -1831,11 +1736,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h · jeu 14h · ven 16h10 · sam 18h30 · dim 11h · lun 14h · mar 11h",
+"jeu 14h · ven 16h10 · sam 18h30 · dim 11h · lun 14h · mar 11h",
 {
-"2026-12-23":[
-"16h"
-],
 "2026-12-24":[
 "14h"
 ],
@@ -1917,13 +1819,8 @@ null,
 [
 "alt",
 "VF",
-"mer 14h, 16h, 18h30 · jeu 11h, 14h · ven 16h, 18h45 · sam 14h, 16h, 18h30 · dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
+"jeu 11h, 14h · ven 16h, 18h45 · sam 14h, 16h, 18h30 · dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
 {
-"2026-12-23":[
-"14h",
-"16h",
-"18h30"
-],
 "2026-12-24":[
 "11h",
 "14h"
@@ -1999,11 +1896,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h40 · jeu 11h10 · ven 16h · sam 16h30 · lun 16h40 · mar 11h10",
+"jeu 11h10 · ven 16h · sam 16h30 · lun 16h40 · mar 11h10",
 {
-"2026-12-23":[
-"16h40"
-],
 "2026-12-24":[
 "11h10"
 ],
@@ -2067,8 +1961,8 @@ null,
 2,
 "https://www.youtube.com/watch?v=ESeCaB0FtT0",
 "Bande-annonce",
-3.7,
-80,
+3.8,
+107,
 "Sébastien Laudenbach",
 "Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
 "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
@@ -2113,11 +2007,8 @@ null,
 [
 "alt",
 "VF",
-"mer 16h30 · jeu 11h10 · ven 16h20 · sam 16h30 · dim 11h10 · lun 16h30 · mar 16h30",
+"jeu 11h10 · ven 16h20 · sam 16h30 · dim 11h10 · lun 16h30 · mar 16h30",
 {
-"2026-12-23":[
-"16h30"
-],
 "2026-12-24":[
 "11h10"
 ],
@@ -2158,11 +2049,8 @@ null,
 [
 "erm",
 "VF",
-"mer 20h · jeu 13h40, 20h · ven 13h40, 20h · sam 15h50, 20h · dim 15h50, 20h · lun 13h40, 20h · mar 20h",
+"jeu 13h40, 20h · ven 13h40, 20h · sam 15h50, 20h · dim 15h50, 20h · lun 13h40, 20h · mar 20h",
 {
-"2026-12-23":[
-"20h"
-],
 "2026-12-24":[
 "13h40",
 "20h"
@@ -2192,8 +2080,8 @@ null,
 2,
 "https://www.youtube.com/watch?v=PD4v3SBZbSQ",
 "Bande-annonce",
-null,
-null,
+3.1,
+71,
 "Bertrand Mandico",
 "Marion Cotillard, Noémie Merlant, Martina La Manna",
 "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
@@ -2208,11 +2096,8 @@ null,
 [
 "alt",
 "VF",
-"mer 20h30 · jeu 10h50 · ven 18h30 · sam 14h20 · dim 14h30 · lun 20h20 · mar 18h20",
+"jeu 10h50 · ven 18h30 · sam 14h20 · dim 14h30 · lun 20h20 · mar 18h20",
 {
-"2026-12-23":[
-"20h30"
-],
 "2026-12-24":[
 "10h50"
 ],
@@ -2599,7 +2484,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.9,
-1917,
+1932,
 "Rodrigo Sorogoyen",
 "Javier Bardem, Victoria Luengo, Raúl Arévalo",
 "Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
@@ -2620,7 +2505,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.6,
-1817,
+1829,
 "Gus Van Sant",
 "Bill Skarsgård, Dacre Montgomery, Colman Domingo",
 "Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
@@ -2641,7 +2526,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-1900,
+1901,
 "Charline Bourgeois-Tacquet",
 "Léa Drucker, Mélanie Thierry, Charles Berling",
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
@@ -2684,7 +2569,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.3,
-2384,
+2445,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
@@ -2708,7 +2593,7 @@ null,
 null,
 "Daniel Auteuil",
 "Antoine Reinartz, Daniel Auteuil, Luàna Bajrami",
-"Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive de Juifs étrangers. Gilbert Lesage, jeune fonctionnaire au Service Social des Étrangers, est chargé d’organiser une commission de criblage pour statuer sur le sort des Juifs arrêtés, tandis que l’abbé Alexandre Glasberg, humanitaire engagé, manœuvre pour les sauver. Pris entre la bureaucratie de Vichy et les réseaux d’entraide, ils vont devoir s’allier pour défier la machine d’État et risquer l’impensable pour arracher des vies au destin funeste qui leur est promis."
+"Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive, durant laquelle des centaines de familles juives sont arrêtées. Gilbert Lesage, jeune fonctionnaire, est chargé de mettre en place une commission pour statuer sur leur sort. L'abbé Glasberg, humanitaire engagé, tente quant à lui d’en détourner la mécanique pour la transformer en instrument de résistance. Face à la froideur implacable de la bureaucratie de Vichy, les deux hommes vont devoir unir leurs forces dans l’espoir de sauver la vie de centaines d’innocents."
 ],
 [
 "Blaise",
@@ -2747,7 +2632,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-1282,
+1287,
 "Harry Lighton",
 "Harry Melling, Alexander Skarsgård, Douglas Hodge",
 "Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
@@ -2768,7 +2653,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-440,
+441,
 "Laura Samani",
 "Stella Wendick, Giacomo Covi, Pietro Giustolisi",
 "Septembre 2007. Fred, jeune Suédoise de dix-sept ans, emménage à Trieste et commence une année de terminale au lycée technique de la ville. Seule fille de sa classe, elle se retrouve au centre de l'attention, en particulier de celle d'un trio inséparable de garçons. Ensemble, ils expérimentent de nouveaux sentiments, confrontent leurs doutes, et soumettent leur amitié à rude épreuve. Cette année du bac les marquera pour toujours."
@@ -2789,7 +2674,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 4.1,
-119,
+135,
 "Pegah Ahangarani",
 "Pegah Ahangarani, Manijeh Hekmat",
 "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
@@ -2832,7 +2717,7 @@ null,
 "Bande-annonce",
 0,
 4.1,
-2019,
+2033,
 "Ryūsuke Hamaguchi",
 "Virginie Efira, Tao Okamoto, Kodai Kurosaki",
 "Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
@@ -2896,7 +2781,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-769,
+770,
 "Carla Simón",
 "Llúcia Garcia, Mitch, Tristán Ulloa",
 "Afin d’obtenir un document d’état civil pour ses études supérieures, Marina, adoptée depuis l’enfance, doit renouer avec une partie de sa véritable famille. Guidée par le journal intime de sa mère qui ne l’a jamais quittée, elle se rend sur la côte atlantique et rencontre tout un pan de sa famille paternelle qu’elle ne connait pas. L’arrivée de Marina va faire ressurgir le passé. En ravivant le souvenir de ses parents, elle va découvrir les secrets de cette famille, les non-dits et les hontes…"
@@ -2918,7 +2803,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-4448,
+4460,
 "Pierre Salvadori",
 "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
 "Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
@@ -2961,7 +2846,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-3641,
+3659,
 "Emmanuel Marre",
 "Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
 "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
@@ -2983,7 +2868,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-1705,
+1711,
 "Andreï Zviaguintsev",
 "Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
 "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
