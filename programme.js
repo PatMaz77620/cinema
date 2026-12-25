@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du jeudi 24 décembre au mardi 29 décembre 2026",
-"maj":"jeudi 24 décembre 2026 à 19h44",
+"semaine":"Du vendredi 25 décembre au mardi 29 décembre 2026",
+"maj":"vendredi 25 décembre 2026 à 06h40",
 "note":"",
 "films":[
 [
@@ -114,12 +114,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 10h50, 14h20 · ven 16h, 18h30, 20h50 · sam 15h, 18h, 20h45 · dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
+"ven 16h, 18h30, 20h50 · sam 15h, 18h, 20h45 · dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
 {
-"2026-12-24":[
-"10h50",
-"14h20"
-],
 "2026-12-25":[
 "16h",
 "18h30",
@@ -149,11 +145,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"jeu 17h20 · dim 20h10 · mar 17h45",
+"dim 20h10 · mar 17h45",
 {
-"2026-12-24":[
-"17h20"
-],
 "2026-12-27":[
 "20h10"
 ],
@@ -232,12 +225,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h10, 17h30 · ven 18h, 21h10 · sam 14h, 21h10 · dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
+"ven 18h, 21h10 · sam 14h, 21h10 · dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
 {
-"2026-12-24":[
-"14h10",
-"17h30"
-],
 "2026-12-25":[
 "18h",
 "21h10"
@@ -370,12 +359,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 11h, 14h10 · ven 16h, 21h10 · sam 14h, 18h10, 21h10 · dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
+"ven 16h, 21h10 · sam 14h, 18h10, 21h10 · dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
 {
-"2026-12-24":[
-"11h",
-"14h10"
-],
 "2026-12-25":[
 "16h",
 "21h10"
@@ -469,12 +454,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h20, 17h10 · ven 18h20, 21h10 · sam 14h, 18h, 20h50 · dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
+"ven 18h20, 21h10 · sam 14h, 18h, 20h50 · dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
 {
-"2026-12-24":[
-"14h20",
-"17h10"
-],
 "2026-12-25":[
 "18h20",
 "21h10"
@@ -521,11 +502,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"jeu 19h10 · ven 13h30, 19h10 · sam 13h30, 19h10 · dim 13h30, 19h10 · lun 13h30, 19h10 · mar 13h30, 19h10",
+"ven → mar : 13h30, 19h10",
 {
-"2026-12-24":[
-"19h10"
-],
 "2026-12-25":[
 "13h30",
 "19h10"
@@ -551,11 +529,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h · ven 17h30 · sam 20h30 · dim 10h45 · lun 17h10 · mar 15h",
+"ven 17h30 · sam 20h30 · dim 10h45 · lun 17h10 · mar 15h",
 {
-"2026-12-24":[
-"14h"
-],
 "2026-12-25":[
 "17h30"
 ],
@@ -576,11 +551,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"jeu 17h · ven 20h30 · sam 17h20 · dim 20h · lun 14h · mar 20h30",
+"ven 20h30 · sam 17h20 · dim 20h · lun 14h · mar 20h30",
 {
-"2026-12-24":[
-"17h"
-],
 "2026-12-25":[
 "20h30"
 ],
@@ -618,11 +590,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 17h · dim 18h30 · mar 20h40",
+"dim 18h30 · mar 20h40",
 {
-"2026-12-24":[
-"17h"
-],
 "2026-12-27":[
 "18h30"
 ],
@@ -678,11 +647,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 17h45 · ven 21h10 · sam 21h · dim 14h · lun 20h50 · mar 21h",
+"ven 21h10 · sam 21h · dim 14h · lun 20h50 · mar 21h",
 {
-"2026-12-24":[
-"17h45"
-],
 "2026-12-25":[
 "21h10"
 ],
@@ -720,11 +686,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 17h45 · mar 18h30",
+"mar 18h30",
 {
-"2026-12-24":[
-"17h45"
-],
 "2026-12-29":[
 "18h30"
 ]
@@ -816,11 +779,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 16h30 · ven 20h40 · sam 20h45 · dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
+"ven 20h40 · sam 20h45 · dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
 {
-"2026-12-24":[
-"16h30"
-],
 "2026-12-25":[
 "20h40"
 ],
@@ -1046,11 +1006,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"jeu 19h50 · lun 19h50 · mar 19h50",
+"lun → mar : 19h50",
 {
-"2026-12-24":[
-"19h50"
-],
 "2026-12-28":[
 "19h50"
 ],
@@ -1118,11 +1075,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"jeu 19h45 · ven 19h50 · sam 15h15, 19h50 · dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
+"ven 19h50 · sam 15h15, 19h50 · dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
 {
-"2026-12-24":[
-"19h45"
-],
 "2026-12-25":[
 "19h50"
 ],
@@ -1193,11 +1147,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"jeu 19h10 · ven 13h30 · sam 19h10 · dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
+"ven 13h30 · sam 19h10 · dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
 {
-"2026-12-24":[
-"19h10"
-],
 "2026-12-25":[
 "13h30"
 ],
@@ -1364,13 +1315,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 10h45, 14h30, 17h · ven 15h50, 18h10, 21h · sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
+"ven 15h50, 18h10, 21h · sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
 {
-"2026-12-24":[
-"10h45",
-"14h30",
-"17h"
-],
 "2026-12-25":[
 "15h50",
 "18h10",
@@ -1475,12 +1421,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 11h10, 16h · ven 16h, 19h · sam 14h, 16h40, 19h · dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
+"ven 16h, 19h · sam 14h, 16h40, 19h · dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
 {
-"2026-12-24":[
-"11h10",
-"16h"
-],
 "2026-12-25":[
 "16h",
 "19h"
@@ -1574,12 +1516,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 11h, 14h10 · ven 16h10, 18h30 · sam 14h10, 16h20 · dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
+"ven 16h10, 18h30 · sam 14h10, 16h20 · dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
 {
-"2026-12-24":[
-"11h",
-"14h10"
-],
 "2026-12-25":[
 "16h10",
 "18h30"
@@ -1660,11 +1598,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 14h · ven 16h10 · sam 18h30 · dim 11h · lun 14h · mar 11h",
+"ven 16h10 · sam 18h30 · dim 11h · lun 14h · mar 11h",
 {
-"2026-12-24":[
-"14h"
-],
 "2026-12-25":[
 "16h10"
 ],
@@ -1737,12 +1672,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 11h, 14h · ven 16h, 18h45 · sam 14h, 16h, 18h30 · dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
+"ven 16h, 18h45 · sam 14h, 16h, 18h30 · dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
 {
-"2026-12-24":[
-"11h",
-"14h"
-],
 "2026-12-25":[
 "16h",
 "18h45"
@@ -1811,11 +1742,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 11h10 · ven 16h · sam 16h30 · lun 16h40 · mar 11h10",
+"ven 16h · sam 16h30 · lun 16h40 · mar 11h10",
 {
-"2026-12-24":[
-"11h10"
-],
 "2026-12-25":[
 "16h"
 ],
@@ -1889,11 +1817,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 16h30 · mar 10h30",
+"mar 10h30",
 {
-"2026-12-24":[
-"16h30"
-],
 "2026-12-29":[
 "10h30"
 ]
@@ -1919,11 +1844,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 11h10 · ven 16h20 · sam 16h30 · dim 11h10 · lun 16h30 · mar 16h30",
+"ven 16h20 · sam 16h30 · dim 11h10 · lun 16h30 · mar 16h30",
 {
-"2026-12-24":[
-"11h10"
-],
 "2026-12-25":[
 "16h20"
 ],
@@ -1961,11 +1883,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"jeu 20h · ven 13h40, 20h · sam 15h50, 20h · dim 15h50, 20h · lun 13h40, 20h · mar 20h",
+"ven 13h40, 20h · sam 15h50, 20h · dim 15h50, 20h · lun 13h40, 20h · mar 20h",
 {
-"2026-12-24":[
-"20h"
-],
 "2026-12-25":[
 "13h40",
 "20h"
@@ -2007,11 +1926,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"jeu 10h50 · ven 18h30 · sam 14h20 · dim 14h30 · lun 20h20 · mar 18h20",
+"ven 18h30 · sam 14h20 · dim 14h30 · lun 20h20 · mar 18h20",
 {
-"2026-12-24":[
-"10h50"
-],
 "2026-12-25":[
 "18h30"
 ],
@@ -2844,7 +2760,7 @@ null,
 "Bande-annonce",
 1,
 4.8,
-258,
+259,
 "Baptiste Deturche, Corentin Esmieu",
 "Françoise Cadol",
 "Un voyage au cœur des montagnes des Hautes-Alpes, là où le sauvage foisonne et les hivers sont rigoureux, le loup est revenu depuis plusieurs dizaines d’années.Souvent perçus comme des prédateurs menaçants, l’espèce se révèle ici dans son intimité : joueuse, protectrice, vulnérable.Des scènes de vies rares et inédites rythment ce documentaire.Accompagnées d’une musique qui nous transporte, ces images respectueuses et sensibles racontent l’histoire vraie de cette louve et de sa famille.Une plongée immersive dans leur monde secret, un hommage à leur résilience et à leur place fragile dans un écosystème qu’ils partagent avec nous."

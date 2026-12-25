@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-JEU.
-24
 VEN.
 25
 SAM.
@@ -346,8 +344,8 @@ Réalisation :John Rice
 Casting :Jason Sudeikis, Josh Gad, Rachel Bloom
 Aujourd’hui
 ?
-11:00
-14:00
+16:00
+18:45
 I Play Rocky
 •
 2h 8min
@@ -358,8 +356,8 @@ Réalisation :Peter Farrelly
 Casting :Anthony Ippolito, AnnaSophia Robb, P.J. Byrne
 Aujourd’hui
 ?
-14:10
-17:30
+18:00
+21:10
 Jumanji : Bienvenue dans notre monde
 •
 2h 1min
@@ -370,8 +368,8 @@ Réalisation :Jake Kasdan
 Casting :Dwayne Johnson, Jack Black, Karen Gillan
 Aujourd’hui
 ?
-11:00
-14:10
+16:00
+21:10
 Avengers: Doomsday
 •
 2h 31min
@@ -381,9 +379,9 @@ Réalisation :Joe Russo, Anthony Russo
 Casting :Robert Downey Jr., Chris Evans, Chris Hemsworth
 Aujourd’hui
 ?
-10:45
-14:30
-17:00
+15:50
+18:10
+21:00
 Dune : Troisième partie
 •
 2h 31min
@@ -393,10 +391,9 @@ Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
 Aujourd’hui
 ?
-10:50
-14:20
-?
-17:20
+16:00
+18:30
+20:50
 La Bola Negra
 Tous publics avec avertissement
 •
@@ -408,9 +405,9 @@ Réalisation :Javier Calvo, Javier Ambrossi
 Casting :Guitarricadelafuente, Miguel Bernardeau, Carlos González
 Aujourd’hui
 ?
-14:00
+17:30
 ?
-17:00
+20:30
 Léo, le chant des océans
 •
 1h 31min
@@ -420,7 +417,7 @@ Réalisation :Reza Memari
 Casting :Flemming Stein, Philipp Reinheimer, Arthur Dubois
 Aujourd’hui
 ?
-11:10
+16:20
 Changer l'eau des fleurs
 •
 2h 18min
@@ -430,8 +427,8 @@ Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
 Aujourd’hui
 ?
-14:20
-17:10
+18:20
+21:10
 Le Chat chapeauté
 •
 1h 47min
@@ -441,7 +438,7 @@ Réalisation :Alessandro Carloni, Erica Rivinoja
 Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
 Aujourd’hui
 ?
-14:00
+16:10
 Wildwood : La Prophétie de la forêt
 •
 2h 12min
@@ -451,7 +448,7 @@ Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
 Aujourd’hui
 ?
-10:50
+18:30
 Astérix - Le Royaume de Nubie
 •
 1h 26min
@@ -461,8 +458,8 @@ Réalisation :Alexandre Heboyan
 Casting :Christian Clavier, François-Xavier Demaison, Eye Haïdara
 Aujourd’hui
 ?
-11:10
 16:00
+19:00
 Claude
 •
 1h 30min
@@ -472,19 +469,18 @@ Réalisation :Clément Michel
 Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
 Aujourd’hui
 ?
-17:45
-Du fioul dans les artères
-Tous publics avec avertissement
+21:10
+Violent Night 2
+Interdit -12 ans
 •
-1h 31min
+1h 50min
 •
-Drame, Romance
-Certaines scènes à caractère sexuel peuvent troubler un jeune public.
-Réalisation :Pierre Le Gall
-Casting :Alexis Manenti, Julian Swiezewski, Armindo Alves
+Action, Comédie
+Réalisation :Tommy Wirkola
+Casting :David Harbour, Kristen Bell, Jared Harris
 Aujourd’hui
 ?
-17:45
+21:00
 Billie, à la croisée des mondes
 •
 1h 46min
@@ -494,23 +490,8 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
-11:00
-14:10
-Gruffalo, de père en fils
-0h 53min
-•
-Animation
-NOUVEAU
-Réalisation :Jakob Schuh, Max Lang, Johannes Weiland
-Casting :Zabou Breitman
-Ciné-lecture : GRUFFALO, DE PÈRE EN FILS
-Jeune public
-Séance suivi de la lecture d'un livre de la série
-mardi 29 décembre 2026 à 10:30
-EN SAVOIR PLUS
-Aujourd’hui
-?
-16:30
+16:10
+18:30
 Le Noël d'Ernest et Célestine
 •
 1h 11min
@@ -519,17 +500,7 @@ Animation, Famille, Aventure, Comédie
 Réalisation :Aurélie Raphaël
 Aujourd’hui
 ?
-11:10
-Camembert
-•
-1h 31min
-•
-Comédie
-Réalisation :Matthieu Rumani, Nicolas Slomka
-Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
-Aujourd’hui
-?
-17:00
+16:00
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -540,9 +511,10 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-16:30
+20:40
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
 Charte Cookies
+Préférences cookies
 © 2026 AlTiCiné Montargis
