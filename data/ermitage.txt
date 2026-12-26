@@ -8,7 +8,7 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-The Education Of Jane Cumming
+La Bola Negra
 Réserver ma place
 NOS ÉVÉNEMENTS
 FILMS AU CINÉMA L'ERMITAGE FONTAINEBLEAU
@@ -37,8 +37,6 @@ Changer l'eau des fleurs
 Drame
 Mariage au goût d'orange
 Drame, Comédie
-Everybody Digs Bill Evans
-Drame, Musique, Biopic, Biographie, Concert
 Fatherland
 Drame, Histoire
 Le Noël d'Ernest et Célestine

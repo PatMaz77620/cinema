@@ -8,9 +8,6 @@ INFOS
 SCOLAIRES
 NOS CINÉMAS
 Achat Rapide
-Jumanji
-Bienvenue dans notre monde
-Réserver ma place
 NOS ÉVÉNEMENTS
 FILMS AU CINÉMA À NEMOURS
 A L'affiche Cette Semaine
@@ -57,3 +54,4 @@ Gérer mes cookies
 Copyright ©2026
 Monnaie Services
 - Tous droits réservés.
+Poursuivre sur le site
