@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 27 décembre au mardi 29 décembre 2026",
-"maj":"dimanche 27 décembre 2026 à 12h49",
+"maj":"dimanche 27 décembre 2026 à 19h03",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h50 · lun 10h20, 13h50 · mar 10h20, 13h50",
+"lun → mar : 10h20, 13h50",
 {
-"2026-12-27":[
-"13h50"
-],
 "2026-12-28":[
 "10h20",
 "13h50"
@@ -34,10 +31,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim → mar : 17h10, 20h40",
+"dim 20h40 · lun 17h10, 20h40 · mar 17h10, 20h40",
 {
 "2026-12-27":[
-"17h10",
 "20h40"
 ],
 "2026-12-28":[
@@ -53,12 +49,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim → mar : 13h15, 16h30",
+"lun → mar : 13h15, 16h30",
 {
-"2026-12-27":[
-"13h15",
-"16h30"
-],
 "2026-12-28":[
 "13h15",
 "16h30"
@@ -149,10 +141,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 15h50, 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
+"dim 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
 {
 "2026-12-27":[
-"15h50",
 "18h30",
 "21h15"
 ],
@@ -220,11 +211,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
+"dim 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
 {
 "2026-12-27":[
-"13h30",
-"16h",
 "21h20"
 ],
 "2026-12-28":[
@@ -253,11 +242,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim → mar : 15h25, 18h, 20h40",
+"dim 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
 {
 "2026-12-27":[
-"15h25",
-"18h",
 "20h40"
 ],
 "2026-12-28":[
@@ -328,10 +315,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h20, 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
+"dim 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
 {
 "2026-12-27":[
-"13h20",
 "21h10"
 ],
 "2026-12-28":[
@@ -386,10 +372,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim → mar : 13h30, 19h10",
+"dim 19h10 · lun 13h30, 19h10 · mar 13h30, 19h10",
 {
 "2026-12-27":[
-"13h30",
 "19h10"
 ],
 "2026-12-28":[
@@ -613,11 +598,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 13h45 · lun 16h40 · mar 16h40",
+"lun → mar : 16h40",
 {
-"2026-12-27":[
-"13h45"
-],
 "2026-12-28":[
 "16h40"
 ],
@@ -676,10 +658,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 16h10, 19h40 · lun 13h30 · mar 13h30",
+"dim 19h40 · lun 13h30 · mar 13h30",
 {
 "2026-12-27":[
-"16h10",
 "19h40"
 ],
 "2026-12-28":[
@@ -710,11 +691,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 13h30 · lun 16h40, 19h45 · mar 16h40",
+"lun 16h40, 19h45 · mar 16h40",
 {
-"2026-12-27":[
-"13h30"
-],
 "2026-12-28":[
 "16h40",
 "19h45"
@@ -807,11 +785,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 16h40 · lun 16h20 · mar 16h20",
+"lun → mar : 16h20",
 {
-"2026-12-27":[
-"16h40"
-],
 "2026-12-28":[
 "16h20"
 ],
@@ -840,10 +815,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
+"dim 19h50 · lun 13h50 · mar 13h50, 19h50",
 {
 "2026-12-27":[
-"16h",
 "19h50"
 ],
 "2026-12-28":[
@@ -905,10 +879,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
+"dim 19h10 · lun 19h10 · mar 16h20, 19h10",
 {
 "2026-12-27":[
-"16h",
 "19h10"
 ],
 "2026-12-28":[
@@ -967,11 +940,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"dim 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
 {
 "2026-12-27":[
-"13h20",
-"16h45",
 "20h30"
 ],
 "2026-12-28":[
@@ -1007,11 +978,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim → mar : 13h30, 16h45, 20h10",
+"dim 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
 {
 "2026-12-27":[
-"13h30",
-"16h45",
 "20h10"
 ],
 "2026-12-28":[
@@ -1070,10 +1039,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim → mar : 16h20, 18h45",
+"dim 18h45 · lun 16h20, 18h45 · mar 16h20, 18h45",
 {
 "2026-12-27":[
-"16h20",
 "18h45"
 ],
 "2026-12-28":[
@@ -1089,11 +1057,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 13h20 · lun 11h, 13h20 · mar 11h, 13h20",
+"lun → mar : 11h, 13h20",
 {
-"2026-12-27":[
-"13h20"
-],
 "2026-12-28":[
 "11h",
 "13h20"
@@ -1145,10 +1110,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim → mar : 13h30, 18h40",
+"dim 18h40 · lun 13h30, 18h40 · mar 13h30, 18h40",
 {
 "2026-12-27":[
-"13h30",
 "18h40"
 ],
 "2026-12-28":[
@@ -1272,11 +1236,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"dim 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
 {
 "2026-12-27":[
-"13h40",
-"16h15",
 "18h45"
 ],
 "2026-12-28":[
@@ -1335,11 +1297,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 13h45 · lun 16h30 · mar 14h",
+"lun 16h30 · mar 14h",
 {
-"2026-12-27":[
-"13h45"
-],
 "2026-12-28":[
 "16h30"
 ],
@@ -1381,11 +1340,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 13h45 · lun 16h · mar 16h",
+"lun → mar : 16h",
 {
-"2026-12-27":[
-"13h45"
-],
 "2026-12-28":[
 "16h"
 ],
@@ -1474,10 +1430,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 15h50, 20h · lun 13h40, 20h · mar 20h",
+"dim 20h · lun 13h40, 20h · mar 20h",
 {
 "2026-12-27":[
-"15h50",
 "20h"
 ],
 "2026-12-28":[
@@ -1599,27 +1554,6 @@ null,
 ""
 ],
 [
-"Everybody Digs Bill Evans",
-"Drame, Musique, Biopic, Biographie, Concert",
-"1h42",
-"https://images.monnaie-services.com/movie_poster/120/FRW1OOC/0TYFS4DV.webp",
-"1000014226",
-[
-"erm"
-],
-"2026-12-30",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20643780&cfilm=1000014226.html",
-"Bande-annonce VOSTFR",
-0,
-3.6,
-125,
-"Grant Gee",
-"Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
-"Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer."
-],
-[
 "Le Monde à l'envers",
 "Animation, Famille",
 "0h45",
@@ -1702,6 +1636,48 @@ null,
 "Noah Segan",
 "John Turturro, Steve Buscemi, Giancarlo Esposito",
 "Harry est le dernier pickpocket de New York. Alors que l'argent liquide se fait rare, il continue d'exercer son art en toute discrétion. Un jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…"
+],
+[
+"Total Recall",
+"Science-Fiction, Action, Aventure, Thriller, Fantastique",
+"1h53",
+"https://images.monnaie-services.com/movie_poster/120/FRHJAVW/GH4A9YAG.webp",
+"6079",
+[
+"par"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-6079/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+4.0,
+27560,
+"Paul Verhoeven",
+"Arnold Schwarzenegger, Rachel Ticotin, Sharon Stone",
+"La planète Terre, 2048. Hanté par un cauchemar qui l’entraîne chaque nuit sur Mars, Doug Quaid s’adresse à un laboratoire, Rekall, qui lui offre de matérialiser son rêve grâce à un puissant hallucinogène. Mais l’expérience dérape : la drogue réveille en lui le souvenir d’un séjour bien réel sur Mars, à l’époque où il était l’agent le plus redouté du despote Cohaagen. Des tueurs désormais à ses trousses, Quaid décide de repartir sur la planète rouge où l’attendent d’autres souvenirs et bien d’autres dangers..."
+],
+[
+"Un Monde entre nous",
+"Animation, Drame",
+"1h57",
+"https://images.monnaie-services.com/movie_poster/120/FRHM9RA/TMFM7SBN.webp",
+"1000036365",
+[
+"erm"
+],
+"2026-12-30",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20647914&cfilm=1000036365.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Kohei Kadowaki",
+"Ryota Bando, Amane Okayama, Reika Ohzeki",
+"Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relation bascule, jusqu’à un incident qui les sépare brutalement. Sur plus de vingt-cinq ans, le récit délicat et poignant d’une amitié dont l’écho traverse les années."
 ],
 [
 "You Can See Everything",
@@ -2406,6 +2382,48 @@ null,
 "Vincent, stéphanois utopiste mais habitué aux galères, se retrouve endetté après une énième tentative de sauver le monde. Pour rembourser, il embarque Gaby, pilier de bar notoire au coup de gueule facile, et Avril, reine des combines qui se serait bien passée d'eux. L'idée est simple : braquer un fourgon blindé, sans armes, sans violence, sans faire de mal à personne. Assurément un bon plan... à condition de savoir s'y prendre."
 ],
 [
+"Gremlins",
+"Fantastique, Horreur, Comédie",
+"1h45",
+"https://images.monnaie-services.com/movie_poster/120/FR2UVXN/9X2M02XR.webp",
+"339",
+[
+"par"
+],
+"2027-01-27",
+"16h",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=19397436&cfilm=339.html",
+"Bande-annonce VF",
+1,
+4.0,
+42563,
+"Joe Dante",
+"Zach Galligan, Phoebe Cates, Hoyt Axton",
+"Rand Peltzer offre à son fils Billy un étrange animal : un mogwai. Son ancien propriétaire l'a bien mis en garde : il ne faut pas l'exposer à la lumiere, lui éviter tout contact avec l'eau, et surtout, surtout ne jamais le nourrir apres minuit... Sinon..."
+],
+[
+"[REC]",
+"Horreur, Fantastique, Mystère",
+"1h18",
+"https://images.monnaie-services.com/movie_poster/120/FRYRCB4/R4CK413Y.webp",
+"130296",
+[
+"par"
+],
+"2027-01-27",
+"21h15",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=18808630&cfilm=130296.html",
+"Bande-annonce VF",
+1,
+3.5,
+24631,
+"Paco Plaza, Jaume Balagueró",
+"Manuela Velasco, Ferran Terraza, Jorge Yamam",
+"Angéla est journaliste pour une télévision locale. Accompagnée de son caméraman, elle relate le quotidien de ceux qui travaillent la nuit.Ce soir, elle est dans une caserne de pompiers. La nuit est calme, aucune urgence. Jusqu'au coup de fil d'une vieille dame qui réclame du secours. Le tandem suit les pompiers et découvre en arrivant sur place des voisins très inquiets. D'horribles cris ont été entendus dans l'appartement de la vieille dame. Angéla perçoit la tension des habitants, son reportage devrait enfin sortir de la routine... Elle n'imagine pas à quel point !"
+],
+[
 "Sānsūr",
 "Documentaire",
 "1h27",
@@ -2446,6 +2464,69 @@ null,
 "Julien Condemine",
 "Dorothée Gilbert, Hugo Marchand, Roxane Stojanov",
 "Dans une Inde fantasmée où un gigantesque éléphant parade devant le somptueux palais du rajah et où une idole dorée succède à une danse des éventails, le ballet raconte les amours contrariées du guerrier Solor avec la bayadère Nikiya, une danseuse sacrée.<br/> <br/>Présentation<br/>Joyau du répertoire de l’Opéra national de Paris, La Bayadère éblouit par ses variations virtuoses, ses ensembles impressionnants et la pureté de son « Acte des Ombres » au cours duquel 32 danseuses en tutus blancs dessinent lentement leurs arabesques, avec une poésie qui tient de la magie.<br/><br/>Ballet en trois actes. <br/><br/>Chorégraphie Rudolf Noureev, d’après Marius Petipa<br/>Musique Ludwig Minkus<br/>Adaptation, arrangement John Lanchberry<br/>Direction Musicale Koen Kessels. Ce programme est un contenu Pathé Live."
+],
+[
+"CONFERENCE ALTAIR PARIS",
+"",
+"2h00",
+"",
+"",
+[
+"erm"
+],
+"2027-02-01",
+"14h",
+0,
+"https://www.youtube.com/results?search_query=CONFERENCE+ALTAIR+PARIS+bande+annonce",
+"Bande-annonce",
+1,
+null,
+null,
+"Lionel Isy Schart",
+"",
+""
+],
+[
+"Dracula",
+"Horreur, Fantastique, Romance, Drame",
+"2h10",
+"https://images.monnaie-services.com/movie_poster/120/FR1G8D6/5QMT25EB.webp",
+"5434",
+[
+"par"
+],
+"2027-02-03",
+"21h",
+2,
+"https://www.allocine.fr/videos/fichefilm-5434/toutes/",
+"Bandes-annonces (Allociné)",
+1,
+4.1,
+26447,
+"Francis Ford Coppola",
+"Gary Oldman, Winona Ryder, Keanu Reeves",
+"En 1492, le prince Vlad Dracul, revenant de combattre les armées turques, trouve sa fiancée suicidée. Fou de douleur, il défie Dieu, et devient le comte Dracula, vampire de son état. Quatre cents ans plus tard, désireux de quitter la Transylvanie pour s'établir en Angleterre, il fait appel à Jonathan Harker, clerc de notaire et fiancé de la jolie Mina Murray. La jeune fille est le sosie d'Elisabeta, l'amour ancestral du comte..."
+],
+[
+"Jurassic Park",
+"Fantastique, Aventure, Horreur, Action, Science-Fiction",
+"2h06",
+"https://images.monnaie-services.com/movie_poster/120/FRBRPNO/80GEIN5C.webp",
+"8488",
+[
+"par"
+],
+"2027-02-03",
+"15h45",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=19461560&cfilm=8488.html",
+"Bande-annonce VF",
+1,
+4.3,
+74885,
+"Steven Spielberg",
+"Sam Neill, Laura Dern, Jeff Goldblum",
+"Ne pas réveiller le chat qui dort... C'est ce que le milliardaire John Hammond aurait dû se rappeler avant de se lancer dans le \"clonage\" de dinosaures. C'est à partir d'une goutte de sang absorbée par un moustique fossilisé que John Hammond et son équipe ont réussi à faire renaître une dizaine d'espèces de dinosaures. Il s'apprête maintenant avec la complicité du docteur Alan Grant, paléontologue de renom, et de son amie Ellie, à ouvrir le plus grand parc à thème du monde. Mais c'était sans compter la cupidité et la malveillance de l'informaticien Dennis Nedry, et éventuellement des dinosaures, seuls maîtres sur l'île..."
 ],
 [
 "L'Âge de glace : le réveil du volcan",
@@ -2597,6 +2678,27 @@ null,
 "Du roman foisonnant de Victor Hugo, Roland Petit construit une fresque haute en couleurs aussi théâtrale qu'intense. Entre Esmeralda amoureuse du capitaine Phoebus, Frollo tourmenté par son désir et le bossu Quasimodo, une histoire tragique se noue devant une foule versatile qui oscille entre allégresse et cruauté.<br/><br/>Présentation <br/>Alliant langage néoclassique et esprit du music-hall, Roland Petit s’entoure de créateurs marquants de son époque : Maurice Jarre pour la musique, René Allio pour les décors et Yves Saint Laurent pour les costumes qu’il voulait « colorés comme les vitraux d’une cathédrale ».<br/><br/>Ballet en deux actes<br/><br/>Chorégraphie et mise en scène Roland Petit <br/>Musique Maurice Jarre<br/>Direction musicale Jean-François Verdier <br/>Costumes Yves Saint Laurent. Ce programme est un contenu Pathé Live."
 ],
 [
+"CONFERENCE ALTAIR ACORES",
+"",
+"2h00",
+"",
+"",
+[
+"erm"
+],
+"2027-03-15",
+"14h",
+0,
+"https://www.youtube.com/results?search_query=CONFERENCE+ALTAIR+ACORES+bande+annonce",
+"Bande-annonce",
+1,
+null,
+null,
+"Lyne Lefort",
+"",
+""
+],
+[
 "Silent Night (Metropolitan Opera)",
 "Opera",
 "3h00",
@@ -2657,6 +2759,27 @@ null,
 null,
 null,
 "David Ctiborsky",
+"",
+""
+],
+[
+"CONFERENCE ALTAIR LA BRETAGNE",
+"",
+"2h00",
+"",
+"",
+[
+"erm"
+],
+"2027-03-31",
+"14h",
+0,
+"https://www.youtube.com/results?search_query=CONFERENCE+ALTAIR+LA+BRETAGNE+bande+annonce",
+"Bande-annonce",
+1,
+null,
+null,
+"Patrick Moreau ",
 "",
 ""
 ],

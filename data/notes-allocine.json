@@ -944,8 +944,8 @@
 "date": "2026-12-26"
 },
 "1000047295": {
-"note": 3.5,
-"nb": 10,
+"note": 3.6,
+"nb": 11,
 "de": "Dominique Thiel, Julie Duclos",
 "nationalite": "France",
 "videos": 2,
@@ -1714,6 +1714,71 @@
 "synopsis": "Après plusieurs années de rupture, Myriam, jeune femme de culture musulmane qui grandit à Marseille, renoue durant les vacances d’été avec Eva, issue d’une famille juive. Ensemble, elles vivent leur jeunesse hors des cadres imposés. Mais cet été d’insouciance se fissure lorsqu’un drame bouleverse l’équilibre de leur cercle social et familial, et bientôt, leurs propres destins.",
 "nationalite": "France",
 "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20642607&cfilm=1000048761.html",
+"videos": 2,
+"date": "2026-12-27"
+},
+"1000036365": {
+"note": null,
+"nb": null,
+"de": "Kohei Kadowaki",
+"avec": "Ryota Bando, Amane Okayama, Reika Ohzeki",
+"synopsis": "Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relation bascule, jusqu’à un incident qui les sépare brutalement. Sur plus de vingt-cinq ans, le récit délicat et poignant d’une amitié dont l’écho traverse les années.",
+"nationalite": "Japon, France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20648206&cfilm=1000036365.html",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20647914&cfilm=1000036365.html",
+"videos": 2,
+"date": "2026-12-27"
+},
+"130296": {
+"note": 3.5,
+"nb": 24631,
+"de": "Paco Plaza, Jaume Balagueró",
+"avec": "Manuela Velasco, Ferran Terraza, Jorge Yamam",
+"synopsis": "Angéla est journaliste pour une télévision locale. Accompagnée de son caméraman, elle relate le quotidien de ceux qui travaillent la nuit.Ce soir, elle est dans une caserne de pompiers. La nuit est calme, aucune urgence. Jusqu'au coup de fil d'une vieille dame qui réclame du secours. Le tandem suit les pompiers et découvre en arrivant sur place des voisins très inquiets. D'horribles cris ont été entendus dans l'appartement de la vieille dame. Angéla perçoit la tension des habitants, son reportage devrait enfin sortir de la routine... Elle n'imagine pas à quel point !",
+"nationalite": "Espagne",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=18808630&cfilm=130296.html",
+"videos": 2,
+"date": "2026-12-27"
+},
+"339": {
+"note": 4.0,
+"nb": 42563,
+"de": "Joe Dante",
+"avec": "Zach Galligan, Phoebe Cates, Hoyt Axton",
+"synopsis": "Rand Peltzer offre à son fils Billy un étrange animal : un mogwai. Son ancien propriétaire l'a bien mis en garde : il ne faut pas l'exposer à la lumiere, lui éviter tout contact avec l'eau, et surtout, surtout ne jamais le nourrir apres minuit... Sinon...",
+"nationalite": "U.S.A.",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=19397436&cfilm=339.html",
+"videos": 2,
+"date": "2026-12-27"
+},
+"5434": {
+"note": 4.1,
+"nb": 26447,
+"de": "Francis Ford Coppola",
+"avec": "Gary Oldman, Winona Ryder, Keanu Reeves",
+"synopsis": "En 1492, le prince Vlad Dracul, revenant de combattre les armées turques, trouve sa fiancée suicidée. Fou de douleur, il défie Dieu, et devient le comte Dracula, vampire de son état. Quatre cents ans plus tard, désireux de quitter la Transylvanie pour s'établir en Angleterre, il fait appel à Jonathan Harker, clerc de notaire et fiancé de la jolie Mina Murray. La jeune fille est le sosie d'Elisabeta, l'amour ancestral du comte...",
+"nationalite": "U.S.A.",
+"videos": 2,
+"date": "2026-12-27"
+},
+"6079": {
+"note": 4.0,
+"nb": 27560,
+"de": "Paul Verhoeven",
+"avec": "Arnold Schwarzenegger, Rachel Ticotin, Sharon Stone",
+"synopsis": "La planète Terre, 2048. Hanté par un cauchemar qui l’entraîne chaque nuit sur Mars, Doug Quaid s’adresse à un laboratoire, Rekall, qui lui offre de matérialiser son rêve grâce à un puissant hallucinogène. Mais l’expérience dérape : la drogue réveille en lui le souvenir d’un séjour bien réel sur Mars, à l’époque où il était l’agent le plus redouté du despote Cohaagen. Des tueurs désormais à ses trousses, Quaid décide de repartir sur la planète rouge où l’attendent d’autres souvenirs et bien d’autres dangers...",
+"nationalite": "U.S.A.",
+"videos": 2,
+"date": "2026-12-27"
+},
+"8488": {
+"note": 4.3,
+"nb": 74885,
+"de": "Steven Spielberg",
+"avec": "Sam Neill, Laura Dern, Jeff Goldblum",
+"synopsis": "Ne pas réveiller le chat qui dort... C'est ce que le milliardaire John Hammond aurait dû se rappeler avant de se lancer dans le \"clonage\" de dinosaures. C'est à partir d'une goutte de sang absorbée par un moustique fossilisé que John Hammond et son équipe ont réussi à faire renaître une dizaine d'espèces de dinosaures. Il s'apprête maintenant avec la complicité du docteur Alan Grant, paléontologue de renom, et de son amie Ellie, à ouvrir le plus grand parc à thème du monde. Mais c'était sans compter la cupidité et la malveillance de l'informaticien Dennis Nedry, et éventuellement des dinosaures, seuls maîtres sur l'île...",
+"nationalite": "U.S.A.",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=19461560&cfilm=8488.html",
 "videos": 2,
 "date": "2026-12-27"
 }
