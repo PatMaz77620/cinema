@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du dimanche 27 décembre au mardi 29 décembre 2026",
-"maj":"dimanche 27 décembre 2026 à 06h41",
+"maj":"dimanche 27 décembre 2026 à 12h49",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim → mar : 10h20, 13h50",
+"dim 13h50 · lun 10h20, 13h50 · mar 10h20, 13h50",
 {
 "2026-12-27":[
-"10h20",
 "13h50"
 ],
 "2026-12-28":[
@@ -140,11 +139,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h30 · mar 10h35",
+"mar 10h35",
 {
-"2026-12-27":[
-"10h30"
-],
 "2026-12-29":[
 "10h35"
 ]
@@ -224,10 +220,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h40, 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
+"dim 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
 {
 "2026-12-27":[
-"10h40",
 "13h30",
 "16h",
 "21h20"
@@ -972,10 +967,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim → mar : 10h30, 13h20, 16h45, 20h30",
+"dim 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
 {
 "2026-12-27":[
-"10h30",
 "13h20",
 "16h45",
 "20h30"
@@ -1095,10 +1089,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim → mar : 11h, 13h20",
+"dim 13h20 · lun 11h, 13h20 · mar 11h, 13h20",
 {
 "2026-12-27":[
-"11h",
 "13h20"
 ],
 "2026-12-28":[
@@ -1171,11 +1164,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim → mar : 10h45",
+"lun → mar : 10h45",
 {
-"2026-12-27":[
-"10h45"
-],
 "2026-12-28":[
 "10h45"
 ],
@@ -1223,11 +1213,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim → mar : 10h40",
+"lun → mar : 10h40",
 {
-"2026-12-27":[
-"10h40"
-],
 "2026-12-28":[
 "10h40"
 ],
@@ -1239,11 +1226,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim → mar : 11h",
+"lun → mar : 11h",
 {
-"2026-12-27":[
-"11h"
-],
 "2026-12-28":[
 "11h"
 ],
@@ -1288,10 +1272,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 10h50, 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"dim 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
 {
 "2026-12-27":[
-"10h50",
 "13h40",
 "16h15",
 "18h45"
