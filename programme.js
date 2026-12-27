@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du samedi 26 décembre au mardi 29 décembre 2026",
-"maj":"samedi 26 décembre 2026 à 18h40",
+"semaine":"Du dimanche 27 décembre au mardi 29 décembre 2026",
+"maj":"dimanche 27 décembre 2026 à 06h41",
 "note":"",
 "films":[
 [
@@ -35,11 +35,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 20h40 · dim 17h10, 20h40 · lun 17h10, 20h40 · mar 17h10, 20h40",
+"dim → mar : 17h10, 20h40",
 {
-"2026-12-26":[
-"20h40"
-],
 "2026-12-27":[
 "17h10",
 "20h40"
@@ -76,11 +73,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VO",
-"sam → mar : 19h50",
+"dim → mar : 19h50",
 {
-"2026-12-26":[
-"19h50"
-],
 "2026-12-27":[
 "19h50"
 ],
@@ -95,13 +89,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 15h, 18h, 20h45 · dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
+"dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
 {
-"2026-12-26":[
-"15h",
-"18h",
-"20h45"
-],
 "2026-12-27":[
 "14h30",
 "18h"
@@ -164,12 +153,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 18h30, 21h20 · dim 15h50, 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
+"dim 15h50, 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
 {
-"2026-12-26":[
-"18h30",
-"21h20"
-],
 "2026-12-27":[
 "15h50",
 "18h30",
@@ -191,12 +176,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 21h10 · dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
+"dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
 {
-"2026-12-26":[
-"14h",
-"21h10"
-],
 "2026-12-27":[
 "16h",
 "18h",
@@ -216,11 +197,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"sam 18h30 · lun 21h",
+"lun 21h",
 {
-"2026-12-26":[
-"18h30"
-],
 "2026-12-28":[
 "21h"
 ]
@@ -246,11 +224,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 21h05 · dim 10h40, 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
+"dim 10h40, 13h30, 16h, 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
 {
-"2026-12-26":[
-"21h05"
-],
 "2026-12-27":[
 "10h40",
 "13h30",
@@ -283,12 +258,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 18h, 20h40 · dim 15h25, 18h, 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
+"dim → mar : 15h25, 18h, 20h40",
 {
-"2026-12-26":[
-"18h",
-"20h40"
-],
 "2026-12-27":[
 "15h25",
 "18h",
@@ -309,13 +280,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 18h10, 21h10 · dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
+"dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
 {
-"2026-12-26":[
-"14h",
-"18h10",
-"21h10"
-],
 "2026-12-27":[
 "11h",
 "14h30",
@@ -367,11 +333,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 21h10 · dim 13h20, 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
+"dim 13h20, 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
 {
-"2026-12-26":[
-"21h10"
-],
 "2026-12-27":[
 "13h20",
 "21h10"
@@ -389,13 +352,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 18h, 20h50 · dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
+"dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
 {
-"2026-12-26":[
-"14h",
-"18h",
-"20h50"
-],
 "2026-12-27":[
 "11h",
 "15h",
@@ -433,11 +391,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 19h10 · dim 13h30, 19h10 · lun 13h30, 19h10 · mar 13h30, 19h10",
+"dim → mar : 13h30, 19h10",
 {
-"2026-12-26":[
-"19h10"
-],
 "2026-12-27":[
 "13h30",
 "19h10"
@@ -455,11 +410,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 20h30 · dim 10h45 · lun 17h10 · mar 15h",
+"dim 10h45 · lun 17h10 · mar 15h",
 {
-"2026-12-26":[
-"20h30"
-],
 "2026-12-27":[
 "10h45"
 ],
@@ -474,11 +426,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"sam 17h20 · dim 20h · lun 14h · mar 20h30",
+"dim 20h · lun 14h · mar 20h30",
 {
-"2026-12-26":[
-"17h20"
-],
 "2026-12-27":[
 "20h"
 ],
@@ -531,33 +480,6 @@ window.PROGRAMME = {
 "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…"
 ],
 [
-"Classe Libre",
-"Documentaire",
-"1h33",
-"https://images.monnaie-services.com/movie_poster/120/FRJORVM/0YGG97N5.webp",
-"1000028361",
-[
-[
-"erm",
-"VF",
-"sam 17h50",
-{
-"2026-12-26":[
-"17h50"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=He4hhKvuTT0",
-"Bande-annonce",
-3.5,
-24,
-"Ambroise Sabbagh",
-"Romane de Stabenrath, Loïc Azorin, Eva-Jade Cisternino",
-"Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs."
-],
-[
 "Claude",
 "Comédie, Familial",
 "1h30",
@@ -567,11 +489,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 21h · dim 14h · lun 20h50 · mar 21h",
+"dim 14h · lun 20h50 · mar 21h",
 {
-"2026-12-26":[
-"21h"
-],
 "2026-12-27":[
 "14h"
 ],
@@ -630,11 +549,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam → mar : 18h10",
+"dim → mar : 18h10",
 {
-"2026-12-26":[
-"18h10"
-],
 "2026-12-27":[
 "18h10"
 ],
@@ -666,11 +582,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 20h45 · dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
+"dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
 {
-"2026-12-26":[
-"20h45"
-],
 "2026-12-27":[
 "10h45",
 "18h30"
@@ -722,8 +635,8 @@ window.PROGRAMME = {
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
 "Bande-annonce VOSTFR",
-3.8,
-277,
+3.9,
+311,
 "Clio Barnard",
 "Anthony Boyle, Joe Cole, Jay Lycurgo",
 "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
@@ -768,11 +681,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 19h40 · dim 16h10, 19h40 · lun 13h30 · mar 13h30",
+"dim 16h10, 19h40 · lun 13h30 · mar 13h30",
 {
-"2026-12-26":[
-"19h40"
-],
 "2026-12-27":[
 "16h10",
 "19h40"
@@ -789,8 +699,8 @@ window.PROGRAMME = {
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
 "Bande-annonce VOSTFR",
-3.7,
-19,
+3.8,
+39,
 "Kai Stänicke",
 "Paul Boche, Emilia Schüle, Julika Jenkins",
 "Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
@@ -919,8 +829,8 @@ window.PROGRAMME = {
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
 "Bande-annonce VOSTFR",
-3.3,
-9,
+3.4,
+53,
 "Jay Duplass",
 "Michael Strassner, Liz Larsen, Olivia Luccardi",
 "Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
@@ -935,11 +845,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 19h50 · dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
+"dim 16h, 19h50 · lun 13h50 · mar 13h50, 19h50",
 {
-"2026-12-26":[
-"19h50"
-],
 "2026-12-27":[
 "16h",
 "19h50"
@@ -957,8 +864,8 @@ window.PROGRAMME = {
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
 "Bande-annonce VOSTFR",
-3.2,
-13,
+3.4,
+26,
 "Sophie Heldman",
 "Flora Nicholson, Clare Dunne, Mia Tharia",
 "Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
@@ -1003,11 +910,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam 19h10 · dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
+"dim 16h, 19h10 · lun 19h10 · mar 16h20, 19h10",
 {
-"2026-12-26":[
-"19h10"
-],
 "2026-12-27":[
 "16h",
 "19h10"
@@ -1025,8 +929,8 @@ window.PROGRAMME = {
 1,
 "https://www.allocine.fr/videos/fichefilm-294374/toutes/",
 "Bandes-annonces (Allociné)",
-3.3,
-7,
+3.4,
+26,
 "Anthony Chen",
 "Yann Yann Yeo, Koh Jia Ler, Andi Lim",
 "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
@@ -1041,11 +945,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 21h10 · dim 20h30",
+"dim 20h30",
 {
-"2026-12-26":[
-"21h10"
-],
 "2026-12-27":[
 "20h30"
 ]
@@ -1071,11 +972,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 20h30 · dim 10h30, 13h20, 16h45, 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"dim → mar : 10h30, 13h20, 16h45, 20h30",
 {
-"2026-12-26":[
-"20h30"
-],
 "2026-12-27":[
 "10h30",
 "13h20",
@@ -1099,11 +997,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam → mar : 20h50",
+"dim → mar : 20h50",
 {
-"2026-12-26":[
-"20h50"
-],
 "2026-12-27":[
 "20h50"
 ],
@@ -1118,11 +1013,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 20h10 · dim 13h30, 16h45, 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
+"dim → mar : 13h30, 16h45, 20h10",
 {
-"2026-12-26":[
-"20h10"
-],
 "2026-12-27":[
 "13h30",
 "16h45",
@@ -1143,14 +1035,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h20, 16h, 18h, 21h · dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
+"dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
 {
-"2026-12-26":[
-"14h20",
-"16h",
-"18h",
-"21h"
-],
 "2026-12-27":[
 "10h45",
 "14h20",
@@ -1190,11 +1076,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 18h45 · dim 16h20, 18h45 · lun 16h20, 18h45 · mar 16h20, 18h45",
+"dim → mar : 16h20, 18h45",
 {
-"2026-12-26":[
-"18h45"
-],
 "2026-12-27":[
 "16h20",
 "18h45"
@@ -1231,13 +1114,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 16h40, 19h · dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
+"dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
 {
-"2026-12-26":[
-"14h",
-"16h40",
-"19h"
-],
 "2026-12-27":[
 "11h10",
 "14h30",
@@ -1274,11 +1152,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 18h40 · dim 13h30, 18h40 · lun 13h30, 18h40 · mar 13h30, 18h40",
+"dim → mar : 13h30, 18h40",
 {
-"2026-12-26":[
-"18h40"
-],
 "2026-12-27":[
 "13h30",
 "18h40"
@@ -1312,12 +1187,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h10, 16h20 · dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
+"dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
 {
-"2026-12-26":[
-"14h10",
-"16h20"
-],
 "2026-12-27":[
 "14h",
 "16h10"
@@ -1384,11 +1255,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 18h30 · dim 11h · lun 14h · mar 11h",
+"dim 11h · lun 14h · mar 11h",
 {
-"2026-12-26":[
-"18h30"
-],
 "2026-12-27":[
 "11h"
 ],
@@ -1420,11 +1288,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 18h50 · dim 10h50, 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"dim 10h50, 13h40, 16h15, 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
 {
-"2026-12-26":[
-"18h50"
-],
 "2026-12-27":[
 "10h50",
 "13h40",
@@ -1448,13 +1313,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h, 16h, 18h30 · dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
+"dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
 {
-"2026-12-26":[
-"14h",
-"16h",
-"18h30"
-],
 "2026-12-27":[
 "11h10",
 "14h",
@@ -1508,11 +1368,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 16h30 · lun 16h40 · mar 11h10",
+"lun 16h40 · mar 11h10",
 {
-"2026-12-26":[
-"16h30"
-],
 "2026-12-28":[
 "16h40"
 ],
@@ -1559,7 +1416,7 @@ window.PROGRAMME = {
 "https://www.youtube.com/watch?v=ESeCaB0FtT0",
 "Bande-annonce",
 3.8,
-107,
+127,
 "Sébastien Laudenbach",
 "Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
 "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
@@ -1601,11 +1458,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 16h30 · dim 11h10 · lun 16h30 · mar 16h30",
+"dim 11h10 · lun 16h30 · mar 16h30",
 {
-"2026-12-26":[
-"16h30"
-],
 "2026-12-27":[
 "11h10"
 ],
@@ -1637,11 +1491,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 20h · dim 15h50, 20h · lun 13h40, 20h · mar 20h",
+"dim 15h50, 20h · lun 13h40, 20h · mar 20h",
 {
-"2026-12-26":[
-"20h"
-],
 "2026-12-27":[
 "15h50",
 "20h"
@@ -1659,8 +1510,8 @@ window.PROGRAMME = {
 2,
 "https://www.youtube.com/watch?v=PD4v3SBZbSQ",
 "Bande-annonce",
-3.1,
-71,
+2.7,
+110,
 "Bertrand Mandico",
 "Marion Cotillard, Noémie Merlant, Martina La Manna",
 "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
@@ -1675,11 +1526,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"sam 14h20 · dim 14h30 · lun 20h20 · mar 18h20",
+"dim 14h30 · lun 20h20 · mar 18h20",
 {
-"2026-12-26":[
-"14h20"
-],
 "2026-12-27":[
 "14h30"
 ],
@@ -2100,7 +1948,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.9,
-1932,
+1941,
 "Rodrigo Sorogoyen",
 "Javier Bardem, Victoria Luengo, Raúl Arévalo",
 "Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
@@ -2121,7 +1969,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.6,
-1829,
+1833,
 "Gus Van Sant",
 "Bill Skarsgård, Dacre Montgomery, Colman Domingo",
 "Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
@@ -2185,7 +2033,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.3,
-2445,
+2515,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
@@ -2248,7 +2096,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-1287,
+1291,
 "Harry Lighton",
 "Harry Melling, Alexander Skarsgård, Douglas Hodge",
 "Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
@@ -2290,7 +2138,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 4.1,
-135,
+142,
 "Pegah Ahangarani",
 "Pegah Ahangarani, Manijeh Hekmat",
 "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
@@ -2333,7 +2181,7 @@ null,
 "Bande-annonce",
 0,
 4.1,
-2033,
+2042,
 "Ryūsuke Hamaguchi",
 "Virginie Efira, Tao Okamoto, Kodai Kurosaki",
 "Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
@@ -2397,7 +2245,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.4,
-770,
+772,
 "Carla Simón",
 "Llúcia Garcia, Mitch, Tristán Ulloa",
 "Afin d’obtenir un document d’état civil pour ses études supérieures, Marina, adoptée depuis l’enfance, doit renouer avec une partie de sa véritable famille. Guidée par le journal intime de sa mère qui ne l’a jamais quittée, elle se rend sur la côte atlantique et rencontre tout un pan de sa famille paternelle qu’elle ne connait pas. L’arrivée de Marina va faire ressurgir le passé. En ravivant le souvenir de ses parents, elle va découvrir les secrets de cette famille, les non-dits et les hontes…"
@@ -2419,7 +2267,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-4460,
+4470,
 "Pierre Salvadori",
 "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
 "Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
@@ -2462,7 +2310,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-3659,
+3679,
 "Emmanuel Marre",
 "Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
 "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
@@ -2484,7 +2332,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-1711,
+1717,
 "Andreï Zviaguintsev",
 "Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
 "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."

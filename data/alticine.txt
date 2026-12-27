@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-SAM.
-26
 DIM.
 27
 LUN.
@@ -342,9 +340,9 @@ Réalisation :John Rice
 Casting :Jason Sudeikis, Josh Gad, Rachel Bloom
 Aujourd’hui
 ?
+11:10
 14:00
 16:00
-18:30
 I Play Rocky
 •
 2h 8min
@@ -355,10 +353,9 @@ Réalisation :Peter Farrelly
 Casting :Anthony Ippolito, AnnaSophia Robb, P.J. Byrne
 Aujourd’hui
 ?
-14:00
-21:10
-?
-18:30
+16:00
+18:00
+20:30
 Jumanji : Bienvenue dans notre monde
 •
 2h 1min
@@ -369,10 +366,11 @@ Réalisation :Jake Kasdan
 Casting :Dwayne Johnson, Jack Black, Karen Gillan
 Aujourd’hui
 ?
-14:00
-18:10
-PRESQUE COMPLET
-21:10
+11:00
+14:30
+20:30
+?
+17:10
 Avengers: Doomsday
 •
 2h 31min
@@ -382,11 +380,11 @@ Réalisation :Joe Russo, Anthony Russo
 Casting :Robert Downey Jr., Chris Evans, Chris Hemsworth
 Aujourd’hui
 ?
+10:45
 14:20
-18:00
-21:00
+17:30
 ?
-16:00
+20:00
 Dune : Troisième partie
 •
 2h 31min
@@ -396,9 +394,10 @@ Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
 Aujourd’hui
 ?
-15:00
+14:30
 18:00
-20:45
+?
+20:10
 La Bola Negra
 Tous publics avec avertissement
 •
@@ -410,9 +409,9 @@ Réalisation :Javier Calvo, Javier Ambrossi
 Casting :Guitarricadelafuente, Miguel Bernardeau, Carlos González
 Aujourd’hui
 ?
-20:30
+10:45
 ?
-17:20
+20:00
 Léo, le chant des océans
 •
 1h 31min
@@ -422,7 +421,7 @@ Réalisation :Reza Memari
 Casting :Flemming Stein, Philipp Reinheimer, Arthur Dubois
 Aujourd’hui
 ?
-16:30
+11:10
 Changer l'eau des fleurs
 •
 2h 18min
@@ -432,9 +431,9 @@ Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
 Aujourd’hui
 ?
-14:00
-18:00
-20:50
+11:00
+15:00
+17:20
 Le Chat chapeauté
 •
 1h 47min
@@ -444,7 +443,7 @@ Réalisation :Alessandro Carloni, Erica Rivinoja
 Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
 Aujourd’hui
 ?
-18:30
+11:00
 Wildwood : La Prophétie de la forêt
 •
 2h 12min
@@ -454,7 +453,7 @@ Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
 Aujourd’hui
 ?
-14:20
+14:30
 Astérix - Le Royaume de Nubie
 •
 1h 26min
@@ -464,9 +463,9 @@ Réalisation :Alexandre Heboyan
 Casting :Christian Clavier, François-Xavier Demaison, Eye Haïdara
 Aujourd’hui
 ?
-14:00
-16:40
-19:00
+11:10
+14:30
+16:30
 Claude
 •
 1h 30min
@@ -476,7 +475,7 @@ Réalisation :Clément Michel
 Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
 Aujourd’hui
 ?
-21:00
+14:00
 Violent Night 2
 Interdit -12 ans
 •
@@ -487,7 +486,7 @@ Réalisation :Tommy Wirkola
 Casting :David Harbour, Kristen Bell, Jared Harris
 Aujourd’hui
 ?
-21:10
+20:30
 Billie, à la croisée des mondes
 •
 1h 46min
@@ -497,17 +496,38 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
-14:10
-16:20
-Le Noël d'Ernest et Célestine
+14:00
+16:10
+Mon beau-père, ma belle-fille et moi
 •
-1h 11min
+1h 46min
 •
-Animation, Famille, Aventure, Comédie
-Réalisation :Aurélie Raphaël
+Comédie
+Réalisation :John Hamburg
+Casting :Robert De Niro, Ben Stiller, Ariana Grande
 Aujourd’hui
 ?
-16:30
+18:20
+Un bon petit soldat
+•
+1h 42min
+•
+Drame
+Réalisation :Stéphane Brizé
+Casting :Alba Rohrwacher, Vincent Lindon, Sharif Andoura
+Aujourd’hui
+?
+17:30
+Camembert
+•
+1h 31min
+•
+Comédie
+Réalisation :Matthieu Rumani, Nicolas Slomka
+Casting :Kristin Scott Thomas, Alex Lutz, Pascale Arbillot
+Aujourd’hui
+?
+18:30
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -518,9 +538,21 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-20:45
+10:45
+18:30
+Jupiter
+•
+1h 27min
+•
+Thriller, Drame
+Réalisation :Alexandre Smia
+Casting :Denis Ménochet, André Dussollier, Reda Kateb
+Aujourd’hui
+?
+20:30
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
 Charte Cookies
+Préférences cookies
 © 2026 AlTiCiné Montargis
