@@ -994,8 +994,8 @@
 "date": "2026-12-26"
 },
 "1000055612": {
-"note": 3.9,
-"nb": 21,
+"note": 4.0,
+"nb": 22,
 "de": "Destin Daniel Cretton",
 "avec": "Tom Holland, Zendaya, Sadie Sink",
 "nationalite": "U.S.A.",
@@ -1781,5 +1781,12 @@
 "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=19461560&cfilm=8488.html",
 "videos": 2,
 "date": "2026-12-27"
+},
+"296675": {
+"note": null,
+"nb": null,
+"nationalite": "",
+"videos": 2,
+"date": "2026-12-28"
 }
 }

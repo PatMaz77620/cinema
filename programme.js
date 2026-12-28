@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 28 décembre au mardi 29 décembre 2026",
-"maj":"lundi 28 décembre 2026 à 13h40",
+"maj":"lundi 28 décembre 2026 à 15h18",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h50 · mar 10h20, 13h50",
+"mar 10h20, 13h50",
 {
-"2026-12-28":[
-"13h50"
-],
 "2026-12-29":[
 "10h20",
 "13h50"
@@ -45,10 +42,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun → mar : 13h15, 16h30",
+"lun 16h30 · mar 13h15, 16h30",
 {
 "2026-12-28":[
-"13h15",
 "16h30"
 ],
 "2026-12-29":[
@@ -127,10 +123,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
+"lun 18h30, 21h15 · mar 15h50, 18h30, 21h15",
 {
 "2026-12-28":[
-"13h30",
 "18h30",
 "21h15"
 ],
@@ -187,10 +182,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
+"lun 16h · mar 10h40, 13h30, 16h, 21h20",
 {
 "2026-12-28":[
-"13h30",
 "16h"
 ],
 "2026-12-29":[
@@ -265,11 +259,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun → mar : 13h40",
+"mar 13h40",
 {
-"2026-12-28":[
-"13h40"
-],
 "2026-12-29":[
 "13h40"
 ]
@@ -327,10 +318,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 13h30, 19h10",
+"lun 19h10 · mar 13h30, 19h10",
 {
 "2026-12-28":[
-"13h30",
 "19h10"
 ],
 "2026-12-29":[
@@ -588,11 +578,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 13h30",
+"mar 13h30",
 {
-"2026-12-28":[
-"13h30"
-],
 "2026-12-29":[
 "13h30"
 ]
@@ -739,11 +726,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 13h50 · mar 13h50, 19h50",
+"mar 13h50, 19h50",
 {
-"2026-12-28":[
-"13h50"
-],
 "2026-12-29":[
 "13h50",
 "19h50"
@@ -828,10 +812,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"lun 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
 {
 "2026-12-28":[
-"13h20",
 "16h45",
 "20h30"
 ],
@@ -859,10 +842,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun → mar : 13h30, 16h45, 20h10",
+"lun 16h45, 20h10 · mar 13h30, 16h45, 20h10",
 {
 "2026-12-28":[
-"13h30",
 "16h45",
 "20h10"
 ],
@@ -926,11 +908,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 13h20 · mar 11h, 13h20",
+"mar 11h, 13h20",
 {
-"2026-12-28":[
-"13h20"
-],
 "2026-12-29":[
 "11h",
 "13h20"
@@ -973,10 +952,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun → mar : 13h30, 18h40",
+"lun 18h40 · mar 13h30, 18h40",
 {
 "2026-12-28":[
-"13h30",
 "18h40"
 ],
 "2026-12-29":[
@@ -1080,10 +1058,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"lun 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
 {
 "2026-12-28":[
-"13h40",
 "16h15",
 "18h50"
 ],
@@ -1262,10 +1239,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 13h40, 20h · mar 20h",
+"lun → mar : 20h",
 {
 "2026-12-28":[
-"13h40",
 "20h"
 ],
 "2026-12-29":[
@@ -1653,6 +1629,27 @@ null,
 "Louis Clichy",
 "Gary Clichy, Rod Paradot, Brune Moulin",
 "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche... et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible."
+],
+[
+"CONFERENCE ALTAIR LISBONNE",
+"",
+"2h00",
+"",
+"",
+[
+"erm"
+],
+"2027-01-11",
+"14h",
+0,
+"https://www.youtube.com/results?search_query=CONFERENCE+ALTAIR+LISBONNE+bande+annonce",
+"Bande-annonce",
+1,
+null,
+null,
+"Olivier Berthelot",
+"",
+""
 ],
 [
 "Les Chaillées de l'enfer",
