@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du dimanche 27 décembre au mardi 29 décembre 2026",
-"maj":"dimanche 27 décembre 2026 à 19h03",
+"semaine":"Du lundi 28 décembre au mardi 29 décembre 2026",
+"maj":"lundi 28 décembre 2026 à 06h40",
 "note":"",
 "films":[
 [
@@ -31,11 +31,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 20h40 · lun 17h10, 20h40 · mar 17h10, 20h40",
+"lun → mar : 17h10, 20h40",
 {
-"2026-12-27":[
-"20h40"
-],
 "2026-12-28":[
 "17h10",
 "20h40"
@@ -64,11 +61,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VO",
-"dim → mar : 19h50",
+"lun → mar : 19h50",
 {
-"2026-12-27":[
-"19h50"
-],
 "2026-12-28":[
 "19h50"
 ],
@@ -80,12 +74,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h30, 18h · lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
+"lun 15h, 18h, 20h45 · mar 10h50, 14h30, 20h45",
 {
-"2026-12-27":[
-"14h30",
-"18h"
-],
 "2026-12-28":[
 "15h",
 "18h",
@@ -101,11 +91,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"dim 20h10 · mar 17h45",
+"mar 17h45",
 {
-"2026-12-27":[
-"20h10"
-],
 "2026-12-29":[
 "17h45"
 ]
@@ -141,12 +128,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim 18h30, 21h15 · lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
+"lun 10h40, 13h30, 18h30, 21h15 · mar 15h50, 18h30, 21h15",
 {
-"2026-12-27":[
-"18h30",
-"21h15"
-],
 "2026-12-28":[
 "10h40",
 "13h30",
@@ -163,13 +146,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 16h, 18h, 20h30 · lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
+"lun 14h, 18h20 · mar 10h50, 18h10, 20h50",
 {
-"2026-12-27":[
-"16h",
-"18h",
-"20h30"
-],
 "2026-12-28":[
 "14h",
 "18h20"
@@ -211,11 +189,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 21h20 · lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
+"lun 10h40, 13h30, 16h · mar 10h40, 13h30, 16h, 21h20",
 {
-"2026-12-27":[
-"21h20"
-],
 "2026-12-28":[
 "10h40",
 "13h30",
@@ -242,11 +217,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 20h40 · lun 15h25, 18h, 20h40 · mar 15h25, 18h, 20h40",
+"lun → mar : 15h25, 18h, 20h40",
 {
-"2026-12-27":[
-"20h40"
-],
 "2026-12-28":[
 "15h25",
 "18h",
@@ -262,14 +234,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h, 14h30, 17h10, 20h30 · lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
+"lun 14h, 18h30, 21h · mar 16h, 18h30, 21h",
 {
-"2026-12-27":[
-"11h",
-"14h30",
-"17h10",
-"20h30"
-],
 "2026-12-28":[
 "14h",
 "18h30",
@@ -315,11 +281,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 21h10 · lun 15h50, 21h10 · mar 13h20, 21h10",
+"lun 15h50, 21h10 · mar 13h20, 21h10",
 {
-"2026-12-27":[
-"21h10"
-],
 "2026-12-28":[
 "15h50",
 "21h10"
@@ -333,13 +296,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h, 15h, 17h20 · lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
+"lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
 {
-"2026-12-27":[
-"11h",
-"15h",
-"17h20"
-],
 "2026-12-28":[
 "14h",
 "18h10",
@@ -372,11 +330,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 19h10 · lun 13h30, 19h10 · mar 13h30, 19h10",
+"lun → mar : 13h30, 19h10",
 {
-"2026-12-27":[
-"19h10"
-],
 "2026-12-28":[
 "13h30",
 "19h10"
@@ -390,11 +345,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h45 · lun 17h10 · mar 15h",
+"lun 17h10 · mar 15h",
 {
-"2026-12-27":[
-"10h45"
-],
 "2026-12-28":[
 "17h10"
 ],
@@ -406,11 +358,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"dim 20h · lun 14h · mar 20h30",
+"lun 14h · mar 20h30",
 {
-"2026-12-27":[
-"20h"
-],
 "2026-12-28":[
 "14h"
 ],
@@ -439,11 +388,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 18h30 · mar 20h40",
+"mar 20h40",
 {
-"2026-12-27":[
-"18h30"
-],
 "2026-12-29":[
 "20h40"
 ]
@@ -469,11 +415,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h · lun 20h50 · mar 21h",
+"lun 20h50 · mar 21h",
 {
-"2026-12-27":[
-"14h"
-],
 "2026-12-28":[
 "20h50"
 ],
@@ -529,11 +472,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim → mar : 18h10",
+"lun → mar : 18h10",
 {
-"2026-12-27":[
-"18h10"
-],
 "2026-12-28":[
 "18h10"
 ],
@@ -562,12 +502,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h45, 18h30 · lun 16h40, 20h · mar 15h, 20h30",
+"lun 16h40, 20h · mar 15h, 20h30",
 {
-"2026-12-27":[
-"10h45",
-"18h30"
-],
 "2026-12-28":[
 "16h40",
 "20h"
@@ -628,11 +564,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 20h30 · mar 11h10",
+"mar 11h10",
 {
-"2026-12-27":[
-"20h30"
-],
 "2026-12-29":[
 "11h10"
 ]
@@ -658,11 +591,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 19h40 · lun 13h30 · mar 13h30",
+"lun → mar : 13h30",
 {
-"2026-12-27":[
-"19h40"
-],
 "2026-12-28":[
 "13h30"
 ],
@@ -722,11 +652,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 18h20 · lun 20h50 · mar 14h",
+"lun 20h50 · mar 14h",
 {
-"2026-12-27":[
-"18h20"
-],
 "2026-12-28":[
 "20h50"
 ],
@@ -815,11 +742,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 19h50 · lun 13h50 · mar 13h50, 19h50",
+"lun 13h50 · mar 13h50, 19h50",
 {
-"2026-12-27":[
-"19h50"
-],
 "2026-12-28":[
 "13h50"
 ],
@@ -849,11 +773,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 17h30 · mar 18h10",
+"mar 18h10",
 {
-"2026-12-27":[
-"17h30"
-],
 "2026-12-29":[
 "18h10"
 ]
@@ -879,11 +800,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"dim 19h10 · lun 19h10 · mar 16h20, 19h10",
+"lun 19h10 · mar 16h20, 19h10",
 {
-"2026-12-27":[
-"19h10"
-],
 "2026-12-28":[
 "19h10"
 ],
@@ -904,33 +822,6 @@ window.PROGRAMME = {
 "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
 ],
 [
-"Violent Night 2",
-"Action, Comédie",
-"1h50",
-"https://all.web.img.acsta.net/img/5c/71/5c713bfabf643dd093071a507cb30c5a.jpg",
-"312651",
-[
-[
-"alt",
-"VF",
-"dim 20h30",
-{
-"2026-12-27":[
-"20h30"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20641795&cfilm=312651.html",
-"Bande-annonce VOSTFR",
-3.2,
-235,
-"Tommy Wirkola",
-"David Harbour, Kristen Bell, Jared Harris",
-"Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
-],
-[
 "Avengers : Doomsday",
 "Action, Aventure, Science-Fiction",
 "2h30",
@@ -940,11 +831,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 20h30 · lun 10h30, 13h20, 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"lun → mar : 10h30, 13h20, 16h45, 20h30",
 {
-"2026-12-27":[
-"20h30"
-],
 "2026-12-28":[
 "10h30",
 "13h20",
@@ -962,11 +850,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"dim → mar : 20h50",
+"lun → mar : 20h50",
 {
-"2026-12-27":[
-"20h50"
-],
 "2026-12-28":[
 "20h50"
 ],
@@ -978,11 +863,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"dim 20h10 · lun 13h30, 16h45, 20h10 · mar 13h30, 16h45, 20h10",
+"lun → mar : 13h30, 16h45, 20h10",
 {
-"2026-12-27":[
-"20h10"
-],
 "2026-12-28":[
 "13h30",
 "16h45",
@@ -998,14 +880,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 10h45, 14h20, 17h30, 20h · lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
+"lun 14h20, 17h30, 20h30 · mar 10h45, 14h20, 17h30, 20h45",
 {
-"2026-12-27":[
-"10h45",
-"14h20",
-"17h30",
-"20h"
-],
 "2026-12-28":[
 "14h20",
 "17h30",
@@ -1039,11 +915,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 18h45 · lun 16h20, 18h45 · mar 16h20, 18h45",
+"lun → mar : 16h20, 18h45",
 {
-"2026-12-27":[
-"18h45"
-],
 "2026-12-28":[
 "16h20",
 "18h45"
@@ -1072,13 +945,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h10, 14h30, 16h30 · lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
+"lun 14h30, 16h30 · mar 11h10, 14h, 16h20",
 {
-"2026-12-27":[
-"11h10",
-"14h30",
-"16h30"
-],
 "2026-12-28":[
 "14h30",
 "16h30"
@@ -1110,11 +978,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 18h40 · lun 13h30, 18h40 · mar 13h30, 18h40",
+"lun → mar : 13h30, 18h40",
 {
-"2026-12-27":[
-"18h40"
-],
 "2026-12-28":[
 "13h30",
 "18h40"
@@ -1141,12 +1006,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h, 16h10 · lun 16h20, 18h30 · mar 14h, 16h10",
+"lun 16h20, 18h30 · mar 14h, 16h10",
 {
-"2026-12-27":[
-"14h",
-"16h10"
-],
 "2026-12-28":[
 "16h20",
 "18h30"
@@ -1203,11 +1064,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h · lun 14h · mar 11h",
+"lun 14h · mar 11h",
 {
-"2026-12-27":[
-"11h"
-],
 "2026-12-28":[
 "14h"
 ],
@@ -1236,11 +1094,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"dim 18h45 · lun 10h50, 13h40, 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"lun → mar : 10h50, 13h40, 16h15, 18h50",
 {
-"2026-12-27":[
-"18h45"
-],
 "2026-12-28":[
 "10h50",
 "13h40",
@@ -1258,13 +1113,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h10, 14h, 16h · lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
+"lun 14h10, 16h10, 18h30 · mar 11h, 14h, 18h30",
 {
-"2026-12-27":[
-"11h10",
-"14h",
-"16h"
-],
 "2026-12-28":[
 "14h10",
 "16h10",
@@ -1397,11 +1247,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 11h10 · lun 16h30 · mar 16h30",
+"lun → mar : 16h30",
 {
-"2026-12-27":[
-"11h10"
-],
 "2026-12-28":[
 "16h30"
 ],
@@ -1430,11 +1277,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"dim 20h · lun 13h40, 20h · mar 20h",
+"lun 13h40, 20h · mar 20h",
 {
-"2026-12-27":[
-"20h"
-],
 "2026-12-28":[
 "13h40",
 "20h"
@@ -1464,11 +1308,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"dim 14h30 · lun 20h20 · mar 18h20",
+"lun 20h20 · mar 18h20",
 {
-"2026-12-27":[
-"14h30"
-],
 "2026-12-28":[
 "20h20"
 ],
@@ -1678,6 +1519,27 @@ null,
 "Kohei Kadowaki",
 "Ryota Bando, Amane Okayama, Reika Ohzeki",
 "Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relation bascule, jusqu’à un incident qui les sépare brutalement. Sur plus de vingt-cinq ans, le récit délicat et poignant d’une amitié dont l’écho traverse les années."
+],
+[
+"Violent Night 2",
+"Action, Comédie, Thriller",
+"1h50",
+"https://all.web.img.acsta.net/img/5c/71/5c713bfabf643dd093071a507cb30c5a.jpg",
+"312651",
+[
+"par"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20641795&cfilm=312651.html",
+"Bande-annonce VOSTFR",
+0,
+3.2,
+235,
+"Tommy Wirkola",
+"David Harbour, Kristen Bell, Jared Harris",
+"Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola.En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell.Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA)."
 ],
 [
 "You Can See Everything",
@@ -2334,7 +2196,7 @@ null,
 "Bande-annonce",
 1,
 4.8,
-259,
+261,
 "Baptiste Deturche, Corentin Esmieu",
 "Françoise Cadol",
 "Un voyage au cœur des montagnes des Hautes-Alpes, là où le sauvage foisonne et les hivers sont rigoureux, le loup est revenu depuis plusieurs dizaines d’années.Souvent perçus comme des prédateurs menaçants, l’espèce se révèle ici dans son intimité : joueuse, protectrice, vulnérable.Des scènes de vies rares et inédites rythment ce documentaire.Accompagnées d’une musique qui nous transporte, ces images respectueuses et sensibles racontent l’histoire vraie de cette louve et de sa famille.Une plongée immersive dans leur monde secret, un hommage à leur résilience et à leur place fragile dans un écosystème qu’ils partagent avec nous."
