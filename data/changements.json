@@ -1076,5 +1076,39 @@
     "cat": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-28 18:39",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « Les Cœurs affamés » (Ermitage Fontainebleau) — sortie le mercredi 30 décembre",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Werwulf : La Bête Maudite » (AlTiCiné Montargis) — sortie le mercredi 6 janvier",
+    "cat": 2
+   },
+   {
+    "texte": "« L'Âge de glace : le réveil du volcan » (CinéParadis Fontainebleau, Méliès Nemours, AlTiCiné Montargis) : nouvelle date — sortie le dimanche 31 janvier (au lieu du mercredi 3 février)",
+    "cat": 2
+   },
+   {
+    "texte": "« L'Âge de glace : le réveil du volcan » sera aussi projeté au Méliès Nemours — sortie le dimanche 31 janvier",
+    "cat": 2
+   },
+   {
+    "texte": "« L'Âge de glace : le réveil du volcan » sera aussi projeté au CinéParadis Fontainebleau — sortie le dimanche 31 janvier",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « Reste avec moi » (AlTiCiné Montargis) — sortie le mercredi 3 février",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Somnambule » (AlTiCiné Montargis) — sortie le mercredi 3 février",
+    "cat": 0
+   }
+  ]
  }
 ]

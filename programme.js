@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 28 décembre au mardi 29 décembre 2026",
-"maj":"lundi 28 décembre 2026 à 15h18",
+"maj":"lundi 28 décembre 2026 à 18h39",
 "note":"",
 "films":[
 [
@@ -27,10 +27,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun → mar : 17h10, 20h40",
+"lun 20h40 · mar 17h10, 20h40",
 {
 "2026-12-28":[
-"17h10",
 "20h40"
 ],
 "2026-12-29":[
@@ -42,11 +41,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 16h30 · mar 13h15, 16h30",
+"mar 13h15, 16h30",
 {
-"2026-12-28":[
-"16h30"
-],
 "2026-12-29":[
 "13h15",
 "16h30"
@@ -182,11 +178,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 16h · mar 10h40, 13h30, 16h, 21h20",
+"mar 10h40, 13h30, 16h, 21h20",
 {
-"2026-12-28":[
-"16h"
-],
 "2026-12-29":[
 "10h40",
 "13h30",
@@ -208,10 +201,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun → mar : 15h25, 18h, 20h40",
+"lun 18h, 20h40 · mar 15h25, 18h, 20h40",
 {
 "2026-12-28":[
-"15h25",
 "18h",
 "20h40"
 ],
@@ -269,10 +261,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 15h50, 21h10 · mar 13h20, 21h10",
+"lun 21h10 · mar 13h20, 21h10",
 {
 "2026-12-28":[
-"15h50",
 "21h10"
 ],
 "2026-12-29":[
@@ -521,11 +512,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 16h40",
+"mar 16h40",
 {
-"2026-12-28":[
-"16h40"
-],
 "2026-12-29":[
 "16h40"
 ]
@@ -605,10 +593,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 16h40, 19h45 · mar 16h40",
+"lun 19h45 · mar 16h40",
 {
 "2026-12-28":[
-"16h40",
 "19h45"
 ],
 "2026-12-29":[
@@ -696,11 +683,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 16h20",
+"mar 16h20",
 {
-"2026-12-28":[
-"16h20"
-],
 "2026-12-29":[
 "16h20"
 ]
@@ -812,10 +796,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 16h45, 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"lun 20h30 · mar 10h30, 13h20, 16h45, 20h30",
 {
 "2026-12-28":[
-"16h45",
 "20h30"
 ],
 "2026-12-29":[
@@ -842,10 +825,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 16h45, 20h10 · mar 13h30, 16h45, 20h10",
+"lun 20h10 · mar 13h30, 16h45, 20h10",
 {
 "2026-12-28":[
-"16h45",
 "20h10"
 ],
 "2026-12-29":[
@@ -893,10 +875,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun → mar : 16h20, 18h45",
+"lun 18h45 · mar 16h20, 18h45",
 {
 "2026-12-28":[
-"16h20",
 "18h45"
 ],
 "2026-12-29":[
@@ -1058,10 +1039,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 16h15, 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"lun 18h50 · mar 10h50, 13h40, 16h15, 18h50",
 {
 "2026-12-28":[
-"16h15",
 "18h50"
 ],
 "2026-12-29":[
@@ -1109,11 +1089,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 16h30 · mar 14h",
+"mar 14h",
 {
-"2026-12-28":[
-"16h30"
-],
 "2026-12-29":[
 "14h"
 ]
@@ -1152,11 +1129,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun → mar : 16h",
+"mar 16h",
 {
-"2026-12-28":[
-"16h"
-],
 "2026-12-29":[
 "16h"
 ]
@@ -1375,6 +1349,27 @@ null,
 "Arnaud Demuynck, Noé Garcia, Erwann Hette",
 "",
 "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
+],
+[
+"Les Cœurs affamés",
+"Romance, Comédie, Drame",
+"1h43",
+"https://images.monnaie-services.com/movie_poster/120/FRMKHCA/5HJX3HFH.webp",
+"1000026193",
+[
+"erm"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20647958&cfilm=1000026193.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Nanni Moretti",
+"Louis Garrel, Jasmine Trinca, Hippolyte Girardot",
+"En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’arrive pas à oublier cette brève et improbable rencontre.Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.Jusqu’au jour où le destin les réunit à nouveau…"
 ],
 [
 "Les Filles d'Abraham",
@@ -1607,6 +1602,27 @@ null,
 "Danny Boyle",
 "Guy Pearce, Jack O'Connell, Claire Foy",
 "Londres, 1969. Le magnat Rupert Murdoch rachète un tabloïd en perte de vitesse et recrute le jeune rédacteur en chef Larry Lamb pour en faire le quotidien le plus lu du pays.​ Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l’information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère…​"
+],
+[
+"Werwulf : La Bête Maudite",
+"Épouvante-horreur, Historique",
+"2h01",
+"https://all.web.img.acsta.net/img/ce/26/ce26d4103b6ce3af22abfca7d36bb8f5.jpg",
+"1000018715",
+[
+"alt"
+],
+"2027-01-06",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20647363&cfilm=1000018715.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Robert Eggers",
+"Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
+"Le film raconte l’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village."
 ],
 [
 "Le Corset",
@@ -2310,6 +2326,29 @@ null,
 "Dans une Inde fantasmée où un gigantesque éléphant parade devant le somptueux palais du rajah et où une idole dorée succède à une danse des éventails, le ballet raconte les amours contrariées du guerrier Solor avec la bayadère Nikiya, une danseuse sacrée.<br/> <br/>Présentation<br/>Joyau du répertoire de l’Opéra national de Paris, La Bayadère éblouit par ses variations virtuoses, ses ensembles impressionnants et la pureté de son « Acte des Ombres » au cours duquel 32 danseuses en tutus blancs dessinent lentement leurs arabesques, avec une poésie qui tient de la magie.<br/><br/>Ballet en trois actes. <br/><br/>Chorégraphie Rudolf Noureev, d’après Marius Petipa<br/>Musique Ludwig Minkus<br/>Adaptation, arrangement John Lanchberry<br/>Direction Musicale Koen Kessels. Ce programme est un contenu Pathé Live."
 ],
 [
+"L'Âge de glace : le réveil du volcan",
+"Animation, Aventure, Familial, Comédie",
+"1h28",
+"https://images.monnaie-services.com/movie_poster/120/FRGPRW2/CO69TXO4.webp",
+"1000014959",
+[
+"par",
+"mel",
+"alt"
+],
+"2027-01-31",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20647351&cfilm=1000014959.html",
+"Bande-annonce VF",
+0,
+null,
+null,
+"Carlos Saldanha",
+"Gérard Lanvin, Ray Romano, Elie Semoun",
+"Le mammouth Manny, le tigre à dents de sabre Diego, le paresseux Sid, la belette borgne Buck et la mammouth femelle Ellie, sans oublier les chasseurs de noisettes invétérés que sont Scrat et Baby Scrat, ou bien encore les turbulents opossums Crash et Eddie. Jaillissant d’un volcan en pleine éruption, tous se lancent bientôt tête baissée dans une nouvelle aventure déjantée au cours de laquelle, entre dinosaures et coulées de lave, ils vont être amenés à arpenter des recoins encore inexplorés du Monde perdu…"
+],
+[
 "CONFERENCE ALTAIR PARIS",
 "",
 "2h00",
@@ -2373,25 +2412,46 @@ null,
 "Ne pas réveiller le chat qui dort... C'est ce que le milliardaire John Hammond aurait dû se rappeler avant de se lancer dans le \"clonage\" de dinosaures. C'est à partir d'une goutte de sang absorbée par un moustique fossilisé que John Hammond et son équipe ont réussi à faire renaître une dizaine d'espèces de dinosaures. Il s'apprête maintenant avec la complicité du docteur Alan Grant, paléontologue de renom, et de son amie Ellie, à ouvrir le plus grand parc à thème du monde. Mais c'était sans compter la cupidité et la malveillance de l'informaticien Dennis Nedry, et éventuellement des dinosaures, seuls maîtres sur l'île..."
 ],
 [
-"L'Âge de glace : le réveil du volcan",
-"Animation, Comédie, Aventure, Famille",
+"Reste avec moi",
+"Thriller, Romance, Fantastique",
 "",
-"https://all.web.img.acsta.net/img/35/ea/35ea0337c935dfba458bdd6635eda6f9.jpg",
-"1000014959",
+"https://all.web.img.acsta.net/img/9b/f8/9bf889542248a20be61f67e748bccf50.jpg",
+"1000011453",
 [
 "alt"
 ],
 "2027-02-03",
 "",
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20647351&cfilm=1000014959.html",
-"Bande-annonce VF",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20647089&cfilm=1000011453.html",
+"Bande-annonce VOSTFR",
 0,
 null,
 null,
-"Carlos Saldanha",
-"Gérard Lanvin, Ray Romano, Elie Semoun",
-"Le mammouth Manny, le tigre à dents de sabre Diego, le paresseux Sid, la belette borgne Buck et la mammouth femelle Ellie, sans oublier les chasseurs de noisettes invétérés que sont Scrat et Baby Scrat, ou bien encore les turbulents opossums Crash et Eddie. Jaillissant d’un volcan en pleine éruption, tous se lancent bientôt tête baissée dans une nouvelle aventure déjantée au cours de laquelle, entre dinosaures et coulées de lave, ils vont être amenés à arpenter des recoins encore inexplorés du Monde perdu…"
+"M. Night Shyamalan",
+"Jake Gyllenhaal, Phoebe Dynevor, Ashley Walters",
+"Tate Gordon, architecte solitaire et introverti, s'installe dans une petite ville côtière pour y mener à bien son nouveau projet. Il y fait la rencontre d'une séduisante jeune femme qui le pousse à sortir de sa réserve et l'entraîne au cœur d'un sombre secret qui hante la ville."
+],
+[
+"Somnambule",
+"Comédie",
+"1h32",
+"https://all.web.img.acsta.net/img/7c/c9/7cc9a095fd74998265f8fa82c191593d.jpg",
+"1000023611",
+[
+"alt"
+],
+"2027-02-03",
+"",
+0,
+"https://fr.vid.web.acsta.net/nmedia/33/26/11/24/11/03/20647474_hd_013.mp4",
+"Bande-annonce",
+0,
+null,
+null,
+"Tarek Boudali",
+"Tarek Boudali, Alice David, Philippe Lacheau",
+"Adam est somnambule : dès qu’il s’endort, il change totalement de personnalité… et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n’ a aucun souvenir de ce qui s’est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison."
 ],
 [
 "Fantômas – Le nouveau monde",

@@ -215,7 +215,7 @@
 "ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20647363&cfilm=1000018715.html",
 "ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20647364&cfilm=1000018715.html",
 "videos": 2,
-"date": "2026-12-17"
+"date": "2026-12-28"
 },
 "1000019249": {
 "note": 2.3,
@@ -1786,6 +1786,40 @@
 "note": null,
 "nb": null,
 "nationalite": "",
+"videos": 2,
+"date": "2026-12-28"
+},
+"1000011453": {
+"note": null,
+"nb": null,
+"de": "M. Night Shyamalan",
+"avec": "Jake Gyllenhaal, Phoebe Dynevor, Ashley Walters",
+"synopsis": "Tate Gordon, architecte solitaire et introverti, s'installe dans une petite ville côtière pour y mener à bien son nouveau projet. Il y fait la rencontre d'une séduisante jeune femme qui le pousse à sortir de sa réserve et l'entraîne au cœur d'un sombre secret qui hante la ville.",
+"nationalite": "U.S.A.",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20647089&cfilm=1000011453.html",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20643493&cfilm=1000011453.html",
+"videos": 2,
+"date": "2026-12-28"
+},
+"1000023611": {
+"note": null,
+"nb": null,
+"de": "Tarek Boudali",
+"avec": "Tarek Boudali, Alice David, Philippe Lacheau",
+"synopsis": "Adam est somnambule : dès qu’il s’endort, il change totalement de personnalité… et fait des folies. Un matin, en se réveillant, il voit Estelle, la fille de son patron, ligotée dans sa salle de bain. Il n’ a aucun souvenir de ce qui s’est passé. Poursuivi par la police, il doit résoudre ce mystère pour ne pas finir en prison.",
+"nationalite": "France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20647474&cfilm=1000023611.html",
+"videos": 2,
+"date": "2026-12-28"
+},
+"1000026193": {
+"note": null,
+"nb": null,
+"de": "Nanni Moretti",
+"avec": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot",
+"synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’arrive pas à oublier cette brève et improbable rencontre.Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.Jusqu’au jour où le destin les réunit à nouveau…",
+"nationalite": "Italie, France, Espagne",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20647958&cfilm=1000026193.html",
 "videos": 2,
 "date": "2026-12-28"
 }
