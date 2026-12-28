@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 28 décembre au mardi 29 décembre 2026",
-"maj":"lundi 28 décembre 2026 à 21h39",
+"maj":"lundi 28 décembre 2026 à 23h24",
 "note":"",
 "films":[
 [
@@ -27,11 +27,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 20h40 · mar 17h10, 20h40",
+"mar 17h10, 20h40",
 {
-"2026-12-28":[
-"20h40"
-],
 "2026-12-29":[
 "17h10",
 "20h40"
@@ -116,11 +113,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 21h15 · mar 15h50, 18h30, 21h15",
+"mar 15h50, 18h30, 21h15",
 {
-"2026-12-28":[
-"21h15"
-],
 "2026-12-29":[
 "15h50",
 "18h30",
@@ -165,6 +159,61 @@ window.PROGRAMME = {
 "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
 ],
 [
+"Changer l'eau des fleurs",
+"Drame",
+"2h18",
+"https://images.monnaie-services.com/movie_poster/120/FRSR6ZF/2IUZ05CQ.webp",
+"1000018371",
+[
+[
+"erm",
+"VF",
+"mar 13h40",
+{
+"2026-12-29":[
+"13h40"
+]
+}
+],
+[
+"par",
+"VF",
+"mar 13h20, 21h10",
+{
+"2026-12-29":[
+"13h20",
+"21h10"
+]
+}
+],
+[
+"alt",
+"VF",
+"lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
+{
+"2026-12-28":[
+"14h",
+"18h10",
+"20h50"
+],
+"2026-12-29":[
+"15h",
+"18h",
+"20h50"
+]
+}
+]
+],
+0,
+"https://www.youtube.com/watch?v=lHrrReEcTAM",
+"Bande-annonce",
+4.1,
+3485,
+"Jean-Pierre Jeunet",
+"Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
+"Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
+],
+[
 "Jumanji : Bienvenue dans notre monde",
 "Aventure, Comédie, Action, Fantastique",
 "2h01",
@@ -185,23 +234,10 @@ window.PROGRAMME = {
 }
 ],
 [
-"par",
-"VO",
-"lun 21h20",
-{
-"2026-12-28":[
-"21h20"
-]
-}
-],
-[
 "mel",
 "VF",
-"lun 20h40 · mar 15h25, 18h, 20h40",
+"mar 15h25, 18h, 20h40",
 {
-"2026-12-28":[
-"20h40"
-],
 "2026-12-29":[
 "15h25",
 "18h",
@@ -235,64 +271,6 @@ window.PROGRAMME = {
 "Jake Kasdan",
 "Dwayne Johnson, Jack Black, Karen Gillan",
 "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
-],
-[
-"Changer l'eau des fleurs",
-"Drame",
-"2h18",
-"https://images.monnaie-services.com/movie_poster/120/FRSR6ZF/2IUZ05CQ.webp",
-"1000018371",
-[
-[
-"erm",
-"VF",
-"mar 13h40",
-{
-"2026-12-29":[
-"13h40"
-]
-}
-],
-[
-"par",
-"VF",
-"lun 21h10 · mar 13h20, 21h10",
-{
-"2026-12-28":[
-"21h10"
-],
-"2026-12-29":[
-"13h20",
-"21h10"
-]
-}
-],
-[
-"alt",
-"VF",
-"lun 14h, 18h10, 20h50 · mar 15h, 18h, 20h50",
-{
-"2026-12-28":[
-"14h",
-"18h10",
-"20h50"
-],
-"2026-12-29":[
-"15h",
-"18h",
-"20h50"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=lHrrReEcTAM",
-"Bande-annonce",
-4.1,
-3485,
-"Jean-Pierre Jeunet",
-"Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud",
-"Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
 ],
 [
 "La Bola Negra",
@@ -789,11 +767,8 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun → mar : 20h50",
+"mar 20h50",
 {
-"2026-12-28":[
-"20h50"
-],
 "2026-12-29":[
 "20h50"
 ]
