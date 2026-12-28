@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du lundi 28 décembre au mardi 29 décembre 2026",
-"maj":"lundi 28 décembre 2026 à 18h39",
+"maj":"lundi 28 décembre 2026 à 21h39",
 "note":"",
 "films":[
 [
@@ -52,11 +52,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VO",
-"lun → mar : 19h50",
+"mar 19h50",
 {
-"2026-12-28":[
-"19h50"
-],
 "2026-12-29":[
 "19h50"
 ]
@@ -119,10 +116,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"lun 18h30, 21h15 · mar 15h50, 18h30, 21h15",
+"lun 21h15 · mar 15h50, 18h30, 21h15",
 {
 "2026-12-28":[
-"18h30",
 "21h15"
 ],
 "2026-12-29":[
@@ -201,10 +197,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 18h, 20h40 · mar 15h25, 18h, 20h40",
+"lun 20h40 · mar 15h25, 18h, 20h40",
 {
 "2026-12-28":[
-"18h",
 "20h40"
 ],
 "2026-12-29":[
@@ -309,11 +304,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 19h10 · mar 13h30, 19h10",
+"mar 13h30, 19h10",
 {
-"2026-12-28":[
-"19h10"
-],
 "2026-12-29":[
 "13h30",
 "19h10"
@@ -450,11 +442,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 18h10",
+"mar 18h10",
 {
-"2026-12-28":[
-"18h10"
-],
 "2026-12-29":[
 "18h10"
 ]
@@ -593,11 +582,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun 19h45 · mar 16h40",
+"mar 16h40",
 {
-"2026-12-28":[
-"19h45"
-],
 "2026-12-29":[
 "16h40"
 ]
@@ -653,11 +639,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun → mar : 19h50",
+"mar 19h50",
 {
-"2026-12-28":[
-"19h50"
-],
 "2026-12-29":[
 "19h50"
 ]
@@ -765,11 +748,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"lun 19h10 · mar 16h20, 19h10",
+"mar 16h20, 19h10",
 {
-"2026-12-28":[
-"19h10"
-],
 "2026-12-29":[
 "16h20",
 "19h10"
@@ -796,11 +776,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 20h30 · mar 10h30, 13h20, 16h45, 20h30",
+"mar 10h30, 13h20, 16h45, 20h30",
 {
-"2026-12-28":[
-"20h30"
-],
 "2026-12-29":[
 "10h30",
 "13h20",
@@ -825,11 +802,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"lun 20h10 · mar 13h30, 16h45, 20h10",
+"mar 13h30, 16h45, 20h10",
 {
-"2026-12-28":[
-"20h10"
-],
 "2026-12-29":[
 "13h30",
 "16h45",
@@ -875,11 +849,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h45 · mar 16h20, 18h45",
+"mar 16h20, 18h45",
 {
-"2026-12-28":[
-"18h45"
-],
 "2026-12-29":[
 "16h20",
 "18h45"
@@ -933,11 +904,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h40 · mar 13h30, 18h40",
+"mar 13h30, 18h40",
 {
-"2026-12-28":[
-"18h40"
-],
 "2026-12-29":[
 "13h30",
 "18h40"
@@ -1039,11 +1007,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"lun 18h50 · mar 10h50, 13h40, 16h15, 18h50",
+"mar 10h50, 13h40, 16h15, 18h50",
 {
-"2026-12-28":[
-"18h50"
-],
 "2026-12-29":[
 "10h50",
 "13h40",
@@ -1213,11 +1178,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"lun → mar : 20h",
+"mar 20h",
 {
-"2026-12-28":[
-"20h"
-],
 "2026-12-29":[
 "20h"
 ]
