@@ -336,7 +336,7 @@ Animation, Famille, Comédie, Aventure
 NOUVEAU
 Réalisation :John Rice
 Casting :Jason Sudeikis, Josh Gad, Rachel Bloom
-Aujourd’hui
+Lundi 28 décembre
 ?
 14:10
 16:10
@@ -349,7 +349,7 @@ Biopic
 NOUVEAU
 Réalisation :Peter Farrelly
 Casting :Anthony Ippolito, AnnaSophia Robb, P.J. Byrne
-Aujourd’hui
+Lundi 28 décembre
 ?
 14:00
 18:20
@@ -363,7 +363,7 @@ Aventure, Comédie, Action
 NOUVEAU
 Réalisation :Jake Kasdan
 Casting :Dwayne Johnson, Jack Black, Karen Gillan
-Aujourd’hui
+Lundi 28 décembre
 ?
 18:30
 21:00
@@ -376,7 +376,7 @@ Avengers: Doomsday
 Aventure, Action
 Réalisation :Joe Russo, Anthony Russo
 Casting :Robert Downey Jr., Chris Evans, Chris Hemsworth
-Aujourd’hui
+Lundi 28 décembre
 ?
 14:20
 17:30
@@ -388,7 +388,7 @@ Dune : Troisième partie
 Science fiction, Aventure, Action
 Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
-Aujourd’hui
+Lundi 28 décembre
 ?
 15:00
 18:00
@@ -402,7 +402,7 @@ Drame
 Plusieurs scènes violentes et sanglantes peuvent heurter un public sensible.
 Réalisation :Javier Calvo, Javier Ambrossi
 Casting :Guitarricadelafuente, Miguel Bernardeau, Carlos González
-Aujourd’hui
+Lundi 28 décembre
 ?
 17:10
 ?
@@ -414,7 +414,7 @@ Léo, le chant des océans
 Animation, Famille
 Réalisation :Reza Memari
 Casting :Flemming Stein, Philipp Reinheimer, Arthur Dubois
-Aujourd’hui
+Lundi 28 décembre
 ?
 16:30
 Changer l'eau des fleurs
@@ -424,7 +424,7 @@ Changer l'eau des fleurs
 Drame
 Réalisation :Jean-Pierre Jeunet
 Casting :Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud
-Aujourd’hui
+Lundi 28 décembre
 ?
 14:00
 18:10
@@ -436,7 +436,7 @@ Le Chat chapeauté
 Animation, Aventure, Comédie
 Réalisation :Alessandro Carloni, Erica Rivinoja
 Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
-Aujourd’hui
+Lundi 28 décembre
 ?
 14:00
 Wildwood : La Prophétie de la forêt
@@ -446,7 +446,7 @@ Wildwood : La Prophétie de la forêt
 Animation, Aventure, Fantastique, Famille
 Réalisation :Travis Knight
 Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
-Aujourd’hui
+Lundi 28 décembre
 ?
 20:20
 Astérix - Le Royaume de Nubie
@@ -456,7 +456,7 @@ Astérix - Le Royaume de Nubie
 Animation, Famille, Aventure, Comédie, Historique
 Réalisation :Alexandre Heboyan
 Casting :Christian Clavier, François-Xavier Demaison, Eye Haïdara
-Aujourd’hui
+Lundi 28 décembre
 ?
 14:30
 16:30
@@ -467,7 +467,7 @@ Claude
 Comédie
 Réalisation :Clément Michel
 Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
-Aujourd’hui
+Lundi 28 décembre
 ?
 20:50
 Billie, à la croisée des mondes
@@ -477,7 +477,7 @@ Billie, à la croisée des mondes
 Animation, Famille, Fantastique, Aventure, Comédie
 Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
-Aujourd’hui
+Lundi 28 décembre
 ?
 16:20
 18:30
@@ -487,7 +487,7 @@ Le Noël d'Ernest et Célestine
 •
 Animation, Famille, Aventure, Comédie
 Réalisation :Aurélie Raphaël
-Aujourd’hui
+Lundi 28 décembre
 ?
 16:40
 Mon beau-père, ma belle-fille et moi
@@ -497,7 +497,7 @@ Mon beau-père, ma belle-fille et moi
 Comédie
 Réalisation :John Hamburg
 Casting :Robert De Niro, Ben Stiller, Ariana Grande
-Aujourd’hui
+Lundi 28 décembre
 ?
 20:50
 Hunger Games : Lever de soleil sur la moisson
@@ -508,7 +508,7 @@ Interdit -12 ans
 Action, Aventure, Drame, Science fiction
 Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
-Aujourd’hui
+Lundi 28 décembre
 ?
 16:40
 20:00
@@ -516,4 +516,5 @@ Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
 Charte Cookies
+Préférences cookies
 © 2026 AlTiCiné Montargis
