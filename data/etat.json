@@ -6,13 +6,7 @@
 "cat": 0,
 "seances": {
 "par": [
-"2026-12-29 13h50",
-"2026-12-29 17h10 VO",
 "2026-12-29 20h40 VO"
-],
-"mel": [
-"2026-12-29 16h30",
-"2026-12-29 19h50 VO"
 ],
 "alt": [
 "2026-12-29 10h50",
@@ -22,12 +16,25 @@
 ]
 }
 },
+"Jumanji : Bienvenue dans notre monde": {
+"cat": 1,
+"seances": {
+"par": [
+"2026-12-29 21h20"
+],
+"mel": [
+"2026-12-29 20h40"
+],
+"alt": [
+"2026-12-29 16h",
+"2026-12-29 18h30",
+"2026-12-29 21h"
+]
+}
+},
 "Changer l'eau des fleurs": {
 "cat": 0,
 "seances": {
-"erm": [
-"2026-12-29 13h40"
-],
 "par": [
 "2026-12-29 21h10"
 ],
@@ -38,49 +45,25 @@
 ]
 }
 },
-"Jumanji : Bienvenue dans notre monde": {
-"cat": 1,
-"seances": {
-"par": [
-"2026-12-29 16h",
-"2026-12-29 21h20"
-],
-"mel": [
-"2026-12-29 15h25",
-"2026-12-29 18h",
-"2026-12-29 20h40"
-],
-"alt": [
-"2026-12-29 16h",
-"2026-12-29 18h30",
-"2026-12-29 21h"
-]
-}
-},
-"La Bola Negra": {
-"cat": 0,
-"seances": {
-"erm": [
-"2026-12-29 19h10 VO"
-],
-"alt": [
-"2026-12-29 15h",
-"2026-12-29 20h30 VO"
-]
-}
-},
 "I Play Rocky": {
 "cat": 1,
 "seances": {
 "par": [
-"2026-12-29 15h50 VO",
-"2026-12-29 18h30 VO",
 "2026-12-29 21h15 VO"
 ],
 "alt": [
 "2026-12-29 10h50",
 "2026-12-29 18h10",
 "2026-12-29 20h50"
+]
+}
+},
+"La Bola Negra": {
+"cat": 0,
+"seances": {
+"alt": [
+"2026-12-29 15h",
+"2026-12-29 20h30 VO"
 ]
 }
 },
@@ -108,28 +91,12 @@
 ]
 }
 },
-"Fatherland": {
-"cat": 0,
-"seances": {
-"erm": [
-"2026-12-29 18h10 VO"
-]
-}
-},
 "Hunger Games : Lever de soleil sur la moisson": {
 "cat": 0,
 "seances": {
 "alt": [
 "2026-12-29 15h",
 "2026-12-29 20h30"
-]
-}
-},
-"Je vois des immeubles tomber comme la foudre": {
-"cat": 0,
-"seances": {
-"erm": [
-"2026-12-29 16h40 VO"
 ]
 }
 },
@@ -141,44 +108,11 @@
 ]
 }
 },
-"Mariage au goût d'orange": {
-"cat": 0,
-"seances": {
-"erm": [
-"2026-12-29 16h40"
-]
-}
-},
 "Mon beau-père, ma belle-fille et moi": {
 "cat": 0,
 "seances": {
 "alt": [
 "2026-12-29 14h"
-]
-}
-},
-"Paper Tiger": {
-"cat": 0,
-"seances": {
-"erm": [
-"2026-12-29 19h50 VO"
-]
-}
-},
-"The Baltimorons - Noël à Baltimore": {
-"cat": 1,
-"seances": {
-"erm": [
-"2026-12-29 16h20 VO"
-]
-}
-},
-"The Education Of Jane Cumming": {
-"cat": 1,
-"seances": {
-"erm": [
-"2026-12-29 13h50 VO",
-"2026-12-29 19h50 VO"
 ]
 }
 },
@@ -190,25 +124,14 @@
 ]
 }
 },
-"Une famille de Singapour": {
-"cat": 1,
-"seances": {
-"erm": [
-"2026-12-29 16h20 VO",
-"2026-12-29 19h10 VO"
-]
-}
-},
 "Avengers : Doomsday": {
 "cat": 2,
 "seances": {
 "par": [
-"2026-12-29 16h45",
 "2026-12-29 20h30",
 "2026-12-29 20h50 VO"
 ],
 "mel": [
-"2026-12-29 16h45",
 "2026-12-29 20h10"
 ],
 "alt": [
@@ -222,11 +145,6 @@
 "Angry Birds - La grande envolée": {
 "cat": 2,
 "seances": {
-"par": [
-"2026-12-29 13h40",
-"2026-12-29 16h15",
-"2026-12-29 18h50"
-],
 "alt": [
 "2026-12-29 11h",
 "2026-12-29 14h",
@@ -237,10 +155,6 @@
 "Astérix : Le Royaume de Nubie": {
 "cat": 2,
 "seances": {
-"par": [
-"2026-12-29 16h20",
-"2026-12-29 18h45"
-],
 "alt": [
 "2026-12-29 11h10",
 "2026-12-29 14h",
@@ -251,31 +165,9 @@
 "Billie, à la croisée des mondes": {
 "cat": 2,
 "seances": {
-"par": [
-"2026-12-29 18h40"
-],
 "alt": [
 "2026-12-29 14h",
 "2026-12-29 16h10"
-]
-}
-},
-"Le Noël d'Ernest et Célestine": {
-"cat": 2,
-"seances": {
-"erm": [
-"2026-12-29 14h"
-],
-"alt": [
-"2026-12-29 11h10"
-]
-}
-},
-"Carmen, l'oiseau rebelle": {
-"cat": 2,
-"seances": {
-"erm": [
-"2026-12-29 16h"
 ]
 }
 },
@@ -284,6 +176,14 @@
 "seances": {
 "alt": [
 "2026-12-29 10h30"
+]
+}
+},
+"Le Noël d'Ernest et Célestine": {
+"cat": 2,
+"seances": {
+"alt": [
+"2026-12-29 11h10"
 ]
 }
 },
@@ -349,6 +249,15 @@
 "heure": "",
 "evt": 0
 },
+"Fatherland": {
+"cat": 0,
+"salles": [
+"mel"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
 "Le Monde à l'envers": {
 "cat": 2,
 "salles": [
@@ -394,6 +303,34 @@
 "heure": "",
 "evt": 0
 },
+"Mariage au goût d'orange": {
+"cat": 0,
+"salles": [
+"erm",
+"alt"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
+"Paper Tiger": {
+"cat": 1,
+"salles": [
+"erm"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
+"The Education Of Jane Cumming": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
 "The last pickpocket in New York": {
 "cat": 0,
 "salles": [
@@ -414,6 +351,15 @@
 },
 "Un Monde entre nous": {
 "cat": 2,
+"salles": [
+"erm"
+],
+"date": "2026-12-30",
+"heure": "",
+"evt": 0
+},
+"Une famille de Singapour": {
+"cat": 0,
 "salles": [
 "erm"
 ],
@@ -448,6 +394,33 @@
 "date": "2026-12-30",
 "heure": "",
 "evt": 0
+},
+"Carmen, l'oiseau rebelle": {
+"cat": 2,
+"salles": [
+"erm"
+],
+"date": "2026-12-31",
+"heure": "",
+"evt": 0
+},
+"The Baltimorons - Noël à Baltimore": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2026-12-31",
+"heure": "",
+"evt": 0
+},
+"Je vois des immeubles tomber comme la foudre": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-01-04",
+"heure": "16h40 (+ 1 autre séance)",
+"evt": 1
 },
 "Les Jours d'après": {
 "cat": 0,

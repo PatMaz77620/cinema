@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 29 décembre au mardi 29 décembre 2026",
-"maj":"mardi 29 décembre 2026 à 14h33",
+"maj":"mardi 29 décembre 2026 à 20h56",
 "note":"",
 "films":[
 [
@@ -15,42 +15,11 @@ window.PROGRAMME = {
 [
 [
 "par",
-"VF",
-"mar 13h50",
-{
-"2026-12-29":[
-"13h50"
-]
-}
-],
-[
-"par",
 "VO",
-"mar 17h10, 20h40",
+"mar 20h40",
 {
 "2026-12-29":[
-"17h10",
 "20h40"
-]
-}
-],
-[
-"mel",
-"VF",
-"mar 16h30",
-{
-"2026-12-29":[
-"16h30"
-]
-}
-],
-[
-"mel",
-"VO",
-"mar 19h50",
-{
-"2026-12-29":[
-"19h50"
 ]
 }
 ],
@@ -87,22 +56,61 @@ window.PROGRAMME = {
 "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface, que de nouvelles menaces émergent et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne. Hanté par des visions annonçant la chute de l’Empire et le retour de celle qu’il croyait perdue à jamais, Paul se retrouve entraîné dans une vaste et mystérieuse conspiration dont Chani pourrait détenir la clé. Tandis que la rébellion gagne du terrain et que ses adversaires resserrent leur étau, Paul comprend que le pouvoir a un prix. Mais pourra-t-il sauver les êtres qui lui sont le plus chers ?"
 ],
 [
+"Jumanji : Bienvenue dans notre monde",
+"Aventure, Comédie, Action, Fantastique",
+"2h01",
+"https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
+"274111",
+[
+[
+"par",
+"VF",
+"mar 21h20",
+{
+"2026-12-29":[
+"21h20"
+]
+}
+],
+[
+"mel",
+"VF",
+"mar 20h40",
+{
+"2026-12-29":[
+"20h40"
+]
+}
+],
+[
+"alt",
+"VF",
+"mar 16h, 18h30, 21h",
+{
+"2026-12-29":[
+"16h",
+"18h30",
+"21h"
+]
+}
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20641503&cfilm=274111.html",
+"Bande-annonce VOSTFR",
+3.0,
+528,
+"Jake Kasdan",
+"Dwayne Johnson, Jack Black, Karen Gillan",
+"Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
+],
+[
 "Changer l'eau des fleurs",
 "Drame",
 "2h18",
 "https://images.monnaie-services.com/movie_poster/120/FRSR6ZF/2IUZ05CQ.webp",
 "1000018371",
 [
-[
-"erm",
-"VF",
-"mar 13h40",
-{
-"2026-12-29":[
-"13h40"
-]
-}
-],
 [
 "par",
 "VF",
@@ -136,56 +144,43 @@ window.PROGRAMME = {
 "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
 ],
 [
-"Jumanji : Bienvenue dans notre monde",
-"Aventure, Comédie, Action, Fantastique",
-"2h01",
-"https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
-"274111",
+"I Play Rocky",
+"Biopic",
+"2h08",
+"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+"1000002678",
 [
 [
 "par",
-"VF",
-"mar 16h, 21h20",
+"VO",
+"mar 21h15",
 {
 "2026-12-29":[
-"16h",
-"21h20"
-]
-}
-],
-[
-"mel",
-"VF",
-"mar 15h25, 18h, 20h40",
-{
-"2026-12-29":[
-"15h25",
-"18h",
-"20h40"
+"21h15"
 ]
 }
 ],
 [
 "alt",
 "VF",
-"mar 16h, 18h30, 21h",
+"mar 10h50, 18h10, 20h50",
 {
 "2026-12-29":[
-"16h",
-"18h30",
-"21h"
+"10h50",
+"18h10",
+"20h50"
 ]
 }
 ]
 ],
 1,
-"https://www.allocine.fr/video/player_gen_cmedia=20641503&cfilm=274111.html",
+"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
 "Bande-annonce VOSTFR",
-3.0,
-528,
-"Jake Kasdan",
-"Dwayne Johnson, Jack Black, Karen Gillan",
-"Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage."
+4.3,
+1189,
+"Peter Farrelly",
+"Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
+"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
 ],
 [
 "La Bola Negra",
@@ -194,16 +189,6 @@ window.PROGRAMME = {
 "https://images.monnaie-services.com/movie_poster/120/FRI2R5U/VH6KPNIA.webp",
 "1000024810",
 [
-[
-"erm",
-"VO",
-"mar 19h10",
-{
-"2026-12-29":[
-"19h10"
-]
-}
-],
 [
 "alt",
 "VF",
@@ -233,47 +218,6 @@ window.PROGRAMME = {
 "Javier Calvo, Javier Ambrossi",
 "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
-],
-[
-"I Play Rocky",
-"Biopic",
-"2h08",
-"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
-"1000002678",
-[
-[
-"par",
-"VO",
-"mar 15h50, 18h30, 21h15",
-{
-"2026-12-29":[
-"15h50",
-"18h30",
-"21h15"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 10h50, 18h10, 20h50",
-{
-"2026-12-29":[
-"10h50",
-"18h10",
-"20h50"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
-"Bande-annonce VOSTFR",
-4.3,
-1189,
-"Peter Farrelly",
-"Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
-"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
 ],
 [
 "Camembert",
@@ -357,33 +301,6 @@ window.PROGRAMME = {
 "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée."
 ],
 [
-"Fatherland",
-"Drame, Histoire",
-"1h22",
-"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
-"1000031164",
-[
-[
-"erm",
-"VO",
-"mar 18h10",
-{
-"2026-12-29":[
-"18h10"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
-"Bande-annonce VOSTFR",
-3.7,
-1081,
-"Pawel Pawlikowski",
-"Sandra Hüller, Hanns Zischler, August Diehl",
-"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
-],
-[
 "Hunger Games : Lever de soleil sur la moisson",
 "Action, SF (−12 ans)",
 "2h38",
@@ -410,33 +327,6 @@ window.PROGRAMME = {
 "Francis Lawrence",
 "Joseph Zada, Whitney Peak, Mckenna Grace",
 "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais."
-],
-[
-"Je vois des immeubles tomber comme la foudre",
-"Drame",
-"1h49",
-"https://images.monnaie-services.com/movie_poster/120/FRIVIW9/VTAR0ZH2.webp",
-"1000022460",
-[
-[
-"erm",
-"VO",
-"mar 16h40",
-{
-"2026-12-29":[
-"16h40"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
-"Bande-annonce VOSTFR",
-3.9,
-311,
-"Clio Barnard",
-"Anthony Boyle, Joe Cole, Jay Lycurgo",
-"Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
 ],
 [
 "Jupiter",
@@ -466,33 +356,6 @@ window.PROGRAMME = {
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
-"Mariage au goût d'orange",
-"Drame, Comédie",
-"1h55",
-"https://images.monnaie-services.com/movie_poster/120/FR97CUT/6XN8NLSL.webp",
-"1000033622",
-[
-[
-"erm",
-"VF",
-"mar 16h40",
-{
-"2026-12-29":[
-"16h40"
-]
-}
-]
-],
-0,
-"https://www.youtube.com/watch?v=ilO1tr-yuKM",
-"Bande-annonce",
-3.2,
-1235,
-"Christophe Honoré",
-"Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
-"La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
-],
-[
 "Mon beau-père, ma belle-fille et moi",
 "Comédie",
 "1h45",
@@ -518,88 +381,6 @@ window.PROGRAMME = {
 "John Hamburg",
 "Robert De Niro, Ben Stiller, Ariana Grande",
 "Un nouveau film de la franchise Mon beau-père et moi."
-],
-[
-"Paper Tiger",
-"Drame, thriller",
-"1h55",
-"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-"1000014559",
-[
-[
-"erm",
-"VO",
-"mar 19h50",
-{
-"2026-12-29":[
-"19h50"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
-"Bande-annonce VOSTFR",
-3.9,
-2930,
-"James Gray",
-"Adam Driver, Scarlett Johansson, Miles Teller",
-"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
-],
-[
-"The Baltimorons - Noël à Baltimore",
-"Comédie, Drame, Romance",
-"1h40",
-"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
-"1000023667",
-[
-[
-"erm",
-"VO",
-"mar 16h20",
-{
-"2026-12-29":[
-"16h20"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
-"Bande-annonce VOSTFR",
-3.4,
-53,
-"Jay Duplass",
-"Michael Strassner, Liz Larsen, Olivia Luccardi",
-"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
-],
-[
-"The Education Of Jane Cumming",
-"Drame, Histoire, Romance",
-"1h54",
-"https://images.monnaie-services.com/movie_poster/120/FRV80WP/ABT8O2W0.webp",
-"1000039482",
-[
-[
-"erm",
-"VO",
-"mar 13h50, 19h50",
-{
-"2026-12-29":[
-"13h50",
-"19h50"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
-"Bande-annonce VOSTFR",
-3.4,
-26,
-"Sophie Heldman",
-"Flora Nicholson, Clare Dunne, Mia Tharia",
-"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
 ],
 [
 "Un bon petit soldat",
@@ -629,34 +410,6 @@ window.PROGRAMME = {
 "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite."
 ],
 [
-"Une famille de Singapour",
-"Drame, Comédie",
-"2h38",
-"https://images.monnaie-services.com/movie_poster/120/FR126EL/LJ9JGW6X.webp",
-"294374",
-[
-[
-"erm",
-"VO",
-"mar 16h20, 19h10",
-{
-"2026-12-29":[
-"16h20",
-"19h10"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/videos/fichefilm-294374/toutes/",
-"Bandes-annonces (Allociné)",
-3.4,
-26,
-"Anthony Chen",
-"Yann Yann Yeo, Koh Jia Ler, Andi Lim",
-"Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
-],
-[
 "Avengers : Doomsday",
 "Action, Aventure, Science-Fiction",
 "2h30",
@@ -666,10 +419,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 16h45, 20h30",
+"mar 20h30",
 {
 "2026-12-29":[
-"16h45",
 "20h30"
 ]
 }
@@ -687,10 +439,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 16h45, 20h10",
+"mar 20h10",
 {
 "2026-12-29":[
-"16h45",
 "20h10"
 ]
 }
@@ -726,18 +477,6 @@ window.PROGRAMME = {
 "1000004507",
 [
 [
-"par",
-"VF",
-"mar 13h40, 16h15, 18h50",
-{
-"2026-12-29":[
-"13h40",
-"16h15",
-"18h50"
-]
-}
-],
-[
 "alt",
 "VF",
 "mar 11h, 14h, 18h30",
@@ -767,17 +506,6 @@ window.PROGRAMME = {
 "313265",
 [
 [
-"par",
-"VF",
-"mar 16h20, 18h45",
-{
-"2026-12-29":[
-"16h20",
-"18h45"
-]
-}
-],
-[
 "alt",
 "VF",
 "mar 11h10, 14h, 16h20",
@@ -791,7 +519,7 @@ window.PROGRAMME = {
 ]
 ],
 2,
-"https://www.youtube.com/watch?v=OoObyOm2rfI",
+"https://fr.vid.web.acsta.net/nmedia/33/26/06/16/11/02/20639418_hd_013.mp4",
 "Bande-annonce",
 3.7,
 1360,
@@ -806,16 +534,6 @@ window.PROGRAMME = {
 "https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
 "312529",
 [
-[
-"par",
-"VF",
-"mar 18h40",
-{
-"2026-12-29":[
-"18h40"
-]
-}
-],
 [
 "alt",
 "VF",
@@ -836,70 +554,6 @@ window.PROGRAMME = {
 "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
 "Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
 "Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Le Noël d'Ernest et Célestine",
-"Animation",
-"1h11",
-"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
-"1000041096",
-[
-[
-"erm",
-"VF",
-"mar 14h",
-{
-"2026-12-29":[
-"14h"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 11h10",
-{
-"2026-12-29":[
-"11h10"
-]
-}
-]
-],
-2,
-"https://www.youtube.com/watch?v=HuHGcT1eE_o",
-"Bande-annonce",
-3.0,
-37,
-"Aurélie Raphaël",
-"",
-"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
-],
-[
-"Carmen, l'oiseau rebelle",
-"Animation, Aventure, Musique, Drame, Familial",
-"1h30",
-"https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
-"319971",
-[
-[
-"erm",
-"VF",
-"mar 16h",
-{
-"2026-12-29":[
-"16h"
-]
-}
-]
-],
-2,
-"https://www.youtube.com/watch?v=ESeCaB0FtT0",
-"Bande-annonce",
-3.8,
-127,
-"Sébastien Laudenbach",
-"Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
-"Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
 ],
 [
 "Gruffalo, de père en fils",
@@ -927,6 +581,33 @@ window.PROGRAMME = {
 "Jakob Schuh, Max Lang, Johannes Weiland",
 "Zabou Breitman",
 "Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
+],
+[
+"Le Noël d'Ernest et Célestine",
+"Animation",
+"1h11",
+"https://fr.web.img6.acsta.net/c_160_213/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+"1000041096",
+[
+[
+"alt",
+"VF",
+"mar 11h10",
+{
+"2026-12-29":[
+"11h10"
+]
+}
+]
+],
+2,
+"https://fr.vid.web.acsta.net/nmedia/33/26/08/06/12/23/20641879_hd_013.mp4",
+"Bande-annonce",
+3.0,
+37,
+"Aurélie Raphaël",
+"",
+"La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
 ],
 [
 "Le chat chapeauté",
@@ -1103,6 +784,49 @@ null,
 ""
 ],
 [
+"Fatherland",
+"Drame, Histoire",
+"1h22",
+"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
+"1000031164",
+[
+"erm",
+"mel"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
+"Bande-annonce VOSTFR",
+0,
+3.7,
+1081,
+"Pawel Pawlikowski",
+"Sandra Hüller, Hanns Zischler, August Diehl",
+"En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille."
+],
+[
+"Fatherland",
+"Drame, Musique, Psychologie",
+"1h22",
+"https://images.monnaie-services.com/movie_poster/120/FR6X5OY/9INFXW0D.webp",
+"2556",
+[
+"mel"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20638544&cfilm=1000031164.html",
+"Bande-annonce VOSTFR",
+0,
+3.3,
+33,
+"Ken Loach",
+"Gerulf Pannach, Fabienne Babe, Cristine Rose",
+"Klauss Dritteman, jeune chanteur de RDA, est invite a quitter son pays parce que les chansons qu'il ecrit ne plaisent pas aux autorites. Avant de partir, sa mere lui confie la cle d'un coffre-fort de banque, en Allemagne de l'Ouest ou son pere, qui avait subit le meme sort pour des raisons differentes, a depose des papiers personnels. Au grand dam de la presse occidentale, Klauss est aussi critique envers son pays qu'envers l'Occident. Habite par l'obsession de son pere, il part a sa recherche aide par une jeune journaliste, qui le recherche egalement."
+],
+[
 "Le Monde à l'envers",
 "Animation, Famille",
 "0h45",
@@ -1208,6 +932,70 @@ null,
 "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise.  À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…"
 ],
 [
+"Mariage au goût d'orange",
+"Drame, Comédie",
+"1h55",
+"https://images.monnaie-services.com/movie_poster/120/FR97CUT/6XN8NLSL.webp",
+"1000033622",
+[
+"erm",
+"alt"
+],
+"2026-12-30",
+"",
+0,
+"https://www.youtube.com/watch?v=ilO1tr-yuKM",
+"Bande-annonce",
+0,
+3.2,
+1235,
+"Christophe Honoré",
+"Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
+"La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
+],
+[
+"Paper Tiger",
+"Drame, Thriller, Policier, Crime",
+"1h55",
+"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+"1000014559",
+[
+"erm"
+],
+"2026-12-30",
+"",
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
+"Bande-annonce VOSTFR",
+0,
+3.9,
+2930,
+"James Gray",
+"Adam Driver, Scarlett Johansson, Miles Teller",
+"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+],
+[
+"The Education Of Jane Cumming",
+"Drame, Histoire, Romance",
+"1h54",
+"https://images.monnaie-services.com/movie_poster/120/FRV80WP/ABT8O2W0.webp",
+"1000039482",
+[
+"erm"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
+"Bande-annonce VOSTFR",
+0,
+3.4,
+26,
+"Sophie Heldman",
+"Flora Nicholson, Clare Dunne, Mia Tharia",
+"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
+],
+[
 "The last pickpocket in New York",
 "Thriller, Drame, Policier, Crime",
 "1h28",
@@ -1269,6 +1057,27 @@ null,
 "Kohei Kadowaki",
 "Ryota Bando, Amane Okayama, Reika Ohzeki",
 "Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relation bascule, jusqu’à un incident qui les sépare brutalement. Sur plus de vingt-cinq ans, le récit délicat et poignant d’une amitié dont l’écho traverse les années."
+],
+[
+"Une famille de Singapour",
+"Drame, Comédie",
+"2h38",
+"https://images.monnaie-services.com/movie_poster/120/FR126EL/LJ9JGW6X.webp",
+"294374",
+[
+"erm"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-294374/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+3.4,
+26,
+"Anthony Chen",
+"Yann Yann Yeo, Koh Jia Ler, Andi Lim",
+"Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
 ],
 [
 "Violent Night 2",
@@ -1333,6 +1142,69 @@ null,
 "Benjamin Botella, Zoltan Horvath",
 "",
 "Un programme de 3 courts-métrages d’animation.- Marmottons en délire de Benjamin Botella (2025, 9') : Dans la montagne, au pied d’un grand sapin, Papa marmotte accueille la naissance de ses triplés. Débordé mais volontaire, il s’occupe des biberons, des couches et des petites catastrophes, tout ça pour laisser Maman se reposer. Armé de son manuel du Super-papa, il croit avoir tout prévu. Mais les trois bébés ont d’autres idées en tête…- La Fête de l’automne de Zoltán Horváth (2026, 8') : C’est la fête de l’automne! Les marmottons Mo, Yaya et Pic se réveillent tout excités. Maman marmotte leur confie une mission importante: rapporter des noisettes du grand noisetier pour faire un gâteau. Mais à leur arrivée, mauvaise surprise, Grouton a tout ramassé et refuse de partager. Les trois marmottons vont devoir faire appel à toute leur ingéniosité pour le faire changer d’avis.- À la poursuite de l’Affreunard de Benjamin Botella (2024, 26') : L’hiver arrive et avec lui la première hibernation mais les marmottons sont bien trop excités pour fermer l’œil. D’habitude, l’histoire du soir règle tout ça, sauf que ce soir, les parents s’endorment pile au moment le plus palpitant! Hors de question d’attendre six mois pour connaître la suite. Les voilà partis en vadrouille dans la montagne enneigée pour demander la fin de l’histoire directement à son protagoniste: l’horrible Affreunard!"
+],
+[
+"Carmen, l'oiseau rebelle",
+"Animation, Aventure, Musique, Drame, Familial",
+"1h30",
+"https://images.monnaie-services.com/movie_poster/120/FRPQB4Y/SPVWADZP.webp",
+"319971",
+[
+"erm"
+],
+"2026-12-31",
+"",
+2,
+"https://www.youtube.com/watch?v=ESeCaB0FtT0",
+"Bande-annonce",
+0,
+3.8,
+127,
+"Sébastien Laudenbach",
+"Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
+"Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
+],
+[
+"The Baltimorons - Noël à Baltimore",
+"Comédie, Drame, Romance",
+"1h40",
+"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
+"1000023667",
+[
+"erm"
+],
+"2026-12-31",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
+"Bande-annonce VOSTFR",
+0,
+3.4,
+53,
+"Jay Duplass",
+"Michael Strassner, Liz Larsen, Olivia Luccardi",
+"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
+],
+[
+"Je vois des immeubles tomber comme la foudre",
+"Drame",
+"1h49",
+"https://images.monnaie-services.com/movie_poster/120/FRIVIW9/VTAR0ZH2.webp",
+"1000022460",
+[
+"erm"
+],
+"2027-01-04",
+"16h40 (+ 1 autre séance)",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
+"Bande-annonce VOSTFR",
+1,
+3.9,
+311,
+"Clio Barnard",
+"Anthony Boyle, Joe Cole, Jay Lycurgo",
+"Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
 ],
 [
 "Les Jours d'après",
