@@ -1349,7 +1349,7 @@
 },
 "1000046257": {
 "note": 3.8,
-"nb": 8,
+"nb": 9,
 "de": "Isabelle Julien",
 "avec": "Sae Eun Park, Paul Marque, Pablo Legasa",
 "nationalite": "France",
@@ -1830,6 +1830,16 @@
 "avec": "Yuki Katayama, Lily Franky, You",
 "synopsis": "Shizuoka, 1977. Fujiko donne naissance à Mari au milieu d’une tempête et d’une coupure d’électricité. Bien décidée à élever seule sa fille, elle se jette à corps perdu dans sa nouvelle vie, rythmée par les petits boulots, les galères et les préjugés tenaces. Mais avec son énergie débordante et son indomptable joie de vivre, Fujiko pourrait bien faire vaciller les certitudes du Japon de son époque.",
 "nationalite": "Japon",
+"videos": 2,
+"date": "2026-12-29"
+},
+"1000041813": {
+"note": null,
+"nb": null,
+"de": "Inès Bernard-Espina, Mélody Boulissière, Clémentine Campos",
+"synopsis": "Au fil des saisons, Patouille et Momo s’émerveillent devant les trésors de la forêt. Des petites graines aux plus grands des arbres, en passant par un mystérieux champignon ou un magnifique nénuphar, chaque découverte devient une aventure extraordinaire. Avec curiosité et malice, Patouille et Momo apprennent à observer, à écouter et à comprendre la magie du vivant.Un voyage joyeux et poétique au cœur de la forêt, pour grandir au rythme de la nature.",
+"nationalite": "France",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20641176&cfilm=1000041813.html",
 "videos": 2,
 "date": "2026-12-29"
 }

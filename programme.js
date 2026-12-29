@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 29 décembre au mardi 29 décembre 2026",
-"maj":"mardi 29 décembre 2026 à 06h40",
+"maj":"mardi 29 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h20, 13h50",
+"mar 13h50",
 {
 "2026-12-29":[
-"10h20",
 "13h50"
 ]
 }
@@ -139,57 +138,6 @@ window.PROGRAMME = {
 "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette."
 ],
 [
-"I Play Rocky",
-"Biopic",
-"2h08",
-"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
-"1000002678",
-[
-[
-"par",
-"VF",
-"mar 10h35",
-{
-"2026-12-29":[
-"10h35"
-]
-}
-],
-[
-"par",
-"VO",
-"mar 15h50, 18h30, 21h15",
-{
-"2026-12-29":[
-"15h50",
-"18h30",
-"21h15"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 10h50, 18h10, 20h50",
-{
-"2026-12-29":[
-"10h50",
-"18h10",
-"20h50"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
-"Bande-annonce VOSTFR",
-4.3,
-1189,
-"Peter Farrelly",
-"Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
-"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
-],
-[
 "Jumanji : Bienvenue dans notre monde",
 "Aventure, Comédie, Action, Fantastique",
 "2h01",
@@ -199,10 +147,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h40, 13h30, 16h, 21h20",
+"mar 13h30, 16h, 21h20",
 {
 "2026-12-29":[
-"10h40",
 "13h30",
 "16h",
 "21h20"
@@ -290,6 +237,47 @@ window.PROGRAMME = {
 "Javier Calvo, Javier Ambrossi",
 "Guitarricadelafuente, Miguel Bernardeau, Carlos González",
 "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit."
+],
+[
+"I Play Rocky",
+"Biopic",
+"2h08",
+"https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
+"1000002678",
+[
+[
+"par",
+"VO",
+"mar 15h50, 18h30, 21h15",
+{
+"2026-12-29":[
+"15h50",
+"18h30",
+"21h15"
+]
+}
+],
+[
+"alt",
+"VF",
+"mar 10h50, 18h10, 20h50",
+{
+"2026-12-29":[
+"10h50",
+"18h10",
+"20h50"
+]
+}
+]
+],
+1,
+"https://www.allocine.fr/video/player_gen_cmedia=20640776&cfilm=1000002678.html",
+"Bande-annonce VOSTFR",
+4.3,
+1189,
+"Peter Farrelly",
+"Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
+"L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps."
 ],
 [
 "Camembert",
@@ -709,10 +697,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h30, 13h20, 16h45, 20h30",
+"mar 13h20, 16h45, 20h30",
 {
 "2026-12-29":[
-"10h30",
 "13h20",
 "16h45",
 "20h30"
@@ -785,10 +772,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 11h, 13h20",
+"mar 13h20",
 {
 "2026-12-29":[
-"11h",
 "13h20"
 ]
 }
@@ -816,102 +802,6 @@ window.PROGRAMME = {
 "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
 ],
 [
-"Billie, à la croisée des mondes",
-"Animation",
-"1h43",
-"https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
-"312529",
-[
-[
-"par",
-"VF",
-"mar 13h30, 18h40",
-{
-"2026-12-29":[
-"13h30",
-"18h40"
-]
-}
-],
-[
-"mel",
-"VF",
-"mar 10h45",
-{
-"2026-12-29":[
-"10h45"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 14h, 16h10",
-{
-"2026-12-29":[
-"14h",
-"16h10"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20645344&cfilm=312529.html",
-"Bande-annonce VF",
-3.6,
-956,
-"Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
-"Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
-"Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
-"Le chat chapeauté",
-"Animation, Aventure, Familial, Comédie, Fantastique",
-"1h47",
-"https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
-"204864",
-[
-[
-"par",
-"VF",
-"mar 10h40",
-{
-"2026-12-29":[
-"10h40"
-]
-}
-],
-[
-"mel",
-"VF",
-"mar 11h",
-{
-"2026-12-29":[
-"11h"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 11h",
-{
-"2026-12-29":[
-"11h"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20622885&cfilm=204864.html",
-"Bande-annonce VOSTFR",
-3.0,
-109,
-"Alessandro Carloni, Erica Rivinoja",
-"Ahmed Sylla, Bill Hader, Xochitl Gomez",
-"Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
-],
-[
 "Angry Birds - La grande envolée",
 "Animation, Familial, Aventure, Comédie, Action",
 "1h36",
@@ -921,10 +811,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 10h50, 13h40, 16h15, 18h50",
+"mar 13h40, 16h15, 18h50",
 {
 "2026-12-29":[
-"10h50",
 "13h40",
 "16h15",
 "18h50"
@@ -952,6 +841,45 @@ window.PROGRAMME = {
 "John Rice",
 "Jason Sudeikis, Josh Gad, Rachel Bloom",
 "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
+],
+[
+"Billie, à la croisée des mondes",
+"Animation",
+"1h43",
+"https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
+"312529",
+[
+[
+"par",
+"VF",
+"mar 13h30, 18h40",
+{
+"2026-12-29":[
+"13h30",
+"18h40"
+]
+}
+],
+[
+"alt",
+"VF",
+"mar 14h, 16h10",
+{
+"2026-12-29":[
+"14h",
+"16h10"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20645344&cfilm=312529.html",
+"Bande-annonce VF",
+3.6,
+956,
+"Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+"Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
+"Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
 ],
 [
 "Le Noël d'Ernest et Célestine",
@@ -1043,6 +971,33 @@ window.PROGRAMME = {
 "Jakob Schuh, Max Lang, Johannes Weiland",
 "Zabou Breitman",
 "Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?- Le Gruffalo - De Jakob Schuh et Max Lang • Royaume-Uni • 2009 • 27 minUne petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?- Le Petit Gruffalo - De Johanne Weiland et Uwe Heidschötter • Royaume-Uni • 2011 • 27 minSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !"
+],
+[
+"Le chat chapeauté",
+"Animation, Aventure, Familial, Comédie, Fantastique",
+"1h47",
+"https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
+"204864",
+[
+[
+"alt",
+"VF",
+"mar 11h",
+{
+"2026-12-29":[
+"11h"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20622885&cfilm=204864.html",
+"Bande-annonce VOSTFR",
+3.0,
+109,
+"Alessandro Carloni, Erica Rivinoja",
+"Ahmed Sylla, Bill Hader, Xochitl Gomez",
+"Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
 ],
 [
 "Léo, le chant des océans",
@@ -1213,27 +1168,6 @@ null,
 "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
 ],
 [
-"Les Cœurs affamés",
-"Romance, Comédie, Drame",
-"1h43",
-"https://images.monnaie-services.com/movie_poster/120/FRMKHCA/5HJX3HFH.webp",
-"1000026193",
-[
-"erm"
-],
-"2026-12-30",
-"",
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20647958&cfilm=1000026193.html",
-"Bande-annonce VOSTFR",
-0,
-null,
-null,
-"Nanni Moretti",
-"Louis Garrel, Jasmine Trinca, Hippolyte Girardot",
-"En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’arrive pas à oublier cette brève et improbable rencontre.Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.Jusqu’au jour où le destin les réunit à nouveau…"
-],
-[
 "Les Filles d'Abraham",
 "Drame",
 "1h33",
@@ -1253,6 +1187,27 @@ null,
 "Hanaël El Yousfi",
 "Melissa Guers, Ava Baya, Gabrielle Cohen",
 "Après plusieurs années de rupture, Myriam, jeune femme de culture musulmane qui grandit à Marseille, renoue durant les vacances d’été avec Eva, issue d’une famille juive. Ensemble, elles vivent leur jeunesse hors des cadres imposés. Mais cet été d’insouciance se fissure lorsqu’un drame bouleverse l’équilibre de leur cercle social et familial, et bientôt, leurs propres destins."
+],
+[
+"Les coeurs affamés",
+"Romance, Comédie, Drame",
+"1h43",
+"https://images.monnaie-services.com/movie_poster/120/FRMKHCA/5HJX3HFH.webp",
+"1000026193",
+[
+"erm"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20647958&cfilm=1000026193.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Nanni Moretti",
+"Louis Garrel, Jasmine Trinca, Hippolyte Girardot",
+"En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’arrive pas à oublier cette brève et improbable rencontre.Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.Jusqu’au jour où le destin les réunit à nouveau…"
 ],
 [
 "L’Homme qui s’envola",
@@ -1446,11 +1401,12 @@ null,
 ],
 [
 "Tabloïd",
-"Drame",
+"Drame, Histoire",
 "1h56",
-"https://all.web.img.acsta.net/img/aa/4f/aa4ff4f0a90d9754e51561d96c74ae6b.jpg",
+"https://images.monnaie-services.com/movie_poster/120/FR9ALM2/XW76VAMM.webp",
 "1000029498",
 [
+"par",
 "alt"
 ],
 "2027-01-06",
@@ -1467,11 +1423,12 @@ null,
 ],
 [
 "Werwulf : La Bête Maudite",
-"Épouvante-horreur, Historique",
-"2h01",
-"https://all.web.img.acsta.net/img/ce/26/ce26d4103b6ce3af22abfca7d36bb8f5.jpg",
+"Horreur, Histoire",
+"2h00",
+"https://images.monnaie-services.com/movie_poster/120/FRGUGDL/DPHHFYJT.webp",
 "1000018715",
 [
+"par",
 "alt"
 ],
 "2027-01-06",
@@ -2144,6 +2101,28 @@ null,
 "Paco Plaza, Jaume Balagueró",
 "Manuela Velasco, Ferran Terraza, Jorge Yamam",
 "Angéla est journaliste pour une télévision locale. Accompagnée de son caméraman, elle relate le quotidien de ceux qui travaillent la nuit.Ce soir, elle est dans une caserne de pompiers. La nuit est calme, aucune urgence. Jusqu'au coup de fil d'une vieille dame qui réclame du secours. Le tandem suit les pompiers et découvre en arrivant sur place des voisins très inquiets. D'horribles cris ont été entendus dans l'appartement de la vieille dame. Angéla perçoit la tension des habitants, son reportage devrait enfin sortir de la routine... Elle n'imagine pas à quel point !"
+],
+[
+"Patouille et Momo les contes de la forêt",
+"Animation, Familial",
+"0h35",
+"https://images.monnaie-services.com/movie_poster/120/FRUSL55/141PEQV7.webp",
+"1000041813",
+[
+"par",
+"mel"
+],
+"2027-01-27",
+"",
+2,
+"https://www.youtube.com/watch?v=d8mbunqQwQg",
+"Bande-annonce",
+0,
+null,
+null,
+"Inès Bernard-Espina, Mélody Boulissière, Clémentine Campos",
+"Louise Van Gasselt, Carole Franck",
+"Au fil des saisons, Patouille et Momo s’émerveillent devant les trésors de la forêt. Des petites graines aux plus grands des arbres, en passant par un mystérieux champignon ou un magnifique nénuphar, chaque découverte devient une aventure extraordinaire. Avec curiosité et malice, Patouille et Momo apprennent à observer, à écouter et à comprendre la magie du vivant.Un voyage joyeux et poétique au cœur de la forêt, pour grandir au rythme de la nature."
 ],
 [
 "Sānsūr",
