@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mardi 29 décembre au mardi 29 décembre 2026",
-"maj":"mardi 29 décembre 2026 à 13h40",
+"maj":"mardi 29 décembre 2026 à 14h33",
 "note":"",
 "films":[
 [
@@ -37,10 +37,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 13h15, 16h30",
+"mar 16h30",
 {
 "2026-12-29":[
-"13h15",
 "16h30"
 ]
 }
@@ -107,10 +106,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h20, 21h10",
+"mar 21h10",
 {
 "2026-12-29":[
-"13h20",
 "21h10"
 ]
 }
@@ -147,10 +145,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h30, 16h, 21h20",
+"mar 16h, 21h20",
 {
 "2026-12-29":[
-"13h30",
 "16h",
 "21h20"
 ]
@@ -200,10 +197,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"mar 13h30, 19h10",
+"mar 19h10",
 {
 "2026-12-29":[
-"13h30",
 "19h10"
 ]
 }
@@ -470,33 +466,6 @@ window.PROGRAMME = {
 "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse."
 ],
 [
-"Le Procès",
-"Drame",
-"2h07",
-"https://images.monnaie-services.com/movie_poster/120/FRF00CW/SL40BBN5.webp",
-"324671",
-[
-[
-"erm",
-"VO",
-"mar 13h30",
-{
-"2026-12-29":[
-"13h30"
-]
-}
-]
-],
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
-"Bande-annonce VOSTFR",
-3.8,
-39,
-"Kai Stänicke",
-"Paul Boche, Emilia Schüle, Julika Jenkins",
-"Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
-],
-[
 "Mariage au goût d'orange",
 "Drame, Comédie",
 "1h55",
@@ -697,10 +666,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h20, 16h45, 20h30",
+"mar 16h45, 20h30",
 {
 "2026-12-29":[
-"13h20",
 "16h45",
 "20h30"
 ]
@@ -719,10 +687,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"mar 13h30, 16h45, 20h10",
+"mar 16h45, 20h10",
 {
 "2026-12-29":[
-"13h30",
 "16h45",
 "20h10"
 ]
@@ -750,56 +717,6 @@ window.PROGRAMME = {
 "Joe Russo, Anthony Russo",
 "Robert Downey Jr., Chris Evans, Chris Hemsworth",
 "Avengers : Doomsday constitue un crossover d’une ampleur inégalée pour Marvel Studios. Il réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film déploie une envergure spectaculaire tout en proposant une histoire centrée sur les personnages, à la fois profondément personnelle, drôle et chargée d’émotion."
-],
-[
-"Astérix : Le Royaume de Nubie",
-"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
-"1h26",
-"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
-"313265",
-[
-[
-"par",
-"VF",
-"mar 16h20, 18h45",
-{
-"2026-12-29":[
-"16h20",
-"18h45"
-]
-}
-],
-[
-"mel",
-"VF",
-"mar 13h20",
-{
-"2026-12-29":[
-"13h20"
-]
-}
-],
-[
-"alt",
-"VF",
-"mar 11h10, 14h, 16h20",
-{
-"2026-12-29":[
-"11h10",
-"14h",
-"16h20"
-]
-}
-]
-],
-2,
-"https://www.youtube.com/watch?v=OoObyOm2rfI",
-"Bande-annonce",
-3.7,
-1360,
-"Alexandre Heboyan",
-"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
-"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
 ],
 [
 "Angry Birds - La grande envolée",
@@ -843,6 +760,46 @@ window.PROGRAMME = {
 "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
 ],
 [
+"Astérix : Le Royaume de Nubie",
+"Animation, Familial, Aventure, Comédie, Enfants, Histoire, Fantastique",
+"1h26",
+"https://images.monnaie-services.com/movie_poster/120/FR7NOYS/NCLGS48Z.webp",
+"313265",
+[
+[
+"par",
+"VF",
+"mar 16h20, 18h45",
+{
+"2026-12-29":[
+"16h20",
+"18h45"
+]
+}
+],
+[
+"alt",
+"VF",
+"mar 11h10, 14h, 16h20",
+{
+"2026-12-29":[
+"11h10",
+"14h",
+"16h20"
+]
+}
+]
+],
+2,
+"https://www.youtube.com/watch?v=OoObyOm2rfI",
+"Bande-annonce",
+3.7,
+1360,
+"Alexandre Heboyan",
+"Christian Clavier, François-Xavier Demaison, Eye Haïdara",
+"Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
+],
+[
 "Billie, à la croisée des mondes",
 "Animation",
 "1h43",
@@ -852,10 +809,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mar 13h30, 18h40",
+"mar 18h40",
 {
 "2026-12-29":[
-"13h30",
 "18h40"
 ]
 }
@@ -1166,6 +1122,27 @@ null,
 "Arnaud Demuynck, Noé Garcia, Erwann Hette",
 "",
 "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
+],
+[
+"Le Procès",
+"Drame",
+"2h07",
+"https://images.monnaie-services.com/movie_poster/120/FRF00CW/SL40BBN5.webp",
+"324671",
+[
+"erm"
+],
+"2026-12-30",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
+"Bande-annonce VOSTFR",
+0,
+3.8,
+39,
+"Kai Stänicke",
+"Paul Boche, Emilia Schüle, Julika Jenkins",
+"Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
 ],
 [
 "Les Filles d'Abraham",
