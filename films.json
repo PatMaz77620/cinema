@@ -848,5 +848,86 @@
   "cat": 0,
   "sortie": "20261223",
   "etranger": true
+ },
+ "The last pickpocket in New York": {
+  "genre": "Thriller, Drame, Policier, Crime",
+  "duree": "1h28",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FR5ZIQ2/AOL8PUG6.webp",
+  "allocine": "1000022811",
+  "cat": 0,
+  "sortie": "20261230",
+  "auto": true
+ },
+ "Les Filles d'Abraham": {
+  "genre": "Drame",
+  "duree": "1h33",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FREH3SU/1WJ8D7U1.webp",
+  "allocine": "1000048761",
+  "cat": 0,
+  "sortie": "20261230",
+  "auto": true
+ },
+ "Un Monde entre nous": {
+  "genre": "Animation, Drame",
+  "duree": "1h57",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRHM9RA/TMFM7SBN.webp",
+  "allocine": "1000036365",
+  "cat": 2,
+  "sortie": "20261230",
+  "auto": true
+ },
+ "You Can See Everything": {
+  "genre": "Documentaire",
+  "duree": "2h55",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRLIETX/NSQEW2W0.webp",
+  "allocine": "1000051707",
+  "cat": 0,
+  "sortie": "20261230",
+  "auto": true
+ },
+ "Les coeurs affamés": {
+  "genre": "Romance, Comédie, Drame",
+  "duree": "1h43",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRMKHCA/5HJX3HFH.webp",
+  "allocine": "1000026193",
+  "cat": 0,
+  "sortie": "20261230",
+  "auto": true
+ },
+ "Les Jours d'après": {
+  "genre": "Drame",
+  "duree": "1h30",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FRLS5WU/K2JJ2IAG.webp",
+  "allocine": "1000037190",
+  "cat": 0,
+  "sortie": "20270106",
+  "auto": true
+ },
+ "Avis de tempête": {
+  "genre": "Comédie, Histoire",
+  "duree": "1h30",
+  "affiche": "https://images.monnaie-services.com/movie_poster/120/FROHLC4/ZE4N1W0D.webp",
+  "allocine": "1000031926",
+  "cat": 0,
+  "sortie": "20261230",
+  "auto": true
+ },
+ "Coup de coeur surprise 2 AFCAE Janvier 2027": {
+  "genre": "Divers",
+  "duree": "1h42",
+  "affiche": "https://all.web.img.acsta.net/pictures/23/09/15/11/38/1205557.jpg",
+  "allocine": "296675",
+  "cat": 0,
+  "sortie": "",
+  "auto": true
+ },
+ "L’Homme qui s’envola": {
+  "genre": "Thriller",
+  "duree": "1h37",
+  "affiche": "https://all.web.img.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
+  "allocine": "1000036227",
+  "cat": 0,
+  "sortie": "20261230",
+  "auto": true
  }
 }
