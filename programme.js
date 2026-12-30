@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du mercredi 30 décembre au mardi 5 janvier 2027",
-"maj":"mercredi 30 décembre 2026 à 07h53",
+"maj":"mercredi 30 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -235,10 +235,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"mer 10h20, 18h15, 21h · jeu 10h40, 19h · ven 13h30, 19h · sam 18h30, 21h10 · dim 13h30, 19h · lun 16h15, 19h45 · mar 16h15, 20h",
+"mer 18h15, 21h · jeu 10h40, 19h · ven 13h30, 19h · sam 18h30, 21h10 · dim 13h30, 19h · lun 16h15, 19h45 · mar 16h15, 20h",
 {
 "2026-12-30":[
-"10h20",
 "18h15",
 "21h"
 ],
@@ -339,10 +338,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 10h45, 13h40, 16h30 · jeu 13h40, 16h05, 19h · ven 13h40, 16h, 19h10 · sam 13h40, 16h20, 21h · dim 10h30, 16h30, 19h15 · lun 13h20, 15h45, 19h45 · mar 13h20, 15h40",
+"mer 13h40, 16h30 · jeu 13h40, 16h05, 19h · ven 13h40, 16h, 19h10 · sam 13h40, 16h20, 21h · dim 10h30, 16h30, 19h15 · lun 13h20, 15h45, 19h45 · mar 13h20, 15h40",
 {
 "2026-12-30":[
-"10h45",
 "13h40",
 "16h30"
 ],
@@ -507,10 +505,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"mer 10h35, 15h45, 21h · jeu 15h45, 18h50 · ven 18h50 · sam 10h30, 18h, 20h30 · dim 10h30, 15h45, 18h50 · lun 16h, 19h40 · mar 16h, 19h50",
+"mer 15h45, 21h · jeu 15h45, 18h50 · ven 18h50 · sam 10h30, 18h, 20h30 · dim 10h30, 15h45, 18h50 · lun 16h, 19h40 · mar 16h, 19h50",
 {
 "2026-12-30":[
-"10h35",
 "15h45",
 "21h"
 ],
@@ -1753,10 +1750,9 @@ null,
 [
 "par",
 "VF",
-"mer 11h, 16h, 19h10 · jeu 11h, 13h30 · ven 16h30 · sam 13h30, 15h45, 18h50 · dim 10h50, 13h50 · lun 13h30 · mar 13h30",
+"mer 16h, 19h10 · jeu 11h, 13h30 · ven 16h30 · sam 13h30, 15h45, 18h50 · dim 10h50, 13h50 · lun 13h30 · mar 13h30",
 {
 "2026-12-30":[
-"11h",
 "16h",
 "19h10"
 ],
@@ -1787,10 +1783,9 @@ null,
 [
 "mel",
 "VF",
-"mer 11h, 13h30 · jeu 11h, 13h30 · sam 11h, 13h20 · dim 13h20",
+"mer 13h30 · jeu 11h, 13h30 · sam 11h, 13h20 · dim 13h20",
 {
 "2026-12-30":[
-"11h",
 "13h30"
 ],
 "2026-12-31":[
@@ -1857,10 +1852,9 @@ null,
 [
 "par",
 "VF",
-"mer 10h45, 18h35 · jeu 11h · sam 10h50 · dim 11h",
+"mer 18h35 · jeu 11h · sam 10h50 · dim 11h",
 {
 "2026-12-30":[
-"10h45",
 "18h35"
 ],
 "2026-12-31":[
@@ -1877,11 +1871,8 @@ null,
 [
 "mel",
 "VF",
-"mer 10h45 · jeu 11h · sam 10h45",
+"jeu 11h · sam 10h45",
 {
-"2026-12-30":[
-"10h45"
-],
 "2026-12-31":[
 "11h"
 ],
@@ -1937,10 +1928,9 @@ null,
 [
 "par",
 "VF",
-"mer 10h35, 13h30, 18h45 · jeu 11h, 13h40, 16h30 · ven 13h30, 16h30 · sam 10h30, 13h30, 15h40 · dim 10h40, 13h30, 16h20",
+"mer 13h30, 18h45 · jeu 11h, 13h40, 16h30 · ven 13h30, 16h30 · sam 10h30, 13h30, 15h40 · dim 10h40, 13h30, 16h20",
 {
 "2026-12-30":[
-"10h35",
 "13h30",
 "18h45"
 ],
@@ -2069,11 +2059,8 @@ null,
 [
 "mel",
 "VF",
-"mer 11h · sam 11h",
+"sam 11h",
 {
-"2026-12-30":[
-"11h"
-],
 "2027-01-02":[
 "11h"
 ]
