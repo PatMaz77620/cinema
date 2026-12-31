@@ -6,7 +6,6 @@
 "cat": 0,
 "seances": {
 "par": [
-"2026-12-31 13h VO",
 "2026-12-31 15h35",
 "2026-12-31 18h50 VO",
 "2027-01-01 13h20 VO",
@@ -531,7 +530,6 @@
 "cat": 2,
 "seances": {
 "par": [
-"2026-12-31 13h",
 "2026-12-31 16h15",
 "2026-12-31 18h45 VO",
 "2027-01-01 13h20 VO",
@@ -773,6 +771,15 @@
 "heure": "",
 "evt": 0
 },
+"De toutes les nuits, les amants": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-01-06",
+"heure": "",
+"evt": 0
+},
 "Dernier coup de chapeau pour Capelito": {
 "cat": 2,
 "salles": [
@@ -791,10 +798,46 @@
 "heure": "",
 "evt": 0
 },
+"Fujiko": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-01-06",
+"heure": "",
+"evt": 0
+},
+"Le Fils idéal": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-01-06",
+"heure": "",
+"evt": 0
+},
 "Le Monde à l'envers": {
 "cat": 2,
 "salles": [
 "alt"
+],
+"date": "2027-01-06",
+"heure": "",
+"evt": 0
+},
+"Le joueur": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-01-06",
+"heure": "",
+"evt": 0
+},
+"Les Souvenirs": {
+"cat": 2,
+"salles": [
+"erm"
 ],
 "date": "2027-01-06",
 "heure": "",
@@ -809,8 +852,8 @@
 "heure": "",
 "evt": 0
 },
-"Paper Tiger": {
-"cat": 1,
+"Okinawa": {
+"cat": 0,
 "salles": [
 "erm"
 ],
@@ -1254,6 +1297,15 @@
 "heure": "",
 "evt": 0
 },
+"Un été en hiver": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-02-17",
+"heure": "",
+"evt": 0
+},
 "La Ragazza": {
 "cat": 0,
 "salles": [
@@ -1320,6 +1372,15 @@
 "heure": "17h55",
 "evt": 1
 },
+"Disaster": {
+"cat": 2,
+"salles": [
+"erm"
+],
+"date": "2027-03-24",
+"heure": "",
+"evt": 0
+},
 "Godzilla x Kong: Supernova": {
 "cat": 0,
 "salles": [
@@ -1374,6 +1435,15 @@
 "date": "2027-04-20",
 "heure": "19h50",
 "evt": 1
+},
+"Quelques jours à Nagi": {
+"cat": 0,
+"salles": [
+"erm"
+],
+"date": "2027-04-21",
+"heure": "",
+"evt": 0
 },
 "Otello (Metropolitan Opera)": {
 "cat": 0,

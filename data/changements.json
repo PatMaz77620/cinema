@@ -1246,5 +1246,51 @@
     "cat": 2
    }
   ]
+ },
+ {
+  "date": "2026-12-31 14:08",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "Annoncé : « De toutes les nuits, les amants » (Ermitage Fontainebleau) — sortie le mercredi 6 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Fujiko » (Ermitage Fontainebleau) — sortie le mercredi 6 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le Fils idéal » (Ermitage Fontainebleau) — sortie le mercredi 6 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Le joueur » (Ermitage Fontainebleau) — sortie le mercredi 6 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Les Souvenirs » (Ermitage Fontainebleau) — sortie le mercredi 6 janvier",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « Okinawa » (Ermitage Fontainebleau) — sortie le mercredi 6 janvier",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Un été en hiver » (Ermitage Fontainebleau) — sortie le mercredi 17 février",
+    "cat": 0
+   },
+   {
+    "texte": "Annoncé : « Disaster » (Ermitage Fontainebleau) — sortie le mercredi 24 mars",
+    "cat": 2
+   },
+   {
+    "texte": "Annoncé : « Quelques jours à Nagi » (Ermitage Fontainebleau) — sortie le mercredi 21 avril",
+    "cat": 0
+   },
+   {
+    "texte": "« Paper Tiger » n'est plus annoncé (Ermitage Fontainebleau)",
+    "cat": 1
+   }
+  ]
  }
 ]

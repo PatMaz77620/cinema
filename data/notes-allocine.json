@@ -995,7 +995,7 @@
 },
 "1000055612": {
 "note": 4.0,
-"nb": 23,
+"nb": 24,
 "de": "Destin Daniel Cretton",
 "avec": "Tom Holland, Zendaya, Sadie Sink",
 "nationalite": "U.S.A.",
@@ -1862,5 +1862,71 @@
 "nationalite": "Japon",
 "videos": 2,
 "date": "2026-12-30"
+},
+"1000017996": {
+"note": null,
+"nb": null,
+"de": "Élie Wajeman",
+"avec": "Pio Marmaï, William Lebghil, Sarah Le Picard",
+"synopsis": "Ivan Katz, metteur en scène de théâtre et joueur pathologique, brûle sa vie dans les jeux d'argent. Lors d’une nuit fatidique, il joue et perd la totalité de la subvention de sa nouvelle pièce : Platonov de Tchekhov. Pour se refaire et sauver son spectacle, Ivan décide d’entrer dans des parties clandestines de poker. Tout en répétant Platonov le jour, Ivan plonge dans l’univers vertigineux et dangereux du jeu la nuit…",
+"nationalite": "France, Belgique",
+"ba_vf": "https://www.allocine.fr/video/player_gen_cmedia=20647599&cfilm=1000017996.html",
+"videos": 2,
+"date": "2026-12-31"
+},
+"1000024206": {
+"note": null,
+"nb": null,
+"de": "Keishi Otomo",
+"avec": "Satoshi Tsumabuki, Suzu Hirose, Masataka Kubota",
+"synopsis": "Okinawa, 1952. Sous occupation américaine, de jeunes rebelles pillent des provisions dans les bases militaires pour les distribuer aux plus pauvres. Lors d’un raid, leur chef Onn disparaît sans laisser de trace. Vingt ans plus tard, entre guerre du Vietnam et rétrocession de l’île au Japon, son meilleur ami, sa compagne et son frère tentent toujours de découvrir ce qui s’est joué pour Onn cette nuit-là, tandis que la révolte gronde sur une île qui aspire à retrouver sa liberté.",
+"nationalite": "Japon",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20646954&cfilm=1000024206.html",
+"videos": 2,
+"date": "2026-12-31"
+},
+"1000027133": {
+"note": null,
+"nb": null,
+"de": "Sho Miyake",
+"avec": "Shim Eun-Kyung, Shinichi Tsutsumi, Yuumi Kawai",
+"synopsis": "Un été, Nagisa, jeune citadine, rencontre Natsuo au bord de la mer. Sous une pluie battante, leurs mots maladroits et leurs regards hésitants les rapprochent. L’hiver venu, Li, une scénariste en quête d’inspiration, gagne un village enneigé avec l’appareil photo d’un ami disparu. Dans un gîte traditionnel, elle rencontre l’énigmatique Benzo. Deux saisons, deux rencontres inattendues et, pour chacun, une échappée qui pourrait tout changer. Léopard d’Or à Locarno 2025",
+"nationalite": "Japon",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20646786&cfilm=1000027133.html",
+"videos": 2,
+"date": "2026-12-31"
+},
+"1000028340": {
+"note": null,
+"nb": null,
+"de": "Yutaro Seki, Hirase Kentaro",
+"avec": "Teruyuki Kagawa, Anne Nakamura, Kaito Miyachika",
+"synopsis": "Au Japon, des morts inexpliquées frappent des personnes sans lien apparent. Chargée de l’enquête, l’inspectrice Domoto assemble peu à peu les pièces d’un puzzle qui semble mener à un tueur en série aux multiples visages. Mais comment traquer un homme dont l’identité ne cesse de changer ? Et s’il n’avait jamais existé ?",
+"nationalite": "Japon",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20646955&cfilm=1000028340.html",
+"videos": 2,
+"date": "2026-12-31"
+},
+"1000035477": {
+"note": null,
+"nb": null,
+"de": "Hirokazu Kore-eda",
+"avec": "Haruka Ayase, Daigo Yamamoto, Rimu Kuwaki",
+"synopsis": "Dans un futur proche, Otone et son mari Kensuke, qui ont perdu leur enfant, se voient proposer un robot humanoïde totalement identique à leur fils.",
+"nationalite": "Japon",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20647475&cfilm=1000035477.html",
+"videos": 2,
+"date": "2026-12-31"
+},
+"327936": {
+"note": null,
+"nb": null,
+"de": "Kôji Fukada",
+"avec": "Takako Matsu, Shizuka Ishibashi, Kenichi Matsuyama",
+"synopsis": "Yuri, architecte divorcée, rend visite à son ancienne belle-sœur Yoriko, sculptrice installée dans le village de Nagi. Ce séjour, d’abord envisagé comme une simple parenthèse, prend une tournure inattendue lorsque Yuri accepte de poser pour elle. Loin de l’agitation de Tokyo, Yuri se laisse gagner par la douceur du quotidien rural et la vie des habitants. Les jours passent comme si quelque chose, ici, l’invitait à rester.",
+"nationalite": "Japon, France, Singapour, Philippines",
+"ba_vostfr": "https://www.allocine.fr/video/player_gen_cmedia=20642468&cfilm=327936.html",
+"videos": 2,
+"date": "2026-12-31"
 }
 }

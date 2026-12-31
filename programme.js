@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du jeudi 31 décembre au mardi 5 janvier 2027",
-"maj":"jeudi 31 décembre 2026 à 13h40",
+"maj":"jeudi 31 décembre 2026 à 14h08",
 "note":"",
 "films":[
 [
@@ -43,10 +43,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"jeu 13h, 18h50 · ven 13h20, 18h40 · sam 15h40, 20h50 · dim 15h30, 18h45 · lun 13h20, 19h20 · mar 13h20",
+"jeu 18h50 · ven 13h20, 18h40 · sam 15h40, 20h50 · dim 15h30, 18h45 · lun 13h20, 19h20 · mar 13h20",
 {
 "2026-12-31":[
-"13h",
 "18h50"
 ],
 "2027-01-01":[
@@ -1441,10 +1440,9 @@ null,
 [
 "par",
 "VF",
-"jeu 13h, 16h15 · ven 16h30, 18h45 · sam 10h20, 16h30, 20h15 · dim 13h, 16h15 · lun 13h20, 19h30 · mar 13h20, 16h30",
+"jeu 16h15 · ven 16h30, 18h45 · sam 10h20, 16h30, 20h15 · dim 13h, 16h15 · lun 13h20, 19h30 · mar 13h20, 16h30",
 {
 "2026-12-31":[
-"13h",
 "16h15"
 ],
 "2027-01-01":[
@@ -2123,6 +2121,27 @@ null,
 "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais."
 ],
 [
+"De toutes les nuits, les amants",
+"Drame, Romance, Comédie",
+"2h19",
+"https://images.monnaie-services.com/movie_poster/120/FRCQ8V0/A8JQ6BYJ.webp",
+"1000039472",
+[
+"erm"
+],
+"2027-01-06",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000039472/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Yukiko Sode",
+"Tadanobu Asano, Yukino Kishii, Misato Morita",
+"Fuyuko mène une vie discrète et solitaire, rythmée par son travail de correctrice et quelques rares sorties avec une collègue extravertie. Sa rencontre fortuite avec un professeur de physique, avec qui elle partage une fascination pour la lumière, vient peu à peu bousculer ses habitudes. À son contact, Fuyuko commence à regarder le monde différemment, sort de son isolement et se confronte, pour la première fois, à ce qu’elle n’avait jamais osé vivre."
+],
+[
 "Dernier coup de chapeau pour Capelito",
 "Animation",
 "0h40",
@@ -2165,6 +2184,48 @@ null,
 "Arthur et Maxime rêvent d’être parents, quitte à devenir hors la loi. Leurs proches décident de s’en mêler, chacun avec ses convictions et ses idées.... Le problème, c'est qu'elles ne sont pas toutes bonnes !"
 ],
 [
+"Fujiko",
+"Drame",
+"1h35",
+"https://images.monnaie-services.com/movie_poster/120/FRYDP9N/5MTO9FH2.webp",
+"1000042858",
+[
+"erm"
+],
+"2027-01-06",
+"",
+0,
+"https://www.allocine.fr/videos/fichefilm-1000042858/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Taichi Kimura",
+"Yuki Katayama, Lily Franky, You",
+"Shizuoka, 1977. Fujiko donne naissance à Mari au milieu d’une tempête et d’une coupure d’électricité. Bien décidée à élever seule sa fille, elle se jette à corps perdu dans sa nouvelle vie, rythmée par les petits boulots, les galères et les préjugés tenaces. Mais avec son énergie débordante et son indomptable joie de vivre, Fujiko pourrait bien faire vaciller les certitudes du Japon de son époque."
+],
+[
+"Le Fils idéal",
+"Drame, Science-Fiction",
+"2h06",
+"https://images.monnaie-services.com/movie_poster/120/FR0X03L/CHFP21QF.webp",
+"1000035477",
+[
+"erm"
+],
+"2027-01-06",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20647475&cfilm=1000035477.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Hirokazu Kore-eda",
+"Haruka Ayase, Daigo Yamamoto, Rimu Kuwaki",
+"Dans un futur proche, Otone et son mari Kensuke, qui ont perdu leur enfant, se voient proposer un robot humanoïde totalement identique à leur fils."
+],
+[
 "Le Monde à l'envers",
 "Animation, Famille",
 "0h45",
@@ -2184,6 +2245,48 @@ null,
 "Arnaud Demuynck, Noé Garcia, Erwann Hette",
 "",
 "Plongez dans un univers où la différence devient poésie à travers six récits touchants. De Rémi, le souriceau vivant la tête en bas, à Sacha et son parcours inclusif à l’école, de Lina qui s'envole avec un pull, à Lily qui fait éternuer la lune... Ce programme explore avec tendresse les perceptions singulières de l’enfance. Entre tricot de nuages, cités sous-marines et métamorphoses fantastiques du quotidien, ces films nous invitent à voir le monde avec les yeux de ceux et celles qui rêvent et vivent à un rythme différent, parfois juste « en décalé »."
+],
+[
+"Le joueur",
+"Drame, Thriller",
+"1h43",
+"https://images.monnaie-services.com/movie_poster/120/FR23F8M/HLKXH1QF.webp",
+"1000017996",
+[
+"erm"
+],
+"2027-01-06",
+"",
+0,
+"https://www.youtube.com/watch?v=iBzV7wcGuIY",
+"Bande-annonce",
+0,
+null,
+null,
+"Élie Wajeman",
+"Pio Marmaï, William Lebghil, Sarah Le Picard",
+"Ivan Katz, metteur en scène de théâtre et joueur pathologique, brûle sa vie dans les jeux d'argent. Lors d’une nuit fatidique, il joue et perd la totalité de la subvention de sa nouvelle pièce : Platonov de Tchekhov. Pour se refaire et sauver son spectacle, Ivan décide d’entrer dans des parties clandestines de poker. Tout en répétant Platonov le jour, Ivan plonge dans l’univers vertigineux et dangereux du jeu la nuit…"
+],
+[
+"Les Souvenirs",
+"Drame, Familial",
+"1h37",
+"https://images.monnaie-services.com/movie_poster/120/FR2UN7P/OLB2ICJT.webp",
+"1000045707",
+[
+"erm"
+],
+"2027-01-06",
+"",
+2,
+"https://www.allocine.fr/videos/fichefilm-1000045707/toutes/",
+"Bandes-annonces (Allociné)",
+0,
+null,
+null,
+"Miiku Sakanishi",
+"Tasuku Emoto, Moeka Hoshi, Yu Kashii",
+"Yuta se rend dans une petite ville de Kyushu pour prendre soin de son beau-père Makoto, qui se remet d’une fracture à la jambe. Tout en l’aidant dans son studio photo traditionnel, il commence à filmer les détails du quotidien et partage ces images avec sa femme Yuki et leur fille Hana, restées à Tokyo. Au fil de ces échanges se dessine le portrait d’une famille unie par les souvenirs."
 ],
 [
 "Mon beau-père, ma belle-fille et moi",
@@ -2207,25 +2310,25 @@ null,
 "Un nouveau film de la franchise Mon beau-père et moi."
 ],
 [
-"Paper Tiger",
-"Drame, Thriller, Policier, Crime",
-"1h55",
-"https://fr.web.img6.acsta.net/c_160_213/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-"1000014559",
+"Okinawa",
+"Drame, Histoire, Guerre",
+"1h59",
+"https://images.monnaie-services.com/movie_poster/120/FRHDOIH/GJDREBYJ.webp",
+"1000024206",
 [
 "erm"
 ],
 "2027-01-06",
 "",
-1,
-"https://www.allocine.fr/video/player_gen_cmedia=20642012&cfilm=1000014559.html",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646954&cfilm=1000024206.html",
 "Bande-annonce VOSTFR",
 0,
-3.9,
-2930,
-"James Gray",
-"Adam Driver, Scarlett Johansson, Miles Teller",
-"Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel."
+null,
+null,
+"Keishi Otomo",
+"Satoshi Tsumabuki, Suzu Hirose, Masataka Kubota",
+"Okinawa, 1952. Sous occupation américaine, de jeunes rebelles pillent des provisions dans les bases militaires pour les distribuer aux plus pauvres. Lors d’un raid, leur chef Onn disparaît sans laisser de trace. Vingt ans plus tard, entre guerre du Vietnam et rétrocession de l’île au Japon, son meilleur ami, sa compagne et son frère tentent toujours de découvrir ce qui s’est joué pour Onn cette nuit-là, tandis que la révolte gronde sur une île qui aspire à retrouver sa liberté."
 ],
 [
 "Tabloïd",
@@ -3228,6 +3331,27 @@ null,
 "Paris, 1914. Une série de meurtres spectaculaires secoue la ville. Sur chaque scène de crime, une signature tracée à la craie comme une déclaration de guerre : la lettre « F »… La presse s’emballe, l’opinion publique vacille. L’inspecteur Juve se lance à la poursuite d’un ennemi sans visage, insaisissable, dont les méthodes défient toute logique, toute morale… Fantômas. Le combat s’engage entre les deux hommes avant que le monde ne bascule dans le chaos…"
 ],
 [
+"Un été en hiver",
+"Drame",
+"1h29",
+"https://images.monnaie-services.com/movie_poster/120/FR36NRQ/3MTZLZH2.webp",
+"1000027133",
+[
+"erm"
+],
+"2027-02-17",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20646786&cfilm=1000027133.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Sho Miyake",
+"Shim Eun-Kyung, Shinichi Tsutsumi, Yuumi Kawai",
+"Un été, Nagisa, jeune citadine, rencontre Natsuo au bord de la mer. Sous une pluie battante, leurs mots maladroits et leurs regards hésitants les rapprochent. L’hiver venu, Li, une scénariste en quête d’inspiration, gagne un village enneigé avec l’appareil photo d’un ami disparu. Dans un gîte traditionnel, elle rencontre l’énigmatique Benzo. Deux saisons, deux rencontres inattendues et, pour chacun, une échappée qui pourrait tout changer. Léopard d’Or à Locarno 2025"
+],
+[
 "La Ragazza",
 "Drame, Comédie, Policier",
 "1h46",
@@ -3378,6 +3502,27 @@ null,
 "Noël 1914, sur le front de la Première Guerre mondiale. Des soldats ennemis s’affrontent dans les tranchées, mais le soir du 24 décembre, quelque chose d'inattendu se produit… les armes se taisent et les ennemis fraternisent le temps d'une trêve miraculeuse. <br/><br/>Pourquoi aller voir cet opéra ?<br/>Inspiré de faits réels, Silent Night raconte comment l'humanité peut surgir au cœur même de la barbarie. Lauréat du Prix Pulitzer, Silent Night est l'un des opéras contemporains les plus acclamés de ces dernières décennies. Présenté pour la première fois au Met, cet opéra cinématographique et poignant est chanté en trois langues (anglais, français et allemand) et réunit une distribution d'exception avec la soprano Elza van den Heever et les ténors Ben Bliss et Rolando Villazón, sous la direction de Dalia Stasevska.<br/>Opéra en deux actes, présenté en anglais, français et allemand sous-titré en français (1 entracte). <br/>Musique Kevin Puts<br/>Mise en scène James Robinson<br/>Direction musicale Dalia Stasevska<br/>. Ce programme est un contenu Pathé Live."
 ],
 [
+"Disaster",
+"Drame, Policier, Thriller, Crime, Horreur",
+"2h08",
+"https://images.monnaie-services.com/movie_poster/120/FRY8LV4/UEUR2NIA.webp",
+"1000028340",
+[
+"erm"
+],
+"2027-03-24",
+"",
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20646955&cfilm=1000028340.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Yutaro Seki, Hirase Kentaro",
+"Teruyuki Kagawa, Anne Nakamura, Kaito Miyachika",
+"Au Japon, des morts inexpliquées frappent des personnes sans lien apparent. Chargée de l’enquête, l’inspectrice Domoto assemble peu à peu les pièces d’un puzzle qui semble mener à un tueur en série aux multiples visages. Mais comment traquer un homme dont l’identité ne cesse de changer ? Et s’il n’avait jamais existé ?"
+],
+[
 "Godzilla x Kong: Supernova",
 "Fantastique, Action",
 "",
@@ -3503,6 +3648,27 @@ null,
 "Ettore Scola",
 "Nino Manfredi, Vittorio Gassman, Stefania Sandrelli",
 "En 1945, trois amis qui ont pris part à la Résistance italienne célèbrent la chute du fascisme et la fin de la guerre. La République remplace la monarchie et tous trois poursuivent leur chemin séparément, libre de toute propagande fascisante..."
+],
+[
+"Quelques jours à Nagi",
+"Drame",
+"1h50",
+"https://images.monnaie-services.com/movie_poster/120/FRIMO3I/U8T5Q8ZP.webp",
+"327936",
+[
+"erm"
+],
+"2027-04-21",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20642468&cfilm=327936.html",
+"Bande-annonce VOSTFR",
+0,
+null,
+null,
+"Kôji Fukada",
+"Takako Matsu, Shizuka Ishibashi, Kenichi Matsuyama",
+"Yuri, architecte divorcée, rend visite à son ancienne belle-sœur Yoriko, sculptrice installée dans le village de Nagi. Ce séjour, d’abord envisagé comme une simple parenthèse, prend une tournure inattendue lorsque Yuri accepte de poser pour elle. Loin de l’agitation de Tokyo, Yuri se laisse gagner par la douceur du quotidien rural et la vie des habitants. Les jours passent comme si quelque chose, ici, l’invitait à rester."
 ],
 [
 "Otello (Metropolitan Opera)",
