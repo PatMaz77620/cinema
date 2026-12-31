@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du jeudi 31 décembre au mardi 5 janvier 2027",
-"maj":"jeudi 31 décembre 2026 à 06h40",
+"maj":"jeudi 31 décembre 2026 à 13h40",
 "note":"",
 "films":[
 [
@@ -211,10 +211,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"jeu 10h40, 19h · ven 13h30, 19h · sam 18h30, 21h10 · dim 13h30, 19h · lun 16h15, 19h45 · mar 16h15, 20h",
+"jeu 19h · ven 13h30, 19h · sam 18h30, 21h10 · dim 13h30, 19h · lun 16h15, 19h45 · mar 16h15, 20h",
 {
 "2026-12-31":[
-"10h40",
 "19h"
 ],
 "2027-01-01":[
@@ -352,10 +351,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"jeu 10h40, 15h45 · ven 13h45, 16h40 · sam 15h25, 18h, 20h40 · dim 10h40, 15h25, 18h · lun 13h40, 16h30, 20h · mar 13h40, 16h30, 20h",
+"jeu 15h45 · ven 13h45, 16h40 · sam 15h25, 18h, 20h40 · dim 10h40, 15h25, 18h · lun 13h40, 16h30, 20h · mar 13h40, 16h30, 20h",
 {
 "2026-12-31":[
-"10h40",
 "15h45"
 ],
 "2027-01-01":[
@@ -1615,10 +1613,9 @@ null,
 [
 "par",
 "VF",
-"jeu 11h, 13h30 · ven 16h30 · sam 13h30, 15h45, 18h50 · dim 10h50, 13h50 · lun 13h30 · mar 13h30",
+"jeu 13h30 · ven 16h30 · sam 13h30, 15h45, 18h50 · dim 10h50, 13h50 · lun 13h30 · mar 13h30",
 {
 "2026-12-31":[
-"11h",
 "13h30"
 ],
 "2027-01-01":[
@@ -1644,10 +1641,9 @@ null,
 [
 "mel",
 "VF",
-"jeu 11h, 13h30 · sam 11h, 13h20 · dim 13h20",
+"jeu 13h30 · sam 11h, 13h20 · dim 13h20",
 {
 "2026-12-31":[
-"11h",
 "13h30"
 ],
 "2027-01-02":[
@@ -1705,11 +1701,8 @@ null,
 [
 "par",
 "VF",
-"jeu 11h · sam 10h50 · dim 11h",
+"sam 10h50 · dim 11h",
 {
-"2026-12-31":[
-"11h"
-],
 "2027-01-02":[
 "10h50"
 ],
@@ -1721,11 +1714,8 @@ null,
 [
 "mel",
 "VF",
-"jeu 11h · sam 10h45",
+"sam 10h45",
 {
-"2026-12-31":[
-"11h"
-],
 "2027-01-02":[
 "10h45"
 ]
@@ -1774,10 +1764,9 @@ null,
 [
 "par",
 "VF",
-"jeu 11h, 13h40, 16h30 · ven 13h30, 16h30 · sam 10h30, 13h30, 15h40 · dim 10h40, 13h30, 16h20",
+"jeu 13h40, 16h30 · ven 13h30, 16h30 · sam 10h30, 13h30, 15h40 · dim 10h40, 13h30, 16h20",
 {
 "2026-12-31":[
-"11h",
 "13h40",
 "16h30"
 ],
