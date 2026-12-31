@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du jeudi 31 décembre au mardi 5 janvier 2027",
-"maj":"jeudi 31 décembre 2026 à 00h20",
+"maj":"jeudi 31 décembre 2026 à 06h40",
 "note":"",
 "films":[
 [
@@ -1074,7 +1074,7 @@ null,
 ]
 ],
 1,
-"https://www.youtube.com/watch?v=1ZQv9n80owo",
+"https://www.youtube.com/watch?v=qKVC70K5pig",
 "Bande-annonce",
 3.9,
 19,
@@ -1151,8 +1151,8 @@ null,
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20647958&cfilm=1000026193.html",
 "Bande-annonce VOSTFR",
-null,
-null,
+3.3,
+51,
 "Nanni Moretti",
 "Louis Garrel, Jasmine Trinca, Hippolyte Girardot",
 "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’arrive pas à oublier cette brève et improbable rencontre.Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.Jusqu’au jour où le destin les réunit à nouveau…"
@@ -2706,7 +2706,7 @@ null,
 ],
 [
 "Josephine",
-"Drame, Crime",
+"Drame, Crime, Thriller, Policier",
 "2h00",
 "https://images.monnaie-services.com/movie_poster/120/FRC11AU/L23RIN5C.webp",
 "1000010349",
@@ -2936,7 +2936,7 @@ null,
 "Bande-annonce",
 1,
 4.8,
-261,
+262,
 "Baptiste Deturche, Corentin Esmieu",
 "Françoise Cadol",
 "Un voyage au cœur des montagnes des Hautes-Alpes, là où le sauvage foisonne et les hivers sont rigoureux, le loup est revenu depuis plusieurs dizaines d’années.Souvent perçus comme des prédateurs menaçants, l’espèce se révèle ici dans son intimité : joueuse, protectrice, vulnérable.Des scènes de vies rares et inédites rythment ce documentaire.Accompagnées d’une musique qui nous transporte, ces images respectueuses et sensibles racontent l’histoire vraie de cette louve et de sa famille.Une plongée immersive dans leur monde secret, un hommage à leur résilience et à leur place fragile dans un écosystème qu’ils partagent avec nous."
