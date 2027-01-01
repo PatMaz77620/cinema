@@ -1292,5 +1292,15 @@
     "cat": 1
    }
   ]
+ },
+ {
+  "date": "2027-01-01 06:44",
+  "envoye": false,
+  "changements": [
+   {
+    "texte": "« Les Femmes Savantes (Comédie-Française) » sera aussi projeté à l'Ermitage Fontainebleau — sortie le dimanche 23 mai",
+    "cat": 0
+   }
+  ]
  }
 ]
