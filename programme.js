@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 2 janvier au mardi 5 janvier 2027",
-"maj":"samedi 2 janvier 2027 à 13h16",
+"maj":"samedi 2 janvier 2027 à 19h20",
 "note":"",
 "films":[
 [
@@ -16,11 +16,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 18h · dim 13h20 · lun 16h · mar 15h40, 19h20",
+"dim 13h20 · lun 16h · mar 15h40, 19h20",
 {
-"2027-01-02":[
-"18h"
-],
 "2027-01-03":[
 "13h20"
 ],
@@ -36,10 +33,9 @@ window.PROGRAMME = {
 [
 "par",
 "VO",
-"sam 15h40, 20h50 · dim 15h30, 18h45 · lun 13h20, 19h20 · mar 13h20",
+"sam 20h50 · dim 15h30, 18h45 · lun 13h20, 19h20 · mar 13h20",
 {
 "2027-01-02":[
-"15h40",
 "20h50"
 ],
 "2027-01-03":[
@@ -58,12 +54,8 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 13h15, 16h30 · dim 13h30, 16h45 · lun 13h15, 19h50 · mar 13h15, 16h30",
+"dim 13h30, 16h45 · lun 13h15, 19h50 · mar 13h15, 16h30",
 {
-"2027-01-02":[
-"13h15",
-"16h30"
-],
 "2027-01-03":[
 "13h30",
 "16h45"
@@ -158,11 +150,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h30 · dim 11h · lun 13h35 · mar 13h30",
+"dim 11h · lun 13h35 · mar 13h30",
 {
-"2027-01-02":[
-"13h30"
-],
 "2027-01-03":[
 "11h"
 ],
@@ -256,11 +245,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h40, 16h20, 21h · dim 10h30, 16h30, 19h15 · lun 13h20, 15h45, 19h45 · mar 13h20, 15h40",
+"sam 21h · dim 10h30, 16h30, 19h15 · lun 13h20, 15h45, 19h45 · mar 13h20, 15h40",
 {
 "2027-01-02":[
-"13h40",
-"16h20",
 "21h"
 ],
 "2027-01-03":[
@@ -292,11 +279,9 @@ window.PROGRAMME = {
 [
 "mel",
 "VF",
-"sam 15h25, 18h, 20h40 · dim 10h40, 15h25, 18h · lun 13h40, 16h30, 20h · mar 13h40, 16h30, 20h",
+"sam 20h40 · dim 10h40, 15h25, 18h · lun 13h40, 16h30, 20h · mar 13h40, 16h30, 20h",
 {
 "2027-01-02":[
-"15h25",
-"18h",
 "20h40"
 ],
 "2027-01-03":[
@@ -362,11 +347,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VF",
-"sam 13h30 · lun 13h30",
+"lun 13h30",
 {
-"2027-01-02":[
-"13h30"
-],
 "2027-01-04":[
 "13h30"
 ]
@@ -375,10 +357,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 18h, 20h30 · dim 10h30, 15h45, 18h50 · lun 16h, 19h40 · mar 16h, 19h50",
+"sam 20h30 · dim 10h30, 15h45, 18h50 · lun 16h, 19h40 · mar 16h, 19h50",
 {
 "2027-01-02":[
-"18h",
 "20h30"
 ],
 "2027-01-03":[
@@ -443,10 +424,9 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam → mar : 13h30, 19h10",
+"sam 19h10 · dim 13h30, 19h10 · lun 13h30, 19h10 · mar 13h30, 19h10",
 {
 "2027-01-02":[
-"13h30",
 "19h10"
 ],
 "2027-01-03":[
@@ -512,11 +492,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 13h30, 16h20, 21h15 · dim 13h20, 16h10, 19h30 · lun 13h40, 16h30, 19h45 · mar 13h30, 16h30, 19h45",
+"sam 21h15 · dim 13h20, 16h10, 19h30 · lun 13h40, 16h30, 19h45 · mar 13h30, 16h30, 19h45",
 {
 "2027-01-02":[
-"13h30",
-"16h20",
 "21h15"
 ],
 "2027-01-03":[
@@ -584,11 +562,8 @@ window.PROGRAMME = {
 [
 "erm",
 "VO",
-"sam → mar : 16h",
+"dim → mar : 16h",
 {
-"2027-01-02":[
-"16h"
-],
 "2027-01-03":[
 "16h"
 ],
@@ -888,10 +863,9 @@ null,
 [
 "erm",
 "VF",
-"sam 13h45, 20h15 · dim 15h40, 20h15 · lun 13h45, 20h15 · mar 13h30, 20h15",
+"sam 20h15 · dim 15h40, 20h15 · lun 13h45, 20h15 · mar 13h30, 20h15",
 {
 "2027-01-02":[
-"13h45",
 "20h15"
 ],
 "2027-01-03":[
@@ -955,10 +929,9 @@ null,
 [
 "erm",
 "VO",
-"sam 13h40, 20h · dim 16h35, 20h · lun 13h40, 20h · mar 13h40, 20h",
+"sam 20h · dim 16h35, 20h · lun 13h40, 20h · mar 13h40, 20h",
 {
 "2027-01-02":[
-"13h40",
 "20h"
 ],
 "2027-01-03":[
@@ -1039,11 +1012,8 @@ null,
 [
 "erm",
 "VF",
-"sam 15h40 · dim 13h40 · lun 15h40 · mar 15h40",
+"dim 13h40 · lun 15h40 · mar 15h40",
 {
-"2027-01-02":[
-"15h40"
-],
 "2027-01-03":[
 "13h40"
 ],
@@ -1064,33 +1034,6 @@ null,
 "Christophe Honoré",
 "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher",
 "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?"
-],
-[
-"The Baltimorons - Noël à Baltimore",
-"Comédie, Drame, Romance",
-"1h40",
-"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
-"1000023667",
-[
-[
-"erm",
-"VO",
-"sam 16h40",
-{
-"2027-01-02":[
-"16h40"
-]
-}
-]
-],
-0,
-"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
-"Bande-annonce VOSTFR",
-3.5,
-102,
-"Jay Duplass",
-"Michael Strassner, Liz Larsen, Olivia Luccardi",
-"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
 ],
 [
 "The Education Of Jane Cumming",
@@ -1132,10 +1075,9 @@ null,
 [
 "erm",
 "VO",
-"sam 13h40, 20h20 · dim 16h15, 20h20 · lun 13h40, 20h20 · mar 13h40",
+"sam 20h20 · dim 16h15, 20h20 · lun 13h40, 20h20 · mar 13h40",
 {
 "2027-01-02":[
-"13h40",
 "20h20"
 ],
 "2027-01-03":[
@@ -1201,11 +1143,8 @@ null,
 [
 "erm",
 "VO",
-"sam 16h20 · dim 13h30 · lun 19h10 · mar 13h30",
+"dim 13h30 · lun 19h10 · mar 13h30",
 {
-"2027-01-02":[
-"16h20"
-],
 "2027-01-03":[
 "13h30"
 ],
@@ -1237,10 +1176,9 @@ null,
 [
 "par",
 "VF",
-"sam 16h30, 20h15 · dim 13h, 16h15 · lun 13h20, 19h30 · mar 13h20, 16h30",
+"sam 20h15 · dim 13h, 16h15 · lun 13h20, 19h30 · mar 13h20, 16h30",
 {
 "2027-01-02":[
-"16h30",
 "20h15"
 ],
 "2027-01-03":[
@@ -1260,11 +1198,8 @@ null,
 [
 "par",
 "VO",
-"sam 13h10 · dim 18h45 · lun 16h30 · mar 19h30",
+"dim 18h45 · lun 16h30 · mar 19h30",
 {
-"2027-01-02":[
-"13h10"
-],
 "2027-01-03":[
 "18h45"
 ],
@@ -1279,11 +1214,9 @@ null,
 [
 "mel",
 "VF",
-"sam 13h30, 16h45, 20h10 · dim 10h30, 13h40, 17h · lun 13h30, 16h45 · mar 13h30, 16h45, 20h10",
+"sam 20h10 · dim 10h30, 13h40, 17h · lun 13h30, 16h45 · mar 13h30, 16h45, 20h10",
 {
 "2027-01-02":[
-"13h30",
-"16h45",
 "20h10"
 ],
 "2027-01-03":[
@@ -1373,11 +1306,9 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 15h45, 18h50 · dim 10h50, 13h50 · lun 13h30 · mar 13h30",
+"sam 18h50 · dim 10h50, 13h50 · lun 13h30 · mar 13h30",
 {
 "2027-01-02":[
-"13h30",
-"15h45",
 "18h50"
 ],
 "2027-01-03":[
@@ -1395,11 +1326,8 @@ null,
 [
 "mel",
 "VF",
-"sam → dim : 13h20",
+"dim 13h20",
 {
-"2027-01-02":[
-"13h20"
-],
 "2027-01-03":[
 "13h20"
 ]
@@ -1442,12 +1370,8 @@ null,
 [
 "par",
 "VF",
-"sam 13h30, 15h40 · dim 10h40, 13h30, 16h20",
+"dim 10h40, 13h30, 16h20",
 {
-"2027-01-02":[
-"13h30",
-"15h40"
-],
 "2027-01-03":[
 "10h40",
 "13h30",
@@ -1533,11 +1457,8 @@ null,
 [
 "erm",
 "VF",
-"sam 16h · dim 13h50",
+"dim 13h50",
 {
-"2027-01-02":[
-"16h"
-],
 "2027-01-03":[
 "13h50"
 ]
@@ -1573,11 +1494,8 @@ null,
 [
 "erm",
 "VF",
-"sam 18h15 · lun 18h15",
+"lun 18h15",
 {
-"2027-01-02":[
-"18h15"
-],
 "2027-01-04":[
 "18h15"
 ]
@@ -1660,11 +1578,8 @@ null,
 [
 "erm",
 "VF",
-"sam 17h45 · dim 13h40 · lun 16h10",
+"dim 13h40 · lun 16h10",
 {
-"2027-01-02":[
-"17h45"
-],
 "2027-01-03":[
 "13h40"
 ],
@@ -2010,6 +1925,27 @@ null,
 "Londres, 1969. Le magnat Rupert Murdoch rachète un tabloïd en perte de vitesse et recrute le jeune rédacteur en chef Larry Lamb pour en faire le quotidien le plus lu du pays.​ Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution de l’information à coups de scandales, de sexe et de faits divers - et faire basculer la presse dans une nouvelle ère…​"
 ],
 [
+"The Baltimorons - Noël à Baltimore",
+"Comédie, Drame, Romance",
+"1h40",
+"https://images.monnaie-services.com/movie_poster/120/FRNMJ5S/553SXIAG.webp",
+"1000023667",
+[
+"erm"
+],
+"2027-01-06",
+"",
+0,
+"https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
+"Bande-annonce VOSTFR",
+0,
+3.5,
+102,
+"Jay Duplass",
+"Michael Strassner, Liz Larsen, Olivia Luccardi",
+"Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
+],
+[
 "Total Recall",
 "Science-Fiction, Action, Aventure, Thriller, Fantastique",
 "1h53",
@@ -2102,8 +2038,7 @@ null,
 "https://fr.web.img6.acsta.net/c_310_420/img/a7/96/a796a67caa5bdab1508d9207abaf5284.jpg",
 "321790",
 [
-"par",
-"mel"
+"par"
 ],
 "2027-01-09",
 "",
