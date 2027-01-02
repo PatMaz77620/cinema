@@ -3,7 +3,7 @@
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
 "semaine":"Du samedi 2 janvier au mardi 5 janvier 2027",
-"maj":"samedi 2 janvier 2027 à 06h49",
+"maj":"samedi 2 janvier 2027 à 13h16",
 "note":"",
 "films":[
 [
@@ -16,10 +16,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h20, 18h · dim 13h20 · lun 16h · mar 15h40, 19h20",
+"sam 18h · dim 13h20 · lun 16h · mar 15h40, 19h20",
 {
 "2027-01-02":[
-"10h20",
 "18h"
 ],
 "2027-01-03":[
@@ -159,10 +158,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h30, 13h30 · dim 11h · lun 13h35 · mar 13h30",
+"sam 13h30 · dim 11h · lun 13h35 · mar 13h30",
 {
 "2027-01-02":[
-"10h30",
 "13h30"
 ],
 "2027-01-03":[
@@ -377,10 +375,9 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"sam 10h30, 18h, 20h30 · dim 10h30, 15h45, 18h50 · lun 16h, 19h40 · mar 16h, 19h50",
+"sam 18h, 20h30 · dim 10h30, 15h45, 18h50 · lun 16h, 19h40 · mar 16h, 19h50",
 {
 "2027-01-02":[
-"10h30",
 "18h",
 "20h30"
 ],
@@ -1240,10 +1237,9 @@ null,
 [
 "par",
 "VF",
-"sam 10h20, 16h30, 20h15 · dim 13h, 16h15 · lun 13h20, 19h30 · mar 13h20, 16h30",
+"sam 16h30, 20h15 · dim 13h, 16h15 · lun 13h20, 19h30 · mar 13h20, 16h30",
 {
 "2027-01-02":[
-"10h20",
 "16h30",
 "20h15"
 ],
@@ -1399,10 +1395,9 @@ null,
 [
 "mel",
 "VF",
-"sam 11h, 13h20 · dim 13h20",
+"sam → dim : 13h20",
 {
 "2027-01-02":[
-"11h",
 "13h20"
 ],
 "2027-01-03":[
@@ -1438,61 +1433,6 @@ null,
 "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !"
 ],
 [
-"Billie, à la croisée des mondes",
-"Animation",
-"1h43",
-"https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
-"312529",
-[
-[
-"par",
-"VF",
-"sam 10h50 · dim 11h",
-{
-"2027-01-02":[
-"10h50"
-],
-"2027-01-03":[
-"11h"
-]
-}
-],
-[
-"mel",
-"VF",
-"sam 10h45",
-{
-"2027-01-02":[
-"10h45"
-]
-}
-],
-[
-"alt",
-"VF",
-"sam 14h, 16h10 · dim 14h10, 16h20",
-{
-"2027-01-02":[
-"14h",
-"16h10"
-],
-"2027-01-03":[
-"14h10",
-"16h20"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20645344&cfilm=312529.html",
-"Bande-annonce VF",
-3.6,
-1050,
-"Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
-"Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
-"Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
-],
-[
 "Angry Birds - La grande envolée",
 "Animation, Familial, Aventure, Comédie, Action",
 "1h36",
@@ -1502,10 +1442,9 @@ null,
 [
 "par",
 "VF",
-"sam 10h30, 13h30, 15h40 · dim 10h40, 13h30, 16h20",
+"sam 13h30, 15h40 · dim 10h40, 13h30, 16h20",
 {
 "2027-01-02":[
-"10h30",
 "13h30",
 "15h40"
 ],
@@ -1541,6 +1480,48 @@ null,
 "John Rice",
 "Jason Sudeikis, Josh Gad, Rachel Bloom",
 "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !"
+],
+[
+"Billie, à la croisée des mondes",
+"Animation",
+"1h43",
+"https://fr.web.img6.acsta.net/c_160_213/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
+"312529",
+[
+[
+"par",
+"VF",
+"dim 11h",
+{
+"2027-01-03":[
+"11h"
+]
+}
+],
+[
+"alt",
+"VF",
+"sam 14h, 16h10 · dim 14h10, 16h20",
+{
+"2027-01-02":[
+"14h",
+"16h10"
+],
+"2027-01-03":[
+"14h10",
+"16h20"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20645344&cfilm=312529.html",
+"Bande-annonce VF",
+3.6,
+1050,
+"Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+"Chloé Jouannet, Hailee Steinfeld, Valérie Siclay",
+"Billie est une adolescente impulsive et anticonformiste. Lorsque la jeune fille libère accidentellement des pouvoirs magiques dont elle ignorait l’existence, elle se retrouve propulsée bien au-delà de sa banlieue ordinaire, dans une aventure spectaculaire au cœur de Hexe, un vaste royaume magique. Contrainte de faire équipe avec sa mère ultra protectrice, la prudente Alice, elle met à jour des secrets de famille susceptibles de transformer à jamais le monde des sorcières…"
 ],
 [
 "Le Noël d'Ernest et Célestine",
@@ -1583,46 +1564,6 @@ null,
 "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !"
 ],
 [
-"Le chat chapeauté",
-"Animation, Aventure, Familial, Comédie, Fantastique",
-"1h47",
-"https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
-"204864",
-[
-[
-"mel",
-"VF",
-"sam 11h",
-{
-"2027-01-02":[
-"11h"
-]
-}
-],
-[
-"alt",
-"VF",
-"sam 18h10 · dim 11h",
-{
-"2027-01-02":[
-"18h10"
-],
-"2027-01-03":[
-"11h"
-]
-}
-]
-],
-2,
-"https://www.allocine.fr/video/player_gen_cmedia=20622885&cfilm=204864.html",
-"Bande-annonce VOSTFR",
-3.1,
-119,
-"Alessandro Carloni, Erica Rivinoja",
-"Ahmed Sylla, Bill Hader, Xochitl Gomez",
-"Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
-],
-[
 "Carmen, l'oiseau rebelle",
 "Animation, Aventure, Musique, Drame, Familial",
 "1h30",
@@ -1651,6 +1592,36 @@ null,
 "Sébastien Laudenbach",
 "Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
 "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
+],
+[
+"Le chat chapeauté",
+"Animation, Aventure, Familial, Comédie, Fantastique",
+"1h47",
+"https://images.monnaie-services.com/movie_poster/120/FR5T8Z8/JA3X2YJT.webp",
+"204864",
+[
+[
+"alt",
+"VF",
+"sam 18h10 · dim 11h",
+{
+"2027-01-02":[
+"18h10"
+],
+"2027-01-03":[
+"11h"
+]
+}
+]
+],
+2,
+"https://www.allocine.fr/video/player_gen_cmedia=20622885&cfilm=204864.html",
+"Bande-annonce VOSTFR",
+3.1,
+119,
+"Alessandro Carloni, Erica Rivinoja",
+"Ahmed Sylla, Bill Hader, Xochitl Gomez",
+"Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière pour le compte de l’I.I.I.I. (Institut pour l’Institution de l’Imagination et de l’Inspiration) : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé. Réputé pour ses excès en tout genre, notre spécialiste de la pagaille joue sans doute ici sa dernière carte : prouver qu’il est à la hauteur de la tâche ou… perdre à jamais son chapeau magique !"
 ],
 [
 "Léo, le chant des océans",
@@ -1848,17 +1819,18 @@ null,
 ],
 [
 "En haut de la pile",
-"Comédie dramatique",
-"1h41",
-"https://all.web.img.acsta.net/img/2f/b3/2fb330ab0e5d0db7c34337ff630b42a4.jpg",
+"Drame, Comédie",
+"1h40",
+"https://images.monnaie-services.com/movie_poster/120/FR13E4M/AO7ZNPRE.webp",
 "1000028341",
 [
+"mel",
 "alt"
 ],
 "2027-01-06",
 "",
 0,
-"https://fr.vid.web.acsta.net/nmedia/33/26/11/03/15/26/20646422_hd_013.mp4",
+"https://www.youtube.com/watch?v=pgWRQeYQy5k",
 "Bande-annonce",
 0,
 null,
@@ -2022,6 +1994,7 @@ null,
 "1000029498",
 [
 "par",
+"mel",
 "alt"
 ],
 "2027-01-06",
@@ -2086,6 +2059,7 @@ null,
 "1000018715",
 [
 "par",
+"mel",
 "alt"
 ],
 "2027-01-06",
