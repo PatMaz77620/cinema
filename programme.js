@@ -2,8 +2,8 @@
 // films : [titre, genre, durée, affiche, id Allociné, séances (salle, version, résumé, heures par jour), catégorie, url bande-annonce, libellé, note spectateurs, nb notes, de, avec, synopsis]
 // prochainement : [titre, genre, durée, affiche, id Allociné, salles, date, heure, catégorie, url BA, libellé, événement, note spectateurs, nb notes, de, avec, synopsis]
 window.PROGRAMME = {
-"semaine":"Du vendredi 1er janvier au mardi 5 janvier 2027",
-"maj":"vendredi 1er janvier 2027 à 20h48",
+"semaine":"Du samedi 2 janvier au mardi 5 janvier 2027",
+"maj":"samedi 2 janvier 2027 à 06h49",
 "note":"",
 "films":[
 [
@@ -101,12 +101,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h10, 20h50 · sam 14h30, 18h, 20h50 · dim 14h, 20h20 · lun 14h10, 20h20 · mar 16h, 18h, 20h50",
+"sam 14h30, 18h, 20h50 · dim 14h, 20h20 · lun 14h10, 20h20 · mar 16h, 18h, 20h50",
 {
-"2027-01-01":[
-"18h10",
-"20h50"
-],
 "2027-01-02":[
 "14h30",
 "18h",
@@ -206,12 +202,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h20, 20h50 · sam 14h, 16h30, 21h10 · dim 10h45, 16h, 20h30 · lun 14h10, 20h50 · mar 14h, 18h30, 21h",
+"sam 14h, 16h30, 21h10 · dim 10h45, 16h, 20h30 · lun 14h10, 20h50 · mar 14h, 18h30, 21h",
 {
-"2027-01-01":[
-"18h20",
-"20h50"
-],
 "2027-01-02":[
 "14h",
 "16h30",
@@ -329,13 +321,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 15h50, 18h20, 21h · sam 14h, 18h30, 21h · dim 11h, 14h10, 16h40 · lun 14h, 18h20, 20h45 · mar 18h30, 21h",
+"sam 14h, 18h30, 21h · dim 11h, 14h10, 16h40 · lun 14h, 18h20, 20h45 · mar 18h30, 21h",
 {
-"2027-01-01":[
-"15h50",
-"18h20",
-"21h"
-],
 "2027-01-02":[
 "14h",
 "18h30",
@@ -415,12 +402,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 16h20, 20h50 · sam 16h, 18h30, 20h50 · dim 10h45, 15h50, 20h20 · lun 14h20, 16h, 18h · mar 14h20, 18h10, 20h50",
+"sam 16h, 18h30, 20h50 · dim 10h45, 15h50, 20h20 · lun 14h20, 16h, 18h · mar 14h20, 18h10, 20h50",
 {
-"2027-01-01":[
-"16h20",
-"20h50"
-],
 "2027-01-02":[
 "16h",
 "18h30",
@@ -486,11 +469,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 20h30 · lun 14h20 · mar 18h",
+"lun 14h20 · mar 18h",
 {
-"2027-01-01":[
-"20h30"
-],
 "2027-01-04":[
 "14h20"
 ],
@@ -535,11 +515,8 @@ window.PROGRAMME = {
 [
 "par",
 "VF",
-"ven 19h45 · sam 13h30, 16h20, 21h15 · dim 13h20, 16h10, 19h30 · lun 13h40, 16h30, 19h45 · mar 13h30, 16h30, 19h45",
+"sam 13h30, 16h20, 21h15 · dim 13h20, 16h10, 19h30 · lun 13h40, 16h30, 19h45 · mar 13h30, 16h30, 19h45",
 {
-"2027-01-01":[
-"19h45"
-],
 "2027-01-02":[
 "13h30",
 "16h20",
@@ -565,12 +542,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 16h20, 19h · sam 14h10, 18h40, 21h · dim 11h, 16h15, 18h30 · lun 14h, 16h30, 18h · mar 14h, 16h40, 18h40, 21h",
+"sam 14h10, 18h40, 21h · dim 11h, 16h15, 18h30 · lun 14h, 16h30, 18h · mar 14h, 16h40, 18h40, 21h",
 {
-"2027-01-01":[
-"16h20",
-"19h"
-],
 "2027-01-02":[
 "14h10",
 "18h40",
@@ -633,11 +606,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VO",
-"ven 20h20 · sam 20h20 · dim 18h20 · lun 14h20 · mar 17h30",
+"sam 20h20 · dim 18h20 · lun 14h20 · mar 17h30",
 {
-"2027-01-01":[
-"20h20"
-],
 "2027-01-02":[
 "20h20"
 ],
@@ -657,7 +627,7 @@ window.PROGRAMME = {
 "https://www.allocine.fr/video/player_gen_cmedia=20644253&cfilm=1000051707.html",
 "Bande-annonce VOSTFR",
 4.3,
-92,
+651,
 "Nathan Fielder, Lance Oppenheim",
 "Nathan Fielder, Lance Oppenheim, Amanda Seyfried",
 "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement."
@@ -672,11 +642,8 @@ window.PROGRAMME = {
 [
 "alt",
 "VF",
-"ven 18h30 · sam 19h · dim 14h20 · mar 16h",
+"sam 19h · dim 14h20 · mar 16h",
 {
-"2027-01-01":[
-"18h30"
-],
 "2027-01-02":[
 "19h"
 ],
@@ -799,11 +766,8 @@ null,
 [
 "alt",
 "VF",
-"ven 20h30 · sam 16h · dim 18h10 · lun 20h10",
+"sam 16h · dim 18h10 · lun 20h10",
 {
-"2027-01-01":[
-"20h30"
-],
 "2027-01-02":[
 "16h"
 ],
@@ -850,7 +814,7 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20647184&cfilm=1000022460.html",
 "Bande-annonce VOSTFR",
 3.9,
-383,
+416,
 "Clio Barnard",
 "Anthony Boyle, Joe Cole, Jay Lycurgo",
 "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface."
@@ -879,8 +843,8 @@ null,
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20646262&cfilm=324671.html",
 "Bande-annonce VOSTFR",
-3.9,
-59,
+3.8,
+72,
 "Kai Stänicke",
 "Paul Boche, Emilia Schüle, Julika Jenkins",
 "Après 14 ans, Hein revient dans son village insulaire, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité."
@@ -927,11 +891,8 @@ null,
 [
 "erm",
 "VF",
-"ven 20h15 · sam 13h45, 20h15 · dim 15h40, 20h15 · lun 13h45, 20h15 · mar 13h30, 20h15",
+"sam 13h45, 20h15 · dim 15h40, 20h15 · lun 13h45, 20h15 · mar 13h30, 20h15",
 {
-"2027-01-01":[
-"20h15"
-],
 "2027-01-02":[
 "13h45",
 "20h15"
@@ -954,8 +915,8 @@ null,
 1,
 "https://www.youtube.com/watch?v=qKVC70K5pig",
 "Bande-annonce",
-3.9,
-19,
+4.0,
+155,
 "Hanaël El Yousfi",
 "Melissa Guers, Ava Baya, Gabrielle Cohen",
 "Après plusieurs années de rupture, Myriam, jeune femme de culture musulmane qui grandit à Marseille, renoue durant les vacances d’été avec Eva, issue d’une famille juive. Ensemble, elles vivent leur jeunesse hors des cadres imposés. Mais cet été d’insouciance se fissure lorsqu’un drame bouleverse l’équilibre de leur cercle social et familial, et bientôt, leurs propres destins."
@@ -997,11 +958,8 @@ null,
 [
 "erm",
 "VO",
-"ven 20h · sam 13h40, 20h · dim 16h35, 20h · lun 13h40, 20h · mar 13h40, 20h",
+"sam 13h40, 20h · dim 16h35, 20h · lun 13h40, 20h · mar 13h40, 20h",
 {
-"2027-01-01":[
-"20h"
-],
 "2027-01-02":[
 "13h40",
 "20h"
@@ -1040,12 +998,8 @@ null,
 [
 "alt",
 "VF",
-"ven 18h30, 20h50 · sam 16h30, 19h, 21h10 · dim 14h, 18h30, 20h30 · lun 16h, 18h10, 20h50 · mar 14h, 16h30, 18h30",
+"sam 16h30, 19h, 21h10 · dim 14h, 18h30, 20h30 · lun 16h, 18h10, 20h50 · mar 14h, 16h30, 18h30",
 {
-"2027-01-01":[
-"18h30",
-"20h50"
-],
 "2027-01-02":[
 "16h30",
 "19h",
@@ -1135,8 +1089,8 @@ null,
 0,
 "https://www.allocine.fr/video/player_gen_cmedia=20625882&cfilm=1000023667.html",
 "Bande-annonce VOSTFR",
-3.4,
-82,
+3.5,
+102,
 "Jay Duplass",
 "Michael Strassner, Liz Larsen, Olivia Luccardi",
 "Le veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit."
@@ -1166,10 +1120,10 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20645967&cfilm=1000039482.html",
 "Bande-annonce VOSTFR",
 3.5,
-42,
+45,
 "Sophie Heldman",
 "Flora Nicholson, Clare Dunne, Mia Tharia",
-"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, THE EDUCATION OF JANE CUMMING est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
+"Édimbourg, 1810. Jane Pirie et Marianne Woods, deux enseignantes, se lancent dans l’aventure d’une vie indépendante à deux et ouvrent un pensionnat pour jeunes filles. L’arrivée de Jane Cumming, adolescente métisse venue des Indes, bouleverse leur fragile équilibre. Tiré d’une histoire vraie, The Education Of Jane Cumming est un drame historique qui aborde, avec élégance et sensibilité,  des questions universelles : la différence, l’émancipation des femmes et le poids des conventions."
 ],
 [
 "The last pickpocket in New York",
@@ -1181,11 +1135,8 @@ null,
 [
 "erm",
 "VO",
-"ven 20h20 · sam 13h40, 20h20 · dim 16h15, 20h20 · lun 13h40, 20h20 · mar 13h40",
+"sam 13h40, 20h20 · dim 16h15, 20h20 · lun 13h40, 20h20 · mar 13h40",
 {
-"2027-01-01":[
-"20h20"
-],
 "2027-01-02":[
 "13h40",
 "20h20"
@@ -1207,8 +1158,8 @@ null,
 1,
 "https://www.allocine.fr/video/player_gen_cmedia=20641911&cfilm=1000022811.html",
 "Bande-annonce VOSTFR",
-null,
-null,
+3.7,
+265,
 "Noah Segan",
 "John Turturro, Steve Buscemi, Giancarlo Esposito",
 "Harry est le dernier pickpocket de New York. Alors que l'argent liquide se fait rare, il continue d'exercer son art en toute discrétion. Un jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…"
@@ -1273,8 +1224,8 @@ null,
 0,
 "https://www.allocine.fr/videos/fichefilm-294374/toutes/",
 "Bandes-annonces (Allociné)",
-3.6,
-69,
+3.8,
+96,
 "Anthony Chen",
 "Yann Yann Yeo, Koh Jia Ler, Andi Lim",
 "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille."
@@ -1368,12 +1319,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h, 20h45 · sam 14h20, 17h30, 20h45 · dim 10h45, 14h20, 17h20 · lun 14h10, 17h10 · mar 18h, 20h40",
+"sam 14h20, 17h30, 20h45 · dim 10h45, 14h20, 17h20 · lun 14h10, 17h10 · mar 18h, 20h40",
 {
-"2027-01-01":[
-"16h",
-"20h45"
-],
 "2027-01-02":[
 "14h20",
 "17h30",
@@ -1466,12 +1413,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h10, 19h · sam 14h10, 16h30, 18h20 · dim 11h10, 14h, 16h40",
+"sam 14h10, 16h30, 18h20 · dim 11h10, 14h, 16h40",
 {
-"2027-01-01":[
-"16h10",
-"19h"
-],
 "2027-01-02":[
 "14h10",
 "16h30",
@@ -1527,12 +1470,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h10, 18h20 · sam 14h, 16h10 · dim 14h10, 16h20",
+"sam 14h, 16h10 · dim 14h10, 16h20",
 {
-"2027-01-01":[
-"16h10",
-"18h20"
-],
 "2027-01-02":[
 "14h",
 "16h10"
@@ -1580,12 +1519,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h10, 18h20 · sam 14h20, 16h20 · dim 11h10, 14h20, 16h20",
+"sam 14h20, 16h20 · dim 11h10, 14h20, 16h20",
 {
-"2027-01-01":[
-"16h10",
-"18h20"
-],
 "2027-01-02":[
 "14h20",
 "16h20"
@@ -1667,11 +1602,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h · sam 18h10 · dim 11h",
+"sam 18h10 · dim 11h",
 {
-"2027-01-01":[
-"16h"
-],
 "2027-01-02":[
 "18h10"
 ],
@@ -1715,7 +1647,7 @@ null,
 "https://www.youtube.com/watch?v=ESeCaB0FtT0",
 "Bande-annonce",
 3.9,
-146,
+160,
 "Sébastien Laudenbach",
 "Camélia Jordana, Milo Machado-Graner, Soumaye Bocoum",
 "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains."
@@ -1730,11 +1662,8 @@ null,
 [
 "alt",
 "VF",
-"ven 16h20 · dim 11h10",
+"dim 11h10",
 {
-"2027-01-01":[
-"16h20"
-],
 "2027-01-03":[
 "11h10"
 ]
@@ -1778,7 +1707,7 @@ null,
 "https://www.youtube.com/watch?v=PD4v3SBZbSQ",
 "Bande-annonce",
 2.4,
-160,
+185,
 "Bertrand Mandico",
 "Marion Cotillard, Noémie Merlant, Martina La Manna",
 "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…"
@@ -1813,8 +1742,8 @@ null,
 2,
 "https://www.allocine.fr/video/player_gen_cmedia=20647914&cfilm=1000036365.html",
 "Bande-annonce VOSTFR",
-3.3,
-7,
+3.4,
+24,
 "Kohei Kadowaki",
 "Ryota Bando, Amane Okayama, Ten Yamasaki",
 "Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relation bascule, jusqu’à un incident qui les sépare brutalement. Sur plus de vingt-cinq ans, le récit délicat et poignant d’une amitié dont l’écho traverse les années."
@@ -2123,7 +2052,7 @@ null,
 "Bandes-annonces (Allociné)",
 0,
 4.0,
-27565,
+27570,
 "Paul Verhoeven",
 "Arnold Schwarzenegger, Rachel Ticotin, Sharon Stone",
 "La planète Terre, 2048. Hanté par un cauchemar qui l’entraîne chaque nuit sur Mars, Doug Quaid s’adresse à un laboratoire, Rekall, qui lui offre de matérialiser son rêve grâce à un puissant hallucinogène. Mais l’expérience dérape : la drogue réveille en lui le souvenir d’un séjour bien réel sur Mars, à l’époque où il était l’agent le plus redouté du despote Cohaagen. Des tueurs désormais à ses trousses, Quaid décide de repartir sur la planète rouge où l’attendent d’autres souvenirs et bien d’autres dangers..."
@@ -2335,7 +2264,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.9,
-1954,
+1967,
 "Rodrigo Sorogoyen",
 "Javier Bardem, Victoria Luengo, Raúl Arévalo",
 "Réalisateur mondialement célèbre, Esteban Martínez revient en Espagne pour tourner son nouveau film. Il en offre le rôle principal à une jeune actrice inconnue, sa fille, qu’il n’a pas vue depuis treize ans. La jeune femme accepte cette formidable opportunité, mais sait qu’à l’occasion de ce tournage, elle va se confronter à un homme qu’elle n’a jamais pu considérer comme un père. Le poids du passé menace de rouvrir leurs blessures."
@@ -2356,7 +2285,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.6,
-1846,
+1850,
 "Gus Van Sant",
 "Bill Skarsgård, Dacre Montgomery, Colman Domingo",
 "Ceci est l’histoire vraie de Tony Kiritsis, un homme ruiné à cause d’un emprunt.  A Indianapolis, le 8 février 1977, il kidnappe le fils du courtier responsable de sa situation.  Il réclame 5 millions de dollars et des excuses.  La prise d’otage va durer 63 heures, sous les yeux de la télévision locale, puis nationale.  L’Amérique se passionne pour cette affaire. Chacun choisit son camp.  Tony est-il un criminel, ou simplement une victime qui réclame justice ?"
@@ -2377,7 +2306,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-1902,
+1901,
 "Charline Bourgeois-Tacquet",
 "Léa Drucker, Mélanie Thierry, Charles Berling",
 "Gabrielle se consacre corps et âme à son métier. Chirurgienne et cheffe de service dans un hôpital public, elle court et se démultiplie, assaillie de responsabilités. Il lui reste peu de temps pour sa vie privée — un mari qui l’aime et une mère dont elle doit s’occuper. Lorsqu'une romancière vient passer quelques semaines dans son service pour les besoins d’un livre, son équilibre vacille. Dans le quotidien que Gabrielle s’est construit, y a-t-il de la place pour l’inattendu ?"
@@ -2420,7 +2349,7 @@ null,
 "Bande-annonce VOSTFR",
 0,
 4.3,
-2593,
+2644,
 "Jordan Firstman",
 "Jordan Firstman, Reggie Absolom, Diego Calva",
 "Peter (Jordan Firstman), organisateur de soirées branchées à New York, mène une existence aussi effrénée qu’insouciante, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo, le fils de 10 ans dont il ignorait l'existence, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps, un lien aussi inattendu que profond se tisse entre eux, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête."
@@ -2504,7 +2433,7 @@ null,
 "Bande-annonce VOSTFR",
 1,
 3.7,
-1295,
+1296,
 "Harry Lighton",
 "Harry Melling, Alexander Skarsgård, Douglas Hodge",
 "Colin, un jeune homme introverti, rencontre Ray, le séduisant et charismatique leader d’un club de motards. Ray l’introduit dans sa communauté et fait de lui son soumis."
@@ -2545,8 +2474,8 @@ null,
 "https://www.allocine.fr/video/player_gen_cmedia=20645160&cfilm=1000043825.html",
 "Bande-annonce VOSTFR",
 1,
-4.1,
-152,
+4.0,
+160,
 "Pegah Ahangarani",
 "Pegah Ahangarani, Manijeh Hekmat",
 "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
@@ -2589,7 +2518,7 @@ null,
 "Bande-annonce",
 0,
 4.1,
-2057,
+2068,
 "Ryūsuke Hamaguchi",
 "Virginie Efira, Tao Okamoto, Kodai Kurosaki",
 "Directrice d'un établissement pour personnes âgées, Marie-Lou tente d'y instaurer une philosophie de soins innovante basée sur l'écoute et la dignité des résidents, malgré la réticence d’une partie de ses équipes. Sa rencontre avec Mari, une metteuse en scène japonaise qui se bat contre un cancer, va bouleverser sa trajectoire. En nouant une amitié profonde, les deux femmes engagent ensemble un combat pour “rendre possible l’impossible”."
@@ -2675,7 +2604,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-4488,
+4506,
 "Pierre Salvadori",
 "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
 "Paris, 1928. Antoine Balestro, jeune peintre en vogue, n’arrive plus à travailler depuis la mort de son épouse et désespère Armand, son galeriste. Un soir d'ivresse, Antoine tente d’entrer en contact avec sa femme par l’intermédiaire d’une voyante. Sans le savoir, il parle en réalité avec Suzanne, une modeste foraine qui s’est glissée dans la roulotte pour y voler de la nourriture. Suzanne se révèle douée pour l’imposture et, rapidement secondée par Armand, elle enchaîne les fausses séances. Peu à peu, Antoine retrouve l'inspiration, mais pour Suzanne les choses se compliquent alors qu’elle tombe doucement amoureuse de l’homme qu’elle manipule..."
@@ -2718,7 +2647,7 @@ null,
 "Bande-annonce",
 1,
 3.7,
-3700,
+3723,
 "Emmanuel Marre",
 "Swann Arlaud, Sandrine Blancke, Mathieu Perotto",
 "Septembre 1940, le régime de Pétain se met en place. Henri Marre, 49 ans, débarque à Vichy sans le sou, sans contact, loin de sa femme et ses enfants. Il voit dans la nouvelle administration l’opportunité de trouver enfin la place qu’il mérite. Dans sa valise, son traité politique édité à compte d’auteur, Notre Salut, où il défend ses convictions patriotiques et ses méthodes d'ingénieur. Son credo : « gagner en efficacité » pour relever la France de la débâcle. Mais peut-être qu’Henri cherche avant tout à fuir sa propre débâcle…"
@@ -2740,7 +2669,7 @@ null,
 "Bande-annonce",
 0,
 3.9,
-1720,
+1730,
 "Andreï Zviaguintsev",
 "Dmitri Mazourov, Iris Lebedeva, Boris Koudrine",
 "Russie, 2022. Gleb, chef d’entreprise prospère, vit avec sa femme Galina et leur fils dans une ville de province. Il se retrouve confronté à des problèmes professionnels croissants, dans un monde de plus en plus instable. L’effondrement d’une vie soigneusement construite bascule rapidement dans la violence."
@@ -2821,8 +2750,8 @@ null,
 "2027-01-26",
 "20h",
 0,
-"https://www.allocine.fr/videos/fichefilm-300592/toutes/",
-"Bandes-annonces (Allociné)",
+"https://www.youtube.com/watch?v=5dkbbHfy7O0",
+"Bande-annonce",
 1,
 null,
 null,
@@ -2846,7 +2775,7 @@ null,
 "Bande-annonce VF",
 1,
 4.0,
-42576,
+42588,
 "Joe Dante",
 "Zach Galligan, Phoebe Cates, Hoyt Axton",
 "Rand Peltzer offre à son fils Billy un étrange animal : un mogwai. Son ancien propriétaire l'a bien mis en garde : il ne faut pas l'exposer à la lumiere, lui éviter tout contact avec l'eau, et surtout, surtout ne jamais le nourrir apres minuit... Sinon..."
@@ -2867,7 +2796,7 @@ null,
 "Bande-annonce VF",
 1,
 3.5,
-24637,
+24639,
 "Paco Plaza, Jaume Balagueró",
 "Manuela Velasco, Ferran Terraza, Jorge Yamam",
 "Angéla est journaliste pour une télévision locale. Accompagnée de son caméraman, elle relate le quotidien de ceux qui travaillent la nuit.Ce soir, elle est dans une caserne de pompiers. La nuit est calme, aucune urgence. Jusqu'au coup de fil d'une vieille dame qui réclame du secours. Le tandem suit les pompiers et découvre en arrivant sur place des voisins très inquiets. D'horribles cris ont été entendus dans l'appartement de la vieille dame. Angéla perçoit la tension des habitants, son reportage devrait enfin sortir de la routine... Elle n'imagine pas à quel point !"
@@ -2996,7 +2925,7 @@ null,
 "Bandes-annonces (Allociné)",
 1,
 4.1,
-26449,
+26456,
 "Francis Ford Coppola",
 "Gary Oldman, Winona Ryder, Keanu Reeves",
 "En 1492, le prince Vlad Dracul, revenant de combattre les armées turques, trouve sa fiancée suicidée. Fou de douleur, il défie Dieu, et devient le comte Dracula, vampire de son état. Quatre cents ans plus tard, désireux de quitter la Transylvanie pour s'établir en Angleterre, il fait appel à Jonathan Harker, clerc de notaire et fiancé de la jolie Mina Murray. La jeune fille est le sosie d'Elisabeta, l'amour ancestral du comte..."
@@ -3017,7 +2946,7 @@ null,
 "Bande-annonce VF",
 1,
 4.3,
-74898,
+74910,
 "Steven Spielberg",
 "Sam Neill, Laura Dern, Jeff Goldblum",
 "Ne pas réveiller le chat qui dort... C'est ce que le milliardaire John Hammond aurait dû se rappeler avant de se lancer dans le \"clonage\" de dinosaures. C'est à partir d'une goutte de sang absorbée par un moustique fossilisé que John Hammond et son équipe ont réussi à faire renaître une dizaine d'espèces de dinosaures. Il s'apprête maintenant avec la complicité du docteur Alan Grant, paléontologue de renom, et de son amie Ellie, à ouvrir le plus grand parc à thème du monde. Mais c'était sans compter la cupidité et la malveillance de l'informaticien Dennis Nedry, et éventuellement des dinosaures, seuls maîtres sur l'île..."

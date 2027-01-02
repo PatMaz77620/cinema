@@ -8,8 +8,6 @@ ACHAT RAPIDE
 Horaires
 A l'affiche
 Prochainement
-VEN.
-1
 SAM.
 2
 DIM.
@@ -330,8 +328,9 @@ Réalisation :Ludovic Bernard
 Casting :Christian Clavier, Elsa Zylberstein, Maxime Gasteuil
 Aujourd’hui
 ?
-16:20
-19:00
+14:10
+18:40
+21:00
 L’Homme qui s’envola
 1h 37min
 •
@@ -341,8 +340,9 @@ Réalisation :Olivier Ducray
 Casting :Yvan Attal, Charlotte Gainsbourg, Pierre Deladonchamps
 Aujourd’hui
 ?
-18:30
-20:50
+16:30
+19:00
+21:10
 You Can See Everything
 •
 2h 54min
@@ -363,8 +363,8 @@ Réalisation :John Rice
 Casting :Jason Sudeikis, Josh Gad, Rachel Bloom
 Aujourd’hui
 ?
-16:10
-18:20
+14:20
+16:20
 I Play Rocky
 •
 2h 8min
@@ -374,8 +374,9 @@ Réalisation :Peter Farrelly
 Casting :Anthony Ippolito, AnnaSophia Robb, P.J. Byrne
 Aujourd’hui
 ?
-18:20
-20:50
+14:00
+16:30
+21:10
 Jumanji : Bienvenue dans notre monde
 •
 2h 1min
@@ -385,8 +386,8 @@ Réalisation :Jake Kasdan
 Casting :Dwayne Johnson, Jack Black, Karen Gillan
 Aujourd’hui
 ?
-15:50
-18:20
+14:00
+18:30
 21:00
 Avengers: Doomsday
 •
@@ -397,7 +398,8 @@ Réalisation :Joe Russo, Anthony Russo
 Casting :Robert Downey Jr., Chris Evans, Chris Hemsworth
 Aujourd’hui
 ?
-16:00
+14:20
+17:30
 20:45
 Dune : Troisième partie
 •
@@ -408,7 +410,8 @@ Réalisation :Denis Villeneuve
 Casting :Timothée Chalamet, Zendaya, Jason Momoa
 Aujourd’hui
 ?
-18:10
+14:30
+18:00
 20:50
 La Bola Negra
 Tous publics avec avertissement
@@ -422,16 +425,6 @@ Casting :Guitarricadelafuente, Miguel Bernardeau, Carlos González
 Aujourd’hui
 ?
 20:30
-Léo, le chant des océans
-•
-1h 31min
-•
-Animation, Famille
-Réalisation :Reza Memari
-Casting :Flemming Stein, Philipp Reinheimer, Arthur Dubois
-Aujourd’hui
-?
-16:20
 Changer l'eau des fleurs
 •
 2h 18min
@@ -446,7 +439,8 @@ jeudi 7 janvier 2027 à 14:00
 EN SAVOIR PLUS
 Aujourd’hui
 ?
-16:20
+16:00
+18:30
 20:50
 Le Chat chapeauté
 •
@@ -457,7 +451,17 @@ Réalisation :Alessandro Carloni, Erica Rivinoja
 Casting :Ahmed Sylla, Xochitl Gomez, Matt Berry
 Aujourd’hui
 ?
-16:00
+18:10
+Wildwood : La Prophétie de la forêt
+•
+2h 12min
+•
+Animation, Aventure, Fantastique, Famille
+Réalisation :Travis Knight
+Casting :Peyton Elizabeth Lee, Jacob Tremblay, Mahershala Ali
+Aujourd’hui
+?
+14:00
 Astérix - Le Royaume de Nubie
 •
 1h 26min
@@ -467,8 +471,9 @@ Réalisation :Alexandre Heboyan
 Casting :Christian Clavier, François-Xavier Demaison, Eye Haïdara
 Aujourd’hui
 ?
-16:10
-19:00
+14:10
+16:30
+18:20
 Claude
 •
 1h 30min
@@ -478,7 +483,7 @@ Réalisation :Clément Michel
 Casting :André Dussollier, Valérie Donzelli, Kyan Khojandi
 Aujourd’hui
 ?
-18:30
+19:00
 Billie, à la croisée des mondes
 •
 1h 46min
@@ -488,8 +493,8 @@ Réalisation :Fawn Veerasunthorn, Jason Hand
 Casting :Chloé Jouannet, Valérie Siclay, Jodie Foster
 Aujourd’hui
 ?
+14:00
 16:10
-18:20
 Hunger Games : Lever de soleil sur la moisson
 Interdit -12 ans
 •
@@ -500,7 +505,7 @@ Réalisation :Francis Lawrence
 Casting :Joseph Zada, Whitney Peak, Mckenna Grace
 Aujourd’hui
 ?
-20:30
+16:00
 Conditions générales d'utilisation
 Mentions légales
 Politique de protection des données
